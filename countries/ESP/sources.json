@@ -1,0 +1,488 @@
+[
+  {
+    "id": "sdg_13_10",
+    "title": "Domestic net greenhouse gas emissions",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_13_10?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-12-09 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "demo_gind",
+    "title": "Population change - Demographic balance and crude rates at national level",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-11-26 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_go_typepas",
+    "title": "Goods transported by type of transport (detailed reporting only )",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_go_typepas?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-10-28 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_pa_typepas",
+    "title": "Passenger transport by type of transport (detailed reporting only)",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_pa_typepas?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-10-29 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_go_quartal",
+    "title": "Goods transported (detailed reporting only ) - quarterly data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_go_quartal?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-12-01 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_pa_quartal",
+    "title": "Passengers transported (detailed reporting only) - quarterly data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_pa_quartal?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-12-04 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "road_go_ta_tott",
+    "title": "Road freight transport by type of operation and type of transport (t, tkm, vehicle-km) - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_go_ta_tott?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-07-30 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "mar_go_aa",
+    "title": "Gross weight of goods handled in all ports by direction - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/mar_go_aa?lang=en&rep_mar=ES&sinceTimePeriod=2021",
+    "released": "2026-11-20 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "avia_paoc",
+    "title": "Air passenger transport by type of schedule, transport coverage and country",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_paoc?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-12-03 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "avia_gooc",
+    "title": "Freight and mail air transport by type of schedule, transport coverage and country",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_gooc?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-12-03 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nrg_bal_peh",
+    "title": "Electricity and derived heat production by type of fuel",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-12-10 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nrg_ind_id",
+    "title": "Energy imports dependency",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_id?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-12-11 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "apro_cpsh1",
+    "title": "Crop production in EU standard humidity",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-12-11 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "apro_mk_cola",
+    "title": "Production of main cows' milk products - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_mk_cola?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-11-05 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nama_10_gdp",
+    "title": "Gross domestic product (GDP) and main components (output, expenditure and income) - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-12-09 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nama_10_pc",
+    "title": "Gross domestic product (GDP) and main components per capita - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-12-10 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nama_10_a64",
+    "title": "Gross value added and income by detailed industry (NACE Rev.2 )",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-11-30 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10a_main",
+    "title": "Government revenue, expenditure and main aggregates",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-10-21 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10dd_edpt1",
+    "title": "Government deficit/surplus, debt and associated data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-10-21 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10q_ggdebt",
+    "title": "Quarterly government debt",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggdebt?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-11-12 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10a_exp",
+    "title": "General government expenditure by function (COFOG)",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-10-21 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rd_e_gerdtot",
+    "title": "GERD by sector of performance",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rd_e_gerdtot?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-12-07 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "isoc_ci_in_h",
+    "title": "Households - level of internet access",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_in_h?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-06-25 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "sdg_01_10",
+    "title": "Persons at risk of poverty or social exclusion",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_01_10?lang=en&geo=ES&sinceTimePeriod=2021",
+    "released": "2026-12-08 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "dac",
+    "org": "经合组织发展援助委员会（OECD DAC）",
+    "title": "DAC1 · Flows by provider, Spain",
+    "terms": "OECD (2026), OECD Data Explorer，2026-12-14检索，按OECD数据条款保留来源及后续署名义务。",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1,/ESP......?startPeriod=2021&endPeriod=2025&format=csvfilewithlabels",
+    "released": "2026-12-14检索",
+    "extract": true
+  },
+  {
+    "id": "itf",
+    "org": "国际交通论坛（ITF／OECD）",
+    "title": "Annual transport trends · Spain",
+    "terms": "OECD (2026), OECD Data Explorer，2026-12-14检索，按OECD数据条款保留来源及后续署名义务。",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ITF,DSD_TRENDS@DF_TRENDS,/ESP.A.....?startPeriod=2021&endPeriod=2025&format=csvfilewithlabels",
+    "released": "2026-12-14检索",
+    "extract": true
+  },
+  {
+    "id": "oecd",
+    "org": "经济合作与发展组织",
+    "title": "Development Co-operation Profiles · Spain",
+    "released": "2026年版，含2025年援助初值",
+    "terms": "只摘录公开统计事实，原文和图表不随包发布。第三方另有要求的，遵守原机构使用说明。",
+    "extract": false,
+    "url": "https://www.oecd.org/en/publications/development-co-operation-profiles_04b376d7-en/spain_63702c87-en.html"
+  },
+  {
+    "id": "train",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "title": "Goods and passenger train traffic performance",
+    "released": "2026-12-01 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true,
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_tf_trainmv?lang=en&geo=ES&sinceTimePeriod=2021"
+  },
+  {
+    "id": "table",
+    "org": "西班牙交通总局（DGT）",
+    "title": "Series históricas de accidentes con víctimas, fallecidos 30 días, heridos hospitalizados y heridos no hospitalizados 2025",
+    "released": "2026-12-03",
+    "terms": "仅摘录全国统计事实，保留来源、更新日期和统计口径。原表及门户权利归DGT等权利人所有。",
+    "extract": true,
+    "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/publicaciones/Series-Historicas-Anuario-Accidentes/Series-Historicas-Anuario-Accidentes-2025.xlsx"
+  },
+  {
+    "id": "dgt",
+    "org": "西班牙交通总局（DGT）",
+    "title": "Estadística anual de siniestros de tráfico · Definiciones y datos definitivos",
+    "released": "2026-12-03",
+    "terms": "仅摘录全国统计事实，保留来源、更新日期和统计口径。原表及门户权利归DGT等权利人所有。",
+    "extract": false,
+    "url": "https://www.dgt.es/menusecundario/dgt-en-cifras/dgt-en-cifras-resultados/dgt-en-cifras-detalle/Series-historicas-de-accidentes-con-victimas-fallecidos-30-dias-heridos-hospitalizados-y-heridos-no-hospitalizados-2025/"
+  },
+  {
+    "id": "road",
+    "org": "西班牙交通总局（DGT）",
+    "title": "2025 se cierra con 10 fallecidos menos por siniestros de tráfico",
+    "released": "2026-10-15",
+    "terms": "仅摘录全国统计事实，保留来源、更新日期和统计口径。原表及门户权利归DGT等权利人所有。",
+    "extract": false,
+    "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20261015-balance-de-seguridad-vial-2025/"
+  },
+  {
+    "id": "trans",
+    "org": "西班牙国家统计局（INE）",
+    "title": "INEbase 20239 · Total de viajeros por tipo, medio de transporte y distancia (CSV)",
+    "released": "2026-12-11",
+    "terms": "INE 自有统计依 CC BY 4.0 署名。Elaboración propia con datos extraídos del sitio web del INE: www.ine.es。已选列、翻译和换算。另有声明及第三方权利除外。",
+    "extract": true,
+    "url": "https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/20239.csv"
+  },
+  {
+    "id": "transapi",
+    "org": "西班牙国家统计局（INE）",
+    "title": "Tempus · Tabla 20239, últimos 84 meses (JSON)",
+    "released": "2026-12-14提取",
+    "terms": "INE 自有统计依 CC BY 4.0 署名。Elaboración propia con datos extraídos del sitio web del INE: www.ine.es。已选列、翻译和换算。另有声明及第三方权利除外。",
+    "extract": true,
+    "url": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/20239?nult=84"
+  },
+  {
+    "id": "tvdec",
+    "org": "西班牙国家统计局（INE）",
+    "title": "Estadística de Transporte de Personas · Octubre 2026",
+    "released": "2026-12-11",
+    "terms": "INE 自有统计依 CC BY 4.0 署名。Elaboración propia con datos extraídos del sitio web del INE: www.ine.es。已选列、翻译和换算。另有声明及第三方权利除外。",
+    "extract": false,
+    "url": "https://www.ine.es/dyngs/Prensa/TV1026.htm"
+  },
+  {
+    "id": "ine",
+    "org": "西班牙国家统计局（INE）",
+    "title": "Estadística de Transporte de Viajeros · Diciembre 2025 y año 2025",
+    "released": "2026-02-10",
+    "terms": "INE 自有统计依 CC BY 4.0 署名。Elaboración propia con datos extraídos del sitio web del INE: www.ine.es。已选列、翻译和换算。另有声明及第三方权利除外。",
+    "extract": false,
+    "url": "https://www.ine.es/dyngs/Prensa/TV1225.htm"
+  },
+  {
+    "id": "wat",
+    "org": "西班牙国家统计局（INE）",
+    "title": "Estadística sobre el suministro y saneamiento del agua · Año 2024",
+    "released": "2026-07-02",
+    "terms": "INE 自有统计依 CC BY 4.0 署名。Elaboración propia con datos extraídos del sitio web del INE: www.ine.es。已选列、翻译和换算。另有声明及第三方权利除外。",
+    "extract": false,
+    "url": "https://www.ine.es/dyngs/Prensa/ESSA2024.htm"
+  },
+  {
+    "id": "w22",
+    "org": "西班牙国家统计局（INE）",
+    "title": "Estadística sobre el suministro y saneamiento del agua · Año 2022",
+    "released": "2024-07-23，10月28日更新",
+    "terms": "INE 自有统计依 CC BY 4.0 署名。Elaboración propia con datos extraídos del sitio web del INE: www.ine.es。已选列、翻译和换算。另有声明及第三方权利除外。",
+    "extract": false,
+    "url": "https://www.ine.es/dyngs/Prensa/ESSA2022.htm"
+  },
+  {
+    "id": "rd",
+    "org": "西班牙国家统计局（INE）",
+    "title": "Estadística sobre Actividades de I+D · Año 2025",
+    "released": "2026-11-25",
+    "terms": "INE 自有统计依 CC BY 4.0 署名。Elaboración propia con datos extraídos del sitio web del INE: www.ine.es。已选列、翻译和换算。另有声明及第三方权利除外。",
+    "extract": false,
+    "url": "https://www.ine.es/dyngs/Prensa/IMASD2025.htm"
+  },
+  {
+    "id": "gov",
+    "org": "西班牙国家统计局（INE）",
+    "title": "Contabilidad Nacional Anual de España · Revisión Estadística 2024, Años 2023–2025",
+    "released": "2026-09-18",
+    "terms": "INE 自有统计依 CC BY 4.0 署名。Elaboración propia con datos extraídos del sitio web del INE: www.ine.es。已选列、翻译和换算。另有声明及第三方权利除外。",
+    "extract": false,
+    "url": "https://www.ine.es/dyngs/Prensa/CNA2025.htm"
+  },
+  {
+    "id": "cofog",
+    "org": "西班牙国家行政总监察署（IGAE）",
+    "title": "Administraciones públicas S.13 · Gasto por divisiones y grupos COFOG, SEC 2010, Revisión Estadística 2024",
+    "released": "2026-11-30",
+    "terms": "依IGAE门户使用说明明确标注来源。选择一般政府账户支出，保留表名、版本和原始统计单位。",
+    "extract": true,
+    "url": "https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/Publicaciones/Documents/AAPP_A/COFOG_A_AAPP.xlsx"
+  },
+  {
+    "id": "ig",
+    "org": "西班牙国家行政总监察署（IGAE）",
+    "title": "Clasificación funcional del gasto de las Administraciones públicas · Serie desde 1995",
+    "released": "2026-12-14查阅",
+    "terms": "依IGAE门户使用说明明确标注来源。选择一般政府账户支出，保留表名、版本和原始统计单位。",
+    "extract": false,
+    "url": "https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/Publicaciones/Paginas/iacogofseries.aspx"
+  },
+  {
+    "id": "puertos",
+    "org": "西班牙国家港务局（Puertos del Estado）",
+    "title": "Resumen del Tráfico Anual 2025 · Datos definitivos",
+    "released": "2026-12-14查阅",
+    "terms": "只摘录公开统计事实，原文和图表不随包发布。第三方另有要求的，遵守原机构使用说明。",
+    "extract": false,
+    "url": "https://www.puertos.es/datos/estadisticas"
+  },
+  {
+    "id": "cl2021",
+    "org": "西班牙国家气象局（AEMET）",
+    "title": "Resumen anual climatológico de España · 2021",
+    "released": "2022-03-01 PDF修订标记",
+    "terms": "© AEMET · Fuente: AEMET。按气象局再利用条款注明版本和来源。仅选取半岛年度实测统计并作中文编排。",
+    "extract": false,
+    "url": "https://www.aemet.es/documentos/es/serviciosclimaticos/vigilancia_clima/resumenes_climat/anuales/res_anual_clim_2021.pdf"
+  },
+  {
+    "id": "cl2022",
+    "org": "西班牙国家气象局（AEMET）",
+    "title": "Resumen anual climatológico de España · 2022",
+    "released": "2023-01-26 PDF修订标记",
+    "terms": "© AEMET · Fuente: AEMET。按气象局再利用条款注明版本和来源。仅选取半岛年度实测统计并作中文编排。",
+    "extract": false,
+    "url": "https://www.aemet.es/documentos/es/serviciosclimaticos/vigilancia_clima/resumenes_climat/anuales/res_anual_clim_2022.pdf"
+  },
+  {
+    "id": "cl2023",
+    "org": "西班牙国家气象局（AEMET）",
+    "title": "Resumen anual climatológico de España · 2023",
+    "released": "2024-02-02 PDF修订标记",
+    "terms": "© AEMET · Fuente: AEMET。按气象局再利用条款注明版本和来源。仅选取半岛年度实测统计并作中文编排。",
+    "extract": false,
+    "url": "https://www.aemet.es/documentos/es/serviciosclimaticos/vigilancia_clima/resumenes_climat/anuales/res_anual_clim_2023.pdf"
+  },
+  {
+    "id": "cl2024",
+    "org": "西班牙国家气象局（AEMET）",
+    "title": "Resumen anual climatológico de España · 2024",
+    "released": "2025-03-31 PDF修订标记",
+    "terms": "© AEMET · Fuente: AEMET。按气象局再利用条款注明版本和来源。仅选取半岛年度实测统计并作中文编排。",
+    "extract": false,
+    "url": "https://www.aemet.es/documentos/es/serviciosclimaticos/vigilancia_clima/resumenes_climat/anuales/res_anual_clim_2024.pdf"
+  },
+  {
+    "id": "cl2025",
+    "org": "西班牙国家气象局（AEMET）",
+    "title": "Resumen anual climatológico de España · 2025",
+    "released": "2026-01-30 PDF修订标记",
+    "terms": "© AEMET · Fuente: AEMET。按气象局再利用条款注明版本和来源。仅选取半岛年度实测统计并作中文编排。",
+    "extract": false,
+    "url": "https://www.aemet.es/documentos/es/serviciosclimaticos/vigilancia_clima/resumenes_climat/anuales/res_anual_clim_2025.pdf"
+  },
+  {
+    "id": "fire25",
+    "org": "西班牙生态转型与人口挑战部（MITECO）",
+    "title": "Los incendios forestales en España · Avance informativo, 1 enero – 31 diciembre 2025",
+    "released": "2026-06-05 PDF修订标记",
+    "terms": "只摘录公开统计事实，原文和图表不随包发布。第三方另有要求的，遵守原机构使用说明。",
+    "extract": false,
+    "url": "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/incendios-forestales/Avance_IIFF_2025_rev.pdf"
+  },
+  {
+    "id": "dana",
+    "org": "西班牙政府首相府",
+    "title": "Gestión de la crisis de la DANA · Actualización de datos del Gobierno de España",
+    "released": "2026-09-02",
+    "terms": "只摘录公开统计事实，原文和图表不随包发布。第三方另有要求的，遵守原机构使用说明。",
+    "extract": false,
+    "url": "https://www.lamoncloa.gob.es/info-dana/Documents/dana-actualizacion-datos-gobierno-02092026-13-30.pdf"
+  },
+  {
+    "id": "vol",
+    "org": "西班牙领土政策与民主记忆部",
+    "title": "Reconstrucción de infraestructuras municipales dañadas por el volcán de La Palma · Anticipo de fondos",
+    "released": "2026-02-12",
+    "terms": "只摘录公开统计事实，原文和图表不随包发布。第三方另有要求的，遵守原机构使用说明。",
+    "extract": false,
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/politica-territorial-memoria-democratica/paginas/2026/120226-torres-infraestructuras-lapalma.aspx"
+  },
+  {
+    "id": "census",
+    "org": "西班牙国家统计局（INE）",
+    "title": "Censo Anual de Población · Primeros resultados 2026",
+    "released": "2026-11-24",
+    "terms": "INE 自有统计依 CC BY 4.0 署名。Elaboración propia con datos extraídos del sitio web del INE: www.ine.es。已选列、翻译和换算。另有声明及第三方权利除外。",
+    "extract": false,
+    "url": "https://www.ine.es/dyngs/Prensa/es/Censo22026.htm"
+  },
+  {
+    "id": "pobo",
+    "org": "西班牙国家统计局（INE）",
+    "title": "Estadística Continua de Población · 1 de octubre de 2026",
+    "released": "2026-11-12",
+    "terms": "INE 自有统计依 CC BY 4.0 署名。Elaboración propia con datos extraídos del sitio web del INE: www.ine.es。已选列、翻译和换算。另有声明及第三方权利除外。",
+    "extract": false,
+    "url": "https://www.ine.es/dyngs/Prensa/ECP3T26.htm"
+  },
+  {
+    "id": "prod",
+    "org": "西班牙国家统计局（INE）",
+    "title": "Índices de Producción Industrial · Octubre 2026",
+    "released": "2026-12-04",
+    "terms": "INE 自有统计依 CC BY 4.0 署名。Elaboración propia con datos extraídos del sitio web del INE: www.ine.es。已选列、翻译和换算。另有声明及第三方权利除外。",
+    "extract": false,
+    "url": "https://www.ine.es/dyngs/Prensa/es/IPI1026.htm"
+  },
+  {
+    "id": "aena",
+    "org": "西班牙机场运营商Aena",
+    "title": "Los aeropuertos del Grupo Aena superan los 384,8 millones de pasajeros en 2025 · Red de España",
+    "released": "2026-01-13",
+    "terms": "只摘录公开统计事实，原文和图表不随包发布。第三方另有要求的，遵守原机构使用说明。",
+    "extract": false,
+    "url": "https://www.aena.es/es/prensa/los-aeropuertos-del-grupo-aena-superan-los-3848-millones-de-pasajeros---en-2025.html"
+  }
+]

@@ -1,0 +1,3520 @@
+{
+  "id": "CAN",
+  "title": "加拿大",
+  "local": "Canada",
+  "lead": "加拿大 2025 年铁路跨境接入货量下降，抵消了境内装载量的增长。机场货物吞吐量则增长 6.6%。到 2026 年前三季度，铁路货运总量同比回升 2.5%。",
+  "sections": [
+    {
+      "domain": 1,
+      "text": "相对于 1961 至 1990 年同期均值，加拿大 2024 年偏暖 3.0 ℃，其中冬季偏暖 5.3 ℃。2025 年全年偏暖幅度回落到 2.1 ℃，秋季却由上年的 3.4 ℃ 增至 3.8 ℃。全国年降水量在 2023 年比基准低 6.8%，这也是所核降水表的最后一年。",
+      "limit": "这里比较气温差和降水百分比差。全国平均掩盖区域差异，不能由全国年均温推断某场林火的起因。",
+      "sources": [
+        "temp",
+        "climate",
+        "forest"
+      ]
+    },
+    {
+      "domain": 2,
+      "text": "2026 年 7 月初步估计人口为 4,179.84 万，比上年同期多约 18.94 万。同期 65 岁及以上人口增加约 26.99 万，占比达到 20.0%，而 15 岁以下人口略减。另据加拿大统计局 2026 年 1 月发布的城市估计，2025 年 7 月全国 41 个普查大都市区共有 3,116.91 万人。",
+      "limit": "都市区包括与中心城区联系紧密的周边市镇。城市数据与全国人口来自不同修订批次，不直接相除。",
+      "sources": [
+        "sc17100005",
+        "metro"
+      ]
+    },
+    {
+      "domain": 3,
+      "text": "2025 年铁路月报合计承运 3.766 亿吨，同比少 77 万吨。非联运装载量增加 269 万吨，联运增加 257 万吨，两项未能抵消跨境接入量减少的 604 万吨。2026 年前三季度货运总量同比增长 2.5%。年度铁路调查另显示，2024 年付费旅客为 449 万人次，每张票平均行程 353 公里。",
+      "limit": "装车月报与铁路企业年度调查统计对象不同。后者只到 2024 年，其收费吨数、吨公里与客运量均单独列示。",
+      "sources": [
+        "sc23100216",
+        "sc23100057"
+      ]
+    },
+    {
+      "domain": 4,
+      "text": "2025 年加拿大登记道路机动车 2,761.49 万辆，较 2024 年增长 3.1%。纯电动车从 49.11 万辆增至 63.11 万辆，增长 28.5%，占全部登记车辆约 2.3%。同期汽油净销量仍升至约 427 亿升。纯电动车在增长中所占的份额比它在存量中的份额更大。",
+      "limit": "登记量包含既有车辆。燃油销量按道路税率口径，不能据此直接推算单车里程、货车载重或油耗。",
+      "sources": [
+        "sc23100308",
+        "sc23100066",
+        "sc12100177"
+      ]
+    },
+    {
+      "domain": 5,
+      "text": "加拿大港务局合计货重从 2022 年约 3.397 亿吨升至 2024 年初估的 3.610 亿吨。海关统计则显示，2025 年水运商品进口约 1,995 亿加元，出口约 1,499 亿加元。2026 年前十个月水运出口货值同比增加 22.6%，同期进口货值增长 7.6%。",
+      "limit": "港务局统计没有覆盖所有港口，M13 表止于 2024 年。海关以货物进出境时的运输方式分类，水运行业增加值另按基本价格统计。",
+      "sources": [
+        "port",
+        "sc12100177",
+        "sc36100434"
+      ]
+    },
+    {
+      "domain": 6,
+      "text": "2025 年机场旅客吞吐量约 1.589 亿人次，比上年增加 198 万人次。其中加美跨境客流减少约 253 万人次，国内和其他国际客流分别增加约 251 万和 201 万人次。同期航空货物吞吐量增长 6.6%，达到 168.08 万吨。",
+      "limit": "各分项独立取整。登机和下机分别统计，国内航段两端都可能记录，旅客吞吐量不等于实际出行人数。",
+      "sources": [
+        "sc23100253",
+        "sc23100254",
+        "air"
+      ]
+    },
+    {
+      "domain": 7,
+      "text": "2025 年全国发电量约 6,395 亿千瓦时。水轮机发电量增长约 1.5%，占总量的 54.5%。风电虽然规模较小，年增量却约为 52.75 亿千瓦时，略高于水轮机增加的 50.08 亿千瓦时。太阳能发电量升至约 88.03 亿千瓦时。",
+      "limit": "发电数据覆盖公用事业与其他发电主体。热力发电总量已包含核能和可燃燃料，发电量与终端用电量之间另有进出口及损耗等差项。",
+      "sources": [
+        "sc25100020"
+      ]
+    },
+    {
+      "domain": 8,
+      "text": "加拿大 2025 年制造业销售额约 8,518 亿加元，比上年减少 0.3%。其中食品制造增加 1.7%，机动车制造减少 4.2%。到 2026 年前三季度，制造业总销售额同比回升 8.3%，食品制造增长 4.9%，机动车制造仍减少 5.1%。",
+      "limit": "销售按未季调现价出货额逐月相加，价格和数量均会影响结果。前三季度只和往年相同月份比较。",
+      "sources": [
+        "sc16100047"
+      ]
+    },
+    {
+      "domain": 9,
+      "text": "加拿大统计局 2026 年 12 月估计，当年小麦产量为 3,734 万吨，较 2025 年下降 8.0%。小麦收获面积与单产双双下滑。油菜籽收获面积扩大到 931 万公顷，但单产从每公顷 2,553 公斤降至 2,179 公斤，总产量仍减少 8.7%。另据处理厂调查，全国饮用水产量从 2021 年的 48.65 亿立方米降至 2024 年的 48.18 亿立方米。",
+      "limit": "作物按收获季估计，仍可能修订。饮用水处理厂仅有两个调查年份，不能用于推算农业灌溉量。",
+      "sources": [
+        "sc32100359",
+        "sc38100272"
+      ]
+    },
+    {
+      "domain": 10,
+      "text": "按支出法国民账户计算，2025 年商品出口比进口少 288.16 亿加元，服务出口则比进口多 31.89 亿加元，合计逆差 256.27 亿加元。2024 年同一逆差为 65.38 亿加元。同期运输仓储业的实际增加值从 1,018 亿升至约 1,033 亿加元。",
+      "limit": "贸易差额采用现价国民账户。按运输方式统计的海关货值只涵盖货物，本专题选列四种方式，未计其他方式。",
+      "sources": [
+        "sc36100699",
+        "sc12100177",
+        "sc36100434"
+      ]
+    },
+    {
+      "domain": 11,
+      "text": "2025 年实际国内生产总值较 2024 年增长 1.9%。同一参考年的联邦政府收入为 5,156.52 亿加元，费用为 5,523.24 亿，净营运赤字 366.72 亿，比上一参考年多约 74 亿。合并省区和地方等层级后，一般政府赤字约为 631 亿加元。",
+      "limit": "统计局的 2025 参考年采用最接近该年 12 月 31 日的财年末。联邦财年截至 2026 年 3 月，合并一般政府已包含联邦层级。",
+      "sources": [
+        "sc36100699",
+        "sc10100016",
+        "gov"
+      ]
+    },
+    {
+      "domain": 12,
+      "text": "按 2017 年参照的链式物量，2025 年加拿大信息通信技术产业实际增加值约为 1,412 亿加元，同比增长 2.2%。同期软件出版业增长 6.2%，计算机系统设计及相关服务增长 1.2%。2026 年前三季度，信息通信技术产业的月度季调年率均值同比增长约 2.8%。",
+      "limit": "行业增加值按月度年率求平均。行业定义与技术产业汇总范围可能重叠，不能相加，也不能推断居民网络覆盖。",
+      "sources": [
+        "sc36100434"
+      ]
+    },
+    {
+      "domain": 13,
+      "text": "加拿大统计局合并一般政府的国防职能费用由 2024 参考年的 260.46 亿加元升至 2025 年的 312.12 亿加元，增长 19.8%。同口径卫生和社会保护费用分别约为 2,894 亿加元和 2,894 亿加元，为理解财政支出的相对规模提供参照。",
+      "limit": "加拿大政府职能分类表剔除了非金融资产购置和固定资本消耗。这里的年度费用不能用作全部国防预算或国际承诺完成率。",
+      "sources": [
+        "sc10100005",
+        "cofog"
+      ]
+    },
+    {
+      "domain": 14,
+      "text": "2025 年全国林火次数比 2024 年增加约 6.1%，过火面积却增长约 48.6%，达到 73,077 平方公里。按每次林火折算，平均过火面积由 8.4 平方公里升至约 11.8 平方公里，仍远低于 2023 年的 21.6 平方公里。灾后居住情况可从贾斯珀的临时安置记录进一步观察。",
+      "limit": "大火对均值影响很大。过火面积与住房损失无法直接换算，个别社区的恢复速度也不代表全国。",
+      "sources": [
+        "forest",
+        "jasper",
+        "hfrf"
+      ]
+    },
+    {
+      "domain": 15,
+      "text": "截至 2025 年 3 月的财年，加拿大国际援助支出合计约 133.63 亿加元，较上年增长 8.7%。国内问责法口径的官方发展援助约 90.46 亿加元，仅增 0.25%。用经合组织发展援助委员会规则折算的财年数则从约 101.73 亿降到 99.28 亿加元。",
+      "limit": "三列是对重叠资金按不同规则计量，不能相加。经合组织口径在原表中按财年加元演示，与国际发布的自然年美元数据有别。",
+      "sources": [
+        "aid2021",
+        "aid2022",
+        "aid2023",
+        "aid2024",
+        "aid2025"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "name": "贾斯珀林火后，临时安置与住房重建进展",
+      "date": "2024 年 7 月至 2026 年 7 月",
+      "text": "加拿大公园管理局第二年报告显示，2025 年 7 月底有 277 户、534 人入住临时住房。到 2026 年 7 月 1 日，这一数字升至 422 户、767 人。截至同月 15 日，重建项目获得的 184 份建筑许可涵盖 397 套住宅，其中 275 套为替换住房，122 套为净新增住房。",
+      "limit": "临时安置增长也可能反映供应增加。获批住宅数量与完工或入住数量不同，不能据此计算返家率。",
+      "sources": [
+        "jasper"
+      ]
+    },
+    {
+      "name": "菲奥娜飓风后，恢复项目资金何时列支",
+      "date": "2022 年至 2025 年 3 月",
+      "text": "加拿大大西洋地区机遇署 2024/25 年度报告将飓风恢复基金按计划分列。企业发展计划下，43 个有支出的项目当年列支约 1,572 万加元，对应批准金额约 5,530 万。创新社区基金下，40 个有支出的项目列支约 1,492 万加元。",
+      "limit": "批准额可能跨多个财年。此处仅列该机构两项计划，不把项目数解释为去重的居民户数，也不据支出与批准额的比值计算工程完工率。",
+      "sources": [
+        "hfrf"
+      ]
+    },
+    {
+      "name": "机场货运和客运在不同年份回升",
+      "date": "2019 至 2025 年",
+      "text": "2019 年全国机场旅客吞吐量约 1.629 亿人次、货物吞吐量 137.70 万吨。2020 年分别降至 4,635 万人次和 118.66 万吨。2022 年货物吞吐量已回升至 147.31 万吨，超过 2019 年。到 2025 年，旅客吞吐量仍较 2019 年少约 395 万人次。",
+      "limit": "历史基准同取统计局向量 v65781694 和 v65783358。全国机场总量不能表明各航空公司或个别航班均已恢复。",
+      "sources": [
+        "sc23100253",
+        "sc23100254",
+        "air"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sc10100005",
+      "org": "Statistics Canada",
+      "title": "10-10-0005-01 · Canadian Classification of Functions of Government (CCOFOG) by consolidated government component",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1010000501",
+      "released": "2026-11-26",
+      "sha256": "7795416f54365b9165f25fb844487004e12979b530beaae402015bc645993564",
+      "terms": "Adapted from Statistics Canada, 10-10-0005-01 · Canadian Classification of Functions of Government (CCOFOG) by consolidated government component, 2026-11-26. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "sc10100016",
+      "org": "Statistics Canada",
+      "title": "10-10-0016-01 · Canadian government finance statistics for the federal government",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1010001601",
+      "released": "2026-11-20",
+      "sha256": "b9b1d8432d83c27cc496fdd961dae22259cb31172f90e0d000bfe8bf6b4cb9f1",
+      "terms": "Adapted from Statistics Canada, 10-10-0016-01 · Canadian government finance statistics for the federal government, 2026-11-20. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "sc12100177",
+      "org": "Statistics Canada",
+      "title": "12-10-0177-01 · Canadian international merchandise trade by mode of transport, customs-based, monthly",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210017701",
+      "released": "2026-12-08",
+      "sha256": "c30431cb4ca8f0a6486a4c256b655d2cdab44785f8fb54b2ee0f8f09d561a1fe",
+      "terms": "Adapted from Statistics Canada, 12-10-0177-01 · Canadian international merchandise trade by mode of transport, customs-based, monthly, 2026-12-08. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "sc16100047",
+      "org": "Statistics Canada",
+      "title": "16-10-0047-01 · Manufacturers' sales, inventories, orders and inventory to sales ratios, by industry (dollars unless otherwise noted)",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1610004701",
+      "released": "2026-11-13",
+      "sha256": "75743e6ebd48316c4285cdaa1336738c878fa577dddcfcb1dc57f511f756e192",
+      "terms": "Adapted from Statistics Canada, 16-10-0047-01 · Manufacturers' sales, inventories, orders and inventory to sales ratios, by industry (dollars unless otherwise noted), 2026-11-13. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "sc17100005",
+      "org": "Statistics Canada",
+      "title": "17-10-0005-01 · Population estimates on July 1, by age and gender",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000501",
+      "released": "2026-09-23",
+      "sha256": "fe0199629d63a98b410d8a2a9300a1a94fe7f575d55f7dd99f27d49993ad45b9",
+      "terms": "Adapted from Statistics Canada, 17-10-0005-01 · Population estimates on July 1, by age and gender, 2026-09-23. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "sc23100057",
+      "org": "Statistics Canada",
+      "title": "23-10-0057-01 · Railway industry summary statistics on freight and passenger transportation",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310005701",
+      "released": "2026-04-28",
+      "sha256": "b7706fa2b22812d19daae20324dafaa5256c9727e0f75cc07db39c44652a9bd0",
+      "terms": "Adapted from Statistics Canada, 23-10-0057-01 · Railway industry summary statistics on freight and passenger transportation, 2026-04-28. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "sc23100066",
+      "org": "Statistics Canada",
+      "title": "23-10-0066-01 · Sales of fuel used for road motor vehicles, annual",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310006601",
+      "released": "2026-10-02",
+      "sha256": "d79c3346479c5e8a9b9c5551f843c24b3ed0d5a16a2cf27154fc455b1d54168f",
+      "terms": "Adapted from Statistics Canada, 23-10-0066-01 · Sales of fuel used for road motor vehicles, annual, 2026-10-02. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "sc23100216",
+      "org": "Statistics Canada",
+      "title": "23-10-0216-01 · Railway carloadings statistics, by total tonnage transported, monthly",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310021601",
+      "released": "2026-11-27",
+      "sha256": "c43d14f790195f706d77beb08e0c86ce9328715b8fede1d228051e96f7b4a727",
+      "terms": "Adapted from Statistics Canada, 23-10-0216-01 · Railway carloadings statistics, by total tonnage transported, monthly, 2026-11-27. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "sc23100253",
+      "org": "Statistics Canada",
+      "title": "23-10-0253-01 · Air passenger traffic at Canadian airports, annual",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310025301",
+      "released": "2026-07-21",
+      "sha256": "e1ec751bc1b2453a17f71063959c38b40435f928180323d048d882af9c838327",
+      "terms": "Adapted from Statistics Canada, 23-10-0253-01 · Air passenger traffic at Canadian airports, annual, 2026-07-21. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "sc23100254",
+      "org": "Statistics Canada",
+      "title": "23-10-0254-01 · Air cargo traffic at Canadian airports, annual",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310025401",
+      "released": "2026-07-21",
+      "sha256": "6190f2d8661bc30ff7b725772ac7436f4f717edf1279503e4a7776b025581926",
+      "terms": "Adapted from Statistics Canada, 23-10-0254-01 · Air cargo traffic at Canadian airports, annual, 2026-07-21. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "sc23100308",
+      "org": "Statistics Canada",
+      "title": "23-10-0308-01 · Vehicle registrations, by type of vehicle and fuel type",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310030801",
+      "released": "2026-09-22",
+      "sha256": "09397af821ad73962b555b558d8547fa75ff8c22c28a9d383e20ed58ff43d608",
+      "terms": "Adapted from Statistics Canada, 23-10-0308-01 · Vehicle registrations, by type of vehicle and fuel type, 2026-09-22. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "sc25100020",
+      "org": "Statistics Canada",
+      "title": "25-10-0020-01 · Electric power, annual generation by class of producer",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510002001",
+      "released": "2026-10-16",
+      "sha256": "fd4c3aec60191a48126b2176247d6634a4a2d7ee1b1c709709a29d0d82fadfd5",
+      "terms": "Adapted from Statistics Canada, 25-10-0020-01 · Electric power, annual generation by class of producer, 2026-10-16. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "sc32100359",
+      "org": "Statistics Canada",
+      "title": "32-10-0359-01 · Estimated areas, yield, production, average farm price and total farm value of principal field crops, in metric and imperial units",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210035901",
+      "released": "2026-12-04",
+      "sha256": "f5a4d710ea7dc788ec8b23244334b0cfc807925004b87f6620a4a051de2ef80e",
+      "terms": "Adapted from Statistics Canada, 32-10-0359-01 · Estimated areas, yield, production, average farm price and total farm value of principal field crops, in metric and imperial units, 2026-12-04. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "sc36100434",
+      "org": "Statistics Canada",
+      "title": "36-10-0434-01 · Gross domestic product (GDP) at basic prices, by industry, monthly",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610043401",
+      "released": "2026-11-30",
+      "sha256": "15b13c4c677ca5bed5529f4bf27e9f7f4ad89130726f414cdc215b3ce045606c",
+      "terms": "Adapted from Statistics Canada, 36-10-0434-01 · Gross domestic product (GDP) at basic prices, by industry, monthly, 2026-11-30. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "sc36100699",
+      "org": "Statistics Canada",
+      "title": "36-10-0699-01 · Gross domestic product, expenditure-based, Canada, annual",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610069901",
+      "released": "2026-11-30",
+      "sha256": "1d7dc59d626673842c12b1d51c44e086354d4f5024e985b7ac82f2af9b1ac479",
+      "terms": "Adapted from Statistics Canada, 36-10-0699-01 · Gross domestic product, expenditure-based, Canada, annual, 2026-11-30. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "sc38100272",
+      "org": "Statistics Canada",
+      "title": "38-10-0272-01 · Potable water volumes processed by drinking water plants, by month",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810027201",
+      "released": "2026-09-28",
+      "sha256": "8120fafa8ee6afe776004f37a2f02aea2be4574aea1852f04e54a627e53ecbaf",
+      "terms": "Adapted from Statistics Canada, 38-10-0272-01 · Potable water volumes processed by drinking water plants, by month, 2026-09-28. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "temp",
+      "org": "Environment and Climate Change Canada",
+      "title": "Temperature change in Canada",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/environmental-indicators/temperature-change.html",
+      "released": "2026-10-29",
+      "sha256": "d9a2148e0798df95d292e339c2d8b7b6448c349daf22a5850459bf7f41628cc2",
+      "terms": "仅摘录公开全国统计或少量已公布事实并作中文分析，原表、图件和报告不随包分发。"
+    },
+    {
+      "id": "climate",
+      "org": "Environment and Climate Change Canada",
+      "title": "Precipitation change in Canada",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/environmental-indicators/precipitation-change.html",
+      "released": "1949–2023 年序列",
+      "sha256": "8ba67e501f38e93c488cb0c1785d5e456ca6de6e2ef769f787d4f54e19fc7c26",
+      "terms": "仅摘录公开全国统计或少量已公布事实并作中文分析，原表、图件和报告不随包分发。"
+    },
+    {
+      "id": "forest",
+      "org": "Environment and Climate Change Canada",
+      "title": "Forest management and disturbances",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/environmental-indicators/forest-management-disturbances.html",
+      "released": "2026 年版，林火至 2025 年",
+      "sha256": "6a3be65fed983bb7cdcace873996f765cd490b68a9c67ba9f128a84367b2cfb4",
+      "terms": "仅摘录公开全国统计或少量已公布事实并作中文分析，原表、图件和报告不随包分发。"
+    },
+    {
+      "id": "metro",
+      "org": "Statistics Canada",
+      "title": "Canada’s population estimates: Subprovincial areas, 2025",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260114/dq260114a-eng.htm",
+      "released": "2026-01-14",
+      "sha256": "94edbd0324a7f87ba24b3c04ef283b5887d75695299476ea7fcb99b0b3e1a3fa",
+      "terms": "Adapted from Statistics Canada, Canada’s population estimates: Subprovincial areas, 2025, 2026-01-14. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "cofog",
+      "org": "Statistics Canada",
+      "title": "Government spending by function, 2025",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126b-eng.htm",
+      "released": "2026-11-26",
+      "sha256": "d3198ff15e578a5b6ca8f79a7e02281bf29cea4c991a7329ce447cf81ac1ac78",
+      "terms": "Adapted from Statistics Canada, Government spending by function, 2025, 2026-11-26. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "gov",
+      "org": "Statistics Canada",
+      "title": "Consolidated Canadian Government Finance Statistics, 2025",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261120/dq261120b-eng.htm",
+      "released": "2026-11-20",
+      "sha256": "04b1d3223cbc71c4ddbba39968430f848bd5f7687c58322b1bf860b41a3da51f",
+      "terms": "Adapted from Statistics Canada, Consolidated Canadian Government Finance Statistics, 2025, 2026-11-20. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "air",
+      "org": "Statistics Canada",
+      "title": "Airport activity changes course in 2025",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260721/dq260721a-eng.htm",
+      "released": "2026-07-21",
+      "sha256": "14d40d37d07fb79e3dbc482342eb1ac1c7e3c19e789c8cd089b650fa948ff29b",
+      "terms": "Adapted from Statistics Canada, Airport activity changes course in 2025, 2026-07-21. This does not constitute an endorsement by Statistics Canada of this product. Statistics Canada Open Licence."
+    },
+    {
+      "id": "port",
+      "org": "Transport Canada",
+      "title": "Table M13 · Total Tonnage Handled by Canada Port Authorities, 2015-2024",
+      "url": "https://tdih-cdit.tc.canada.ca/en/addendum-tables/2024/table-m13-total-tonnage-handled-canada-port-authorities-2015-2024",
+      "released": "2024 年运输报告附表",
+      "sha256": null,
+      "terms": "仅摘录公开全国统计或少量已公布事实并作中文分析，原表、图件和报告不随包分发。"
+    },
+    {
+      "id": "jasper",
+      "org": "Parks Canada",
+      "title": "Year Two Progress Report – August 2025 to July 2026",
+      "url": "https://parks.canada.ca/pn-np/ab/jasper/gestion-management/serviceimmobilier-realty/retablissement-recovery/rapport-2026-report",
+      "released": "2026-07-22",
+      "sha256": "49c1c0f06855a06df3e5ac6a6d7aa2c9de514a2056ef503cc2a03e4b17a900e8",
+      "terms": "仅摘录公开全国统计或少量已公布事实并作中文分析，原表、图件和报告不随包分发。"
+    },
+    {
+      "id": "hfrf",
+      "org": "Atlantic Canada Opportunities Agency",
+      "title": "2024-25 Departmental Results Report – Details on transfer payment programs",
+      "url": "https://www.canada.ca/en/atlantic-canada-opportunities/corporate/transparency/2024-25-departmental-results-report/2024-25-departmental-results-report-transfer-payment-programs.html",
+      "released": "2025-11-10",
+      "sha256": "ac525c4d1e1bfec3310bd9c3cfcbcec0d14ca1e6248704003b6230718b13e431",
+      "terms": "仅摘录公开全国统计或少量已公布事实并作中文分析，原表、图件和报告不随包分发。"
+    },
+    {
+      "id": "aid2021",
+      "org": "Global Affairs Canada",
+      "title": "Statistical Report on International Assistance 2020-2021",
+      "url": "https://www.international.gc.ca/transparency-transparence/assets/pdfs/international-assistance-report-stat-rapport-aide-internationale/2020-2021-en.pdf",
+      "released": "2020-2021 财年报告存档",
+      "sha256": null,
+      "terms": "仅摘录公开全国统计或少量已公布事实并作中文分析，原表、图件和报告不随包分发。"
+    },
+    {
+      "id": "aid2022",
+      "org": "Global Affairs Canada",
+      "title": "Statistical Report on International Assistance 2021-2022",
+      "url": "https://www.international.gc.ca/transparency-transparence/assets/pdfs/international-assistance-report-stat-rapport-aide-internationale/2021-2022-en.pdf",
+      "released": "2021-2022 财年报告存档",
+      "sha256": null,
+      "terms": "仅摘录公开全国统计或少量已公布事实并作中文分析，原表、图件和报告不随包分发。"
+    },
+    {
+      "id": "aid2023",
+      "org": "Global Affairs Canada",
+      "title": "Statistical Report on International Assistance 2022-2023",
+      "url": "https://international.canada.ca/en/global-affairs/corporate/reports/international-assistance-data/statistical-report-2022-2023",
+      "released": "网页修订 2026-03-10",
+      "sha256": "8c0fafefaf737f8269bb855e1bb50d60b9ce06b1d1eb304d0c73576949bd5dfc",
+      "terms": "仅摘录公开全国统计或少量已公布事实并作中文分析，原表、图件和报告不随包分发。"
+    },
+    {
+      "id": "aid2024",
+      "org": "Global Affairs Canada",
+      "title": "Statistical Report on International Assistance 2023-2024",
+      "url": "https://international.canada.ca/en/global-affairs/corporate/reports/international-assistance-data/statistical-report-2023-2024",
+      "released": "网页修订 2026-03-30",
+      "sha256": "2d5e4b729fa78606a496f2bd9457d66c7b03b779bdf92d58e47d58aee71fd0ee",
+      "terms": "仅摘录公开全国统计或少量已公布事实并作中文分析，原表、图件和报告不随包分发。"
+    },
+    {
+      "id": "aid2025",
+      "org": "Global Affairs Canada",
+      "title": "Statistical Report on International Assistance 2024-2025",
+      "url": "https://international.canada.ca/en/global-affairs/corporate/reports/international-assistance-data/statistical-report-2024-2025",
+      "released": "网页修订 2026-03-30",
+      "sha256": "ab5b9328714b9a3cccf11f1962886e0a9c2399dd48192fbd6335c71d3081691c",
+      "terms": "仅摘录公开全国统计或少量已公布事实并作中文分析，原表、图件和报告不随包分发。"
+    }
+  ],
+  "series": [
+    {
+      "domain": 1,
+      "name": "加拿大一般政府环境保护费用",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府职能统计",
+      "source": "sc10100005",
+      "locator": "10-10-0005-01 · v107022156",
+      "values": {
+        "2021": 21317,
+        "2022": 26287,
+        "2023": 32731,
+        "2024": 40491,
+        "2025": 28096
+      },
+      "note": "联邦、省区与地方合并的一般政府费用，剔除非金融资产购置与固定资本消耗。2025 参考年含截至 2026 年 3 月的联邦财年。"
+    },
+    {
+      "domain": 1,
+      "source": "temp",
+      "name": "加拿大全国年平均气温距平",
+      "unit": "℃",
+      "locator": "Annual / Seasonal average temperature departures · 年平均",
+      "values": {
+        "2021": 2.1,
+        "2022": 1.1,
+        "2023": 2.7,
+        "2024": 3.0,
+        "2025": 2.1
+      },
+      "note": "各期均温相对于 1961 至 1990 年同期平均值的差，正值代表偏暖。",
+      "period": "自然年",
+      "kind": "气候距平"
+    },
+    {
+      "domain": 1,
+      "source": "temp",
+      "name": "加拿大全国冬季平均气温距平",
+      "unit": "℃",
+      "locator": "Annual / Seasonal average temperature departures · 冬季平均",
+      "values": {
+        "2021": 3.6,
+        "2022": -0.3,
+        "2023": 1.9,
+        "2024": 5.3,
+        "2025": 3.4
+      },
+      "note": "各期均温相对于 1961 至 1990 年同期平均值的差，正值代表偏暖。",
+      "period": "上年12月至当年2月",
+      "kind": "气候距平"
+    },
+    {
+      "domain": 1,
+      "source": "temp",
+      "name": "加拿大全国春季平均气温距平",
+      "unit": "℃",
+      "locator": "Annual / Seasonal average temperature departures · 春季平均",
+      "values": {
+        "2021": 1.5,
+        "2022": 0.6,
+        "2023": 1.7,
+        "2024": 2.5,
+        "2025": 1.5
+      },
+      "note": "各期均温相对于 1961 至 1990 年同期平均值的差，正值代表偏暖。",
+      "period": "3至5月",
+      "kind": "气候距平"
+    },
+    {
+      "domain": 1,
+      "source": "temp",
+      "name": "加拿大全国夏季平均气温距平",
+      "unit": "℃",
+      "locator": "Annual / Seasonal average temperature departures · 夏季平均",
+      "values": {
+        "2021": 1.5,
+        "2022": 1.6,
+        "2023": 2.0,
+        "2024": 1.8,
+        "2025": 1.3
+      },
+      "note": "各期均温相对于 1961 至 1990 年同期平均值的差，正值代表偏暖。",
+      "period": "6至8月",
+      "kind": "气候距平"
+    },
+    {
+      "domain": 1,
+      "source": "temp",
+      "name": "加拿大全国秋季平均气温距平",
+      "unit": "℃",
+      "locator": "Annual / Seasonal average temperature departures · 秋季平均",
+      "values": {
+        "2021": 3.0,
+        "2022": 2.0,
+        "2023": 3.0,
+        "2024": 3.4,
+        "2025": 3.8
+      },
+      "note": "各期均温相对于 1961 至 1990 年同期平均值的差，正值代表偏暖。",
+      "period": "9至11月",
+      "kind": "气候距平"
+    },
+    {
+      "domain": 1,
+      "source": "climate",
+      "name": "全国年降水量距平",
+      "unit": "%",
+      "locator": "Annual average precipitation departures",
+      "values": {
+        "2021": -0.1,
+        "2022": 1.9,
+        "2023": -6.8
+      },
+      "note": "相对 1961 至 1990 年基准降水量的百分比偏差。所核版本只到 2023 年。",
+      "period": "自然年",
+      "kind": "气候距平"
+    },
+    {
+      "domain": 1,
+      "source": "forest",
+      "name": "全国人工栽植林地面积",
+      "unit": "平方公里",
+      "locator": "Total area planted and seeded · Total area planted",
+      "values": {
+        "2021": 4597,
+        "2022": 4144,
+        "2023": 4099,
+        "2024": 4085
+      },
+      "note": "单列人工栽植面积，不含直接播种和自然更新，也不能直接与当年过火面积抵扣。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 2,
+      "name": "加拿大一般政府住房及社区设施费用",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府职能统计",
+      "source": "sc10100005",
+      "locator": "10-10-0005-01 · v107022157",
+      "values": {
+        "2021": 11959,
+        "2022": 16063,
+        "2023": 16130,
+        "2024": 18551,
+        "2025": 17777
+      },
+      "note": "联邦、省区与地方合并的一般政府费用，剔除非金融资产购置与固定资本消耗。2025 参考年含截至 2026 年 3 月的联邦财年。"
+    },
+    {
+      "domain": 2,
+      "name": "年中人口",
+      "unit": "人",
+      "period": "7月1日",
+      "kind": "官方估计",
+      "source": "sc17100005",
+      "locator": "17-10-0005-01 · v466668",
+      "values": {
+        "2021": 38239864,
+        "2022": 38945628,
+        "2023": 40022704,
+        "2024": 41162593,
+        "2025": 41608982,
+        "2026": 41798407
+      },
+      "note": "全性别合计。2021 至 2023 为最终估计，2024 和 2025 已更新，2026 为初估。"
+    },
+    {
+      "domain": 2,
+      "name": "0至14岁人口",
+      "unit": "人",
+      "period": "7月1日",
+      "kind": "官方估计",
+      "source": "sc17100005",
+      "locator": "17-10-0005-01 · v466956",
+      "values": {
+        "2021": 6089464,
+        "2022": 6124137,
+        "2023": 6179547,
+        "2024": 6248633,
+        "2025": 6256755,
+        "2026": 6254277
+      },
+      "note": "全性别合计。2021 至 2023 为最终估计，2024 和 2025 已更新，2026 为初估。"
+    },
+    {
+      "domain": 2,
+      "name": "15至64岁人口",
+      "unit": "人",
+      "period": "7月1日",
+      "kind": "官方估计",
+      "source": "sc17100005",
+      "locator": "17-10-0005-01 · v466971",
+      "values": {
+        "2021": 25104410,
+        "2022": 25523001,
+        "2023": 26282125,
+        "2024": 27080214,
+        "2025": 27243783,
+        "2026": 27165749
+      },
+      "note": "全性别合计。2021 至 2023 为最终估计，2024 和 2025 已更新，2026 为初估。"
+    },
+    {
+      "domain": 2,
+      "name": "65岁及以上人口",
+      "unit": "人",
+      "period": "7月1日",
+      "kind": "官方估计",
+      "source": "sc17100005",
+      "locator": "17-10-0005-01 · v466686",
+      "values": {
+        "2021": 7045990,
+        "2022": 7298490,
+        "2023": 7561032,
+        "2024": 7833746,
+        "2025": 8108444,
+        "2026": 8378381
+      },
+      "note": "全性别合计。2021 至 2023 为最终估计，2024 和 2025 已更新，2026 为初估。"
+    },
+    {
+      "domain": 2,
+      "name": "90岁及以上人口",
+      "unit": "人",
+      "period": "7月1日",
+      "kind": "官方估计",
+      "source": "sc17100005",
+      "locator": "17-10-0005-01 · v466953",
+      "values": {
+        "2021": 338551,
+        "2022": 347827,
+        "2023": 354995,
+        "2024": 362362,
+        "2025": 372161,
+        "2026": 384262
+      },
+      "note": "全性别合计。2021 至 2023 为最终估计，2024 和 2025 已更新，2026 为初估。"
+    },
+    {
+      "domain": 2,
+      "name": "人口年龄中位数",
+      "unit": "岁",
+      "period": "7月1日",
+      "kind": "官方估计",
+      "source": "sc17100005",
+      "locator": "17-10-0005-01 · v466689",
+      "values": {
+        "2021": 41,
+        "2022": 40.9,
+        "2023": 40.6,
+        "2024": 40.4,
+        "2025": 40.6,
+        "2026": 40.9
+      },
+      "note": "全性别合计。2021 至 2023 为最终估计，2024 和 2025 已更新，2026 为初估。"
+    },
+    {
+      "domain": 2,
+      "name": "人口平均年龄",
+      "unit": "岁",
+      "period": "7月1日",
+      "kind": "官方估计",
+      "source": "sc17100005",
+      "locator": "17-10-0005-01 · v1200123443",
+      "values": {
+        "2021": 41.6,
+        "2022": 41.7,
+        "2023": 41.6,
+        "2024": 41.6,
+        "2025": 41.8,
+        "2026": 42.1
+      },
+      "note": "全性别合计。2021 至 2023 为最终估计，2024 和 2025 已更新，2026 为初估。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路进口货值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992702 · Rail",
+      "values": {
+        "2021": 52327.62,
+        "2022": 68332.336,
+        "2023": 70842.614,
+        "2024": 68974.145,
+        "2025": 67591.645
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。"
+    },
+    {
+      "domain": 3,
+      "name": "前十个月铁路进口货值",
+      "unit": "百万加元",
+      "period": "1至10月",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992702 · Rail",
+      "values": {
+        "2025": 57941.94,
+        "2026": 57583.335
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路出口货值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992707 · Rail",
+      "values": {
+        "2021": 90435.073,
+        "2022": 105556.368,
+        "2023": 101913.417,
+        "2024": 95267.356,
+        "2025": 84627.278
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。"
+    },
+    {
+      "domain": 3,
+      "name": "前十个月铁路出口货值",
+      "unit": "百万加元",
+      "period": "1至10月",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992707 · Rail",
+      "values": {
+        "2025": 71101.089,
+        "2026": 75150.065
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路收费货运量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "铁路年度调查",
+      "source": "sc23100057",
+      "locator": "23-10-0057-01 · v20681964",
+      "values": {
+        "2021": 376904,
+        "2022": 379870,
+        "2023": 408963,
+        "2024": 421257
+      },
+      "note": "全部报送铁路企业，按产生收入的运输业务计。2024 为本版最后年份，不能与装车月报直接拼接。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路收费货物周转量",
+      "unit": "千吨公里",
+      "period": "自然年",
+      "kind": "铁路年度调查",
+      "source": "sc23100057",
+      "locator": "23-10-0057-01 · v20681970",
+      "values": {
+        "2021": 436303651,
+        "2022": 429243670,
+        "2023": 437083628,
+        "2024": 451062033
+      },
+      "note": "全部报送铁路企业，按产生收入的运输业务计。2024 为本版最后年份，不能与装车月报直接拼接。"
+    },
+    {
+      "domain": 3,
+      "name": "各铁路企业收费货运平均运距",
+      "unit": "公里",
+      "period": "自然年",
+      "kind": "铁路年度调查",
+      "source": "sc23100057",
+      "locator": "23-10-0057-01 · v20681971",
+      "values": {
+        "2021": 1158,
+        "2022": 1130,
+        "2023": 1069,
+        "2024": 1071
+      },
+      "note": "全部报送铁路企业，按产生收入的运输业务计。2024 为本版最后年份，不能与装车月报直接拼接。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路付费旅客量",
+      "unit": "千人次",
+      "period": "自然年",
+      "kind": "铁路年度调查",
+      "source": "sc23100057",
+      "locator": "23-10-0057-01 · v20681975",
+      "values": {
+        "2021": 1549,
+        "2022": 3377,
+        "2023": 4187,
+        "2024": 4490
+      },
+      "note": "全部报送铁路企业，按产生收入的运输业务计。2024 为本版最后年份，不能与装车月报直接拼接。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路付费旅客周转量",
+      "unit": "千人公里",
+      "period": "自然年",
+      "kind": "铁路年度调查",
+      "source": "sc23100057",
+      "locator": "23-10-0057-01 · v20681976",
+      "values": {
+        "2021": 542048,
+        "2022": 1228645,
+        "2023": 1490999,
+        "2024": 1586925
+      },
+      "note": "全部报送铁路企业，按产生收入的运输业务计。2024 为本版最后年份，不能与装车月报直接拼接。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路每张付费客票平均里程",
+      "unit": "公里",
+      "period": "自然年",
+      "kind": "铁路年度调查",
+      "source": "sc23100057",
+      "locator": "23-10-0057-01 · v20681977",
+      "values": {
+        "2021": 350,
+        "2022": 364,
+        "2023": 356,
+        "2024": 353
+      },
+      "note": "全部报送铁路企业，按产生收入的运输业务计。2024 为本版最后年份，不能与装车月报直接拼接。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路月报货运总量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc23100216",
+      "locator": "23-10-0216-01 · v74869",
+      "values": {
+        "2021": 364429213,
+        "2022": 366422004,
+        "2023": 375096462,
+        "2024": 377344808,
+        "2025": 376573062
+      },
+      "note": "全国铁路月报。货运总量含境内非联运、境内联运装载量与从美国铁路接入的货量。货类分项归入非联运。"
+    },
+    {
+      "domain": 3,
+      "name": "前三季度铁路月报货运总量",
+      "unit": "吨",
+      "period": "1至9月",
+      "kind": "逐月加总",
+      "source": "sc23100216",
+      "locator": "23-10-0216-01 · v74869",
+      "values": {
+        "2025": 280918080,
+        "2026": 287995575
+      },
+      "note": "全国铁路月报。货运总量含境内非联运、境内联运装载量与从美国铁路接入的货量。货类分项归入非联运。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路非联运装车数",
+      "unit": "辆次",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc23100216",
+      "locator": "23-10-0216-01 · v74804",
+      "values": {
+        "2021": 3291083,
+        "2022": 3322037,
+        "2023": 3447431,
+        "2024": 3449211,
+        "2025": 3446707
+      },
+      "note": "全国铁路月报。货运总量含境内非联运、境内联运装载量与从美国铁路接入的货量。货类分项归入非联运。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路非联运装载量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc23100216",
+      "locator": "23-10-0216-01 · v74870",
+      "values": {
+        "2021": 283767273,
+        "2022": 283569319,
+        "2023": 296039769,
+        "2024": 297082505,
+        "2025": 299774793
+      },
+      "note": "全国铁路月报。货运总量含境内非联运、境内联运装载量与从美国铁路接入的货量。货类分项归入非联运。"
+    },
+    {
+      "domain": 3,
+      "name": "前三季度铁路非联运装载量",
+      "unit": "吨",
+      "period": "1至9月",
+      "kind": "逐月加总",
+      "source": "sc23100216",
+      "locator": "23-10-0216-01 · v74870",
+      "values": {
+        "2025": 222795568,
+        "2026": 225991139
+      },
+      "note": "全国铁路月报。货运总量含境内非联运、境内联运装载量与从美国铁路接入的货量。货类分项归入非联运。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路小麦装载量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc23100216",
+      "locator": "23-10-0216-01 · v74871",
+      "values": {
+        "2021": 22825977,
+        "2022": 20349248,
+        "2023": 26485236,
+        "2024": 27231791,
+        "2025": 31113750
+      },
+      "note": "全国铁路月报。货运总量含境内非联运、境内联运装载量与从美国铁路接入的货量。货类分项归入非联运。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路油菜籽装载量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc23100216",
+      "locator": "23-10-0216-01 · v74915",
+      "values": {
+        "2021": 9101657,
+        "2022": 6700372,
+        "2023": 8182916,
+        "2024": 10005554,
+        "2025": 8762712
+      },
+      "note": "全国铁路月报。货运总量含境内非联运、境内联运装载量与从美国铁路接入的货量。货类分项归入非联运。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路联运装载量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc23100216",
+      "locator": "23-10-0216-01 · v43975061",
+      "values": {
+        "2021": 37042642,
+        "2022": 36808719,
+        "2023": 34006869,
+        "2024": 34969142,
+        "2025": 37540501
+      },
+      "note": "全国铁路月报。货运总量含境内非联运、境内联运装载量与从美国铁路接入的货量。货类分项归入非联运。"
+    },
+    {
+      "domain": 3,
+      "name": "前三季度铁路联运装载量",
+      "unit": "吨",
+      "period": "1至9月",
+      "kind": "逐月加总",
+      "source": "sc23100216",
+      "locator": "23-10-0216-01 · v43975061",
+      "values": {
+        "2025": 28382907,
+        "2026": 28760919
+      },
+      "note": "全国铁路月报。货运总量含境内非联运、境内联运装载量与从美国铁路接入的货量。货类分项归入非联运。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路联运装载单元数",
+      "unit": "单元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc23100216",
+      "locator": "23-10-0216-01 · v43975064",
+      "values": {
+        "2021": 2496554,
+        "2022": 2448855,
+        "2023": 2222666,
+        "2024": 2272180,
+        "2025": 2447817
+      },
+      "note": "全国铁路月报。货运总量含境内非联运、境内联运装载量与从美国铁路接入的货量。货类分项归入非联运。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路跨境接入货量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc23100216",
+      "locator": "23-10-0216-01 · v74939",
+      "values": {
+        "2021": 43619298,
+        "2022": 46043966,
+        "2023": 45049824,
+        "2024": 45293161,
+        "2025": 39257768
+      },
+      "note": "全国铁路月报。货运总量含境内非联运、境内联运装载量与从美国铁路接入的货量。货类分项归入非联运。"
+    },
+    {
+      "domain": 3,
+      "name": "前三季度铁路跨境接入货量",
+      "unit": "吨",
+      "period": "1至9月",
+      "kind": "逐月加总",
+      "source": "sc23100216",
+      "locator": "23-10-0216-01 · v74939",
+      "values": {
+        "2025": 29739605,
+        "2026": 33243517
+      },
+      "note": "全国铁路月报。货运总量含境内非联运、境内联运装载量与从美国铁路接入的货量。货类分项归入非联运。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路运输业实际增加值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201383",
+      "values": {
+        "2021": 9402,
+        "2022": 9471,
+        "2023": 9580,
+        "2024": 9757,
+        "2025": 9691
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。"
+    },
+    {
+      "domain": 4,
+      "name": "公路进口货值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992701 · Road",
+      "values": {
+        "2021": 310632.492,
+        "2022": 364929.015,
+        "2023": 394500.156,
+        "2024": 402327.096,
+        "2025": 396870.246
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。"
+    },
+    {
+      "domain": 4,
+      "name": "前十个月公路进口货值",
+      "unit": "百万加元",
+      "period": "1至10月",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992701 · Road",
+      "values": {
+        "2025": 334616.344,
+        "2026": 344597.293
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 4,
+      "name": "公路出口货值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992706 · Road",
+      "values": {
+        "2021": 241584.795,
+        "2022": 275250.145,
+        "2023": 304307.741,
+        "2024": 307822.337,
+        "2025": 298628.326
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。"
+    },
+    {
+      "domain": 4,
+      "name": "前十个月公路出口货值",
+      "unit": "百万加元",
+      "period": "1至10月",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992706 · Road",
+      "values": {
+        "2025": 255069.284,
+        "2026": 248484.602
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 4,
+      "name": "道路机动车汽油净销量",
+      "unit": "千升",
+      "period": "自然年",
+      "kind": "燃料销售统计",
+      "source": "sc23100066",
+      "locator": "23-10-0066-01 · v74726",
+      "values": {
+        "2021": 38457491,
+        "2022": 40672275,
+        "2023": 41493872,
+        "2024": 41902235,
+        "2025": 42699647
+      },
+      "note": "按销售体积统计。净销量是适用道路燃料税口径的销售，毛销量还可含非道路用量。"
+    },
+    {
+      "domain": 4,
+      "name": "道路机动车汽油毛销量",
+      "unit": "千升",
+      "period": "自然年",
+      "kind": "燃料销售统计",
+      "source": "sc23100066",
+      "locator": "23-10-0066-01 · v74739",
+      "values": {
+        "2021": 40191256,
+        "2022": 42441206,
+        "2023": 43566169,
+        "2024": 43777611,
+        "2025": 44776621
+      },
+      "note": "按销售体积统计。净销量是适用道路燃料税口径的销售，毛销量还可含非道路用量。"
+    },
+    {
+      "domain": 4,
+      "name": "道路机动车柴油净销量",
+      "unit": "千升",
+      "period": "自然年",
+      "kind": "燃料销售统计",
+      "source": "sc23100066",
+      "locator": "23-10-0066-01 · v74778",
+      "values": {
+        "2021": 17885992,
+        "2022": 18242440,
+        "2023": 18058407,
+        "2024": 17131006,
+        "2025": 17854483
+      },
+      "note": "按销售体积统计。净销量是适用道路燃料税口径的销售，毛销量还可含非道路用量。"
+    },
+    {
+      "domain": 4,
+      "name": "道路机动车液化石油气净销量",
+      "unit": "千升",
+      "period": "自然年",
+      "kind": "燃料销售统计",
+      "source": "sc23100066",
+      "locator": "23-10-0066-01 · v74791",
+      "values": {
+        "2021": 683740,
+        "2022": 532121,
+        "2023": 549569,
+        "2024": 517015,
+        "2025": 524911
+      },
+      "note": "按销售体积统计。净销量是适用道路燃料税口径的销售，毛销量还可含非道路用量。"
+    },
+    {
+      "domain": 4,
+      "name": "登记道路机动车总量",
+      "unit": "辆",
+      "period": "自然年",
+      "kind": "登记统计",
+      "source": "sc23100308",
+      "locator": "23-10-0308-01 · v1446857913",
+      "values": {
+        "2021": 26248616,
+        "2022": 25757030,
+        "2023": 25712292,
+        "2024": 26787718,
+        "2025": 27614871
+      },
+      "note": "统计当年登记机动车，包含既有车辆。轻型以 4,536 千克为上限，重型从 11,794 千克起。按车型和燃料的分类会重叠。"
+    },
+    {
+      "domain": 4,
+      "name": "登记汽油车",
+      "unit": "辆",
+      "period": "自然年",
+      "kind": "登记统计",
+      "source": "sc23100308",
+      "locator": "23-10-0308-01 · v1446857914",
+      "values": {
+        "2021": 23946115,
+        "2022": 23310270,
+        "2023": 23054570,
+        "2024": 23743959,
+        "2025": 24163604
+      },
+      "note": "统计当年登记机动车，包含既有车辆。轻型以 4,536 千克为上限，重型从 11,794 千克起。按车型和燃料的分类会重叠。"
+    },
+    {
+      "domain": 4,
+      "name": "登记柴油车",
+      "unit": "辆",
+      "period": "自然年",
+      "kind": "登记统计",
+      "source": "sc23100308",
+      "locator": "23-10-0308-01 · v1446857915",
+      "values": {
+        "2021": 1744774,
+        "2022": 1733613,
+        "2023": 1733045,
+        "2024": 1763076,
+        "2025": 1789629
+      },
+      "note": "统计当年登记机动车，包含既有车辆。轻型以 4,536 千克为上限，重型从 11,794 千克起。按车型和燃料的分类会重叠。"
+    },
+    {
+      "domain": 4,
+      "name": "登记纯电动车",
+      "unit": "辆",
+      "period": "自然年",
+      "kind": "登记统计",
+      "source": "sc23100308",
+      "locator": "23-10-0308-01 · v1446857916",
+      "values": {
+        "2021": 153272,
+        "2022": 222306,
+        "2023": 329397,
+        "2024": 491083,
+        "2025": 631067
+      },
+      "note": "统计当年登记机动车，包含既有车辆。轻型以 4,536 千克为上限，重型从 11,794 千克起。按车型和燃料的分类会重叠。"
+    },
+    {
+      "domain": 4,
+      "name": "登记混合动力车",
+      "unit": "辆",
+      "period": "自然年",
+      "kind": "登记统计",
+      "source": "sc23100308",
+      "locator": "23-10-0308-01 · v1446857917",
+      "values": {
+        "2021": 303283,
+        "2022": 365706,
+        "2023": 444614,
+        "2024": 586203,
+        "2025": 772996
+      },
+      "note": "统计当年登记机动车，包含既有车辆。轻型以 4,536 千克为上限，重型从 11,794 千克起。按车型和燃料的分类会重叠。"
+    },
+    {
+      "domain": 4,
+      "name": "登记插电式混合动力车",
+      "unit": "辆",
+      "period": "自然年",
+      "kind": "登记统计",
+      "source": "sc23100308",
+      "locator": "23-10-0308-01 · v1446857918",
+      "values": {
+        "2021": 95900,
+        "2022": 119672,
+        "2023": 145016,
+        "2024": 197591,
+        "2025": 251526
+      },
+      "note": "统计当年登记机动车，包含既有车辆。轻型以 4,536 千克为上限，重型从 11,794 千克起。按车型和燃料的分类会重叠。"
+    },
+    {
+      "domain": 4,
+      "name": "登记轻型机动车",
+      "unit": "辆",
+      "period": "自然年",
+      "kind": "登记统计",
+      "source": "sc23100308",
+      "locator": "23-10-0308-01 · v1446857920",
+      "values": {
+        "2021": 24123190,
+        "2022": 23620574,
+        "2023": 23551046,
+        "2024": 24550192,
+        "2025": 25322794
+      },
+      "note": "统计当年登记机动车，包含既有车辆。轻型以 4,536 千克为上限，重型从 11,794 千克起。按车型和燃料的分类会重叠。"
+    },
+    {
+      "domain": 4,
+      "name": "登记轻型轿车",
+      "unit": "辆",
+      "period": "自然年",
+      "kind": "登记统计",
+      "source": "sc23100308",
+      "locator": "23-10-0308-01 · v1446857927",
+      "values": {
+        "2021": 9468137,
+        "2022": 8939850,
+        "2023": 8588270,
+        "2024": 8591550,
+        "2025": 8430751
+      },
+      "note": "统计当年登记机动车，包含既有车辆。轻型以 4,536 千克为上限，重型从 11,794 千克起。按车型和燃料的分类会重叠。"
+    },
+    {
+      "domain": 4,
+      "name": "登记轻型多用途车",
+      "unit": "辆",
+      "period": "自然年",
+      "kind": "登记统计",
+      "source": "sc23100308",
+      "locator": "23-10-0308-01 · v1446857934",
+      "values": {
+        "2021": 8838513,
+        "2022": 9069041,
+        "2023": 9408514,
+        "2024": 10284937,
+        "2025": 11134871
+      },
+      "note": "统计当年登记机动车，包含既有车辆。轻型以 4,536 千克为上限，重型从 11,794 千克起。按车型和燃料的分类会重叠。"
+    },
+    {
+      "domain": 4,
+      "name": "登记轻型皮卡",
+      "unit": "辆",
+      "period": "自然年",
+      "kind": "登记统计",
+      "source": "sc23100308",
+      "locator": "23-10-0308-01 · v1446857941",
+      "values": {
+        "2021": 4091175,
+        "2022": 3994822,
+        "2023": 4008614,
+        "2024": 4130215,
+        "2025": 4227615
+      },
+      "note": "统计当年登记机动车，包含既有车辆。轻型以 4,536 千克为上限，重型从 11,794 千克起。按车型和燃料的分类会重叠。"
+    },
+    {
+      "domain": 4,
+      "name": "登记轻型厢式车",
+      "unit": "辆",
+      "period": "自然年",
+      "kind": "登记统计",
+      "source": "sc23100308",
+      "locator": "23-10-0308-01 · v1446857948",
+      "values": {
+        "2021": 1721406,
+        "2022": 1612977,
+        "2023": 1541781,
+        "2024": 1539629,
+        "2025": 1525807
+      },
+      "note": "统计当年登记机动车，包含既有车辆。轻型以 4,536 千克为上限，重型从 11,794 千克起。按车型和燃料的分类会重叠。"
+    },
+    {
+      "domain": 4,
+      "name": "登记中型机动车",
+      "unit": "辆",
+      "period": "自然年",
+      "kind": "登记统计",
+      "source": "sc23100308",
+      "locator": "23-10-0308-01 · v1446857962",
+      "values": {
+        "2021": 649885,
+        "2022": 664725,
+        "2023": 681936,
+        "2024": 709010,
+        "2025": 735663
+      },
+      "note": "统计当年登记机动车，包含既有车辆。轻型以 4,536 千克为上限，重型从 11,794 千克起。按车型和燃料的分类会重叠。"
+    },
+    {
+      "domain": 4,
+      "name": "登记重型机动车",
+      "unit": "辆",
+      "period": "自然年",
+      "kind": "登记统计",
+      "source": "sc23100308",
+      "locator": "23-10-0308-01 · v1446858004",
+      "values": {
+        "2021": 591472,
+        "2022": 594998,
+        "2023": 599958,
+        "2024": 605014,
+        "2025": 606031
+      },
+      "note": "统计当年登记机动车，包含既有车辆。轻型以 4,536 千克为上限，重型从 11,794 千克起。按车型和燃料的分类会重叠。"
+    },
+    {
+      "domain": 4,
+      "name": "登记巴士",
+      "unit": "辆",
+      "period": "自然年",
+      "kind": "登记统计",
+      "source": "sc23100308",
+      "locator": "23-10-0308-01 · v1446858011",
+      "values": {
+        "2021": 64651,
+        "2022": 66784,
+        "2023": 65626,
+        "2024": 65641,
+        "2025": 66218
+      },
+      "note": "统计当年登记机动车，包含既有车辆。轻型以 4,536 千克为上限，重型从 11,794 千克起。按车型和燃料的分类会重叠。"
+    },
+    {
+      "domain": 4,
+      "name": "登记摩托车和轻便摩托车",
+      "unit": "辆",
+      "period": "自然年",
+      "kind": "登记统计",
+      "source": "sc23100308",
+      "locator": "23-10-0308-01 · v1446858018",
+      "values": {
+        "2021": 819418,
+        "2022": 809949,
+        "2023": 813726,
+        "2024": 857861,
+        "2025": 884165
+      },
+      "note": "统计当年登记机动车，包含既有车辆。轻型以 4,536 千克为上限，重型从 11,794 千克起。按车型和燃料的分类会重叠。"
+    },
+    {
+      "domain": 4,
+      "name": "货车运输业实际增加值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201385",
+      "values": {
+        "2021": 21533,
+        "2022": 22061,
+        "2023": 22078,
+        "2024": 22533,
+        "2025": 22704
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。"
+    },
+    {
+      "domain": 5,
+      "name": "水运进口货值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992703 · Water",
+      "values": {
+        "2021": 157628.435,
+        "2022": 194280.29,
+        "2023": 181947.962,
+        "2024": 184731.219,
+        "2025": 199466.898
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。"
+    },
+    {
+      "domain": 5,
+      "name": "前十个月水运进口货值",
+      "unit": "百万加元",
+      "period": "1至10月",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992703 · Water",
+      "values": {
+        "2025": 168235.803,
+        "2026": 181100.645
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 5,
+      "name": "水运出口货值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992708 · Water",
+      "values": {
+        "2021": 123301.984,
+        "2022": 151254.642,
+        "2023": 139253.02,
+        "2024": 141910.886,
+        "2025": 149908.868
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。"
+    },
+    {
+      "domain": 5,
+      "name": "前十个月水运出口货值",
+      "unit": "百万加元",
+      "period": "1至10月",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992708 · Water",
+      "values": {
+        "2025": 122796.339,
+        "2026": 150535.931
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 5,
+      "name": "水上运输业实际增加值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201384",
+      "values": {
+        "2021": 1464,
+        "2022": 1599,
+        "2023": 1642,
+        "2024": 1751,
+        "2025": 1879
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。"
+    },
+    {
+      "domain": 5,
+      "name": "前三季度水上运输业实际增加值",
+      "unit": "百万加元",
+      "period": "1至9月",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201384",
+      "values": {
+        "2025": 1865.667,
+        "2026": 1935.333
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 5,
+      "source": "port",
+      "name": "加拿大港务局货物吞吐量",
+      "unit": "百万吨",
+      "locator": "M13 · CPA Total Cargo Tonnage",
+      "values": {
+        "2021": 343.5,
+        "2022": 339.7,
+        "2023": 351.1,
+        "2024": 361
+      },
+      "note": "覆盖 Canada Port Authorities，范围小于全部港口。2021 年修订，2024 年初步统计，暂无本表 2025 同口径数。",
+      "period": "自然年",
+      "kind": "含初值"
+    },
+    {
+      "domain": 6,
+      "name": "航空进口货值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992704 · Air",
+      "values": {
+        "2021": 81373.928,
+        "2022": 95377.897,
+        "2023": 90404.031,
+        "2024": 93617.373,
+        "2025": 106423.231
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。"
+    },
+    {
+      "domain": 6,
+      "name": "前十个月航空进口货值",
+      "unit": "百万加元",
+      "period": "1至10月",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992704 · Air",
+      "values": {
+        "2025": 86834.023,
+        "2026": 105850.8
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 6,
+      "name": "航空出口货值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992709 · Air",
+      "values": {
+        "2021": 64669.046,
+        "2022": 73759.866,
+        "2023": 74876.677,
+        "2024": 86596.257,
+        "2025": 105912.681
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。"
+    },
+    {
+      "domain": 6,
+      "name": "前十个月航空出口货值",
+      "unit": "百万加元",
+      "period": "1至10月",
+      "kind": "逐月加总",
+      "source": "sc12100177",
+      "locator": "12-10-0177-01 · v1706992709 · Air",
+      "values": {
+        "2025": 82460.43,
+        "2026": 114500.909
+      },
+      "note": "海关货物贸易，所有伙伴和商品合计。进口按进入加拿大、出口按离开加拿大时的方式划分，现价加元。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 6,
+      "name": "机场旅客吞吐量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "机场统计",
+      "source": "sc23100253",
+      "locator": "23-10-0253-01 · v65781694",
+      "values": {
+        "2021": 46280911,
+        "2022": 118882897,
+        "2023": 150701926,
+        "2024": 156929441,
+        "2025": 158911901
+      },
+      "note": "按加拿大机场登机与下机记录。国内航段可能在两端各计一次，国际航段区分美国和其他市场。"
+    },
+    {
+      "domain": 6,
+      "name": "机场登机旅客量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "机场统计",
+      "source": "sc23100253",
+      "locator": "23-10-0253-01 · v65781695",
+      "values": {
+        "2021": 23140408,
+        "2022": 59131482,
+        "2023": 74853286,
+        "2024": 78147093,
+        "2025": 79421908
+      },
+      "note": "按加拿大机场登机与下机记录。国内航段可能在两端各计一次，国际航段区分美国和其他市场。"
+    },
+    {
+      "domain": 6,
+      "name": "机场下机旅客量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "机场统计",
+      "source": "sc23100253",
+      "locator": "23-10-0253-01 · v65781696",
+      "values": {
+        "2021": 23140503,
+        "2022": 59751415,
+        "2023": 75848640,
+        "2024": 78782348,
+        "2025": 79489993
+      },
+      "note": "按加拿大机场登机与下机记录。国内航段可能在两端各计一次，国际航段区分美国和其他市场。"
+    },
+    {
+      "domain": 6,
+      "name": "机场国内旅客吞吐量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "机场统计",
+      "source": "sc23100253",
+      "locator": "23-10-0253-01 · v65781698",
+      "values": {
+        "2021": 34452193,
+        "2022": 72437349,
+        "2023": 85823452,
+        "2024": 85918913,
+        "2025": 88427370
+      },
+      "note": "按加拿大机场登机与下机记录。国内航段可能在两端各计一次，国际航段区分美国和其他市场。"
+    },
+    {
+      "domain": 6,
+      "name": "机场加美跨境旅客吞吐量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "机场统计",
+      "source": "sc23100253",
+      "locator": "23-10-0253-01 · v65781699",
+      "values": {
+        "2021": 4816769,
+        "2022": 20857772,
+        "2023": 28801198,
+        "2024": 31896854,
+        "2025": 29364826
+      },
+      "note": "按加拿大机场登机与下机记录。国内航段可能在两端各计一次，国际航段区分美国和其他市场。"
+    },
+    {
+      "domain": 6,
+      "name": "机场其他国际旅客吞吐量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "机场统计",
+      "source": "sc23100253",
+      "locator": "23-10-0253-01 · v65781700",
+      "values": {
+        "2021": 7011949,
+        "2022": 25587776,
+        "2023": 36077276,
+        "2024": 39113674,
+        "2025": 41119705
+      },
+      "note": "按加拿大机场登机与下机记录。国内航段可能在两端各计一次，国际航段区分美国和其他市场。"
+    },
+    {
+      "domain": 6,
+      "name": "机场客运航班量",
+      "unit": "架次",
+      "period": "自然年",
+      "kind": "机场统计",
+      "source": "sc23100253",
+      "locator": "23-10-0253-01 · v65781701",
+      "values": {
+        "2021": 932915,
+        "2022": 1622993,
+        "2023": 1795427,
+        "2024": 1806847,
+        "2025": 1879016
+      },
+      "note": "按加拿大机场登机与下机记录。国内航段可能在两端各计一次，国际航段区分美国和其他市场。"
+    },
+    {
+      "domain": 6,
+      "name": "机场货物吞吐量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "机场统计",
+      "source": "sc23100254",
+      "locator": "23-10-0254-01 · v65783358",
+      "values": {
+        "2021": 1299219.8,
+        "2022": 1473149.8,
+        "2023": 1502474.1,
+        "2024": 1577426.8,
+        "2025": 1680803.4
+      },
+      "note": "按加拿大机场装卸记录。国内航段两端可能各计一次，货运航班为表中 Cargo flights。"
+    },
+    {
+      "domain": 6,
+      "name": "机场装货量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "机场统计",
+      "source": "sc23100254",
+      "locator": "23-10-0254-01 · v65783359",
+      "values": {
+        "2021": 591515.9,
+        "2022": 658397,
+        "2023": 666124.6,
+        "2024": 680877,
+        "2025": 714762.7
+      },
+      "note": "按加拿大机场装卸记录。国内航段两端可能各计一次，货运航班为表中 Cargo flights。"
+    },
+    {
+      "domain": 6,
+      "name": "机场卸货量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "机场统计",
+      "source": "sc23100254",
+      "locator": "23-10-0254-01 · v65783360",
+      "values": {
+        "2021": 707703.9,
+        "2022": 814752.8,
+        "2023": 836349.5,
+        "2024": 896549.8,
+        "2025": 966040.7
+      },
+      "note": "按加拿大机场装卸记录。国内航段两端可能各计一次，货运航班为表中 Cargo flights。"
+    },
+    {
+      "domain": 6,
+      "name": "机场国内货物吞吐量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "机场统计",
+      "source": "sc23100254",
+      "locator": "23-10-0254-01 · v65783362",
+      "values": {
+        "2021": 661108,
+        "2022": 718124.4,
+        "2023": 757636.6,
+        "2024": 796532.1,
+        "2025": 825431.5
+      },
+      "note": "按加拿大机场装卸记录。国内航段两端可能各计一次，货运航班为表中 Cargo flights。"
+    },
+    {
+      "domain": 6,
+      "name": "机场加美跨境货物吞吐量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "机场统计",
+      "source": "sc23100254",
+      "locator": "23-10-0254-01 · v65783363",
+      "values": {
+        "2021": 261630.9,
+        "2022": 253894.1,
+        "2023": 251685.3,
+        "2024": 243446.6,
+        "2025": 250083.8
+      },
+      "note": "按加拿大机场装卸记录。国内航段两端可能各计一次，货运航班为表中 Cargo flights。"
+    },
+    {
+      "domain": 6,
+      "name": "机场其他国际货物吞吐量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "机场统计",
+      "source": "sc23100254",
+      "locator": "23-10-0254-01 · v65783364",
+      "values": {
+        "2021": 376480.9,
+        "2022": 501131.3,
+        "2023": 493152.1,
+        "2024": 537448.1,
+        "2025": 605288.1
+      },
+      "note": "按加拿大机场装卸记录。国内航段两端可能各计一次，货运航班为表中 Cargo flights。"
+    },
+    {
+      "domain": 6,
+      "name": "机场货运航班量",
+      "unit": "架次",
+      "period": "自然年",
+      "kind": "机场统计",
+      "source": "sc23100254",
+      "locator": "23-10-0254-01 · v65783365",
+      "values": {
+        "2021": 118220,
+        "2022": 119987,
+        "2023": 108641,
+        "2024": 95357,
+        "2025": 89306
+      },
+      "note": "按加拿大机场装卸记录。国内航段两端可能各计一次，货运航班为表中 Cargo flights。"
+    },
+    {
+      "domain": 6,
+      "name": "航空运输业实际增加值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201382",
+      "values": {
+        "2021": 2362,
+        "2022": 7254,
+        "2023": 10169,
+        "2024": 11063,
+        "2025": 11212
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。"
+    },
+    {
+      "domain": 7,
+      "name": "总发电量",
+      "unit": "兆瓦时",
+      "period": "自然年",
+      "kind": "发电量统计",
+      "source": "sc25100020",
+      "locator": "25-10-0020-01 · v52300346",
+      "values": {
+        "2021": 631274516,
+        "2022": 643169230,
+        "2023": 623375455,
+        "2024": 621610450,
+        "2025": 639456390
+      },
+      "note": "覆盖各类发电主体。热力发电总量已包括核能和可燃燃料，子项不可再与其相加。"
+    },
+    {
+      "domain": 7,
+      "name": "水轮机发电量",
+      "unit": "兆瓦时",
+      "period": "自然年",
+      "kind": "发电量统计",
+      "source": "sc25100020",
+      "locator": "25-10-0020-01 · v52300349",
+      "values": {
+        "2021": 378715002,
+        "2022": 393857879,
+        "2023": 357278037,
+        "2024": 343181844,
+        "2025": 348189928
+      },
+      "note": "覆盖各类发电主体。热力发电总量已包括核能和可燃燃料，子项不可再与其相加。"
+    },
+    {
+      "domain": 7,
+      "name": "风力发电量",
+      "unit": "兆瓦时",
+      "period": "自然年",
+      "kind": "发电量统计",
+      "source": "sc25100020",
+      "locator": "25-10-0020-01 · v52300351",
+      "values": {
+        "2021": 36923799,
+        "2022": 39082952,
+        "2023": 40426662,
+        "2024": 47021179,
+        "2025": 52296151
+      },
+      "note": "覆盖各类发电主体。热力发电总量已包括核能和可燃燃料，子项不可再与其相加。"
+    },
+    {
+      "domain": 7,
+      "name": "太阳能发电量",
+      "unit": "兆瓦时",
+      "period": "自然年",
+      "kind": "发电量统计",
+      "source": "sc25100020",
+      "locator": "25-10-0020-01 · v54055572",
+      "values": {
+        "2021": 2405497,
+        "2022": 3399810,
+        "2023": 4934052,
+        "2024": 7725832,
+        "2025": 8802514
+      },
+      "note": "覆盖各类发电主体。热力发电总量已包括核能和可燃燃料，子项不可再与其相加。"
+    },
+    {
+      "domain": 7,
+      "name": "热力发电总量",
+      "unit": "兆瓦时",
+      "period": "自然年",
+      "kind": "发电量统计",
+      "source": "sc25100020",
+      "locator": "25-10-0020-01 · v52300352",
+      "values": {
+        "2021": 212869300,
+        "2022": 206531784,
+        "2023": 220396932,
+        "2024": 223304775,
+        "2025": 229705027
+      },
+      "note": "覆盖各类发电主体。热力发电总量已包括核能和可燃燃料，子项不可再与其相加。"
+    },
+    {
+      "domain": 7,
+      "name": "核能发电量",
+      "unit": "兆瓦时",
+      "period": "自然年",
+      "kind": "发电量统计",
+      "source": "sc25100020",
+      "locator": "25-10-0020-01 · v52300354",
+      "values": {
+        "2021": 87385632,
+        "2022": 82300932,
+        "2023": 84006243,
+        "2024": 80745292,
+        "2025": 81508771
+      },
+      "note": "覆盖各类发电主体。热力发电总量已包括核能和可燃燃料，子项不可再与其相加。"
+    },
+    {
+      "domain": 7,
+      "name": "可燃燃料发电量",
+      "unit": "兆瓦时",
+      "period": "自然年",
+      "kind": "发电量统计",
+      "source": "sc25100020",
+      "locator": "25-10-0020-01 · v108795615",
+      "values": {
+        "2021": 125483668,
+        "2022": 124230852,
+        "2023": 136390689,
+        "2024": 142559483,
+        "2025": 148196256
+      },
+      "note": "覆盖各类发电主体。热力发电总量已包括核能和可燃燃料，子项不可再与其相加。"
+    },
+    {
+      "domain": 8,
+      "name": "制造业总销售额",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800025 · 31-33",
+      "values": {
+        "2021": 727107.758,
+        "2022": 862373.148,
+        "2023": 869634.237,
+        "2024": 854578.468,
+        "2025": 851751.594
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。"
+    },
+    {
+      "domain": 8,
+      "name": "前三季度制造业总销售额",
+      "unit": "百万加元",
+      "period": "1至9月",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800025 · 31-33",
+      "values": {
+        "2025": 638270.448,
+        "2026": 691276.11
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 8,
+      "name": "食品制造业销售额",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800027 · 311",
+      "values": {
+        "2021": 126382.68,
+        "2022": 144433.061,
+        "2023": 153623.926,
+        "2024": 155419.665,
+        "2025": 158131.018
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。"
+    },
+    {
+      "domain": 8,
+      "name": "前三季度食品制造业销售额",
+      "unit": "百万加元",
+      "period": "1至9月",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800027 · 311",
+      "values": {
+        "2025": 117989.323,
+        "2026": 123789.679
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 8,
+      "name": "乳制品制造业销售额",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800049 · 3115",
+      "values": {
+        "2021": 16359.354,
+        "2022": 18141.117,
+        "2023": 18735.619,
+        "2024": 19599.051,
+        "2025": 19751.432
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。"
+    },
+    {
+      "domain": 8,
+      "name": "造纸业销售额",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800136 · 322",
+      "values": {
+        "2021": 29325.646,
+        "2022": 34208.206,
+        "2023": 31789.171,
+        "2024": 31225.496,
+        "2025": 29012.578
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。"
+    },
+    {
+      "domain": 8,
+      "name": "化学品制造业销售额",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800171 · 325",
+      "values": {
+        "2021": 64175.89,
+        "2022": 72307.772,
+        "2023": 67119.869,
+        "2024": 67975.371,
+        "2025": 64293.776
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。"
+    },
+    {
+      "domain": 8,
+      "name": "橡塑制品销售额",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800202 · 326",
+      "values": {
+        "2021": 36143.139,
+        "2022": 41945.628,
+        "2023": 40112.883,
+        "2024": 39897.654,
+        "2025": 39830.586
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。"
+    },
+    {
+      "domain": 8,
+      "name": "木制品销售额",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800223 · 321",
+      "values": {
+        "2021": 51117.325,
+        "2022": 48435.934,
+        "2023": 36959.844,
+        "2024": 37856.941,
+        "2025": 36899.336
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。"
+    },
+    {
+      "domain": 8,
+      "name": "基础金属制造业销售额",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800264 · 331",
+      "values": {
+        "2021": 63309.41,
+        "2022": 70638.296,
+        "2023": 67797.483,
+        "2024": 66690.043,
+        "2025": 71555.611
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。"
+    },
+    {
+      "domain": 8,
+      "name": "金属制品制造业销售额",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800287 · 332",
+      "values": {
+        "2021": 43643.904,
+        "2022": 51997.578,
+        "2023": 54564.797,
+        "2024": 52977.879,
+        "2025": 51845.027
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。"
+    },
+    {
+      "domain": 8,
+      "name": "机械制造业销售额",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800324 · 333",
+      "values": {
+        "2021": 41196.924,
+        "2022": 48003.796,
+        "2023": 54918.606,
+        "2024": 53009.441,
+        "2025": 54189.521
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。"
+    },
+    {
+      "domain": 8,
+      "name": "计算机和电子产品制造业销售额",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800353 · 334",
+      "values": {
+        "2021": 15407.407,
+        "2022": 17515.26,
+        "2023": 18818.751,
+        "2024": 18979.145,
+        "2025": 20083.878
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。"
+    },
+    {
+      "domain": 8,
+      "name": "电气设备及家电制造业销售额",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800370 · 335",
+      "values": {
+        "2021": 11261.883,
+        "2022": 13455.482,
+        "2023": 14569.685,
+        "2024": 15142.168,
+        "2025": 15696.138
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。"
+    },
+    {
+      "domain": 8,
+      "name": "机动车制造业销售额",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800390 · 3361",
+      "values": {
+        "2021": 36659.966,
+        "2022": 45392.858,
+        "2023": 62089.941,
+        "2024": 54109.241,
+        "2025": 51832.605
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。"
+    },
+    {
+      "domain": 8,
+      "name": "前三季度机动车制造业销售额",
+      "unit": "百万加元",
+      "period": "1至9月",
+      "kind": "逐月加总",
+      "source": "sc16100047",
+      "locator": "16-10-0047-01 · v800390 · 3361",
+      "values": {
+        "2025": 39489.326,
+        "2026": 37459.46
+      },
+      "note": "取未季调制造业销售出货额，按现价计。子行业有上下级关系，例如乳制品属于食品制造业。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 9,
+      "name": "加拿大一般政府供水费用",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府职能统计",
+      "source": "sc10100005",
+      "locator": "10-10-0005-01 · v1020141284",
+      "values": {
+        "2021": 6089,
+        "2022": 8709,
+        "2023": 5618,
+        "2024": 6060,
+        "2025": 6028
+      },
+      "note": "联邦、省区与地方合并的一般政府费用，剔除非金融资产购置与固定资本消耗。2025 参考年含截至 2026 年 3 月的联邦财年。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦收获面积",
+      "unit": "公顷",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995787",
+      "values": {
+        "2021": 9198900,
+        "2022": 10110900,
+        "2023": 10709200,
+        "2024": 10652000,
+        "2025": 10615300,
+        "2026": 10023800
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦单产",
+      "unit": "公斤/公顷",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995711",
+      "values": {
+        "2021": 2437,
+        "2022": 3448,
+        "2023": 3120,
+        "2024": 3374,
+        "2025": 3821,
+        "2026": 3725
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。2022 年小麦单产原值 3,448 公斤/公顷，与总产除以面积得到的 3,449.6 略有差异，保留原值。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦产量",
+      "unit": "吨",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995749",
+      "values": {
+        "2021": 22422100,
+        "2022": 34878782,
+        "2023": 33413600,
+        "2024": 35938839,
+        "2025": 40561984,
+        "2026": 37336349
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "油菜籽收获面积",
+      "unit": "公顷",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995765",
+      "values": {
+        "2021": 8946200,
+        "2022": 8596300,
+        "2023": 8856600,
+        "2024": 8845900,
+        "2025": 8705100,
+        "2026": 9312300
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "油菜籽单产",
+      "unit": "公斤/公顷",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995689",
+      "values": {
+        "2021": 1593,
+        "2022": 2193,
+        "2023": 2198,
+        "2024": 2175,
+        "2025": 2553,
+        "2026": 2179
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "油菜籽产量",
+      "unit": "吨",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995727",
+      "values": {
+        "2021": 14248281,
+        "2022": 18849801,
+        "2023": 19463562,
+        "2024": 19239463,
+        "2025": 22227416,
+        "2026": 20289692
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦收获面积",
+      "unit": "公顷",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995758",
+      "values": {
+        "2021": 3011100,
+        "2022": 2635700,
+        "2023": 2702700,
+        "2024": 2394100,
+        "2025": 2277000,
+        "2026": 2545300
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦单产",
+      "unit": "公斤/公顷",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995682",
+      "values": {
+        "2021": 2319,
+        "2022": 3789,
+        "2023": 3295,
+        "2024": 3402,
+        "2025": 4271,
+        "2026": 4162
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦产量",
+      "unit": "吨",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995720",
+      "values": {
+        "2021": 6983941,
+        "2022": 9986681,
+        "2023": 8905385,
+        "2024": 8143897,
+        "2025": 9725199,
+        "2026": 10594213
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "籽粒玉米收获面积",
+      "unit": "公顷",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995769",
+      "values": {
+        "2021": 1461700,
+        "2022": 1443900,
+        "2023": 1518900,
+        "2024": 1449300,
+        "2025": 1460300,
+        "2026": 1561200
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "籽粒玉米单产",
+      "unit": "公斤/公顷",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995693",
+      "values": {
+        "2021": 9996,
+        "2022": 10069,
+        "2023": 10153,
+        "2024": 10588,
+        "2025": 10181,
+        "2026": 10637
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "籽粒玉米产量",
+      "unit": "吨",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995731",
+      "values": {
+        "2021": 14610792,
+        "2022": 14538878,
+        "2023": 15420909,
+        "2024": 15344938,
+        "2025": 14867256,
+        "2026": 16605845
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "扁豆收获面积",
+      "unit": "公顷",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995773",
+      "values": {
+        "2021": 1674700,
+        "2022": 1715100,
+        "2023": 1460300,
+        "2024": 1692800,
+        "2025": 1742800,
+        "2026": 1552300
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "扁豆单产",
+      "unit": "公斤/公顷",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995697",
+      "values": {
+        "2021": 952,
+        "2022": 1359,
+        "2023": 1233,
+        "2024": 1436,
+        "2025": 1930,
+        "2026": 1591
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "扁豆产量",
+      "unit": "吨",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995735",
+      "values": {
+        "2021": 1593640,
+        "2022": 2330638,
+        "2023": 1801109,
+        "2024": 2431284,
+        "2025": 3363216,
+        "2026": 2469298
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "大豆收获面积",
+      "unit": "公顷",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995782",
+      "values": {
+        "2021": 2080100,
+        "2022": 2118000,
+        "2023": 2261200,
+        "2024": 2303000,
+        "2025": 2344100,
+        "2026": 2371700
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "大豆单产",
+      "unit": "公斤/公顷",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995706",
+      "values": {
+        "2021": 2992,
+        "2022": 3089,
+        "2023": 3111,
+        "2024": 3385,
+        "2025": 2982,
+        "2026": 3356
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "大豆产量",
+      "unit": "吨",
+      "period": "当年收获季",
+      "kind": "官方估计",
+      "source": "sc32100359",
+      "locator": "32-10-0359-01 · v114995744",
+      "values": {
+        "2021": 6224029,
+        "2022": 6543158,
+        "2023": 7035356,
+        "2024": 7794695,
+        "2025": 6989482,
+        "2026": 7958327
+      },
+      "note": "按作物、收获面积、每公顷产量和总产量分别取公制序列。2026 年使用 12 月公布的估计值，单产独立取整。"
+    },
+    {
+      "domain": 9,
+      "name": "饮用水处理厂饮用水总产量",
+      "unit": "百万立方米",
+      "period": "调查年",
+      "kind": "官方调查",
+      "source": "sc38100272",
+      "locator": "38-10-0272-01 · v91412724",
+      "values": {
+        "2021": 4864.7,
+        "2024": 4818.2
+      },
+      "note": "仅调查覆盖的饮用水处理厂，取全年合计。两期质量均为 A，间隔年份无值。"
+    },
+    {
+      "domain": 10,
+      "name": "运输仓储业实际增加值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201381",
+      "values": {
+        "2021": 78923,
+        "2022": 92235,
+        "2023": 98245,
+        "2024": 101827,
+        "2025": 103306
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。"
+    },
+    {
+      "domain": 10,
+      "name": "前三季度运输仓储业实际增加值",
+      "unit": "百万加元",
+      "period": "1至9月",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201381",
+      "values": {
+        "2025": 103044.111,
+        "2026": 106271.778
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 10,
+      "name": "仓储业实际增加值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201397",
+      "values": {
+        "2021": 5347,
+        "2022": 5881,
+        "2023": 6433,
+        "2024": 6764,
+        "2025": 7132
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。"
+    },
+    {
+      "domain": 10,
+      "name": "实际商品及服务出口",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "年度国民账户",
+      "source": "sc36100699",
+      "locator": "36-10-0699-01 · v1592185754",
+      "values": {
+        "2021": 670773,
+        "2022": 701292,
+        "2023": 745491,
+        "2024": 751395,
+        "2025": 743158
+      },
+      "note": "支出法，现价或 2017 年参照的链式物量。进口取原表列示的正值，计算贸易差额时扣除。"
+    },
+    {
+      "domain": 10,
+      "name": "实际商品及服务进口",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "年度国民账户",
+      "source": "sc36100699",
+      "locator": "36-10-0699-01 · v1592185757",
+      "values": {
+        "2021": 730893,
+        "2022": 786056,
+        "2023": 798903,
+        "2024": 798952,
+        "2025": 795956
+      },
+      "note": "支出法，现价或 2017 年参照的链式物量。进口取原表列示的正值，计算贸易差额时扣除。"
+    },
+    {
+      "domain": 10,
+      "name": "现价商品及服务出口",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "年度国民账户",
+      "source": "sc36100699",
+      "locator": "36-10-0699-01 · v1592185785",
+      "values": {
+        "2021": 790542,
+        "2022": 965827,
+        "2023": 988552,
+        "2024": 1007504,
+        "2025": 1017599
+      },
+      "note": "支出法，现价或 2017 年参照的链式物量。进口取原表列示的正值，计算贸易差额时扣除。"
+    },
+    {
+      "domain": 10,
+      "name": "现价商品出口",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "年度国民账户",
+      "source": "sc36100699",
+      "locator": "36-10-0699-01 · v1592185786",
+      "values": {
+        "2021": 638576,
+        "2022": 782552,
+        "2023": 767354,
+        "2024": 775890,
+        "2025": 776520
+      },
+      "note": "支出法，现价或 2017 年参照的链式物量。进口取原表列示的正值，计算贸易差额时扣除。"
+    },
+    {
+      "domain": 10,
+      "name": "现价服务出口",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "年度国民账户",
+      "source": "sc36100699",
+      "locator": "36-10-0699-01 · v1592185787",
+      "values": {
+        "2021": 151966,
+        "2022": 183275,
+        "2023": 221198,
+        "2024": 231614,
+        "2025": 241079
+      },
+      "note": "支出法，现价或 2017 年参照的链式物量。进口取原表列示的正值，计算贸易差额时扣除。"
+    },
+    {
+      "domain": 10,
+      "name": "现价商品及服务进口",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "年度国民账户",
+      "source": "sc36100699",
+      "locator": "36-10-0699-01 · v1592185788",
+      "values": {
+        "2021": 787922,
+        "2022": 951814,
+        "2023": 989774,
+        "2024": 1014042,
+        "2025": 1043226
+      },
+      "note": "支出法，现价或 2017 年参照的链式物量。进口取原表列示的正值，计算贸易差额时扣除。"
+    },
+    {
+      "domain": 10,
+      "name": "现价商品进口",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "年度国民账户",
+      "source": "sc36100699",
+      "locator": "36-10-0699-01 · v1592185789",
+      "values": {
+        "2021": 634826,
+        "2022": 762833,
+        "2023": 773664,
+        "2024": 784926,
+        "2025": 805336
+      },
+      "note": "支出法，现价或 2017 年参照的链式物量。进口取原表列示的正值，计算贸易差额时扣除。"
+    },
+    {
+      "domain": 10,
+      "name": "现价服务进口",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "年度国民账户",
+      "source": "sc36100699",
+      "locator": "36-10-0699-01 · v1592185790",
+      "values": {
+        "2021": 153096,
+        "2022": 188981,
+        "2023": 216110,
+        "2024": 229116,
+        "2025": 237890
+      },
+      "note": "支出法，现价或 2017 年参照的链式物量。进口取原表列示的正值，计算贸易差额时扣除。"
+    },
+    {
+      "domain": 11,
+      "name": "加拿大一般政府一般公共服务费用",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府职能统计",
+      "source": "sc10100005",
+      "locator": "10-10-0005-01 · v107022152",
+      "values": {
+        "2021": 127825,
+        "2022": 144087,
+        "2023": 158362,
+        "2024": 173640,
+        "2025": 178210
+      },
+      "note": "联邦、省区与地方合并的一般政府费用，剔除非金融资产购置与固定资本消耗。2025 参考年含截至 2026 年 3 月的联邦财年。"
+    },
+    {
+      "domain": 11,
+      "name": "加拿大一般政府公共债务交易费用",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府职能统计",
+      "source": "sc10100005",
+      "locator": "10-10-0005-01 · v1020141271",
+      "values": {
+        "2021": 64577,
+        "2022": 76696,
+        "2023": 93054,
+        "2024": 103199,
+        "2025": 105690
+      },
+      "note": "联邦、省区与地方合并的一般政府费用，剔除非金融资产购置与固定资本消耗。2025 参考年含截至 2026 年 3 月的联邦财年。"
+    },
+    {
+      "domain": 11,
+      "name": "加拿大一般政府交通费用",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府职能统计",
+      "source": "sc10100005",
+      "locator": "10-10-0005-01 · v1020141281",
+      "values": {
+        "2021": 35477,
+        "2022": 35504,
+        "2023": 39768,
+        "2024": 47043,
+        "2025": 46990
+      },
+      "note": "联邦、省区与地方合并的一般政府费用，剔除非金融资产购置与固定资本消耗。2025 参考年含截至 2026 年 3 月的联邦财年。"
+    },
+    {
+      "domain": 11,
+      "name": "加拿大一般政府卫生费用",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府职能统计",
+      "source": "sc10100005",
+      "locator": "10-10-0005-01 · v107022158",
+      "values": {
+        "2021": 230612,
+        "2022": 239814,
+        "2023": 253500,
+        "2024": 271560,
+        "2025": 289398
+      },
+      "note": "联邦、省区与地方合并的一般政府费用，剔除非金融资产购置与固定资本消耗。2025 参考年含截至 2026 年 3 月的联邦财年。"
+    },
+    {
+      "domain": 11,
+      "name": "加拿大一般政府教育费用",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府职能统计",
+      "source": "sc10100005",
+      "locator": "10-10-0005-01 · v107022160",
+      "values": {
+        "2021": 117324,
+        "2022": 124953,
+        "2023": 132621,
+        "2024": 144129,
+        "2025": 144748
+      },
+      "note": "联邦、省区与地方合并的一般政府费用，剔除非金融资产购置与固定资本消耗。2025 参考年含截至 2026 年 3 月的联邦财年。"
+    },
+    {
+      "domain": 11,
+      "name": "加拿大一般政府社会保护费用",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府职能统计",
+      "source": "sc10100005",
+      "locator": "10-10-0005-01 · v107022161",
+      "values": {
+        "2021": 253034,
+        "2022": 242961,
+        "2023": 292112,
+        "2024": 283632,
+        "2025": 289414
+      },
+      "note": "联邦、省区与地方合并的一般政府费用，剔除非金融资产购置与固定资本消耗。2025 参考年含截至 2026 年 3 月的联邦财年。"
+    },
+    {
+      "domain": 11,
+      "name": "联邦政府净营运余额",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府财务统计",
+      "source": "sc10100016",
+      "locator": "10-10-0016-01 · v91574735",
+      "values": {
+        "2021": -62992,
+        "2022": -6630,
+        "2023": -78213,
+        "2024": -29294,
+        "2025": -36672
+      },
+      "note": "仅联邦政府，CGFS 交易流量口径。2025 参考年对应 2025/26 联邦财年，初步数据可修订。"
+    },
+    {
+      "domain": 11,
+      "name": "联邦政府收入",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府财务统计",
+      "source": "sc10100016",
+      "locator": "10-10-0016-01 · v91574736",
+      "values": {
+        "2021": 411439,
+        "2022": 448453,
+        "2023": 462720,
+        "2024": 511830,
+        "2025": 515652
+      },
+      "note": "仅联邦政府，CGFS 交易流量口径。2025 参考年对应 2025/26 联邦财年，初步数据可修订。"
+    },
+    {
+      "domain": 11,
+      "name": "联邦政府税收",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府财务统计",
+      "source": "sc10100016",
+      "locator": "10-10-0016-01 · v91574737",
+      "values": {
+        "2021": 365815,
+        "2022": 399798,
+        "2023": 407862,
+        "2024": 448981,
+        "2025": 450872
+      },
+      "note": "仅联邦政府，CGFS 交易流量口径。2025 参考年对应 2025/26 联邦财年，初步数据可修订。"
+    },
+    {
+      "domain": 11,
+      "name": "联邦政府费用",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府财务统计",
+      "source": "sc10100016",
+      "locator": "10-10-0016-01 · v91574780",
+      "values": {
+        "2021": 474430,
+        "2022": 455083,
+        "2023": 540933,
+        "2024": 541124,
+        "2025": 552324
+      },
+      "note": "仅联邦政府，CGFS 交易流量口径。2025 参考年对应 2025/26 联邦财年，初步数据可修订。"
+    },
+    {
+      "domain": 11,
+      "name": "实际家庭最终消费",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "年度国民账户",
+      "source": "sc36100699",
+      "locator": "36-10-0699-01 · v1592185733",
+      "values": {
+        "2021": 1248805,
+        "2022": 1333269,
+        "2023": 1367550,
+        "2024": 1402166,
+        "2025": 1430156
+      },
+      "note": "支出法，现价或 2017 年参照的链式物量。进口取原表列示的正值，计算贸易差额时扣除。"
+    },
+    {
+      "domain": 11,
+      "name": "实际固定资本形成总额",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "年度国民账户",
+      "source": "sc36100699",
+      "locator": "36-10-0699-01 · v1592185741",
+      "values": {
+        "2021": 524821,
+        "2022": 524845,
+        "2023": 522245,
+        "2024": 523565,
+        "2025": 532041
+      },
+      "note": "支出法，现价或 2017 年参照的链式物量。进口取原表列示的正值，计算贸易差额时扣除。"
+    },
+    {
+      "domain": 11,
+      "name": "实际国内生产总值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "年度国民账户",
+      "source": "sc36100699",
+      "locator": "36-10-0699-01 · v1592185761",
+      "values": {
+        "2021": 2255059,
+        "2022": 2360944,
+        "2023": 2407495,
+        "2024": 2457013,
+        "2025": 2504348
+      },
+      "note": "支出法，现价或 2017 年参照的链式物量。进口取原表列示的正值，计算贸易差额时扣除。"
+    },
+    {
+      "domain": 11,
+      "name": "现价家庭最终消费",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "年度国民账户",
+      "source": "sc36100699",
+      "locator": "36-10-0699-01 · v1592185764",
+      "values": {
+        "2021": 1336357,
+        "2022": 1511382,
+        "2023": 1607604,
+        "2024": 1692579,
+        "2025": 1768971
+      },
+      "note": "支出法，现价或 2017 年参照的链式物量。进口取原表列示的正值，计算贸易差额时扣除。"
+    },
+    {
+      "domain": 11,
+      "name": "现价政府最终消费",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "年度国民账户",
+      "source": "sc36100699",
+      "locator": "36-10-0699-01 · v1592185771",
+      "values": {
+        "2021": 542966,
+        "2022": 581292,
+        "2023": 615573,
+        "2024": 665093,
+        "2025": 710138
+      },
+      "note": "支出法，现价或 2017 年参照的链式物量。进口取原表列示的正值，计算贸易差额时扣除。"
+    },
+    {
+      "domain": 11,
+      "name": "现价固定资本形成总额",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "年度国民账户",
+      "source": "sc36100699",
+      "locator": "36-10-0699-01 · v1592185772",
+      "values": {
+        "2021": 603253,
+        "2022": 661124,
+        "2023": 686418,
+        "2024": 711030,
+        "2025": 742999
+      },
+      "note": "支出法，现价或 2017 年参照的链式物量。进口取原表列示的正值，计算贸易差额时扣除。"
+    },
+    {
+      "domain": 11,
+      "name": "现价国内生产总值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "年度国民账户",
+      "source": "sc36100699",
+      "locator": "36-10-0699-01 · v1592185792",
+      "values": {
+        "2021": 2535818,
+        "2022": 2864159,
+        "2023": 2960570,
+        "2024": 3109092,
+        "2025": 3247208
+      },
+      "note": "支出法，现价或 2017 年参照的链式物量。进口取原表列示的正值，计算贸易差额时扣除。"
+    },
+    {
+      "domain": 12,
+      "name": "信息通信技术产业实际增加值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201222",
+      "values": {
+        "2021": 118204,
+        "2022": 128203,
+        "2023": 134263,
+        "2024": 138099,
+        "2025": 141165
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。"
+    },
+    {
+      "domain": 12,
+      "name": "前三季度信息通信技术产业实际增加值",
+      "unit": "百万加元",
+      "period": "1至9月",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201222",
+      "values": {
+        "2025": 140745.333,
+        "2026": 144733.667
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。仅比较相同月份，未外推全年。"
+    },
+    {
+      "domain": 12,
+      "name": "信息通信技术制造业实际增加值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201223",
+      "values": {
+        "2021": 4052,
+        "2022": 4111,
+        "2023": 3863,
+        "2024": 3748,
+        "2025": 3815
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。"
+    },
+    {
+      "domain": 12,
+      "name": "信息通信技术服务业实际增加值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201224",
+      "values": {
+        "2021": 114183,
+        "2022": 124133,
+        "2023": 130503,
+        "2024": 134501,
+        "2025": 137507
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。"
+    },
+    {
+      "domain": 12,
+      "name": "软件出版业实际增加值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v1806917183",
+      "values": {
+        "2021": 10922,
+        "2022": 9835,
+        "2023": 10591,
+        "2024": 11200,
+        "2025": 11898
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。"
+    },
+    {
+      "domain": 12,
+      "name": "电信业实际增加值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201404",
+      "values": {
+        "2021": 40375,
+        "2022": 41492,
+        "2023": 43773,
+        "2024": 46063,
+        "2025": 47206
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。"
+    },
+    {
+      "domain": 12,
+      "name": "计算基础设施与数据处理等服务业实际增加值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201405",
+      "values": {
+        "2021": 6187,
+        "2022": 6749,
+        "2023": 7848,
+        "2024": 8231,
+        "2025": 8590
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。"
+    },
+    {
+      "domain": 12,
+      "name": "科研开发服务业实际增加值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201439",
+      "values": {
+        "2021": 7763,
+        "2022": 8796,
+        "2023": 9034,
+        "2024": 9440,
+        "2025": 9691
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。"
+    },
+    {
+      "domain": 12,
+      "name": "计算机系统设计及相关服务业实际增加值",
+      "unit": "百万加元",
+      "period": "自然年",
+      "kind": "月度年率均值",
+      "source": "sc36100434",
+      "locator": "36-10-0434-01 · v65201434",
+      "values": {
+        "2021": 45050,
+        "2022": 52546,
+        "2023": 55779,
+        "2024": 56682,
+        "2025": 57387
+      },
+      "note": "基本价格，2017 年参照的链式物量。采用季调年率的月值平均，行业增加值不可直接相加。"
+    },
+    {
+      "domain": 13,
+      "name": "加拿大一般政府国防职能费用",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府职能统计",
+      "source": "sc10100005",
+      "locator": "10-10-0005-01 · v107022153",
+      "values": {
+        "2021": 20021,
+        "2022": 22379,
+        "2023": 24275,
+        "2024": 26046,
+        "2025": 31212
+      },
+      "note": "联邦、省区与地方合并的一般政府费用，剔除非金融资产购置与固定资本消耗。2025 参考年含截至 2026 年 3 月的联邦财年。"
+    },
+    {
+      "domain": 14,
+      "name": "加拿大一般政府消防服务费用",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府职能统计",
+      "source": "sc10100005",
+      "locator": "10-10-0005-01 · v116700056",
+      "values": {
+        "2021": 5325,
+        "2022": 5540,
+        "2023": 5915,
+        "2024": 6292,
+        "2025": 6872
+      },
+      "note": "联邦、省区与地方合并的一般政府费用，剔除非金融资产购置与固定资本消耗。2025 参考年含截至 2026 年 3 月的联邦财年。"
+    },
+    {
+      "domain": 14,
+      "source": "forest",
+      "name": "加拿大全国森林火灾次数",
+      "unit": "起",
+      "locator": "Number of forest fires by region · Total",
+      "values": {
+        "2021": 6710,
+        "2022": 5658,
+        "2023": 6837,
+        "2024": 5844,
+        "2025": 6199
+      },
+      "note": "取环境部门全国合计，火灾规模差异大，次数与过火面积应分别看。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 14,
+      "source": "forest",
+      "name": "加拿大全国林火过火面积",
+      "unit": "平方公里",
+      "locator": "Area burned by forest fires by region · Total",
+      "values": {
+        "2021": 38026,
+        "2022": 14575,
+        "2023": 147926,
+        "2024": 49183,
+        "2025": 73077
+      },
+      "note": "林火所及面积，不代表永久森林损失或当地经济损失。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 15,
+      "name": "加拿大一般政府对外经济援助费用",
+      "unit": "百万加元",
+      "period": "统计参考年（财年末最接近当年12月31日）",
+      "kind": "政府职能统计",
+      "source": "sc10100005",
+      "locator": "10-10-0005-01 · v1020141268",
+      "values": {
+        "2021": 5864,
+        "2022": 6613,
+        "2023": 4737,
+        "2024": 4933,
+        "2025": 5114
+      },
+      "note": "联邦、省区与地方合并的一般政府费用，剔除非金融资产购置与固定资本消耗。2025 参考年含截至 2026 年 3 月的联邦财年。"
+    },
+    {
+      "domain": 15,
+      "source": "aid2025",
+      "name": "加拿大国际援助总额",
+      "unit": "百万加元",
+      "locator": "International assistance by department or source · Total · International assistance",
+      "values": {
+        "2021": 8429.78,
+        "2022": 8398.42,
+        "2023": 16049.89,
+        "2024": 12292.6,
+        "2025": 13363.25
+      },
+      "note": "原表并列口径有重叠。国内问责法按支出记，DAC 列按赠款等值口径折算为加元财年值，与正式自然年美元报告有别。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政年度报告",
+      "refs": {
+        "2021": {
+          "source": "aid2021",
+          "locator": "PDF 页 4 · International assistance by department or source · Total · International assistance"
+        },
+        "2022": {
+          "source": "aid2022",
+          "locator": "PDF 页 6 · International assistance by department or source · Total · International assistance"
+        },
+        "2023": {
+          "source": "aid2023",
+          "locator": "International assistance by department or source · Total · International assistance"
+        },
+        "2024": {
+          "source": "aid2024",
+          "locator": "International assistance by department or source · Total · International assistance"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "source": "aid2025",
+      "name": "加拿大国际援助资金池拨付项目额",
+      "unit": "百万加元",
+      "locator": "International assistance by department or source · Total · Programs funded by the IAE",
+      "values": {
+        "2021": 7660.85,
+        "2022": 7207.6,
+        "2023": 13045.12,
+        "2024": 8821.57,
+        "2025": 10345.29
+      },
+      "note": "原表并列口径有重叠。国内问责法按支出记，DAC 列按赠款等值口径折算为加元财年值，与正式自然年美元报告有别。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政年度报告",
+      "refs": {
+        "2021": {
+          "source": "aid2021",
+          "locator": "PDF 页 4 · International assistance by department or source · Total · Programs funded by the IAE"
+        },
+        "2022": {
+          "source": "aid2022",
+          "locator": "PDF 页 6 · International assistance by department or source · Total · Programs funded by the IAE"
+        },
+        "2023": {
+          "source": "aid2023",
+          "locator": "International assistance by department or source · Total · Programs funded by the IAE"
+        },
+        "2024": {
+          "source": "aid2024",
+          "locator": "International assistance by department or source · Total · Programs funded by the IAE"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "source": "aid2025",
+      "name": "加拿大国际援助问责法口径发展援助",
+      "unit": "百万加元",
+      "locator": "International assistance by department or source · Total · ODA · ODAAA",
+      "values": {
+        "2021": 7931.38,
+        "2022": 7494.16,
+        "2023": 11815.99,
+        "2024": 9023.17,
+        "2025": 9045.63
+      },
+      "note": "原表并列口径有重叠。国内问责法按支出记，DAC 列按赠款等值口径折算为加元财年值，与正式自然年美元报告有别。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政年度报告",
+      "refs": {
+        "2021": {
+          "source": "aid2021",
+          "locator": "PDF 页 4 · International assistance by department or source · Total · ODA · ODAAA"
+        },
+        "2022": {
+          "source": "aid2022",
+          "locator": "PDF 页 6 · International assistance by department or source · Total · ODA · ODAAA"
+        },
+        "2023": {
+          "source": "aid2023",
+          "locator": "International assistance by department or source · Total · ODA · ODAAA"
+        },
+        "2024": {
+          "source": "aid2024",
+          "locator": "International assistance by department or source · Total · ODA · ODAAA"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "source": "aid2025",
+      "name": "加拿大经合组织规则折算的财年发展援助",
+      "unit": "百万加元",
+      "locator": "International assistance by department or source · Total · ODA · OECD-DAC",
+      "values": {
+        "2021": 8294.22,
+        "2022": 8010.24,
+        "2023": 12325.05,
+        "2024": 10172.96,
+        "2025": 9928.04
+      },
+      "note": "原表并列口径有重叠。国内问责法按支出记，DAC 列按赠款等值口径折算为加元财年值，与正式自然年美元报告有别。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政年度报告",
+      "refs": {
+        "2021": {
+          "source": "aid2021",
+          "locator": "PDF 页 4 · International assistance by department or source · Total · ODA · OECD-DAC"
+        },
+        "2022": {
+          "source": "aid2022",
+          "locator": "PDF 页 6 · International assistance by department or source · Total · ODA · OECD-DAC"
+        },
+        "2023": {
+          "source": "aid2023",
+          "locator": "International assistance by department or source · Total · ODA · OECD-DAC"
+        },
+        "2024": {
+          "source": "aid2024",
+          "locator": "International assistance by department or source · Total · ODA · OECD-DAC"
+        }
+      }
+    }
+  ]
+}

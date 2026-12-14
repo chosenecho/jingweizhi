@@ -1,0 +1,425 @@
+[
+  {
+    "id": "sdg_13_10",
+    "title": "Domestic net greenhouse gas emissions",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_13_10?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-12-09 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "demo_gind",
+    "title": "Population change - Demographic balance and crude rates at national level",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-11-26 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_go_typepas",
+    "title": "Goods transported by type of transport (detailed reporting only )",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_go_typepas?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-10-28 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_pa_typepas",
+    "title": "Passenger transport by type of transport (detailed reporting only)",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_pa_typepas?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-10-29 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_go_quartal",
+    "title": "Goods transported (detailed reporting only ) - quarterly data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_go_quartal?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-12-01 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_pa_quartal",
+    "title": "Passengers transported (detailed reporting only) - quarterly data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_pa_quartal?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-12-04 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "road_go_ta_tott",
+    "title": "Road freight transport by type of operation and type of transport (t, tkm, vehicle-km) - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_go_ta_tott?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-07-30 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "iww_go_atygo",
+    "title": "Transport by type of good (from 2007 onwards with NST2007)",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/iww_go_atygo?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-11-25 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "avia_paoc",
+    "title": "Air passenger transport by type of schedule, transport coverage and country",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_paoc?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-12-03 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "avia_gooc",
+    "title": "Freight and mail air transport by type of schedule, transport coverage and country",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_gooc?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-12-03 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nrg_bal_peh",
+    "title": "Electricity and derived heat production by type of fuel",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-12-10 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nrg_ind_id",
+    "title": "Energy imports dependency",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_id?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-12-11 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "apro_cpsh1",
+    "title": "Crop production in EU standard humidity",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-12-11 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "apro_mk_cola",
+    "title": "Production of main cows' milk products - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_mk_cola?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-11-05 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "env_wat_abs",
+    "title": "Annual freshwater abstraction by source and sector",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_wat_abs?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-09-16 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nama_10_gdp",
+    "title": "Gross domestic product (GDP) and main components (output, expenditure and income) - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-12-09 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nama_10_pc",
+    "title": "Gross domestic product (GDP) and main components per capita - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-12-10 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nama_10_a64",
+    "title": "Gross value added and income by detailed industry (NACE Rev.2 )",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-11-30 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10a_main",
+    "title": "Government revenue, expenditure and main aggregates",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-10-21 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10dd_edpt1",
+    "title": "Government deficit/surplus, debt and associated data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-10-21 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10q_ggdebt",
+    "title": "Quarterly government debt",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggdebt?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-11-12 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10a_exp",
+    "title": "General government expenditure by function (COFOG)",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?lang=en&sector=S13&unit=MIO_EUR&na_item=TE&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-10-21 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rd_e_gerdtot",
+    "title": "Gross domestic expenditure on R&D (GERD) by sector of performance",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rd_e_gerdtot?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-12-07 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "isoc_ci_in_h",
+    "title": "Households - level of internet access",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_in_h?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-06-25 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "sdg_01_10",
+    "title": "Persons at risk of poverty or social exclusion",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_01_10?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-12-08 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "dac",
+    "org": "经合组织发展援助委员会（OECD DAC）",
+    "title": "DAC1 · Flows by provider, Czechia",
+    "terms": "OECD (2026), OECD Data Explorer，2026-12-14检索，按OECD数据条款保留来源及后续署名义务。",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1,/CZE......?startPeriod=2021&endPeriod=2025&format=csvfilewithlabels",
+    "released": "2026-12-14检索",
+    "extract": true
+  },
+  {
+    "id": "itf",
+    "org": "国际交通论坛（ITF／OECD）",
+    "title": "Annual transport trends · Czechia",
+    "terms": "OECD (2026), OECD Data Explorer，2026-12-14检索，按OECD数据条款保留来源及后续署名义务。",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ITF,DSD_TRENDS@DF_TRENDS,/CZE.A.....?startPeriod=2021&endPeriod=2025&format=csvfilewithlabels",
+    "released": "2026-12-14检索",
+    "extract": true
+  },
+  {
+    "id": "train",
+    "title": "Goods and passenger train traffic performance",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_tf_trainmv?lang=en&geo=CZ&sinceTimePeriod=2021",
+    "released": "2026-12-01 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "lines",
+    "org": "捷克交通部 MD ČR",
+    "title": "Transport Yearbook 2025 · 3.1.2 Lines",
+    "url": "https://www.sydos.cz/cs/rocenka-2025/yearbook/htm_uk/uk25_312000.html",
+    "released": "2025 年鉴",
+    "extract": true,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "roads",
+    "org": "捷克交通部 MD ČR",
+    "title": "Transport Yearbook 2025 · 3.2.1 Road transport infrastructure",
+    "url": "https://www.sydos.cz/cs/rocenka-2025/yearbook/htm_uk/uk25_321000.html",
+    "released": "2025 年鉴",
+    "extract": true,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "river",
+    "org": "捷克交通部 MD ČR",
+    "title": "Transport Yearbook 2025 · 3.3 Navigable inland waterways regularly used for transport",
+    "url": "https://www.sydos.cz/cs/rocenka-2025/yearbook/htm_uk/uk25_330000.html",
+    "released": "2025 年鉴",
+    "extract": true,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "rr",
+    "org": "捷克交通部 MD ČR",
+    "title": "Transport Yearbook 2025 · 5.1.2 Passenger transport by rail",
+    "url": "https://www.sydos.cz/cs/rocenka-2025/yearbook/htm_uk/uk25_512000.html",
+    "released": "2025 年鉴",
+    "extract": true,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "bus",
+    "org": "捷克交通部 MD ČR",
+    "title": "Transport Yearbook 2025 · 5.1.4 Bus transport",
+    "url": "https://www.sydos.cz/cs/rocenka-2025/yearbook/htm_uk/uk25_514000.html",
+    "released": "2025 年鉴",
+    "extract": true,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "urban",
+    "org": "捷克交通部 MD ČR",
+    "title": "Transport Yearbook 2025 · 5.1.6 Urban public passenger transport",
+    "url": "https://www.sydos.cz/cs/rocenka-2025/yearbook/htm_uk/uk25_516000.html",
+    "released": "2025 年鉴",
+    "extract": true,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "air",
+    "org": "捷克交通部 MD ČR",
+    "title": "Transport Yearbook 2025 · 5.1.7.2 Airport traffic · Passenger air transport",
+    "url": "https://www.sydos.cz/cs/rocenka-2025/yearbook/htm_uk/uk25_517200.html",
+    "released": "2025 年鉴",
+    "extract": true,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "freight",
+    "org": "捷克交通部 MD ČR",
+    "title": "Transport Yearbook 2025 · 5.2.2.1 Goods transport by rail",
+    "url": "https://www.sydos.cz/cs/rocenka-2025/yearbook/htm_uk/uk25_520210.html",
+    "released": "2025 年鉴",
+    "extract": true,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "iw",
+    "org": "捷克交通部 MD ČR",
+    "title": "Transport Yearbook 2025 · 5.2.4.1 Goods transport by inland waterways",
+    "url": "https://www.sydos.cz/cs/rocenka-2025/yearbook/htm_uk/uk25_520410.html",
+    "released": "2025 年鉴",
+    "extract": true,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "cas",
+    "org": "捷克交通部 MD ČR",
+    "title": "Transport Yearbook 2025 · 6.2.2 Persons killed within 30 days or injured",
+    "url": "https://www.sydos.cz/cs/rocenka-2025/yearbook/htm_uk/uk25_622000.html",
+    "released": "2025 年鉴",
+    "extract": true,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "invc",
+    "org": "捷克交通部 MD ČR",
+    "title": "Transport Yearbook 2025 · 2.2.2 Investment in transport infrastructure",
+    "url": "https://www.sydos.cz/cs/rocenka-2025/yearbook/htm_uk/uk25_222000.html",
+    "released": "2025 年鉴",
+    "extract": true,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "mnt",
+    "org": "捷克交通部 MD ČR",
+    "title": "Transport Yearbook 2025 · 2.2.3 Transport infrastructure maintenance",
+    "url": "https://www.sydos.cz/cs/rocenka-2025/yearbook/htm_uk/uk25_223000.html",
+    "released": "2025 年鉴",
+    "extract": true,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "sub",
+    "org": "捷克交通部 MD ČR",
+    "title": "Transport Yearbook 2025 · 2.2.5 Subsidies to scheduled public passenger transport",
+    "url": "https://www.sydos.cz/cs/rocenka-2025/yearbook/htm_uk/uk25_225000.html",
+    "released": "2025 年鉴",
+    "extract": true,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "chmi",
+    "org": "捷克水文气象研究所 ČHMÚ",
+    "title": "Roční zpráva o hydrometeorologické situaci v České republice 2025",
+    "url": "https://www.chmi.cz/documents/d/chmi.cz/rz_2025?download=true#page=4",
+    "released": "2026-03",
+    "extract": false,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "help",
+    "org": "捷克地区发展部 MMR",
+    "title": "Živel 3 · MMR získalo chybějících 482 milionů",
+    "url": "https://mmr.gov.cz/cs/ostatni/web/novinky/vsichni-uspesni-zadatele-v-podprogramu-zivel-3-bud",
+    "released": "2026-10-14",
+    "extract": false,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "flood",
+    "org": "捷克公益机构 Člověk v tísni",
+    "title": "Dva roky po povodních uzavíráme individuální pomoc domácnostem",
+    "url": "https://www.clovekvtisni.cz/pres-500-milionu-korun-a-4150-podporenych-rodin-dva-roky-po-povodnich-uzavirame-individualni-pomoc-domacnostem-13717gp",
+    "released": "2026-09-09",
+    "extract": false,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "tornado",
+    "org": "捷克公益机构 Člověk v tísni",
+    "title": "Rok po tornádu · pomoc domácnostem",
+    "url": "https://www.clovekvtisni.cz/rok-po-tornadu-clovek-v-tisni-rozdelil-zasazenym-domacnostem-9131gp",
+    "released": "2022-06",
+    "extract": false,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "csu",
+    "org": "捷克统计局 ČSÚ",
+    "title": "Transport · annual indicators 2025",
+    "url": "https://csu.gov.cz/transport",
+    "released": "2026-10-08",
+    "extract": false,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "oecd",
+    "org": "OECD",
+    "title": "Development Co-operation Profiles · Czechia",
+    "url": "https://www.oecd.org/en/publications/development-co-operation-profiles_04b376d7-en/czechia_c64d5518-en.html",
+    "released": "2026-06版",
+    "extract": false,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  }
+]

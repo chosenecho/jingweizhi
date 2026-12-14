@@ -1,0 +1,3300 @@
+{
+  "id": "USA",
+  "title": "美国",
+  "local": "United States",
+  "lead": "2021至2025年，美国城际铁路客流翻了一倍多，铁路联运箱及挂车数却只略高于起点。2024年，城市道路占公共道路总长度不到三成，承担了近七成机动车行驶里程。按同一年的货运分析框架，卡车运送的货物按重量占近三分之二，按价值占七成以上。",
+  "sources": [
+    {
+      "id": "temp",
+      "org": "美国国家海洋和大气管理局（NOAA / NCEI）",
+      "title": "Climate at a Glance · Contiguous U.S. January–December Average Temperature",
+      "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/tavg/12/12/2021-2025.csv",
+      "released": "2026-12-14 查询版",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "fba6a0214b95ebda3ae3804b1268e23b4941fdfe7739d072390a0e06aabb19fd"
+    },
+    {
+      "id": "rain",
+      "org": "美国国家海洋和大气管理局（NOAA / NCEI）",
+      "title": "Climate at a Glance · Contiguous U.S. January–December Precipitation",
+      "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/12/12/2021-2025.csv",
+      "released": "2026-12-14 查询版",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "4c34d1055b31e687f089482b08d11baf8ad5c15215a6153e554efd3516aeb32a"
+    },
+    {
+      "id": "pop",
+      "org": "美国人口普查局（Census Bureau）",
+      "title": "NST-EST2025-ALLDATA · Annual Population Estimates and Components of Resident Population Change",
+      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv",
+      "released": "2026-01-27 · Vintage 2025",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "92188e29cb0a67dcf95afa7d6c47359409782f086478b70ea4128eb70e223ca9"
+    },
+    {
+      "id": "metro",
+      "org": "美国人口普查局（Census Bureau）",
+      "title": "CBSA-MET-EST2025-POP · Annual Estimates of the Resident Population for Metropolitan Statistical Areas",
+      "url": "https://www2.census.gov/programs-surveys/popest/tables/2020-2025/metro/totals/cbsa-met-est2025-pop.xlsx",
+      "released": "2026-03-26 · Vintage 2025",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "e84062424a88f7ee0665a4ee7b719aeda676a85b18d9194a30be6d441ea5fe43"
+    },
+    {
+      "id": "bts",
+      "org": "美国交通统计局（BTS）",
+      "title": "Monthly Transportation Statistics · crem-w557",
+      "url": "https://data.bts.gov/api/views/crem-w557/rows.csv?accessType=DOWNLOAD",
+      "released": "2026-12-11",
+      "terms": "BTS 数据集标注 Public Domain U.S. Government。仅使用全国统计事实和自行汇总的指标，行业原始资料权利另计。",
+      "sha256": "6c44ed7d6480a7a83784b519a637f7bef88652ad00922e17d6d33bee6eb187fd"
+    },
+    {
+      "id": "btsmeta",
+      "org": "美国交通统计局（BTS）",
+      "title": "Monthly Transportation Statistics · data dictionary",
+      "url": "https://data.bts.gov/Research-and-Statistics/Monthly-Transportation-Statistics/crem-w557",
+      "released": "2026-12-11",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "railp",
+      "org": "美国交通统计局（BTS）",
+      "title": "Intercity Passenger Rail Travel – Passengers",
+      "url": "https://data.bts.gov/api/views/n8yb-nfqs.json",
+      "released": "2026-12-14 核对字段定义",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "railm",
+      "org": "美国交通统计局（BTS）",
+      "title": "Intercity Passenger Rail Travel – Passenger-Miles",
+      "url": "https://data.bts.gov/api/views/mmn6-892i.json",
+      "released": "2026-12-14 核对字段定义",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "truck",
+      "org": "美国交通统计局（BTS）",
+      "title": "Truck Tonnage Index – Seasonally Adjusted",
+      "url": "https://data.bts.gov/api/views/fdsx-2s48.json",
+      "released": "2026-12-14 核对字段定义",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "water",
+      "org": "美国交通统计局（BTS）",
+      "title": "U.S. Waterway Tonnage",
+      "url": "https://data.bts.gov/api/views/36vv-umxp.json",
+      "released": "2026-12-14 核对字段定义",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "airi",
+      "org": "美国交通统计局（BTS）",
+      "title": "Air Cargo – International",
+      "url": "https://data.bts.gov/api/views/kzni-a7vm.json",
+      "released": "2026-12-14 核对字段定义",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "aird",
+      "org": "美国交通统计局（BTS）",
+      "title": "Air Cargo – Domestic",
+      "url": "https://data.bts.gov/api/views/u8i5-iu8e.json",
+      "released": "2026-12-14 核对字段定义",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "tsar",
+      "org": "美国交通统计局（BTS）",
+      "title": "Transportation Statistics Annual Report 2025",
+      "url": "https://www.bts.gov/sites/bts.dot.gov/files/2026-05/BTS_TSAR-2025_Annual-Report.pdf",
+      "released": "2026-05 站点文件版本",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "hm",
+      "org": "美国联邦公路局（FHWA）",
+      "title": "Highway Statistics 2024 · HM-220 Public Road and Street Length, 1980–2024",
+      "url": "https://highways.fhwa.dot.gov/sites/fhwa.dot.gov/files/highway_statistics_2024_hm220.pdf",
+      "released": "2025-11",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "vm2022",
+      "org": "美国联邦公路局（FHWA）",
+      "title": "Highway Statistics 2022 · VM-1 Annual Vehicle Distance Traveled in Miles and Related Data",
+      "url": "https://highways.fhwa.dot.gov/sites/fhwa.dot.gov/files/policy/policyinformation/statistics/2022/pdf/vm1.pdf",
+      "released": "2025-03",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "vm2023",
+      "org": "美国联邦公路局（FHWA）",
+      "title": "Highway Statistics 2023 · VM-1 Annual Vehicle Distance Traveled in Miles and Related Data",
+      "url": "https://highways.fhwa.dot.gov/sites/fhwa.dot.gov/files/highway_statistics_2023_vm1.pdf",
+      "released": "2025-03",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "vm2024",
+      "org": "美国联邦公路局（FHWA）",
+      "title": "Highway Statistics 2024 · VM-1 Annual Vehicle Distance Traveled in Miles and Related Data",
+      "url": "https://highways.fhwa.dot.gov/sites/fhwa.dot.gov/files/highway_statistics_2024_vm1.pdf",
+      "released": "2026-02",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "en",
+      "org": "美国能源信息署（EIA）",
+      "title": "Monthly Energy Review · Table 1.1 Primary Energy Overview",
+      "url": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T01.01",
+      "released": "2026-11-24",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "dce757486b0ed7a3fa9b820930dc776118a1d722ded93414ab1e187cd4394c33"
+    },
+    {
+      "id": "gen",
+      "org": "美国能源信息署（EIA）",
+      "title": "Monthly Energy Review · Table 7.2a Electricity Net Generation, Total (All Sectors)",
+      "url": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T07.02A",
+      "released": "2026-11-24",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "f75f3e7c70c8c2b6c35b5d1cb2990e7fccb28de5347036fb2daeabc2964138f9"
+    },
+    {
+      "id": "fed",
+      "org": "美联储理事会（FRB）",
+      "title": "G.17 · Industrial Production, Seasonally Adjusted · 2026 Annual Revision",
+      "url": "https://www.federalreserve.gov/releases/g17/revisions/20261124/ipdisk/ip_sa.txt",
+      "released": "2026-11-24 · 2022=100",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "56140e80ef4953c4c13255673d6ad4202296ad6defe503d3f0853a415f9b040f"
+    },
+    {
+      "id": "fedrev",
+      "org": "美联储理事会（FRB）",
+      "title": "Industrial Production and Capacity Utilization · 2026 Annual Revision",
+      "url": "https://www.federalreserve.gov/releases/g17/revisions/20261124/defaultrev.htm",
+      "released": "2026-11-24",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "ag2022",
+      "org": "美国农业部国家农业统计局（USDA NASS）",
+      "title": "Crop Production 2022 Summary",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/k3569432s/9306v916d/wm119139b/cropan23.pdf",
+      "released": "2023-01-12",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "5474c2819dbc4ccf87c61550bada9840b28b5f906b6b513ac72433fc33fc5e80"
+    },
+    {
+      "id": "ag2023",
+      "org": "美国农业部国家农业统计局（USDA NASS）",
+      "title": "Crop Production 2023 Summary",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/k3569432s/ns065v292/tm70ph00b/cropan24.pdf",
+      "released": "2024-01-12",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "159d93ae48a198221f0a7d47a5f40a4fd19c8506eab3a13322af2af197d587f1"
+    },
+    {
+      "id": "ag2024",
+      "org": "美国农业部国家农业统计局（USDA NASS）",
+      "title": "Crop Production 2024 Summary",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/k3569432s/nk324887m/qn59s0097/cropan25.pdf",
+      "released": "2025-01-10",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "0e3add3bc4c95c8ea5061d8e1e75d166e5d9a4a73dcf9204784be6697e94c0c9"
+    },
+    {
+      "id": "ag2025",
+      "org": "美国农业部国家农业统计局（USDA NASS）",
+      "title": "Crop Production 2025 Summary",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/795725/cropan26.pdf",
+      "released": "2026-01-12",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "16a04c3eedbf789140bb942cdc7f6da6cc821063d25fda03ac9e2fb7f2612155"
+    },
+    {
+      "id": "ft",
+      "org": "美国人口普查局（Census Bureau）、经济分析局（BEA）",
+      "title": "U.S. International Trade in Goods and Services, 1992–Present",
+      "url": "https://www.census.gov/foreign-trade/statistics/historical/exhibit_history.xlsx",
+      "released": "2026-12-08 · 含2026年10月",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "f181a5543ad2a448aa4e5d5176d408a02e5e59633151263d965fe136c8f5fde6"
+    },
+    {
+      "id": "omb1",
+      "org": "美国行政管理和预算局（OMB）",
+      "title": "FY 2027 Historical Tables · 1.1 Summary of Receipts, Outlays, and Surpluses or Deficits",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist01z1_fy2027.xlsx",
+      "released": "2026-04-03",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "7e345100f4d057c895dfe6a3d69e52c77f90d5e052c36f27981601a353eb14b5"
+    },
+    {
+      "id": "omb3",
+      "org": "美国行政管理和预算局（OMB）",
+      "title": "FY 2027 Historical Tables · 3.2 Outlays by Function and Subfunction",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist03z2_fy2027.xlsx",
+      "released": "2026-04-03",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "78100f3efb1a6b08d675b24af173a57359e47dce103a2f1499d905a4bbba06ce"
+    },
+    {
+      "id": "omb9",
+      "org": "美国行政管理和预算局（OMB）",
+      "title": "FY 2027 Historical Tables · 9.7 Summary of Outlays for the Conduct of Research and Development",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist09z7_fy2027.xlsx",
+      "released": "2026-04-03",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "c25740a4011060d3bf0dea2f532429a2835700aeb28647267312cef775ba262c"
+    },
+    {
+      "id": "mts",
+      "org": "美国财政部财政服务局",
+      "title": "Final Monthly Treasury Statement · FY 2026 Through September 30",
+      "url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "released": "2026-10 · 2026财年终报",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "fcabeccdc7052960ffe8ec2c8a539aed9c1f49d47aedc2cbee39d50f0585e7db"
+    },
+    {
+      "id": "acs2021",
+      "org": "美国人口普查局（Census Bureau）",
+      "title": "American Community Survey 2021 · 1-Year Table B28002 · Presence and Types of Internet Subscriptions in Household",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/1YRData/acsdt1y2021-b28002.dat",
+      "released": "2021 年单年估计版",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "5b0ff62e30af72488ea0fbc380b0369dbd6d5cb297bde21e50bf017614e063c7"
+    },
+    {
+      "id": "acs2022",
+      "org": "美国人口普查局（Census Bureau）",
+      "title": "American Community Survey 2022 · 1-Year Table B28002 · Presence and Types of Internet Subscriptions in Household",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/1YRData/acsdt1y2022-b28002.dat",
+      "released": "2022 年单年估计版",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "9cbb5fa174106826def44662ebb579ce5709bc4ec0608ad26025997c24dc8020"
+    },
+    {
+      "id": "acs2023",
+      "org": "美国人口普查局（Census Bureau）",
+      "title": "American Community Survey 2023 · 1-Year Table B28002 · Presence and Types of Internet Subscriptions in Household",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b28002.dat",
+      "released": "2023 年单年估计版",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "efd63afbfe99f55c9d2b4430c8117ef5ce7c6b852b37b425fd12feec40458dca"
+    },
+    {
+      "id": "acs2024",
+      "org": "美国人口普查局（Census Bureau）",
+      "title": "American Community Survey 2024 · 1-Year Table B28002 · Presence and Types of Internet Subscriptions in Household",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b28002.dat",
+      "released": "2024 年单年估计版",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "ac6ff542ba9778fce91895dd6c611e0cb22be32696b124e063d93f5e4d73e8e2"
+    },
+    {
+      "id": "acs2025",
+      "org": "美国人口普查局（Census Bureau）",
+      "title": "American Community Survey 2025 · 1-Year Table B28002 · Presence and Types of Internet Subscriptions in Household",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b28002.dat",
+      "released": "2025 年单年估计版",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "1fdfabcb269c8f896a9475e54841143d0d7846eac075dfceea74a267b6d7a2ca"
+    },
+    {
+      "id": "fires",
+      "org": "美国国家跨部门消防中心（NIFC）",
+      "title": "Wildfires and Acres · Total Wildland Fires and Acres (1983–2025)",
+      "url": "https://www.nifc.gov/fire-information/statistics/wildfires",
+      "released": "截至2025年度，2026-12-14 核对",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": "2f72a2c76c6c75407170726dceecdd1423136a6105ab2ab27332069e84140efd"
+    },
+    {
+      "id": "ian",
+      "org": "美国联邦紧急事务管理局（FEMA）",
+      "title": "Hurricane Ian: Two Years into Recovery",
+      "url": "https://www.fema.gov/print/pdf/node/684913",
+      "released": "2024-09-19",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "balt",
+      "org": "马里兰州政府、港务局",
+      "title": "Governor Moore Announces New Port of Baltimore Records, Continuing Historic Recovery Following Key Bridge Collapse",
+      "url": "https://mpa.maryland.gov/Press%20Releases/Press01292026.pdf",
+      "released": "2026-01-29",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "amtrak",
+      "org": "美国国家铁路客运公司（Amtrak）",
+      "title": "Amtrak FY26 Ridership",
+      "url": "https://media.amtrak.com/wp-content/uploads/2026/11/FY26-Year-End-Ridership-Fact-Sheet.pdf",
+      "released": "2026-11 · FY2026",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "tsi",
+      "org": "美国交通统计局（BTS）",
+      "title": "Methodology for the Transportation Services Index · Freight: Rail and Waterborne Trade",
+      "url": "https://www.bts.gov/learn-about-bts-and-our-work/statistical-methods-and-policies/technical-note-tsi-documentation",
+      "released": "2026-12-14 核对方法说明",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    },
+    {
+      "id": "helene",
+      "org": "美国能源部（DOE）",
+      "title": "Hurricane Helene · Situation Report 8",
+      "url": "https://www.energy.gov/sites/default/files/2024-10/Hurricane%20Helene%20Situation%20Report%208.pdf",
+      "released": "2024-10-04",
+      "terms": "仅摘录公开统计事实，保留来源和口径。第三方资料及标识另依原权利声明。",
+      "sha256": null
+    }
+  ],
+  "sections": [
+    {
+      "domain": 1,
+      "text": "2021至2025年，美国本土相连地区最暖和降水最多的年份都是2024年。按气候序列换算，2025年平均气温为12.56℃，比上年低约0.48℃，降水量为745.49毫米，比上年少58.17毫米。五年中降水最少的年份是2022年，只有722.63毫米。",
+      "limit": "区域平均值掩盖了各流域及季节差异。范围不含阿拉斯加和夏威夷，五年窗口也不足以判别长期气候趋势。",
+      "sources": [
+        "temp",
+        "rain"
+      ]
+    },
+    {
+      "domain": 2,
+      "text": "截至2025年7月1日，美国常住人口约3.418亿，过去一年净增178.1万。与上一统计年度相比，国际净迁入由273.4万降至126.2万，自然增长却从51.4万略升至51.9万。人口增量收窄主要来自净迁入回落。按统一边界估计，都会统计区容纳了86.44%的常住人口。",
+      "limit": "人口变动采用年中到年中的区间。都会统计区按县及县级等同区域划分，包含周边乡村，不能直接当作建成区城市化率。",
+      "sources": [
+        "pop",
+        "metro"
+      ]
+    },
+    {
+      "domain": 3,
+      "text": "2021至2025年，城际铁路年客流从1,591万升至3,482万人次，客运周转量从36.24亿增至70.24亿人英里。人次增长快于周转量，平均乘距从228英里降至202英里。货运恢复较慢，2025年联运箱及挂车数回到1,408万个，较2021年仅多约3.1万个。2026年前10个月，联运量同比增长4.7%，整车车数增长2.7%。",
+      "limit": "BTS的城际铁路包括Amtrak与阿拉斯加铁路。运营商财年、自然年及城市轨道上车次数各自单列。整车与联运箱挂车按不同单位计量，均不能直接换为吨数。",
+      "sources": [
+        "bts",
+        "btsmeta",
+        "railp",
+        "railm",
+        "tsi",
+        "amtrak",
+        "tsar"
+      ]
+    },
+    {
+      "domain": 4,
+      "text": "2024年城市道路占公共道路总长度的29.7%，却承担68.9%的机动车行驶里程。单体和组合货车共行驶3,296亿车英里，占全部行驶里程约10%。同年货运分析框架按单一方式归类，卡车承担64.6%的货物重量、72.6%的货值。2025年全路网月度行驶量合计3.324万亿车英里。",
+      "limit": "一辆车行驶一英里计一车英里，不能代替客货周转量。2025年采用月度序列，车型和路网长度明细仅列到核实的2024年。多式联运中的卡车接驳单列。",
+      "sources": [
+        "hm",
+        "vm2022",
+        "vm2023",
+        "vm2024",
+        "bts",
+        "btsmeta",
+        "truck",
+        "tsar",
+        "omb3"
+      ]
+    },
+    {
+      "domain": 5,
+      "text": "美国内河水道估计货量从2021年的4.675亿短吨逐年降至2025年的4.133亿短吨。2026年前10个月为3.457亿短吨，较上年同期增加80万短吨，降势在这段时间内趋缓。2024年货运分析框架列出7.72亿短吨水运货物，范围与内河月报不同。",
+      "limit": "内河估计不含五大湖、沿海和远洋，最近月份可修订。货运分析框架把部分水陆联运单列，两个总数不能直接相减推算海运量。",
+      "sources": [
+        "bts",
+        "water",
+        "tsi",
+        "tsar",
+        "omb3"
+      ]
+    },
+    {
+      "domain": 6,
+      "text": "2025年美国航空公司承运旅客约9.72亿人次，比2024年少1,079.4万人次。其中国内线减少1,075.2万人次，国际线仅减少4.2万人次。以2021年货邮周转量为100，2025年国内线降到88.25，国际线为95.03，国内线降幅更大。2026年前8个月总客流同比再降0.9%。",
+      "limit": "客运按美国承运人统计，不能等同于美国机场全部旅客。货邮列的单位标注与原始数量级不一致，只列同列变化指数，且含非定期航班。",
+      "sources": [
+        "bts",
+        "btsmeta",
+        "aird",
+        "airi",
+        "tsar",
+        "omb3"
+      ]
+    },
+    {
+      "domain": 7,
+      "text": "2025年一次能源产量增长3.4%，消费增长2.0%，净出口由9.15增至11.10千万亿英热单位。发电结构也在变化，太阳能净发电量增长34.5%，煤电增长13.0%，天然气发电量下降3.3%。尽管如此，天然气仍占表内总净发电量约40.8%。",
+      "limit": "能源平衡包含库存及其他调整。发电表的太阳能不含小型光伏，不宜把这一列直接当作全部光伏发电量。",
+      "sources": [
+        "en",
+        "gen"
+      ]
+    },
+    {
+      "domain": 8,
+      "text": "按美联储2026年11月重定基后的数据，制造业生产指数2025年平均为100.03，接近2022年水平。同期半导体及其他电子元件达到118.23，机动车及零部件为97.18。2026年前10个月，半导体及其他电子元件指数同比增加约8.5%，制造业整体仅增加约0.9%。",
+      "limit": "按季调后的月度实际生产指数取算术平均，行业权重不同，不能把子行业指数相加推算制造业总量或名义销售额。",
+      "sources": [
+        "fed",
+        "fedrev"
+      ]
+    },
+    {
+      "domain": 9,
+      "text": "2025年籽粒玉米产量达4.323亿公吨，同比增加14.3%。收获面积扩大9.9%，每公顷产量提高4.0%，两项变化共同推高总产。大豆单产虽提高4.4%，收获面积却减少6.7%，总产反降2.6%。同年州与地方政府供水建设完成额约338亿美元，废水处理建设完成额约308亿美元。",
+      "limit": "产量采用各年度摘要的公制回溯数据，随后仍可能修订。供水工程的名义完成额覆盖多种用户，不能据此推算农业灌溉用水。",
+      "sources": [
+        "ag2022",
+        "ag2023",
+        "ag2024",
+        "ag2025",
+        "bts",
+        "btsmeta"
+      ]
+    },
+    {
+      "domain": 10,
+      "text": "2025年美国货物逆差为1.260万亿美元，服务顺差为3,276.6亿美元，抵消约26.0%的货物逆差。货物和服务合计逆差为9,319.6亿美元。2026年前10个月合计逆差较上年同期收窄约103亿美元。另按BTS跨境货运统计，2025年美墨双向货值增长3.9%，美加货值下降6.4%。",
+      "limit": "国际收支统计与跨境运输统计的覆盖范围和计价规则不同。货运分析框架更新后，各运输方式的重量及货值只作同版2024年横向比较。",
+      "sources": [
+        "ft",
+        "bts",
+        "tsar"
+      ]
+    },
+    {
+      "domain": 11,
+      "text": "从2021至2025财年，联邦净利息支出由3,523亿美元增至9,701亿美元。2026财年终报显示净利息已超过1万亿美元，约占全部联邦支出的14.2%。当年收入5.40万亿美元、支出7.40万亿美元，两项相减后赤字约1.99万亿美元。",
+      "limit": "联邦财年截至9月底。2021至2025年沿用OMB历史表，2026年接财政部终报，后者对上年数字有追溯调整。所有金额均为当年价。",
+      "sources": [
+        "omb1",
+        "omb3",
+        "mts"
+      ]
+    },
+    {
+      "domain": 12,
+      "text": "2021至2025年家庭户宽带订阅率从90.14%升至93.96%。2025年仍有约1,759万户只订阅移动数据，占全国家庭户的13.1%。联邦非国防研发支出在2025财年按当年价上升0.4%，按2017财年价格则由701亿美元降至686亿美元。",
+      "limit": "美国社区调查的宽带包括移动数据，订阅率不反映网速、价格或地理覆盖。调查为年度抽样估计，金额按联邦财年列示。",
+      "sources": [
+        "acs2021",
+        "acs2022",
+        "acs2023",
+        "acs2024",
+        "acs2025",
+        "omb9"
+      ]
+    },
+    {
+      "domain": 13,
+      "text": "按联邦预算职能分类，2025财年国防净支出为9,161.4亿美元，占联邦支出约13.07%。2026财年终报列9,651.6亿美元，占比约13.05%。按该终报同表回列的2025年比较数9,166.49亿美元计算，同比名义增长5.3%。",
+      "limit": "仅列全国年度财政支出。国防职能包括多个机构的相关支出，不能替代单一部门的拨款、预算授权额或实际购买力。",
+      "sources": [
+        "omb1",
+        "omb3",
+        "mts"
+      ]
+    },
+    {
+      "domain": 14,
+      "text": "2025年记录野火77,850起，比上年增加20.0%，过火面积却从892万英亩降至513万英亩。总面积除以起数，平均每起由138英亩降至66英亩。单看起数会遗漏火灾规模的变化。同期联邦灾害救济与保险职能支出为628亿美元。",
+      "limit": "平均面积不能代表典型火灾规模，极端事件可能显著影响均值。联邦支出还涉及其他灾种和往年事件，不是当年野火损失。",
+      "sources": [
+        "fires",
+        "omb3"
+      ]
+    },
+    {
+      "domain": 15,
+      "text": "2025财年国际发展与人道主义援助净支出约300亿美元，比上年减少19.6%。同期国际金融项目为负149亿美元，使国际事务职能净支出低于部分正支出的简单合计。2026财年该职能总额回升至480亿美元，尚不能从总数判断人道主义援助是否同步回升。",
+      "limit": "按美国联邦预算职能记录净支出，不等同于国际发展援助统计中的承诺额或受援方到账额。终报仅用到职能总项，分项止于2025财年。",
+      "sources": [
+        "omb3",
+        "mts"
+      ]
+    }
+  ],
+  "series": [
+    {
+      "domain": 1,
+      "name": "美国本土相连地区年平均气温",
+      "unit": "℃",
+      "period": "自然年",
+      "kind": "换算值",
+      "source": "temp",
+      "locator": "110/tavg · 12月结束的12个月，Value 列",
+      "values": {
+        "2021": 12.5,
+        "2022": 11.88,
+        "2023": 12.42,
+        "2024": 13.04,
+        "2025": 12.56
+      },
+      "note": "相连48州及哥伦比亚特区。华氏度减32后乘5/9。"
+    },
+    {
+      "domain": 1,
+      "name": "美国本土相连地区年降水量",
+      "unit": "毫米",
+      "period": "自然年",
+      "kind": "换算值",
+      "source": "rain",
+      "locator": "110/pcp · 12月结束的12个月，Value 列",
+      "values": {
+        "2021": 772.41,
+        "2022": 722.63,
+        "2023": 750.06,
+        "2024": 803.66,
+        "2025": 745.49
+      },
+      "note": "区域平均年累计降水，英寸乘25.4。"
+    },
+    {
+      "domain": 2,
+      "name": "常住人口",
+      "unit": "人",
+      "period": "7月1日",
+      "kind": "估计值",
+      "source": "pop",
+      "locator": "SUMLEV=010 · POPESTIMATEYYYY",
+      "values": {
+        "2021": 332100166,
+        "2022": 333996304,
+        "2023": 336755052,
+        "2024": 340003797,
+        "2025": 341784857
+      },
+      "note": "统一使用2025版基准和回溯修订。"
+    },
+    {
+      "domain": 2,
+      "name": "常住人口净增量",
+      "unit": "人",
+      "period": "上年7月1日至当年7月1日",
+      "kind": "估计值",
+      "source": "pop",
+      "locator": "SUMLEV=010 · NPOPCHG_YYYY",
+      "values": {
+        "2021": 522062,
+        "2022": 1896138,
+        "2023": 2758748,
+        "2024": 3248745,
+        "2025": 1781060
+      },
+      "note": "统一使用2025版基准和回溯修订。"
+    },
+    {
+      "domain": 2,
+      "name": "出生人数",
+      "unit": "人",
+      "period": "上年7月1日至当年7月1日",
+      "kind": "估计值",
+      "source": "pop",
+      "locator": "SUMLEV=010 · BIRTHSYYYY",
+      "values": {
+        "2021": 3584459,
+        "2022": 3680380,
+        "2023": 3648896,
+        "2024": 3608217,
+        "2025": 3620461
+      },
+      "note": "统一使用2025版基准和回溯修订。"
+    },
+    {
+      "domain": 2,
+      "name": "死亡人数",
+      "unit": "人",
+      "period": "上年7月1日至当年7月1日",
+      "kind": "估计值",
+      "source": "pop",
+      "locator": "SUMLEV=010 · DEATHSYYYY",
+      "values": {
+        "2021": 3438423,
+        "2022": 3456354,
+        "2023": 3154285,
+        "2024": 3093940,
+        "2025": 3101603
+      },
+      "note": "统一使用2025版基准和回溯修订。"
+    },
+    {
+      "domain": 2,
+      "name": "人口自然增长量",
+      "unit": "人",
+      "period": "上年7月1日至当年7月1日",
+      "kind": "估计值",
+      "source": "pop",
+      "locator": "SUMLEV=010 · NATURALCHGYYYY",
+      "values": {
+        "2021": 146036,
+        "2022": 224026,
+        "2023": 494611,
+        "2024": 514277,
+        "2025": 518858
+      },
+      "note": "统一使用2025版基准和回溯修订。"
+    },
+    {
+      "domain": 2,
+      "name": "国际净迁入人数",
+      "unit": "人",
+      "period": "上年7月1日至当年7月1日",
+      "kind": "估计值",
+      "source": "pop",
+      "locator": "SUMLEV=010 · INTERNATIONALMIGYYYY",
+      "values": {
+        "2021": 376026,
+        "2022": 1672112,
+        "2023": 2264137,
+        "2024": 2734468,
+        "2025": 1262202
+      },
+      "note": "统一使用2025版基准和回溯修订。"
+    },
+    {
+      "domain": 2,
+      "name": "都会统计区常住人口",
+      "unit": "人",
+      "period": "7月1日",
+      "kind": "估计值",
+      "source": "metro",
+      "locator": "CBSA-MET-EST2025-POP · 第6行 D:H",
+      "values": {
+        "2021": 286242852,
+        "2022": 288084044,
+        "2023": 290665161,
+        "2024": 293746059,
+        "2025": 295450885
+      },
+      "note": "按2023年7月划定的都会统计区，包含区内非建成区居民。"
+    },
+    {
+      "domain": 2,
+      "name": "都会统计区常住人口占比",
+      "unit": "%",
+      "period": "7月1日",
+      "kind": "复算值",
+      "source": "metro",
+      "locator": "第6行 ÷ 第5行 × 100",
+      "values": {
+        "2021": 86.19,
+        "2022": 86.25,
+        "2023": 86.31,
+        "2024": 86.39,
+        "2025": 86.44
+      },
+      "note": "都会统计区与城市建成区的范围不同。"
+    },
+    {
+      "domain": 3,
+      "name": "城际铁路旅客发送量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "Passenger Rail Passengers · 逐月求和",
+      "values": {
+        "2021": 15907042,
+        "2022": 24355807,
+        "2023": 29942814,
+        "2024": 33390579,
+        "2025": 34824783
+      },
+      "note": "Amtrak 与阿拉斯加铁路运营统计，排除通勤和观光铁路。"
+    },
+    {
+      "domain": 3,
+      "name": "城际铁路旅客发送量（1至9月）",
+      "unit": "人次",
+      "period": "自然年1至9月",
+      "kind": "同期汇总",
+      "source": "bts",
+      "locator": "Passenger Rail Passengers · 前9个月求和",
+      "values": {
+        "2025": 25536109,
+        "2026": 27608231
+      },
+      "note": "Amtrak 与阿拉斯加铁路运营统计，排除通勤和观光铁路。"
+    },
+    {
+      "domain": 3,
+      "name": "城际铁路旅客周转量",
+      "unit": "人英里",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "Passenger Rail Passenger Miles · 逐月求和",
+      "values": {
+        "2021": 3623897341,
+        "2022": 5107449654,
+        "2023": 6055695974,
+        "2024": 6660755466,
+        "2025": 7024088815
+      },
+      "note": "Amtrak 与阿拉斯加铁路运营统计，排除通勤和观光铁路。"
+    },
+    {
+      "domain": 3,
+      "name": "城际客运列车运行里程",
+      "unit": "列车英里",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "Passenger Rail Total Train Miles · 逐月求和",
+      "values": {
+        "2021": 29022308,
+        "2022": 32911456,
+        "2023": 36920482,
+        "2024": 38775221,
+        "2025": 38935822
+      },
+      "note": "BTS 运营统计，列车运行距离与线路里程不同。"
+    },
+    {
+      "domain": 3,
+      "name": "城际铁路旅客平均乘距",
+      "unit": "英里/人次",
+      "period": "自然年",
+      "kind": "复算值",
+      "source": "bts",
+      "locator": "Passenger Rail Passenger Miles ÷ Passenger Rail Passengers · 先分别求全年合计",
+      "values": {
+        "2021": 227.82,
+        "2022": 209.7,
+        "2023": 202.24,
+        "2024": 199.48,
+        "2025": 201.7
+      },
+      "note": "Amtrak 与阿拉斯加铁路运营统计，排除通勤和观光铁路。"
+    },
+    {
+      "domain": 3,
+      "name": "城市轨道及通勤铁路上车量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "Transit Ridership - Urban Rail - Adjusted · 逐月求和",
+      "values": {
+        "2021": 2079282765,
+        "2022": 2907602239,
+        "2023": 3320612909,
+        "2024": 3622222523,
+        "2025": 3831905185
+      },
+      "note": "按统计范围变化调整。含地铁、通勤铁路、轻轨、有轨电车等，换乘可重复计次。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路发送整车货物车数",
+      "unit": "车",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "Freight Rail Carloads · 逐月求和",
+      "values": {
+        "2021": 11631391,
+        "2022": 11630217,
+        "2023": 11708580,
+        "2024": 11391183,
+        "2025": 11533811
+      },
+      "note": "BTS按美国铁路协会（AAR）周报分配到各月，可能与协会按整周汇总的总量不同。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路发送整车货物车数（1至10月）",
+      "unit": "车",
+      "period": "自然年1至10月",
+      "kind": "同期汇总",
+      "source": "bts",
+      "locator": "Freight Rail Carloads · 前10个月求和",
+      "values": {
+        "2025": 9662423,
+        "2026": 9925930
+      },
+      "note": "BTS按美国铁路协会（AAR）周报分配到各月，可能与协会按整周汇总的总量不同。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路联运发送箱及挂车数",
+      "unit": "个",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "Freight Rail Intermodal Units · 逐月求和",
+      "values": {
+        "2021": 14050197,
+        "2022": 13350888,
+        "2023": 12697431,
+        "2024": 13908384,
+        "2025": 14080950
+      },
+      "note": "每个联运集装箱或挂车计一个单位，不能直接换算为标准箱或吨。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路联运发送箱及挂车数（1至10月）",
+      "unit": "个",
+      "period": "自然年1至10月",
+      "kind": "同期汇总",
+      "source": "bts",
+      "locator": "Freight Rail Intermodal Units · 前10个月求和",
+      "values": {
+        "2025": 11808329,
+        "2026": 12362603
+      },
+      "note": "每个联运集装箱或挂车计一个单位，不能直接换算为标准箱或吨。"
+    },
+    {
+      "domain": 3,
+      "name": "Amtrak 财年旅客量",
+      "unit": "人次",
+      "period": "运营财年（上年10月至当年9月）",
+      "kind": "公布值",
+      "source": "amtrak",
+      "locator": "第1页 · Amtrak Total，FY25、FY26",
+      "values": {
+        "2025": 34528695,
+        "2026": 37067685
+      },
+      "note": "仅此运营商，与BTS城际铁路自然年统计范围不同。"
+    },
+    {
+      "domain": 3,
+      "name": "一级货运铁路系统里程",
+      "unit": "英里",
+      "period": "报告所列年度",
+      "kind": "公布值",
+      "source": "tsar",
+      "locator": "表1 · Class I rail",
+      "values": {
+        "2022": 91285,
+        "2023": 91089
+      },
+      "note": "按报告所列美国境内系统里程，各系统可共线，不能相加。"
+    },
+    {
+      "domain": 3,
+      "name": "Amtrak 系统里程",
+      "unit": "英里",
+      "period": "报告所列年度",
+      "kind": "公布值",
+      "source": "tsar",
+      "locator": "表1 · Amtrak",
+      "values": {
+        "2022": 21220,
+        "2023": 21383
+      },
+      "note": "按报告所列美国境内系统里程，各系统可共线，不能相加。"
+    },
+    {
+      "domain": 3,
+      "name": "货运分析框架 · 铁路货物重量",
+      "unit": "百万短吨",
+      "period": "自然年",
+      "kind": "模型估计",
+      "source": "tsar",
+      "locator": "表12 · Rail · Tons / Total",
+      "values": {
+        "2024": 1533
+      },
+      "note": "含国内及进出口运输，剔除境外起讫的过境货物。多种方式运输单列，跨版本不宜比较。货值以当年价格计算。"
+    },
+    {
+      "domain": 3,
+      "name": "货运分析框架 · 铁路货物价值",
+      "unit": "十亿美元",
+      "period": "自然年",
+      "kind": "模型估计",
+      "source": "tsar",
+      "locator": "表12 · Rail · Value / Total",
+      "values": {
+        "2024": 752
+      },
+      "note": "含国内及进出口运输，剔除境外起讫的过境货物。多种方式运输单列，跨版本不宜比较。货值以当年价格计算。"
+    },
+    {
+      "domain": 4,
+      "name": "公路机动车行驶总里程",
+      "unit": "百万车英里",
+      "period": "自然年",
+      "kind": "年度估计",
+      "source": "vm2024",
+      "locator": "VM-1 · Total Rural and Urban · All Motor Vehicles",
+      "values": {
+        "2021": 3132411,
+        "2022": 3196191,
+        "2023": 3246817,
+        "2024": 3294031,
+        "2025": 3323932
+      },
+      "note": "FHWA 年表估计，类别分项存在舍入差。2025年改用BTS月度序列，城市里程由总量减去乡村量，后续或有修订。",
+      "refs": {
+        "2021": {
+          "source": "vm2022"
+        },
+        "2022": {
+          "source": "vm2023"
+        },
+        "2025": {
+          "source": "bts",
+          "locator": "Highway Vehicle Miles Traveled · All Systems · 月合计÷100万",
+          "kind": "月度估计汇总"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "乡村道路机动车行驶里程",
+      "unit": "百万车英里",
+      "period": "自然年",
+      "kind": "年度估计",
+      "source": "vm2024",
+      "locator": "VM-1 · All Rural · All Motor Vehicles",
+      "values": {
+        "2021": 984281,
+        "2022": 1025711,
+        "2023": 1008560,
+        "2024": 1024845,
+        "2025": 1035711
+      },
+      "note": "FHWA 年表估计，类别分项存在舍入差。2025年改用BTS月度序列，城市里程由总量减去乡村量，后续或有修订。",
+      "refs": {
+        "2021": {
+          "source": "vm2022"
+        },
+        "2022": {
+          "source": "vm2023"
+        },
+        "2025": {
+          "source": "bts",
+          "locator": "Highway Vehicle Miles Traveled · Total Rural · 月合计÷100万",
+          "kind": "月度估计汇总"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "城市道路机动车行驶里程",
+      "unit": "百万车英里",
+      "period": "自然年",
+      "kind": "年度估计",
+      "source": "vm2024",
+      "locator": "VM-1 · All Urban · All Motor Vehicles",
+      "values": {
+        "2021": 2148130,
+        "2022": 2170481,
+        "2023": 2238257,
+        "2024": 2269186,
+        "2025": 2288221
+      },
+      "note": "FHWA 年表估计，类别分项存在舍入差。2025年改用BTS月度序列，城市里程由总量减去乡村量，后续或有修订。",
+      "refs": {
+        "2021": {
+          "source": "vm2022"
+        },
+        "2022": {
+          "source": "vm2023"
+        },
+        "2025": {
+          "source": "bts",
+          "locator": "Highway Vehicle Miles Traveled · All Systems − Total Rural · 月合计÷100万",
+          "kind": "月度估计汇总"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "公路轻型车辆行驶里程",
+      "unit": "百万车英里",
+      "period": "自然年",
+      "kind": "年度估计",
+      "source": "vm2024",
+      "locator": "VM-1 · Total Rural and Urban · All Light Duty Vehicles",
+      "values": {
+        "2021": 2768999,
+        "2022": 2822664,
+        "2023": 2879076,
+        "2024": 2924107
+      },
+      "note": "FHWA 年表估计，类别分项存在舍入差。",
+      "refs": {
+        "2021": {
+          "source": "vm2022"
+        },
+        "2022": {
+          "source": "vm2023"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "公路巴士行驶里程",
+      "unit": "百万车英里",
+      "period": "自然年",
+      "kind": "年度估计",
+      "source": "vm2024",
+      "locator": "VM-1 · Total Rural and Urban · Buses",
+      "values": {
+        "2021": 16744,
+        "2022": 18490,
+        "2023": 17701,
+        "2024": 18083
+      },
+      "note": "FHWA 年表估计，类别分项存在舍入差。",
+      "refs": {
+        "2021": {
+          "source": "vm2022"
+        },
+        "2022": {
+          "source": "vm2023"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "公路单体货车行驶里程",
+      "unit": "百万车英里",
+      "period": "自然年",
+      "kind": "年度估计",
+      "source": "vm2024",
+      "locator": "VM-1 · Total Rural and Urban · Single-Unit Trucks",
+      "values": {
+        "2021": 131637,
+        "2022": 136224,
+        "2023": 134101,
+        "2024": 137080
+      },
+      "note": "FHWA 年表估计，类别分项存在舍入差。",
+      "refs": {
+        "2021": {
+          "source": "vm2022"
+        },
+        "2022": {
+          "source": "vm2023"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "公路组合货车行驶里程",
+      "unit": "百万车英里",
+      "period": "自然年",
+      "kind": "年度估计",
+      "source": "vm2024",
+      "locator": "VM-1 · Total Rural and Urban · Combination Trucks",
+      "values": {
+        "2021": 195389,
+        "2022": 195049,
+        "2023": 195758,
+        "2024": 192520
+      },
+      "note": "FHWA 年表估计，类别分项存在舍入差。",
+      "refs": {
+        "2021": {
+          "source": "vm2022"
+        },
+        "2022": {
+          "source": "vm2023"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "公路机动车人员出行周转量",
+      "unit": "百万人英里",
+      "period": "自然年",
+      "kind": "年度估计",
+      "source": "vm2024",
+      "locator": "VM-1 · Person-miles of travel · All Motor Vehicles",
+      "values": {
+        "2021": 5344984,
+        "2022": 5039542,
+        "2023": 5103815,
+        "2024": 5183762
+      },
+      "note": "FHWA 年表估计，类别分项存在舍入差。载客率估计方法可能变化，单体与组合货车每车英里按1人英里计。",
+      "refs": {
+        "2021": {
+          "source": "vm2022"
+        },
+        "2022": {
+          "source": "vm2023"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "公共道路及街道总长度",
+      "unit": "英里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "hm",
+      "locator": "HM-220 · Total",
+      "values": {
+        "2021": 4187440,
+        "2022": 4197446,
+        "2023": 4199209,
+        "2024": 4208454
+      },
+      "note": "道路长度按线路计，不按车道数量加权。原表取整会使分项和相差1英里。"
+    },
+    {
+      "domain": 4,
+      "name": "乡村公共道路长度",
+      "unit": "英里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "hm",
+      "locator": "HM-220 · Rural Total",
+      "values": {
+        "2021": 2935666,
+        "2022": 2944672,
+        "2023": 2944124,
+        "2024": 2956618
+      },
+      "note": "道路长度按线路计，不按车道数量加权。原表取整会使分项和相差1英里。"
+    },
+    {
+      "domain": 4,
+      "name": "城市公共道路长度",
+      "unit": "英里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "hm",
+      "locator": "HM-220 · Urban Total",
+      "values": {
+        "2021": 1251773,
+        "2022": 1252774,
+        "2023": 1255085,
+        "2024": 1251836
+      },
+      "note": "道路长度按线路计，不按车道数量加权。原表取整会使分项和相差1英里。"
+    },
+    {
+      "domain": 4,
+      "name": "州际公路长度",
+      "unit": "英里",
+      "period": "自然年",
+      "kind": "复算值",
+      "source": "hm",
+      "locator": "HM-220 · Rural Interstate + Urban Interstate",
+      "values": {
+        "2021": 48519,
+        "2022": 48605,
+        "2023": 48415,
+        "2024": 48830
+      },
+      "note": "道路长度按线路计，不按车道数量加权。原表取整会使分项和相差1英里。"
+    },
+    {
+      "domain": 4,
+      "name": "固定线路公交上车量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "Transit Ridership - Fixed Route Bus - Adjusted · 逐月求和",
+      "values": {
+        "2021": 2465579655,
+        "2022": 2982490185,
+        "2023": 3463524843,
+        "2024": 3798653148,
+        "2025": 3840500965
+      },
+      "note": "含通勤巴士、一般公交、快速公交与无轨电车，已调整统计范围，换乘可重复计次。"
+    },
+    {
+      "domain": 4,
+      "name": "加拿大方向入境货车通行量",
+      "unit": "车次",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "U.S.-Canada Incoming Truck Crossings · 逐月求和",
+      "values": {
+        "2021": 5569786,
+        "2022": 5493228,
+        "2023": 5526056,
+        "2024": 5550550,
+        "2025": 5267429
+      },
+      "note": "入境次数，含同车多次通行，不等于车辆数、货物票数或运输重量。"
+    },
+    {
+      "domain": 4,
+      "name": "墨西哥方向入境货车通行量",
+      "unit": "车次",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "U.S.-Mexico Incoming Truck Crossings · 逐月求和",
+      "values": {
+        "2021": 6949300,
+        "2022": 7258400,
+        "2023": 7356659,
+        "2024": 7617207,
+        "2025": 7589315
+      },
+      "note": "入境次数，含同车多次通行，不等于车辆数、货物票数或运输重量。"
+    },
+    {
+      "domain": 4,
+      "name": "公路货运吨位相对指数",
+      "unit": "2021年均=100",
+      "period": "自然年",
+      "kind": "复算值",
+      "source": "bts",
+      "locator": "Truck tonnage index · 各年月均÷2021年月均×100",
+      "values": {
+        "2021": 100,
+        "2022": 103.49,
+        "2023": 101.65,
+        "2024": 100.47,
+        "2025": 100.45
+      },
+      "note": "BTS 根据美国卡车运输协会样本编制的季调指数，本专题重新定基。"
+    },
+    {
+      "domain": 4,
+      "name": "公路机动车行驶总里程（1至8月）",
+      "unit": "百万车英里",
+      "period": "自然年1至8月",
+      "kind": "同期汇总",
+      "source": "bts",
+      "locator": "Highway Vehicle Miles Traveled - All Systems · 前8个月合计÷100万",
+      "values": {
+        "2025": 2223788,
+        "2026": 2235551
+      },
+      "note": "按同期月度估计比较。"
+    },
+    {
+      "domain": 4,
+      "name": "州及地方政府公路与街道建设完成额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "State and Local Government Construction Spending - Highway and Street · 逐月求和",
+      "values": {
+        "2021": 101651,
+        "2022": 112857,
+        "2023": 136833,
+        "2024": 145153,
+        "2025": 143705
+      },
+      "note": "人口普查局建设工程完成额调查，按当期价格计算，限州和地方政府。"
+    },
+    {
+      "domain": 4,
+      "name": "货运分析框架 · 卡车货物重量",
+      "unit": "百万短吨",
+      "period": "自然年",
+      "kind": "模型估计",
+      "source": "tsar",
+      "locator": "表12 · Truck · Tons / Total",
+      "values": {
+        "2024": 12844
+      },
+      "note": "含国内及进出口运输，剔除境外起讫的过境货物。多种方式运输单列，跨版本不宜比较。货值以当年价格计算。"
+    },
+    {
+      "domain": 4,
+      "name": "货运分析框架 · 卡车货物价值",
+      "unit": "十亿美元",
+      "period": "自然年",
+      "kind": "模型估计",
+      "source": "tsar",
+      "locator": "表12 · Truck · Value / Total",
+      "values": {
+        "2024": 18079
+      },
+      "note": "含国内及进出口运输，剔除境外起讫的过境货物。多种方式运输单列，跨版本不宜比较。货值以当年价格计算。"
+    },
+    {
+      "domain": 4,
+      "name": "联邦地面运输职能净支出",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb3",
+      "locator": "表3.2 · 第56行 · 401",
+      "values": {
+        "2021": 81631,
+        "2022": 89901,
+        "2023": 84228,
+        "2024": 92852,
+        "2025": 100827
+      },
+      "note": "按联邦预算职能分类，负值表示该项净收入。"
+    },
+    {
+      "domain": 5,
+      "name": "美国内河水道货运量估计",
+      "unit": "百万短吨",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "U.S. Waterway Tonnage · 逐月求和",
+      "values": {
+        "2021": 467.5,
+        "2022": 465.7,
+        "2023": 450.6,
+        "2024": 439,
+        "2025": 413.3
+      },
+      "note": "依据船闸运行等资料估计，可修订。不含五大湖、沿海和远洋水运。"
+    },
+    {
+      "domain": 5,
+      "name": "美国内河水道货运量估计（1至10月）",
+      "unit": "百万短吨",
+      "period": "自然年1至10月",
+      "kind": "同期汇总",
+      "source": "bts",
+      "locator": "U.S. Waterway Tonnage · 前10个月求和",
+      "values": {
+        "2025": 344.9,
+        "2026": 345.7
+      },
+      "note": "依据船闸运行等资料估计，可修订。不含五大湖、沿海和远洋水运。"
+    },
+    {
+      "domain": 5,
+      "name": "州及地方政府水运建设完成额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "State and Local Government Construction Spending - Water · 逐月求和",
+      "values": {
+        "2021": 2362,
+        "2022": 2791,
+        "2023": 2491,
+        "2024": 2456,
+        "2025": 2919
+      },
+      "note": "人口普查局建设工程完成额调查，按当期价格计算，限州和地方政府。"
+    },
+    {
+      "domain": 5,
+      "name": "货运分析框架 · 水运货物重量",
+      "unit": "百万短吨",
+      "period": "自然年",
+      "kind": "模型估计",
+      "source": "tsar",
+      "locator": "表12 · Water · Tons / Total",
+      "values": {
+        "2024": 772
+      },
+      "note": "含国内及进出口运输，剔除境外起讫的过境货物。多种方式运输单列，跨版本不宜比较。货值以当年价格计算。"
+    },
+    {
+      "domain": 5,
+      "name": "货运分析框架 · 水运货物价值",
+      "unit": "十亿美元",
+      "period": "自然年",
+      "kind": "模型估计",
+      "source": "tsar",
+      "locator": "表12 · Water · Value / Total",
+      "values": {
+        "2024": 363
+      },
+      "note": "含国内及进出口运输，剔除境外起讫的过境货物。多种方式运输单列，跨版本不宜比较。货值以当年价格计算。"
+    },
+    {
+      "domain": 5,
+      "name": "联邦水运职能净支出",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb3",
+      "locator": "表3.2 · 第58行 · 403",
+      "values": {
+        "2021": 12255,
+        "2022": 12260,
+        "2023": 12496,
+        "2024": 13247,
+        "2025": 13852
+      },
+      "note": "按联邦预算职能分类，负值表示该项净收入。"
+    },
+    {
+      "domain": 6,
+      "name": "美国航空公司客运总量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "U.S. Airline Traffic - Total - Non Seasonally Adjusted · 逐月求和",
+      "values": {
+        "2021": 666159000,
+        "2022": 852853000,
+        "2023": 941566000,
+        "2024": 982746000,
+        "2025": 971952000
+      },
+      "note": "BTS 航空公司客流，未经季节调整。只计美国承运人，分项按月取整。"
+    },
+    {
+      "domain": 6,
+      "name": "美国航空公司客运总量（1至8月）",
+      "unit": "人次",
+      "period": "自然年1至8月",
+      "kind": "同期汇总",
+      "source": "bts",
+      "locator": "U.S. Airline Traffic - Total - Non Seasonally Adjusted · 前8个月求和",
+      "values": {
+        "2025": 654933000,
+        "2026": 649009000
+      },
+      "note": "BTS 航空公司客流，未经季节调整。只计美国承运人，分项按月取整。"
+    },
+    {
+      "domain": 6,
+      "name": "美国航空公司国内线客运量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "U.S. Airline Traffic - Domestic - Non Seasonally Adjusted · 逐月求和",
+      "values": {
+        "2021": 605926000,
+        "2022": 750552000,
+        "2023": 819326000,
+        "2024": 852151000,
+        "2025": 841399000
+      },
+      "note": "BTS 航空公司客流，未经季节调整。只计美国承运人，分项按月取整。"
+    },
+    {
+      "domain": 6,
+      "name": "美国航空公司国际线客运量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "U.S. Airline Traffic - International - Non Seasonally Adjusted · 逐月求和",
+      "values": {
+        "2021": 60233000,
+        "2022": 102301000,
+        "2023": 122240000,
+        "2024": 130595000,
+        "2025": 130553000
+      },
+      "note": "BTS 航空公司客流，未经季节调整。只计美国承运人，分项按月取整。"
+    },
+    {
+      "domain": 6,
+      "name": "美国航空公司国内线货邮周转相对指数",
+      "unit": "2021年=100",
+      "period": "自然年",
+      "kind": "复算值",
+      "source": "bts",
+      "locator": "U.S. Air Carrier Cargo (millions of revenue ton-miles) - Domestic · 年合计÷2021年合计×100",
+      "values": {
+        "2021": 100,
+        "2022": 96.11,
+        "2023": 87.4,
+        "2024": 91.23,
+        "2025": 88.25
+      },
+      "note": "含定期及非定期货运与邮件。原表列名标注的数量级与原始数值不一致，仅比较同列相对变化。"
+    },
+    {
+      "domain": 6,
+      "name": "美国航空公司国际线货邮周转相对指数",
+      "unit": "2021年=100",
+      "period": "自然年",
+      "kind": "复算值",
+      "source": "bts",
+      "locator": "U.S. Air Carrier Cargo (millions of revenue ton-miles) - International · 年合计÷2021年合计×100",
+      "values": {
+        "2021": 100,
+        "2022": 98.13,
+        "2023": 94.25,
+        "2024": 95.37,
+        "2025": 95.03
+      },
+      "note": "含定期及非定期货运与邮件。原表列名标注的数量级与原始数值不一致，仅比较同列相对变化。"
+    },
+    {
+      "domain": 6,
+      "name": "州及地方政府航空运输建设完成额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "State and Local Government Construction Spending - Air · 逐月求和",
+      "values": {
+        "2021": 19903,
+        "2022": 17704,
+        "2023": 19103,
+        "2024": 21604,
+        "2025": 25172
+      },
+      "note": "人口普查局建设工程完成额调查，按当期价格计算，限州和地方政府。"
+    },
+    {
+      "domain": 6,
+      "name": "货运分析框架 · 航空及航空联运卡车货物重量",
+      "unit": "百万短吨",
+      "period": "自然年",
+      "kind": "模型估计",
+      "source": "tsar",
+      "locator": "表12 · Air, air and truck · Tons / Total",
+      "values": {
+        "2024": 7
+      },
+      "note": "含国内及进出口运输，剔除境外起讫的过境货物。多种方式运输单列，跨版本不宜比较。货值以当年价格计算。"
+    },
+    {
+      "domain": 6,
+      "name": "货运分析框架 · 航空及航空联运卡车货物价值",
+      "unit": "十亿美元",
+      "period": "自然年",
+      "kind": "模型估计",
+      "source": "tsar",
+      "locator": "表12 · Air, air and truck · Value / Total",
+      "values": {
+        "2024": 809
+      },
+      "note": "含国内及进出口运输，剔除境外起讫的过境货物。多种方式运输单列，跨版本不宜比较。货值以当年价格计算。"
+    },
+    {
+      "domain": 6,
+      "name": "联邦航空运输职能净支出",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb3",
+      "locator": "表3.2 · 第57行 · 402",
+      "values": {
+        "2021": 59890,
+        "2022": 28397,
+        "2023": 29165,
+        "2024": 29783,
+        "2025": 29743
+      },
+      "note": "按联邦预算职能分类，负值表示该项净收入。"
+    },
+    {
+      "domain": 7,
+      "name": "一次能源总产量",
+      "unit": "千万亿英热单位",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "en",
+      "locator": "表1.1 · TEPRBUS · YYYY13",
+      "values": {
+        "2021": 93.969085,
+        "2022": 98.80682,
+        "2023": 102.774309,
+        "2024": 103.642043,
+        "2025": 107.16283
+      },
+      "note": "1单位为10¹⁵ Btu。净进口量等于进口减出口，负值表示净出口，生产与消费间还有库存和其他调整。"
+    },
+    {
+      "domain": 7,
+      "name": "化石能源产量",
+      "unit": "千万亿英热单位",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "en",
+      "locator": "表1.1 · FFPRBUS · YYYY13",
+      "values": {
+        "2021": 78.019178,
+        "2022": 82.296111,
+        "2023": 86.174004,
+        "2024": 86.543977,
+        "2025": 89.731662
+      },
+      "note": "1单位为10¹⁵ Btu。净进口量等于进口减出口，负值表示净出口，生产与消费间还有库存和其他调整。"
+    },
+    {
+      "domain": 7,
+      "name": "可再生能源产量",
+      "unit": "千万亿英热单位",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "en",
+      "locator": "表1.1 · REPRBUS · YYYY13",
+      "values": {
+        "2021": 7.818994,
+        "2022": 8.449689,
+        "2023": 8.501331,
+        "2024": 8.933046,
+        "2025": 9.235702
+      },
+      "note": "1单位为10¹⁵ Btu。净进口量等于进口减出口，负值表示净出口，生产与消费间还有库存和其他调整。"
+    },
+    {
+      "domain": 7,
+      "name": "一次能源总消费量",
+      "unit": "千万亿英热单位",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "en",
+      "locator": "表1.1 · TETCBUS · YYYY13",
+      "values": {
+        "2021": 93.374592,
+        "2022": 94.964143,
+        "2023": 93.74624,
+        "2024": 94.582337,
+        "2025": 96.466069
+      },
+      "note": "1单位为10¹⁵ Btu。净进口量等于进口减出口，负值表示净出口，生产与消费间还有库存和其他调整。"
+    },
+    {
+      "domain": 7,
+      "name": "一次能源进口量",
+      "unit": "千万亿英热单位",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "en",
+      "locator": "表1.1 · TEIMBUS · YYYY13",
+      "values": {
+        "2021": 21.455386,
+        "2022": 21.506729,
+        "2023": 21.657289,
+        "2024": 21.696039,
+        "2025": 20.58009
+      },
+      "note": "1单位为10¹⁵ Btu。净进口量等于进口减出口，负值表示净出口，生产与消费间还有库存和其他调整。"
+    },
+    {
+      "domain": 7,
+      "name": "一次能源出口量",
+      "unit": "千万亿英热单位",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "en",
+      "locator": "表1.1 · TEEXBUS · YYYY13",
+      "values": {
+        "2021": 25.071447,
+        "2022": 27.335048,
+        "2023": 29.656412,
+        "2024": 30.84353,
+        "2025": 31.679282
+      },
+      "note": "1单位为10¹⁵ Btu。净进口量等于进口减出口，负值表示净出口，生产与消费间还有库存和其他调整。"
+    },
+    {
+      "domain": 7,
+      "name": "一次能源净进口量",
+      "unit": "千万亿英热单位",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "en",
+      "locator": "表1.1 · TENIBUS · YYYY13",
+      "values": {
+        "2021": -3.616061,
+        "2022": -5.828319,
+        "2023": -7.999123,
+        "2024": -9.147492,
+        "2025": -11.099192
+      },
+      "note": "1单位为10¹⁵ Btu。净进口量等于进口减出口，负值表示净出口，生产与消费间还有库存和其他调整。"
+    },
+    {
+      "domain": 7,
+      "name": "全行业净发电量 · 合计",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gen",
+      "locator": "表7.2a · ELETPUS · YYYY13",
+      "values": {
+        "2021": 4109699.39,
+        "2022": 4230667.564,
+        "2023": 4183270.479,
+        "2024": 4308634.298,
+        "2025": 4429501.604
+      },
+      "note": "原单位百万千瓦时，数值等于吉瓦时。未含小型光伏，展示的分项未穷尽全部电源。"
+    },
+    {
+      "domain": 7,
+      "name": "全行业净发电量 · 煤炭",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gen",
+      "locator": "表7.2a · CLETPUS · YYYY13",
+      "values": {
+        "2021": 897998.76,
+        "2022": 831511.612,
+        "2023": 675115.277,
+        "2024": 652155.921,
+        "2025": 737150.711
+      },
+      "note": "原单位百万千瓦时，数值等于吉瓦时。未含小型光伏，展示的分项未穷尽全部电源。"
+    },
+    {
+      "domain": 7,
+      "name": "全行业净发电量 · 天然气",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gen",
+      "locator": "表7.2a · NGETPUS · YYYY13",
+      "values": {
+        "2021": 1579189.987,
+        "2022": 1687064.739,
+        "2023": 1806062.912,
+        "2024": 1869902.146,
+        "2025": 1807338.288
+      },
+      "note": "原单位百万千瓦时，数值等于吉瓦时。未含小型光伏，展示的分项未穷尽全部电源。"
+    },
+    {
+      "domain": 7,
+      "name": "全行业净发电量 · 核能",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gen",
+      "locator": "表7.2a · NUETPUS · YYYY13",
+      "values": {
+        "2021": 779644.595,
+        "2022": 771537.176,
+        "2023": 774873.169,
+        "2024": 781865.31,
+        "2025": 784780.718
+      },
+      "note": "原单位百万千瓦时，数值等于吉瓦时。未含小型光伏，展示的分项未穷尽全部电源。"
+    },
+    {
+      "domain": 7,
+      "name": "全行业净发电量 · 常规水电",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gen",
+      "locator": "表7.2a · HVETPUS · YYYY13",
+      "values": {
+        "2021": 251584.842,
+        "2022": 254788.667,
+        "2023": 245002.338,
+        "2024": 242896.054,
+        "2025": 247023.21
+      },
+      "note": "原单位百万千瓦时，数值等于吉瓦时。未含小型光伏，展示的分项未穷尽全部电源。"
+    },
+    {
+      "domain": 7,
+      "name": "全行业净发电量 · 太阳能",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gen",
+      "locator": "表7.2a · SOETPUS · YYYY13",
+      "values": {
+        "2021": 115258.248,
+        "2022": 143791.888,
+        "2023": 165530.349,
+        "2024": 219833.913,
+        "2025": 295671.383
+      },
+      "note": "原单位百万千瓦时，数值等于吉瓦时。未含小型光伏，展示的分项未穷尽全部电源。"
+    },
+    {
+      "domain": 7,
+      "name": "全行业净发电量 · 风能",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gen",
+      "locator": "表7.2a · WYETPUS · YYYY13",
+      "values": {
+        "2021": 378196.775,
+        "2022": 434297.358,
+        "2023": 421141.335,
+        "2024": 451904.357,
+        "2025": 464390.61
+      },
+      "note": "原单位百万千瓦时，数值等于吉瓦时。未含小型光伏，展示的分项未穷尽全部电源。"
+    },
+    {
+      "domain": 8,
+      "name": "工业生产总指数",
+      "unit": "2022年=100",
+      "period": "自然年",
+      "kind": "月均复算",
+      "source": "fed",
+      "locator": "ip_sa · B50001 · 季调月指数算术平均",
+      "values": {
+        "2021": 98.27,
+        "2022": 100,
+        "2023": 99.94,
+        "2024": 99.94,
+        "2025": 100.78
+      },
+      "note": "使用2026年11月修订版。生产指数反映实际产出变化，制造业按 NAICS 划分。"
+    },
+    {
+      "domain": 8,
+      "name": "制造业生产指数",
+      "unit": "2022年=100",
+      "period": "自然年",
+      "kind": "月均复算",
+      "source": "fed",
+      "locator": "ip_sa · GMF · 季调月指数算术平均",
+      "values": {
+        "2021": 99.53,
+        "2022": 100,
+        "2023": 99.61,
+        "2024": 99.54,
+        "2025": 100.03
+      },
+      "note": "使用2026年11月修订版。生产指数反映实际产出变化，制造业按 NAICS 划分。"
+    },
+    {
+      "domain": 8,
+      "name": "制造业生产指数（1至10月）",
+      "unit": "2022年=100",
+      "period": "自然年1至10月",
+      "kind": "同期复算",
+      "source": "fed",
+      "locator": "ip_sa · GMF · 前10个月季调指数算术平均",
+      "values": {
+        "2025": 100.13,
+        "2026": 100.98
+      },
+      "note": "采用同版修订序列。"
+    },
+    {
+      "domain": 8,
+      "name": "耐用品制造业生产指数",
+      "unit": "2022年=100",
+      "period": "自然年",
+      "kind": "月均复算",
+      "source": "fed",
+      "locator": "ip_sa · GMFD · 季调月指数算术平均",
+      "values": {
+        "2021": 96.97,
+        "2022": 100,
+        "2023": 100.29,
+        "2024": 99.03,
+        "2025": 99.25
+      },
+      "note": "使用2026年11月修订版。生产指数反映实际产出变化，制造业按 NAICS 划分。"
+    },
+    {
+      "domain": 8,
+      "name": "非耐用品制造业生产指数",
+      "unit": "2022年=100",
+      "period": "自然年",
+      "kind": "月均复算",
+      "source": "fed",
+      "locator": "ip_sa · GMFN · 季调月指数算术平均",
+      "values": {
+        "2021": 102.27,
+        "2022": 100,
+        "2023": 98.87,
+        "2024": 100.11,
+        "2025": 100.88
+      },
+      "note": "使用2026年11月修订版。生产指数反映实际产出变化，制造业按 NAICS 划分。"
+    },
+    {
+      "domain": 8,
+      "name": "计算机及电子产品生产指数",
+      "unit": "2022年=100",
+      "period": "自然年",
+      "kind": "月均复算",
+      "source": "fed",
+      "locator": "ip_sa · G334 · 季调月指数算术平均",
+      "values": {
+        "2021": 94.27,
+        "2022": 100,
+        "2023": 105.92,
+        "2024": 108.44,
+        "2025": 111.74
+      },
+      "note": "使用2026年11月修订版。生产指数反映实际产出变化，制造业按 NAICS 划分。"
+    },
+    {
+      "domain": 8,
+      "name": "通信设备生产指数",
+      "unit": "2022年=100",
+      "period": "自然年",
+      "kind": "月均复算",
+      "source": "fed",
+      "locator": "ip_sa · G3342 · 季调月指数算术平均",
+      "values": {
+        "2021": 75.99,
+        "2022": 100,
+        "2023": 99.16,
+        "2024": 101.36,
+        "2025": 108.31
+      },
+      "note": "使用2026年11月修订版。生产指数反映实际产出变化，制造业按 NAICS 划分。"
+    },
+    {
+      "domain": 8,
+      "name": "半导体及其他电子元件生产指数",
+      "unit": "2022年=100",
+      "period": "自然年",
+      "kind": "月均复算",
+      "source": "fed",
+      "locator": "ip_sa · G3344 · 季调月指数算术平均",
+      "values": {
+        "2021": 92.29,
+        "2022": 100,
+        "2023": 103.29,
+        "2024": 109.8,
+        "2025": 118.23
+      },
+      "note": "使用2026年11月修订版。生产指数反映实际产出变化，制造业按 NAICS 划分。"
+    },
+    {
+      "domain": 8,
+      "name": "半导体及其他电子元件生产指数（1至10月）",
+      "unit": "2022年=100",
+      "period": "自然年1至10月",
+      "kind": "同期复算",
+      "source": "fed",
+      "locator": "ip_sa · G3344 · 前10个月季调指数算术平均",
+      "values": {
+        "2025": 117.67,
+        "2026": 127.73
+      },
+      "note": "采用同版修订序列。"
+    },
+    {
+      "domain": 8,
+      "name": "机动车及零部件生产指数",
+      "unit": "2022年=100",
+      "period": "自然年",
+      "kind": "月均复算",
+      "source": "fed",
+      "locator": "ip_sa · G3361T3 · 季调月指数算术平均",
+      "values": {
+        "2021": 88.91,
+        "2022": 100,
+        "2023": 105.31,
+        "2024": 99.84,
+        "2025": 97.18
+      },
+      "note": "使用2026年11月修订版。生产指数反映实际产出变化，制造业按 NAICS 划分。"
+    },
+    {
+      "domain": 8,
+      "name": "食品饮料及烟草生产指数",
+      "unit": "2022年=100",
+      "period": "自然年",
+      "kind": "月均复算",
+      "source": "fed",
+      "locator": "ip_sa · G311A2 · 季调月指数算术平均",
+      "values": {
+        "2021": 99.83,
+        "2022": 100,
+        "2023": 98.75,
+        "2024": 97.52,
+        "2025": 97.97
+      },
+      "note": "使用2026年11月修订版。生产指数反映实际产出变化，制造业按 NAICS 划分。"
+    },
+    {
+      "domain": 9,
+      "name": "州及地方政府供水建设完成额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "State and Local Government Construction Spending - Water Supply · 逐月求和",
+      "values": {
+        "2021": 19297,
+        "2022": 22817,
+        "2023": 26293,
+        "2024": 31464,
+        "2025": 33796
+      },
+      "note": "人口普查局建设工程完成额调查，按当期价格计算，限州和地方政府。"
+    },
+    {
+      "domain": 9,
+      "name": "州及地方政府废水处理建设完成额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "State and Local Government Construction Spending - Waste Water · 逐月求和",
+      "values": {
+        "2021": 15229,
+        "2022": 17957,
+        "2023": 22690,
+        "2024": 26131,
+        "2025": 30795
+      },
+      "note": "人口普查局建设工程完成额调查，按当期价格计算，限州和地方政府。"
+    },
+    {
+      "domain": 9,
+      "name": "籽粒玉米产量",
+      "unit": "公吨",
+      "period": "作物年度",
+      "kind": "农业部估计",
+      "source": "ag2025",
+      "locator": "第97页 · Metric Units · Corn for grain · Production",
+      "values": {
+        "2021": 382892660,
+        "2022": 346739460,
+        "2023": 389667160,
+        "2024": 378268030,
+        "2025": 432341860
+      },
+      "note": "公制表。2021至2024年取次年摘要的回溯列，2025年取当年摘要，单产按原表保留两位小数。",
+      "refs": {
+        "2021": {
+          "source": "ag2022",
+          "locator": "第95页 · Metric Units · Corn for grain · Production"
+        },
+        "2022": {
+          "source": "ag2023",
+          "locator": "第96页 · Metric Units · Corn for grain · Production"
+        },
+        "2023": {
+          "source": "ag2024",
+          "locator": "第97页 · Metric Units · Corn for grain · Production"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "籽粒玉米收获面积",
+      "unit": "公顷",
+      "period": "作物年度",
+      "kind": "农业部估计",
+      "source": "ag2025",
+      "locator": "第96页 · Metric Units · Corn for grain · Area harvested",
+      "values": {
+        "2021": 34527340,
+        "2022": 31851130,
+        "2023": 35008110,
+        "2024": 33607890,
+        "2025": 36931200
+      },
+      "note": "公制表。2021至2024年取次年摘要的回溯列，2025年取当年摘要，单产按原表保留两位小数。",
+      "refs": {
+        "2021": {
+          "source": "ag2022",
+          "locator": "第94页 · Metric Units · Corn for grain · Area harvested"
+        },
+        "2022": {
+          "source": "ag2023",
+          "locator": "第95页 · Metric Units · Corn for grain · Area harvested"
+        },
+        "2023": {
+          "source": "ag2024",
+          "locator": "第96页 · Metric Units · Corn for grain · Area harvested"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "籽粒玉米单位面积产量",
+      "unit": "公吨/公顷",
+      "period": "作物年度",
+      "kind": "农业部估计",
+      "source": "ag2025",
+      "locator": "第97页 · Metric Units · Corn for grain · Yield",
+      "values": {
+        "2021": 11.09,
+        "2022": 10.89,
+        "2023": 11.13,
+        "2024": 11.26,
+        "2025": 11.71
+      },
+      "note": "公制表。2021至2024年取次年摘要的回溯列，2025年取当年摘要，单产按原表保留两位小数。",
+      "refs": {
+        "2021": {
+          "source": "ag2022",
+          "locator": "第95页 · Metric Units · Corn for grain · Yield"
+        },
+        "2022": {
+          "source": "ag2023",
+          "locator": "第96页 · Metric Units · Corn for grain · Yield"
+        },
+        "2023": {
+          "source": "ag2024",
+          "locator": "第97页 · Metric Units · Corn for grain · Yield"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "大豆产量",
+      "unit": "公吨",
+      "period": "作物年度",
+      "kind": "农业部估计",
+      "source": "ag2025",
+      "locator": "第97页 · Metric Units · Soybeans for beans · Production",
+      "values": {
+        "2021": 121527780,
+        "2022": 116220720,
+        "2023": 113272630,
+        "2024": 119046980,
+        "2025": 115988770
+      },
+      "note": "公制表。2021至2024年取次年摘要的回溯列，2025年取当年摘要，单产按原表保留两位小数。",
+      "refs": {
+        "2021": {
+          "source": "ag2022",
+          "locator": "第95页 · Metric Units · Soybeans for beans · Production"
+        },
+        "2022": {
+          "source": "ag2023",
+          "locator": "第96页 · Metric Units · Soybeans for beans · Production"
+        },
+        "2023": {
+          "source": "ag2024",
+          "locator": "第97页 · Metric Units · Soybeans for beans · Production"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "大豆收获面积",
+      "unit": "公顷",
+      "period": "作物年度",
+      "kind": "农业部估计",
+      "source": "ag2025",
+      "locator": "第96页 · Metric Units · Soybeans for beans · Area harvested",
+      "values": {
+        "2021": 34929600,
+        "2022": 34873760,
+        "2023": 33294250,
+        "2024": 34887520,
+        "2025": 32552050
+      },
+      "note": "公制表。2021至2024年取次年摘要的回溯列，2025年取当年摘要，单产按原表保留两位小数。",
+      "refs": {
+        "2021": {
+          "source": "ag2022",
+          "locator": "第94页 · Metric Units · Soybeans for beans · Area harvested"
+        },
+        "2022": {
+          "source": "ag2023",
+          "locator": "第95页 · Metric Units · Soybeans for beans · Area harvested"
+        },
+        "2023": {
+          "source": "ag2024",
+          "locator": "第96页 · Metric Units · Soybeans for beans · Area harvested"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "大豆单位面积产量",
+      "unit": "公吨/公顷",
+      "period": "作物年度",
+      "kind": "农业部估计",
+      "source": "ag2025",
+      "locator": "第97页 · Metric Units · Soybeans for beans · Yield",
+      "values": {
+        "2021": 3.48,
+        "2022": 3.33,
+        "2023": 3.4,
+        "2024": 3.41,
+        "2025": 3.56
+      },
+      "note": "公制表。2021至2024年取次年摘要的回溯列，2025年取当年摘要，单产按原表保留两位小数。",
+      "refs": {
+        "2021": {
+          "source": "ag2022",
+          "locator": "第95页 · Metric Units · Soybeans for beans · Yield"
+        },
+        "2022": {
+          "source": "ag2023",
+          "locator": "第96页 · Metric Units · Soybeans for beans · Yield"
+        },
+        "2023": {
+          "source": "ag2024",
+          "locator": "第97页 · Metric Units · Soybeans for beans · Yield"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "小麦产量",
+      "unit": "公吨",
+      "period": "作物年度",
+      "kind": "农业部估计",
+      "source": "ag2025",
+      "locator": "第97页 · Metric Units · Wheat, all · Production",
+      "values": {
+        "2021": 44803690,
+        "2022": 44897830,
+        "2023": 49095260,
+        "2024": 53851310,
+        "2025": 54010250
+      },
+      "note": "公制表。2021至2024年取次年摘要的回溯列，2025年取当年摘要，单产按原表保留两位小数。",
+      "refs": {
+        "2021": {
+          "source": "ag2022",
+          "locator": "第95页 · Metric Units · Wheat, all · Production"
+        },
+        "2022": {
+          "source": "ag2023",
+          "locator": "第96页 · Metric Units · Wheat, all · Production"
+        },
+        "2023": {
+          "source": "ag2024",
+          "locator": "第97页 · Metric Units · Wheat, all · Production"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "小麦收获面积",
+      "unit": "公顷",
+      "period": "作物年度",
+      "kind": "农业部估计",
+      "source": "ag2025",
+      "locator": "第96页 · Metric Units · Wheat, all · Area harvested",
+      "values": {
+        "2021": 15032210,
+        "2022": 14360420,
+        "2023": 15004690,
+        "2024": 15634390,
+        "2025": 15071060
+      },
+      "note": "公制表。2021至2024年取次年摘要的回溯列，2025年取当年摘要，单产按原表保留两位小数。",
+      "refs": {
+        "2021": {
+          "source": "ag2022",
+          "locator": "第94页 · Metric Units · Wheat, all · Area harvested"
+        },
+        "2022": {
+          "source": "ag2023",
+          "locator": "第95页 · Metric Units · Wheat, all · Area harvested"
+        },
+        "2023": {
+          "source": "ag2024",
+          "locator": "第96页 · Metric Units · Wheat, all · Area harvested"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "小麦单位面积产量",
+      "unit": "公吨/公顷",
+      "period": "作物年度",
+      "kind": "农业部估计",
+      "source": "ag2025",
+      "locator": "第97页 · Metric Units · Wheat, all · Yield",
+      "values": {
+        "2021": 2.98,
+        "2022": 3.13,
+        "2023": 3.27,
+        "2024": 3.44,
+        "2025": 3.58
+      },
+      "note": "公制表。2021至2024年取次年摘要的回溯列，2025年取当年摘要，单产按原表保留两位小数。",
+      "refs": {
+        "2021": {
+          "source": "ag2022",
+          "locator": "第95页 · Metric Units · Wheat, all · Yield"
+        },
+        "2022": {
+          "source": "ag2023",
+          "locator": "第96页 · Metric Units · Wheat, all · Yield"
+        },
+        "2023": {
+          "source": "ag2024",
+          "locator": "第97页 · Metric Units · Wheat, all · Yield"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "稻谷产量",
+      "unit": "公吨",
+      "period": "作物年度",
+      "kind": "农业部估计",
+      "source": "ag2025",
+      "locator": "第97页 · Metric Units · Rice · Production",
+      "values": {
+        "2021": 8689970,
+        "2022": 7259340,
+        "2023": 9887910,
+        "2024": 10096470,
+        "2025": 9376070
+      },
+      "note": "公制表。2021至2024年取次年摘要的回溯列，2025年取当年摘要，单产按原表保留两位小数。",
+      "refs": {
+        "2021": {
+          "source": "ag2022",
+          "locator": "第95页 · Metric Units · Rice · Production"
+        },
+        "2022": {
+          "source": "ag2023",
+          "locator": "第96页 · Metric Units · Rice · Production"
+        },
+        "2023": {
+          "source": "ag2024",
+          "locator": "第97页 · Metric Units · Rice · Production"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "稻谷收获面积",
+      "unit": "公顷",
+      "period": "作物年度",
+      "kind": "农业部估计",
+      "source": "ag2025",
+      "locator": "第96页 · Metric Units · Rice · Area harvested",
+      "values": {
+        "2021": 1005650,
+        "2022": 876960,
+        "2023": 1154580,
+        "2024": 1161860,
+        "2025": 1108850
+      },
+      "note": "公制表。2021至2024年取次年摘要的回溯列，2025年取当年摘要，单产按原表保留两位小数。",
+      "refs": {
+        "2021": {
+          "source": "ag2022",
+          "locator": "第94页 · Metric Units · Rice · Area harvested"
+        },
+        "2022": {
+          "source": "ag2023",
+          "locator": "第95页 · Metric Units · Rice · Area harvested"
+        },
+        "2023": {
+          "source": "ag2024",
+          "locator": "第96页 · Metric Units · Rice · Area harvested"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "稻谷单位面积产量",
+      "unit": "公吨/公顷",
+      "period": "作物年度",
+      "kind": "农业部估计",
+      "source": "ag2025",
+      "locator": "第97页 · Metric Units · Rice · Yield",
+      "values": {
+        "2021": 8.64,
+        "2022": 8.28,
+        "2023": 8.56,
+        "2024": 8.69,
+        "2025": 8.46
+      },
+      "note": "公制表。2021至2024年取次年摘要的回溯列，2025年取当年摘要，单产按原表保留两位小数。",
+      "refs": {
+        "2021": {
+          "source": "ag2022",
+          "locator": "第95页 · Metric Units · Rice · Yield"
+        },
+        "2022": {
+          "source": "ag2023",
+          "locator": "第96页 · Metric Units · Rice · Yield"
+        },
+        "2023": {
+          "source": "ag2024",
+          "locator": "第97页 · Metric Units · Rice · Yield"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "美加墨跨境货物贸易总额（美国一侧）",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "Transborder - Total North American Freight · 逐月求和",
+      "values": {
+        "2021": 1325324.826,
+        "2022": 1572030.273,
+        "2023": 1572773.661,
+        "2024": 1601091.094,
+        "2025": 1585595.078
+      },
+      "note": "按BTS跨境货物流统计，进出口双向合计。不可直接与国际收支口径的货物净出口比较。"
+    },
+    {
+      "domain": 10,
+      "name": "美墨双边跨境货物贸易额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "Transborder - U.S. - Mexico Freight · 逐月求和",
+      "values": {
+        "2021": 661164.319,
+        "2022": 779307.814,
+        "2023": 798834.655,
+        "2024": 839891.958,
+        "2025": 872833.677
+      },
+      "note": "按BTS跨境货物流统计，进出口双向合计。不可直接与国际收支口径的货物净出口比较。"
+    },
+    {
+      "domain": 10,
+      "name": "美加双边跨境货物贸易额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "source": "bts",
+      "locator": "Transborder - U.S. - Canada Freight · 逐月求和",
+      "values": {
+        "2021": 664160.507,
+        "2022": 792722.459,
+        "2023": 773939.006,
+        "2024": 761199.136,
+        "2025": 712761.401
+      },
+      "note": "按BTS跨境货物流统计，进出口双向合计。不可直接与国际收支口径的货物净出口比较。"
+    },
+    {
+      "domain": 10,
+      "name": "货运分析框架 · 所有方式货物重量",
+      "unit": "百万短吨",
+      "period": "自然年",
+      "kind": "模型估计",
+      "source": "tsar",
+      "locator": "表12 · Total · Tons / Total",
+      "values": {
+        "2024": 19895
+      },
+      "note": "含国内及进出口运输，剔除境外起讫的过境货物。多种方式运输单列，跨版本不宜比较。货值以当年价格计算。"
+    },
+    {
+      "domain": 10,
+      "name": "货运分析框架 · 所有方式货物价值",
+      "unit": "十亿美元",
+      "period": "自然年",
+      "kind": "模型估计",
+      "source": "tsar",
+      "locator": "表12 · Total · Value / Total",
+      "values": {
+        "2024": 24908
+      },
+      "note": "含国内及进出口运输，剔除境外起讫的过境货物。多种方式运输单列，跨版本不宜比较。货值以当年价格计算。"
+    },
+    {
+      "domain": 10,
+      "name": "货运分析框架 · 多式联运和邮递货物重量",
+      "unit": "百万短吨",
+      "period": "自然年",
+      "kind": "模型估计",
+      "source": "tsar",
+      "locator": "表12 · Multiple modes and mail · Tons / Total",
+      "values": {
+        "2024": 634
+      },
+      "note": "含国内及进出口运输，剔除境外起讫的过境货物。多种方式运输单列，跨版本不宜比较。货值以当年价格计算。"
+    },
+    {
+      "domain": 10,
+      "name": "货运分析框架 · 多式联运和邮递货物价值",
+      "unit": "十亿美元",
+      "period": "自然年",
+      "kind": "模型估计",
+      "source": "tsar",
+      "locator": "表12 · Multiple modes and mail · Value / Total",
+      "values": {
+        "2024": 3333
+      },
+      "note": "含国内及进出口运输，剔除境外起讫的过境货物。多种方式运输单列，跨版本不宜比较。货值以当年价格计算。"
+    },
+    {
+      "domain": 10,
+      "name": "货物与服务贸易差额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "ft",
+      "locator": "exhibit_history · 各年 Jan. - Dec. 行 · B 列",
+      "values": {
+        "2021": -827106,
+        "2022": -902886,
+        "2023": -749593,
+        "2024": -885471,
+        "2025": -931960
+      },
+      "note": "国际收支口径，季调后当期美元。差额为出口减进口，分项可有舍入差。"
+    },
+    {
+      "domain": 10,
+      "name": "货物与服务贸易差额（1至10月）",
+      "unit": "百万美元",
+      "period": "自然年1至10月",
+      "kind": "同期汇总",
+      "source": "ft",
+      "locator": "exhibit_history · B列 · 各年前10个月加总",
+      "values": {
+        "2025": -792014,
+        "2026": -781743
+      },
+      "note": "同为国际收支口径，逐月加总与已公布的同期小计可能因舍入略有差异。"
+    },
+    {
+      "domain": 10,
+      "name": "货物贸易差额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "ft",
+      "locator": "exhibit_history · 各年 Jan. - Dec. 行 · C 列",
+      "values": {
+        "2021": -1083190,
+        "2022": -1174565,
+        "2023": -1057509,
+        "2024": -1212786,
+        "2025": -1259620
+      },
+      "note": "国际收支口径，季调后当期美元。差额为出口减进口，分项可有舍入差。"
+    },
+    {
+      "domain": 10,
+      "name": "服务贸易差额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "ft",
+      "locator": "exhibit_history · 各年 Jan. - Dec. 行 · D 列",
+      "values": {
+        "2021": 256084,
+        "2022": 271679,
+        "2023": 307916,
+        "2024": 327315,
+        "2025": 327660
+      },
+      "note": "国际收支口径，季调后当期美元。差额为出口减进口，分项可有舍入差。"
+    },
+    {
+      "domain": 10,
+      "name": "货物与服务出口额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "ft",
+      "locator": "exhibit_history · 各年 Jan. - Dec. 行 · E 列",
+      "values": {
+        "2021": 2583883,
+        "2022": 3058662,
+        "2023": 3097612,
+        "2024": 3236406,
+        "2025": 3429813
+      },
+      "note": "国际收支口径，季调后当期美元。差额为出口减进口，分项可有舍入差。"
+    },
+    {
+      "domain": 10,
+      "name": "货物出口额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "ft",
+      "locator": "exhibit_history · 各年 Jan. - Dec. 行 · F 列",
+      "values": {
+        "2021": 1765853,
+        "2022": 2095576,
+        "2023": 2047211,
+        "2024": 2079730,
+        "2025": 2191920
+      },
+      "note": "国际收支口径，季调后当期美元。差额为出口减进口，分项可有舍入差。"
+    },
+    {
+      "domain": 10,
+      "name": "服务出口额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "ft",
+      "locator": "exhibit_history · 各年 Jan. - Dec. 行 · G 列",
+      "values": {
+        "2021": 818030,
+        "2022": 963086,
+        "2023": 1050401,
+        "2024": 1156677,
+        "2025": 1237893
+      },
+      "note": "国际收支口径，季调后当期美元。差额为出口减进口，分项可有舍入差。"
+    },
+    {
+      "domain": 10,
+      "name": "货物与服务进口额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "ft",
+      "locator": "exhibit_history · 各年 Jan. - Dec. 行 · H 列",
+      "values": {
+        "2021": 3410989,
+        "2022": 3961548,
+        "2023": 3847205,
+        "2024": 4121877,
+        "2025": 4361773
+      },
+      "note": "国际收支口径，季调后当期美元。差额为出口减进口，分项可有舍入差。"
+    },
+    {
+      "domain": 10,
+      "name": "货物进口额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "ft",
+      "locator": "exhibit_history · 各年 Jan. - Dec. 行 · I 列",
+      "values": {
+        "2021": 2849043,
+        "2022": 3270141,
+        "2023": 3104719,
+        "2024": 3292516,
+        "2025": 3451540
+      },
+      "note": "国际收支口径，季调后当期美元。差额为出口减进口，分项可有舍入差。"
+    },
+    {
+      "domain": 10,
+      "name": "服务进口额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "ft",
+      "locator": "exhibit_history · 各年 Jan. - Dec. 行 · J 列",
+      "values": {
+        "2021": 561946,
+        "2022": 691408,
+        "2023": 742486,
+        "2024": 829361,
+        "2025": 910233
+      },
+      "note": "国际收支口径，季调后当期美元。差额为出口减进口，分项可有舍入差。"
+    },
+    {
+      "domain": 11,
+      "name": "联邦财政收入",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb1",
+      "locator": "表1.1 · Total · B列",
+      "values": {
+        "2021": 4047111,
+        "2022": 4897339,
+        "2023": 4440948,
+        "2024": 4919884,
+        "2025": 5236421,
+        "2026": 5403327
+      },
+      "note": "名义金额，收支差额为收入减支出。2026年接财政部年终报，往年沿用OMB版本。",
+      "refs": {
+        "2026": {
+          "source": "mts",
+          "locator": "表1 · FY 2026 Year-to-Date · Receipts",
+          "kind": "财年终报"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "联邦财政支出",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb1",
+      "locator": "表1.1 · Total · C列",
+      "values": {
+        "2021": 6820705,
+        "2022": 6271510,
+        "2023": 6128415,
+        "2024": 6735261,
+        "2025": 7011105,
+        "2026": 7395800
+      },
+      "note": "名义金额，收支差额为收入减支出。2026年接财政部年终报，往年沿用OMB版本。",
+      "refs": {
+        "2026": {
+          "source": "mts",
+          "locator": "表1 · FY 2026 Year-to-Date · Outlays",
+          "kind": "财年终报"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "联邦财政收支差额",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb1",
+      "locator": "表1.1 · Total · D列",
+      "values": {
+        "2021": -2773594,
+        "2022": -1374171,
+        "2023": -1687467,
+        "2024": -1815377,
+        "2025": -1774684,
+        "2026": -1992473
+      },
+      "note": "名义金额，收支差额为收入减支出。2026年接财政部年终报，往年沿用OMB版本。",
+      "refs": {
+        "2026": {
+          "source": "mts",
+          "locator": "表1 · FY 2026 Year-to-Date · Deficit/Surplus，符号反转",
+          "kind": "财年终报"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "联邦交通运输职能净支出",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb3",
+      "locator": "表3.2 · 第60行 · 400 · Total, Transportation",
+      "values": {
+        "2021": 154291,
+        "2022": 131024,
+        "2023": 126417,
+        "2024": 136582,
+        "2025": 145320,
+        "2026": 142864
+      },
+      "note": "按联邦预算职能分类，负值表示该项净收入。2026年接财政部年终报，往年沿用OMB版本。",
+      "refs": {
+        "2026": {
+          "source": "mts",
+          "locator": "表9 · Fiscal Year to Date · Transportation",
+          "kind": "财年终报"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "联邦净利息支出",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb3",
+      "locator": "表3.2 · 第124行 · 900 · Total, Net Interest",
+      "values": {
+        "2021": 352338,
+        "2022": 475887,
+        "2023": 658267,
+        "2024": 879879,
+        "2025": 970065,
+        "2026": 1051754
+      },
+      "note": "按联邦预算职能分类，负值表示该项净收入。2026年接财政部年终报，往年沿用OMB版本。",
+      "refs": {
+        "2026": {
+          "source": "mts",
+          "locator": "表9 · Fiscal Year to Date · Net Interest",
+          "kind": "财年终报"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "联邦非国防研发支出（当年价）",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb9",
+      "locator": "表9.7 · C列",
+      "values": {
+        "2021": 73115,
+        "2022": 76070,
+        "2023": 84266,
+        "2024": 87868,
+        "2025": 88222
+      },
+      "note": "联邦开展研发活动的支出，不含全部企业和地方研发经费。"
+    },
+    {
+      "domain": 12,
+      "name": "联邦非国防研发支出（不变价）",
+      "unit": "十亿美元（2017财年价）",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb9",
+      "locator": "表9.7 · F列",
+      "values": {
+        "2021": 67,
+        "2022": 65.2,
+        "2023": 69,
+        "2024": 70.1,
+        "2025": 68.6
+      },
+      "note": "以2017财年不变价计量。"
+    },
+    {
+      "domain": 12,
+      "name": "联邦研发支出（当年价）",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb9",
+      "locator": "表9.7 · D列",
+      "values": {
+        "2021": 147062,
+        "2022": 152519,
+        "2023": 171691,
+        "2024": 186860,
+        "2025": 192731
+      },
+      "note": "联邦开展研发活动的支出，不含全部企业和地方研发经费。"
+    },
+    {
+      "domain": 12,
+      "name": "联邦研发支出（不变价）",
+      "unit": "十亿美元（2017财年价）",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb9",
+      "locator": "表9.7 · G列",
+      "values": {
+        "2021": 134.9,
+        "2022": 130.6,
+        "2023": 140.5,
+        "2024": 149.2,
+        "2025": 149.9
+      },
+      "note": "以2017财年不变价计量。"
+    },
+    {
+      "domain": 12,
+      "name": "全国家庭户总量",
+      "unit": "户",
+      "period": "自然年单年调查",
+      "kind": "抽样估计",
+      "source": "acs2025",
+      "locator": "B28002 · 0100000US · B28002_E001",
+      "values": {
+        "2021": 127544730,
+        "2022": 129870928,
+        "2023": 131332360,
+        "2024": 132737146,
+        "2025": 134063422
+      },
+      "note": "美国社区调查全国估计。任一种宽带包括移动数据，有线宽带含有线电视网络、光纤或DSL，多项订阅可以重叠。",
+      "refs": {
+        "2021": {
+          "source": "acs2021"
+        },
+        "2022": {
+          "source": "acs2022"
+        },
+        "2023": {
+          "source": "acs2023"
+        },
+        "2024": {
+          "source": "acs2024"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "订阅任一种宽带的家庭户数",
+      "unit": "户",
+      "period": "自然年单年调查",
+      "kind": "抽样估计",
+      "source": "acs2025",
+      "locator": "B28002 · 0100000US · B28002_E004",
+      "values": {
+        "2021": 114964205,
+        "2022": 118202131,
+        "2023": 120983999,
+        "2024": 123745956,
+        "2025": 125967993
+      },
+      "note": "美国社区调查全国估计。任一种宽带包括移动数据，有线宽带含有线电视网络、光纤或DSL，多项订阅可以重叠。",
+      "refs": {
+        "2021": {
+          "source": "acs2021"
+        },
+        "2022": {
+          "source": "acs2022"
+        },
+        "2023": {
+          "source": "acs2023"
+        },
+        "2024": {
+          "source": "acs2024"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "仅订阅移动数据的家庭户数",
+      "unit": "户",
+      "period": "自然年单年调查",
+      "kind": "抽样估计",
+      "source": "acs2025",
+      "locator": "B28002 · 0100000US · B28002_E006",
+      "values": {
+        "2021": 13858841,
+        "2022": 14556678,
+        "2023": 15641482,
+        "2024": 16722836,
+        "2025": 17592854
+      },
+      "note": "美国社区调查全国估计。任一种宽带包括移动数据，有线宽带含有线电视网络、光纤或DSL，多项订阅可以重叠。",
+      "refs": {
+        "2021": {
+          "source": "acs2021"
+        },
+        "2022": {
+          "source": "acs2022"
+        },
+        "2023": {
+          "source": "acs2023"
+        },
+        "2024": {
+          "source": "acs2024"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "订阅有线宽带的家庭户数",
+      "unit": "户",
+      "period": "自然年单年调查",
+      "kind": "抽样估计",
+      "source": "acs2025",
+      "locator": "B28002 · 0100000US · B28002_E007",
+      "values": {
+        "2021": 96252898,
+        "2022": 98635515,
+        "2023": 100166949,
+        "2024": 101582619,
+        "2025": 102677849
+      },
+      "note": "美国社区调查全国估计。任一种宽带包括移动数据，有线宽带含有线电视网络、光纤或DSL，多项订阅可以重叠。",
+      "refs": {
+        "2021": {
+          "source": "acs2021"
+        },
+        "2022": {
+          "source": "acs2022"
+        },
+        "2023": {
+          "source": "acs2023"
+        },
+        "2024": {
+          "source": "acs2024"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "没有互联网接入的家庭户数",
+      "unit": "户",
+      "period": "自然年单年调查",
+      "kind": "抽样估计",
+      "source": "acs2025",
+      "locator": "B28002 · 0100000US · B28002_E013",
+      "values": {
+        "2021": 9446059,
+        "2022": 8329816,
+        "2023": 6866059,
+        "2024": 6026410,
+        "2025": 5371644
+      },
+      "note": "美国社区调查全国估计。任一种宽带包括移动数据，有线宽带含有线电视网络、光纤或DSL，多项订阅可以重叠。",
+      "refs": {
+        "2021": {
+          "source": "acs2021"
+        },
+        "2022": {
+          "source": "acs2022"
+        },
+        "2023": {
+          "source": "acs2023"
+        },
+        "2024": {
+          "source": "acs2024"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "家庭户宽带订阅率",
+      "unit": "%",
+      "period": "自然年单年调查",
+      "kind": "复算估计",
+      "source": "acs2025",
+      "locator": "B28002 · 0100000US · E004 ÷ E001 × 100",
+      "values": {
+        "2021": 90.14,
+        "2022": 91.02,
+        "2023": 92.12,
+        "2024": 93.23,
+        "2025": 93.96
+      },
+      "note": "家庭订阅率与可提供服务的地址覆盖率不同。",
+      "refs": {
+        "2021": {
+          "source": "acs2021"
+        },
+        "2022": {
+          "source": "acs2022"
+        },
+        "2023": {
+          "source": "acs2023"
+        },
+        "2024": {
+          "source": "acs2024"
+        }
+      }
+    },
+    {
+      "domain": 13,
+      "name": "联邦国防职能净支出",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb3",
+      "locator": "表3.2 · 第16行 · 050 · Total, National Defense",
+      "values": {
+        "2021": 753897,
+        "2022": 765649,
+        "2023": 820263,
+        "2024": 873523,
+        "2025": 916140,
+        "2026": 965160
+      },
+      "note": "按联邦预算职能分类，负值表示该项净收入。2026年接财政部年终报，往年沿用OMB版本。",
+      "refs": {
+        "2026": {
+          "source": "mts",
+          "locator": "表9 · Fiscal Year to Date · National Defense",
+          "kind": "财年终报"
+        }
+      }
+    },
+    {
+      "domain": 14,
+      "name": "联邦灾害救济与保险净支出",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb3",
+      "locator": "表3.2 · 第64行 · 453",
+      "values": {
+        "2021": 32262,
+        "2022": 46922,
+        "2023": 68538,
+        "2024": 68744,
+        "2025": 62768
+      },
+      "note": "按联邦预算职能分类，负值表示该项净收入。"
+    },
+    {
+      "domain": 14,
+      "name": "野火发生起数",
+      "unit": "起",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "fires",
+      "locator": "Total Wildland Fires and Acres · Fires",
+      "values": {
+        "2021": 58985,
+        "2022": 68988,
+        "2023": 56580,
+        "2024": 64897,
+        "2025": 77850
+      },
+      "note": "全国野火统计，未由过火面积推断经济损失。"
+    },
+    {
+      "domain": 14,
+      "name": "野火过火面积",
+      "unit": "英亩",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "fires",
+      "locator": "Total Wildland Fires and Acres · Acres",
+      "values": {
+        "2021": 7125643,
+        "2022": 7577183,
+        "2023": 2693910,
+        "2024": 8924884,
+        "2025": 5131474
+      },
+      "note": "全国野火统计，未由过火面积推断经济损失。"
+    },
+    {
+      "domain": 15,
+      "name": "国际发展及人道主义援助净支出",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb3",
+      "locator": "表3.2 · 第18行 · 151",
+      "values": {
+        "2021": 33428,
+        "2022": 34163,
+        "2023": 37576,
+        "2024": 37350,
+        "2025": 30014
+      },
+      "note": "按联邦预算职能分类，负值表示该项净收入。"
+    },
+    {
+      "domain": 15,
+      "name": "国际安全援助净支出",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb3",
+      "locator": "表3.2 · 第19行 · 152",
+      "values": {
+        "2021": 9152,
+        "2022": 26104,
+        "2023": 29260,
+        "2024": 22517,
+        "2025": 15516
+      },
+      "note": "按联邦预算职能分类，负值表示该项净收入。"
+    },
+    {
+      "domain": 15,
+      "name": "外交事务执行净支出",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb3",
+      "locator": "表3.2 · 第20行 · 153",
+      "values": {
+        "2021": 15270,
+        "2022": 14400,
+        "2023": 14610,
+        "2024": 15448,
+        "2025": 12558
+      },
+      "note": "按联邦预算职能分类，负值表示该项净收入。"
+    },
+    {
+      "domain": 15,
+      "name": "国际信息与交流活动净支出",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb3",
+      "locator": "表3.2 · 第21行 · 154",
+      "values": {
+        "2021": 1633,
+        "2022": 1969,
+        "2023": 2189,
+        "2024": 2070,
+        "2025": 2019
+      },
+      "note": "按联邦预算职能分类，负值表示该项净收入。"
+    },
+    {
+      "domain": 15,
+      "name": "国际金融项目净支出",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb3",
+      "locator": "表3.2 · 第22行 · 155",
+      "values": {
+        "2021": -14288,
+        "2022": -6081,
+        "2023": -20580,
+        "2024": -20989,
+        "2025": -14936
+      },
+      "note": "按联邦预算职能分类，负值表示该项净收入。"
+    },
+    {
+      "domain": 15,
+      "name": "联邦国际事务净支出",
+      "unit": "百万美元",
+      "period": "联邦财年（上年10月至当年9月）",
+      "kind": "财年实绩",
+      "source": "omb3",
+      "locator": "表3.2 · 第23行 · 150 · Total, International Affairs",
+      "values": {
+        "2021": 45195,
+        "2022": 70555,
+        "2023": 63055,
+        "2024": 56396,
+        "2025": 45171,
+        "2026": 48015
+      },
+      "note": "按联邦预算职能分类，负值表示该项净收入。2026年接财政部年终报，往年沿用OMB版本。",
+      "refs": {
+        "2026": {
+          "source": "mts",
+          "locator": "表9 · Fiscal Year to Date · International Affairs",
+          "kind": "财年终报"
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "name": "飓风伊恩后的家庭援助",
+      "date": "2022年9月至2024年9月",
+      "text": "飓风伊恩于2022年9月登陆佛罗里达。至两周年前，FEMA记录约11.5亿美元援助覆盖387,139户家庭，用于房屋维修、住宿、租房等。另有约23亿美元用于向地方政府等报销应急、清运和基础设施修复费用。",
+      "limit": "按2024年9月19日披露的累计援助口径，受助户数不能代表全部受灾户或已完成重建的家庭。",
+      "sources": [
+        "ian"
+      ]
+    },
+    {
+      "name": "飓风海伦过后一周的电力恢复",
+      "date": "2024年9月27日至10月4日",
+      "text": "美国能源部报告显示，受灾地区停电用户在9月27日达到约460万户，到10月4日上午约有74万户仍处于停电状态。与高峰相比，停电用户数减少约84%。",
+      "limit": "区域同一时点的停电账户数会随抢修和新增停电变化，无法由此推算逐户停电时长或全部恢复日期。",
+      "sources": [
+        "helene"
+      ]
+    },
+    {
+      "name": "巴尔的摩港货轮到访量恢复",
+      "date": "2023至2025年",
+      "text": "2024年大桥事故影响港口运营。马里兰州政府统计显示，2025年公营和私营码头合计接待货船2,223艘次，超过2023年创下的2,137艘次，增加86艘次，约4.0%。",
+      "limit": "比较的是货船到访次数。到访次数创新高，不能据此断定吞吐吨数、港区营业收入和周边陆路出行均已恢复。",
+      "sources": [
+        "balt"
+      ]
+    }
+  ]
+}

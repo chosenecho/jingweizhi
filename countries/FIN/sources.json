@@ -1,0 +1,380 @@
+[
+  {
+    "id": "sdg_13_10",
+    "title": "Domestic net greenhouse gas emissions",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_13_10?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-12-09 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "demo_gind",
+    "title": "Population change - Demographic balance and crude rates at national level",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-11-26 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_go_typepas",
+    "title": "Goods transported by type of transport (detailed reporting only )",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_go_typepas?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-10-28 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_pa_typepas",
+    "title": "Passenger transport by type of transport (detailed reporting only)",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_pa_typepas?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-10-29 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_go_quartal",
+    "title": "Goods transported (detailed reporting only ) - quarterly data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_go_quartal?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-12-01 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_pa_quartal",
+    "title": "Passengers transported (detailed reporting only) - quarterly data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_pa_quartal?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-12-04 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "road_go_ta_tott",
+    "title": "Road freight transport by type of operation and type of transport (t, tkm, vehicle-km) - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_go_ta_tott?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-07-30 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "mar_go_aa",
+    "title": "Gross weight of goods handled in all ports by direction - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/mar_go_aa?lang=en&rep_mar=FI&sinceTimePeriod=2021",
+    "released": "2026-11-20 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "iww_go_atygo",
+    "title": "Transport by type of good (from 2007 onwards with NST2007)",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/iww_go_atygo?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-11-25 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "avia_paoc",
+    "title": "Air passenger transport by type of schedule, transport coverage and country",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_paoc?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-12-03 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "avia_gooc",
+    "title": "Freight and mail air transport by type of schedule, transport coverage and country",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_gooc?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-12-03 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nrg_bal_peh",
+    "title": "Electricity and derived heat production by type of fuel",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-12-10 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nrg_ind_id",
+    "title": "Energy imports dependency",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_id?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-12-11 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "apro_cpsh1",
+    "title": "Crop production in EU standard humidity",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-12-11 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "apro_mk_cola",
+    "title": "Production of main cows' milk products - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_mk_cola?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-11-05 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nama_10_gdp",
+    "title": "Gross domestic product (GDP) and main components (output, expenditure and income) - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-12-09 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nama_10_pc",
+    "title": "Gross domestic product (GDP) and main components per capita - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-12-10 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nama_10_a64",
+    "title": "Gross value added and income by detailed industry (NACE Rev.2 )",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-11-30 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10a_main",
+    "title": "Government revenue, expenditure and main aggregates",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-10-21 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10dd_edpt1",
+    "title": "Government deficit/surplus, debt and associated data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-10-21 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10q_ggdebt",
+    "title": "Quarterly government debt",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggdebt?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-11-12 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10a_exp",
+    "title": "General government expenditure by function (COFOG)",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?lang=en&sector=S13&unit=MIO_EUR&na_item=TE&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-10-21 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rd_e_gerdtot",
+    "title": "Gross domestic expenditure on R&D (GERD) by sector of performance",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rd_e_gerdtot?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-12-07 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "isoc_ci_in_h",
+    "title": "Households - level of internet access",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_in_h?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-06-25 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "sdg_01_10",
+    "title": "Persons at risk of poverty or social exclusion",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_01_10?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-12-08 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "dac",
+    "org": "经合组织发展援助委员会（OECD DAC）",
+    "title": "DAC1 · Flows by provider, Finland",
+    "terms": "OECD (2026), OECD Data Explorer，2026-12-14检索，按OECD数据条款保留来源及后续署名义务。",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1,/FIN......?startPeriod=2021&endPeriod=2025&format=csvfilewithlabels",
+    "released": "2026-12-14检索",
+    "extract": true
+  },
+  {
+    "id": "itf",
+    "org": "国际交通论坛（ITF／OECD）",
+    "title": "Annual transport trends · Finland",
+    "terms": "OECD (2026), OECD Data Explorer，2026-12-14检索，按OECD数据条款保留来源及后续署名义务。",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ITF,DSD_TRENDS@DF_TRENDS,/FIN.A.....?startPeriod=2021&endPeriod=2025&format=csvfilewithlabels",
+    "released": "2026-12-14检索",
+    "extract": true
+  },
+  {
+    "id": "train",
+    "title": "Goods and passenger train traffic performance",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_tf_trainmv?lang=en&geo=FI&sinceTimePeriod=2021",
+    "released": "2026-12-01 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "fi12md",
+    "org": "芬兰统计局 Statistics Finland",
+    "title": "12md · Historical overview · Railways",
+    "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/rtie/12md.px",
+    "released": "2026-08-28",
+    "extract": true,
+    "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。"
+  },
+  {
+    "id": "fi12m5",
+    "org": "芬兰统计局 Statistics Finland",
+    "title": "12m5 · Passenger traffic by category",
+    "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/rtie/12m5.px",
+    "released": "2026-08-28",
+    "extract": true,
+    "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。"
+  },
+  {
+    "id": "fi12m6",
+    "org": "芬兰统计局 Statistics Finland",
+    "title": "12m6 · Freight traffic",
+    "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/rtie/12m6.px",
+    "released": "2026-08-28",
+    "extract": true,
+    "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。"
+  },
+  {
+    "id": "fi12ra",
+    "org": "芬兰统计局 Statistics Finland",
+    "title": "12ra · Passenger traffic by quarter",
+    "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/rtie/12ra.px",
+    "released": "2026-11-05更正",
+    "extract": true,
+    "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。"
+  },
+  {
+    "id": "fi12rb",
+    "org": "芬兰统计局 Statistics Finland",
+    "title": "12rb · Freight traffic by quarter",
+    "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/rtie/12rb.px",
+    "released": "2026-09-25",
+    "extract": true,
+    "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。"
+  },
+  {
+    "id": "fi12jx",
+    "org": "芬兰统计局 Statistics Finland",
+    "title": "12jx · Traffic performance in streets and highways by vehicle class",
+    "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/tiet/12jx.px",
+    "released": "2026-04-16",
+    "extract": true,
+    "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。"
+  },
+  {
+    "id": "fi12jy",
+    "org": "芬兰统计局 Statistics Finland",
+    "title": "12jy · Passenger traffic mileage by vehicle class",
+    "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/tiet/12jy.px",
+    "released": "2026-04-16",
+    "extract": true,
+    "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。"
+  },
+  {
+    "id": "fi12iq",
+    "org": "芬兰统计局 Statistics Finland",
+    "title": "12iq · Goods volumes and transport performance in domestic waterborne traffic",
+    "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/kvliik/12iq.px",
+    "released": "2026-06-11",
+    "extract": true,
+    "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。"
+  },
+  {
+    "id": "fi157u",
+    "org": "芬兰统计局 Statistics Finland",
+    "title": "157u · Domestic waterborne traffic by quarter",
+    "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/kvliik/157u.px",
+    "released": "2026-11-06",
+    "extract": true,
+    "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。"
+  },
+  {
+    "id": "cl",
+    "org": "芬兰气象研究所 FMI",
+    "title": "Year 2025 was Finland’s second warmest year on record",
+    "url": "https://en.ilmatieteenlaitos.fi/news/2mV6FGVh8kkpwJG9DfKjTL",
+    "released": "2026-01-08",
+    "extract": false,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "ag",
+    "org": "芬兰自然资源研究所 Luke",
+    "title": "Farmland management and irrigation 2023",
+    "url": "https://www.luke.fi/en/statistics/farmland-management-and-irrigation/farmland-management-and-irrigation-2023",
+    "released": "2025-04-04",
+    "extract": false,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "storm",
+    "org": "芬兰金融行业协会 Finanssiala",
+    "title": "Tapani- ja Hannu-myrskyjen korvaukset täsmentyivät yli 100 miljoonaan euroon",
+    "url": "https://www.finanssiala.fi/uutiset/tapani-ja-hannu-myrskyjen-korvaukset-tasmentyivat-yli-100-miljoonaan-euroon/",
+    "released": "2012-06-20",
+    "extract": false,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "bus",
+    "org": "芬兰交通通信管理局 Traficom",
+    "title": "Sustainability Report 2021 · p.23",
+    "url": "https://www.traficom.fi/files/media/publication/Traficomin_vastuullisuusraportti_2021_EN.pdf#page=23",
+    "released": "2021年报告",
+    "extract": false,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "oecd",
+    "org": "OECD",
+    "title": "Development Co-operation Profiles · Finland",
+    "url": "https://www.oecd.org/en/publications/development-co-operation-profiles_04b376d7-en/finland_3fffb451-en.html",
+    "released": "2026-06版",
+    "extract": false,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  }
+]

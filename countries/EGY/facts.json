@@ -1,0 +1,2535 @@
+{
+  "sources": [
+    {
+      "id": "mof",
+      "org": "埃及财政部，国际收支数据来自埃及中央银行",
+      "title": "The Financial Monthly Bulletin · November 2026",
+      "url": "https://media.mof.gov.eg/mof-prd/The_Financial_Monthly_Report_November_2026_2cc86896a0.pdf",
+      "released": "2026-11",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "sum",
+      "org": "埃及财政部",
+      "title": "The Financial Monthly Bulletin · Executive Summary",
+      "url": "https://media.mof.gov.eg/mof-prd/Executive_summary_0363434ccc.pdf",
+      "released": "2026-11",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "mp",
+      "org": "埃及规划、经济发展与国际合作部",
+      "title": "The Quarterly GDP Note · Fourth Quarter & FY 2024/2025",
+      "url": "https://mped.gov.eg/AdminPanel/sharedFiles/%5BGDP_Note_Q4_FY24-25%5D_English_version_-_30_Sept._f39.pdf",
+      "released": "2025-09-30",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "1f8bffa36789e2d68a7f3ddd6c7a447e4212dd083309043ecb14941a5d23a0b4"
+    },
+    {
+      "id": "gov",
+      "org": "埃及政府，财政部发布",
+      "title": "Arab Republic of Egypt · Base Offering Circular",
+      "url": "https://media.mof.gov.eg/mof-prd/2025_Jan_A_Ro_E_Base_Offering_Circular_c031521879.pdf",
+      "released": "2025-01",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "rail",
+      "org": "埃及中央公众动员和统计局（CAPMAS），铁路数据来自 ENR",
+      "title": "Informatics Monthly Statistical Bulletin",
+      "url": "https://www.censusinfo.capmas.gov.eg/Metadata-en-v4.2/index.php/catalog/805/download/2382",
+      "released": "2025-05",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "road21",
+      "org": "Ahram Online，转引 CAPMAS 年报",
+      "title": "Egypt’s road accident injuries up by 8.7% in 2022",
+      "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=506996",
+      "released": "2023-08-22",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "road23",
+      "org": "CAPMAS，经埃及国家信息服务局发布",
+      "title": "24.5% نسبة انخفاض فى عدد الوفيات في حوادث الطرق عام 2023",
+      "url": "https://mediadr.sis.gov.eg/handle/123456789/60153",
+      "released": "2024-05-18",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "road25",
+      "org": "Ahram Online，转引 CAPMAS 年报",
+      "title": "Road accident deaths in Egypt rise 10.8% to 5,829 in 2025: CAPMAS",
+      "url": "https://english.ahram.org.eg/NewsContentP/1/571613/Egypt/Road-accident-deaths-in-Egypt-rise--to-%2C-in--CAPMA.aspx",
+      "released": "2026-06-25",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "sca2022",
+      "org": "苏伊士运河管理局",
+      "title": "Suez Canal Authority Statistics for 2022",
+      "url": "https://www.suezcanal.gov.eg/English/Downloads/DownloadsDocLibrary/Navigation%20Reports/Annual%20Reports%E2%80%8B%E2%80%8B%E2%80%8B/2022.pdf",
+      "released": "2022 年航运报告",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "sca2023",
+      "org": "苏伊士运河管理局",
+      "title": "Suez Canal Authority Statistics for 2023",
+      "url": "https://www.suezcanal.gov.eg/English/Downloads/DownloadsDocLibrary/Navigation%20Reports/Annual%20Reports%E2%80%8B%E2%80%8B%E2%80%8B/2023.pdf",
+      "released": "2023 年航运报告",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "sca2024",
+      "org": "苏伊士运河管理局",
+      "title": "Suez Canal Authority Statistics for 2024",
+      "url": "https://www.suezcanal.gov.eg/English/Downloads/DownloadsDocLibrary/Navigation%20Reports/Annual%20Reports%E2%80%8B%E2%80%8B%E2%80%8B/2024.pdf",
+      "released": "2024 年航运报告",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "sca2025",
+      "org": "苏伊士运河管理局",
+      "title": "Suez Canal Authority Statistics for 2025",
+      "url": "https://www.suezcanal.gov.eg/English/Downloads/DownloadsDocLibrary/Navigation%20Reports/Annual%20Reports%E2%80%8B%E2%80%8B%E2%80%8B/2025.pdf",
+      "released": "2025 年航运报告",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "air",
+      "org": "埃及民航部",
+      "title": "طفرة غير مسبوقة في معدلات التشغيل حققتها المطارات المصرية",
+      "url": "https://www.civilaviation.gov.eg/Media/NewsDetails?NewsID=1613",
+      "released": "2025-12-25",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "eehc",
+      "org": "埃及电力控股公司",
+      "title": "Annual Report 2023/2024",
+      "url": "https://www.eehc.gov.eg/CMSEehc/Files/AnnualReport2024En.pdf",
+      "released": "2023/24 财年版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "ict22",
+      "org": "埃及通信和信息技术部",
+      "title": "ICT Indicators Quarterly Bulletin · 2022 Q2",
+      "url": "https://mcit.gov.eg/Upcont/Documents/Publications_2482022000_ICT_Indicators_Quarterly_Bulletin_Q2_2022_24082022.pdf",
+      "released": "2022-08-24",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "74cf8b1d23a04a59a1e965ffc0fdb915d08ee4fd22b61e1cc19ffbd51638c861"
+    },
+    {
+      "id": "ict23",
+      "org": "埃及通信和信息技术部",
+      "title": "ICT Indicators Quarterly Bulletin · 2023 Q3",
+      "url": "https://mcit.gov.eg/Upcont/Documents/Publications_11122023000_ICT_Indicators_Quarterly_Bulletin_Q3_2023.pdf",
+      "released": "2023-12-11",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "cbb4e25abe5506b7ba37dafbf358a2e1f66173e78e5c251b5d867adb0155e943"
+    },
+    {
+      "id": "ict24",
+      "org": "埃及通信和信息技术部",
+      "title": "ICT Indicators Quarterly Bulletin · 2024 Q3",
+      "url": "https://mcit.gov.eg/Upcont/Documents/Publications_9122024000_ICT_Indicators_Quarterly_Bulletin_Q3_2024.pdf",
+      "released": "2024-12-09",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "905a015eddcfe0cb1148255a7989edbac31efdc6aed673ebb4297ef2f8881e66"
+    },
+    {
+      "id": "ict26q2",
+      "org": "埃及通信和信息技术部",
+      "title": "ICT Indicators Quarterly Bulletin · 2026 Q2",
+      "url": "https://mcit.gov.eg/Upcont/Documents/Publications_692026000_ICT_Indicators_Quarterly_Bulletin_Q2_2026.pdf",
+      "released": "2026-09-06",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "267fa991109433a329fbede253558295793f57a1b38265737347a2aeadf64a02"
+    },
+    {
+      "id": "ict26",
+      "org": "埃及通信和信息技术部",
+      "title": "ICT Indicators Quarterly Bulletin · 2026 Q3",
+      "url": "https://mcit.gov.eg/Upcont/Documents/Publications_2122026000_ICT_Indicators_Quarterly_Bulletin_Q3_2026.pdf",
+      "released": "2026-12-02",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "1fe29f9889a5f26f9562505562279f9d2ce44a2916d16d4ba5498b3b2d809a3a"
+    },
+    {
+      "id": "law",
+      "org": "埃及财政部收录",
+      "title": "The Egyptian Constitution · Article 203",
+      "url": "https://media.mof.gov.eg/mof-prd/The_Egyptian_constitution_e071492e20.pdf",
+      "released": "2014 年宪法英译本，第 203 条",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "delta",
+      "org": "联合国开发计划署",
+      "title": "How Egypt is strengthening coastal adaptation in the Nile Delta",
+      "url": "https://climatepromise.undp.org/news-and-stories/how-egypt-strengthening-coastal-adaptation-nile-delta",
+      "released": "2026-08-19",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "un",
+      "org": "联合国驻埃及国家工作队",
+      "title": "UN Country Team Result Report | Egypt | 2025",
+      "url": "https://egypt.un.org/sites/default/files/2026-05/UN%20Report-2026-5-21-2.pdf",
+      "released": "2026-05",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "dyb",
+      "org": "联合国统计司，埃及报送数据",
+      "title": "Demographic Yearbook 2025 · Table 6 · Total and urban population by sex",
+      "url": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table06.pdf",
+      "released": "2025 年鉴",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "budget",
+      "org": "埃及财政部",
+      "title": "Budget Brief · Spotlight on Children in the 2025/2026 Public Budget",
+      "url": "https://media.mof.gov.eg/mof-prd/Budget_Brief_Spotlight_on_Children_in_the_2025_2026_Puplic_Budget_3762bb585b.pdf",
+      "released": "2025/26 预算版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "cap",
+      "org": "埃及中央公众动员和统计局（CAPMAS）",
+      "title": "Egypt in Figures 2024",
+      "url": "https://mediadr.sis.gov.eg/bitstream/handle/123456789/58352/CAPMAS20240300_005.pdf?isAllowed=y&sequence=1",
+      "released": "2024-03",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "read",
+      "org": "联合国儿童基金会研究办公室",
+      "title": "Lasting gains",
+      "url": "https://www.unicef.org/innocenti/stories/lasting-gains-education-egypt",
+      "released": "2026-03-31",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "psd",
+      "org": "美国农业部海外农业局（USDA FAS）",
+      "title": "Production, Supply and Distribution · Grains and Pulses",
+      "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_grains_pulses_csv.zip",
+      "released": "2026-12 数据库快照，各项修订期不同",
+      "terms": "美国联邦农业统计，摘取本国供需估计值，注明 USDA FAS 和版本，不转载外部附表。",
+      "sha256": "cf7d44ea59f618f3175456e4be22c4255c682095cd65ef380055b667a7dab500"
+    }
+  ],
+  "series": [
+    {
+      "domain": 11,
+      "name": "经常账户差额",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Current Account",
+      "values": {
+        "2021": -18436,
+        "2022": -16551,
+        "2023": -4711,
+        "2024": -20807,
+        "2025": -15425,
+        "2026": -22455
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 10,
+      "name": "货物贸易差额",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Trade Balance",
+      "values": {
+        "2021": -42060,
+        "2022": -43396,
+        "2023": -31160,
+        "2024": -39574,
+        "2025": -51009,
+        "2026": -64818
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 10,
+      "name": "货物出口收入",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Export Proceeds",
+      "values": {
+        "2021": 28677,
+        "2022": 43906,
+        "2023": 39624,
+        "2024": 32561,
+        "2025": 40205,
+        "2026": 43915
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 7,
+      "name": "石油类出口收入",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Export Proceeds / Petroleum",
+      "values": {
+        "2021": 8597,
+        "2022": 17977,
+        "2023": 13817,
+        "2024": 5723,
+        "2025": 5594,
+        "2026": 6605
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 10,
+      "name": "非石油出口收入",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Non Oil Exports",
+      "values": {
+        "2021": 20079,
+        "2022": 25929,
+        "2023": 25808,
+        "2024": 26839,
+        "2025": 34611,
+        "2026": 37310
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 10,
+      "name": "货物进口付款",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Import Payments",
+      "values": {
+        "2021": 70736,
+        "2022": 87302,
+        "2023": 70784,
+        "2024": 72135,
+        "2025": 91214,
+        "2026": 108733
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 7,
+      "name": "石油类进口付款",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Import Payments / Petroleum",
+      "values": {
+        "2021": 8604,
+        "2022": 13545,
+        "2023": 13407,
+        "2024": 13372,
+        "2025": 19489,
+        "2026": 24870
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 10,
+      "name": "非石油进口付款",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Non Oil Imports",
+      "values": {
+        "2021": 62132,
+        "2022": 73758,
+        "2023": 57377,
+        "2024": 58763,
+        "2025": 71726,
+        "2026": 83863
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 10,
+      "name": "服务贸易差额",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Services (net)",
+      "values": {
+        "2021": 5119,
+        "2022": 11159,
+        "2023": 21927,
+        "2024": 14355,
+        "2025": 15126,
+        "2026": 16711
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 10,
+      "name": "服务出口收入",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Services / Receipts",
+      "values": {
+        "2021": 15995,
+        "2022": 26926,
+        "2023": 34562,
+        "2024": 30247,
+        "2025": 32087,
+        "2026": 35385
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 10,
+      "name": "运输服务收入",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Receipts / Transportation",
+      "values": {
+        "2021": 7528,
+        "2022": 9734,
+        "2023": 14000,
+        "2024": 10717,
+        "2025": 9376,
+        "2026": 10053
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 5,
+      "name": "苏伊士运河服务收入",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Receipts / Suez Canal",
+      "values": {
+        "2021": 5911,
+        "2022": 6997,
+        "2023": 8760,
+        "2024": 6632,
+        "2025": 3616,
+        "2026": 4396
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 14,
+      "name": "境外来访者旅行服务收入",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Receipts / Travel",
+      "values": {
+        "2021": 4862,
+        "2022": 10748,
+        "2023": 13629,
+        "2024": 14376,
+        "2025": 16725,
+        "2026": 18444
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 10,
+      "name": "服务进口付款",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Services / Payments",
+      "values": {
+        "2021": 10876,
+        "2022": 15767,
+        "2023": 12636,
+        "2024": 15892,
+        "2025": 16961,
+        "2026": 18674
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 10,
+      "name": "运输服务支出",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Payments / Transportation",
+      "values": {
+        "2021": 1812,
+        "2022": 3024,
+        "2023": 2750,
+        "2024": 3262,
+        "2025": 3555,
+        "2026": 3833
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 10,
+      "name": "境外旅行服务支出",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Payments / Travel",
+      "values": {
+        "2021": 2708,
+        "2022": 4480,
+        "2023": 4990,
+        "2024": 5112,
+        "2025": 3885,
+        "2026": 4424
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 11,
+      "name": "投资收益净额",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Investment Income (Net)",
+      "values": {
+        "2021": -12399,
+        "2022": -15763,
+        "2023": -17318,
+        "2024": -17537,
+        "2025": -15846,
+        "2026": -21196
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 11,
+      "name": "对外利息支付",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Interest Paid",
+      "values": {
+        "2021": 2519,
+        "2022": 2778,
+        "2023": 6150,
+        "2024": 7906,
+        "2025": 7316,
+        "2026": 8093
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 15,
+      "name": "经常转移净额",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Transfers (Net)",
+      "values": {
+        "2021": 30903,
+        "2022": 31449,
+        "2023": 21841,
+        "2024": 21949,
+        "2025": 36304,
+        "2026": 46848
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 15,
+      "name": "官方经常转移净额",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Official (net)",
+      "values": {
+        "2021": -277,
+        "2022": -271,
+        "2023": -56,
+        "2024": 37,
+        "2025": 112,
+        "2026": -26
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 15,
+      "name": "私人经常转移净额",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Private (net)",
+      "values": {
+        "2021": 31180,
+        "2022": 31720,
+        "2023": 21897,
+        "2024": 21912,
+        "2025": 36192,
+        "2026": 46875
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 15,
+      "name": "海外埃及雇员汇款",
+      "unit": "百万美元",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "国际收支，含初值和修订",
+      "locator": "表 38 Annual Profile · Remittances of Egyptians working abroad",
+      "values": {
+        "2021": 31425,
+        "2022": 31924,
+        "2023": 22076,
+        "2024": 21938,
+        "2025": 36460,
+        "2026": 47267
+      },
+      "note": "央行国际收支，货贸含自由区，依据银行收付款，与海关记录时点不同。支付按正额列示，差额保留正负号。"
+    },
+    {
+      "domain": 11,
+      "name": "财政利息支出",
+      "unit": "百万埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "年度实绩",
+      "locator": "表 14 续表 Actuals · Interest",
+      "values": {
+        "2022": 584826,
+        "2023": 774203,
+        "2024": 1364089,
+        "2025": 1919098
+      },
+      "note": "按预算部门实际支出列示，当年价格。未混入预算数和仅覆盖第一季度的比较栏。"
+    },
+    {
+      "domain": 11,
+      "name": "财政对外利息支出",
+      "unit": "百万埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "年度实绩",
+      "locator": "表 14 续表 Actuals · Interest / Foreign",
+      "values": {
+        "2022": 56449,
+        "2023": 108046,
+        "2024": 187495,
+        "2025": 231435
+      },
+      "note": "按预算部门实际支出列示，当年价格。未混入预算数和仅覆盖第一季度的比较栏。"
+    },
+    {
+      "domain": 11,
+      "name": "补贴、赠款及社会福利合计",
+      "unit": "百万埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "年度实绩",
+      "locator": "表 14 续表 Actuals · Subsidies, Grants and Social Benefits",
+      "values": {
+        "2022": 343405,
+        "2023": 454101,
+        "2024": 573008,
+        "2025": 645499
+      },
+      "note": "按预算部门实际支出列示，当年价格。未混入预算数和仅覆盖第一季度的比较栏。"
+    },
+    {
+      "domain": 11,
+      "name": "财政补贴",
+      "unit": "百万埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "年度实绩",
+      "locator": "表 14 续表 Actuals · Subsidies",
+      "values": {
+        "2022": 182773,
+        "2023": 275847,
+        "2024": 356843,
+        "2025": 409091
+      },
+      "note": "按预算部门实际支出列示，当年价格。未混入预算数和仅覆盖第一季度的比较栏。"
+    },
+    {
+      "domain": 9,
+      "name": "商品供应总局补贴",
+      "unit": "百万埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "年度实绩",
+      "locator": "表 14 续表 Actuals · GASC",
+      "values": {
+        "2022": 96805,
+        "2023": 121810,
+        "2024": 133278,
+        "2025": 165401
+      },
+      "note": "按预算部门实际支出列示，当年价格。未混入预算数和仅覆盖第一季度的比较栏。"
+    },
+    {
+      "domain": 7,
+      "name": "石油总公司补贴",
+      "unit": "百万埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "年度实绩",
+      "locator": "表 14 续表 Actuals · EGPC",
+      "values": {
+        "2022": 59829,
+        "2023": 125632,
+        "2024": 165133,
+        "2025": 155573
+      },
+      "note": "按预算部门实际支出列示，当年价格。未混入预算数和仅覆盖第一季度的比较栏。"
+    },
+    {
+      "domain": 11,
+      "name": "财政赠款",
+      "unit": "百万埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "年度实绩",
+      "locator": "表 14 续表 Actuals · Grants",
+      "values": {
+        "2022": 9036,
+        "2023": 12852,
+        "2024": 25784,
+        "2025": 22921
+      },
+      "note": "按预算部门实际支出列示，当年价格。未混入预算数和仅覆盖第一季度的比较栏。"
+    },
+    {
+      "domain": 15,
+      "name": "对外国政府赠款",
+      "unit": "百万埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "年度实绩",
+      "locator": "表 14 续表 Actuals · To foreign governments",
+      "values": {
+        "2022": 245,
+        "2023": 280,
+        "2024": 357,
+        "2025": 653
+      },
+      "note": "按预算部门实际支出列示，当年价格。未混入预算数和仅覆盖第一季度的比较栏。"
+    },
+    {
+      "domain": 15,
+      "name": "对国际组织赠款",
+      "unit": "百万埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "年度实绩",
+      "locator": "表 14 续表 Actuals · To international organizations",
+      "values": {
+        "2022": 7.4,
+        "2023": 0.2,
+        "2024": 0.3,
+        "2025": 1.2
+      },
+      "note": "按预算部门实际支出列示，当年价格。未混入预算数和仅覆盖第一季度的比较栏。"
+    },
+    {
+      "domain": 14,
+      "name": "财政社会福利支出",
+      "unit": "百万埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "年度实绩",
+      "locator": "表 14 续表 Actuals · Social Benefits",
+      "values": {
+        "2022": 150515,
+        "2023": 164335,
+        "2024": 189274,
+        "2025": 212343
+      },
+      "note": "按预算部门实际支出列示，当年价格。未混入预算数和仅覆盖第一季度的比较栏。"
+    },
+    {
+      "domain": 14,
+      "name": "其中社会救助福利",
+      "unit": "百万埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "年度实绩",
+      "locator": "表 14 续表 Actuals · Social assistance benefits",
+      "values": {
+        "2022": 120295,
+        "2023": 127334,
+        "2024": 135258,
+        "2025": 143170
+      },
+      "note": "按预算部门实际支出列示，当年价格。未混入预算数和仅覆盖第一季度的比较栏。"
+    },
+    {
+      "domain": 11,
+      "name": "现价国内生产总值",
+      "unit": "十亿埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "修订值",
+      "locator": "表 I · GDP",
+      "values": {
+        "2022": 7842.5,
+        "2023": 10155.4,
+        "2024": 13902.6,
+        "2025": 18136.2,
+        "2026": 21470
+      },
+      "note": "支出法，现价市场价格口径，含间接税净额。2026 数据取自执行摘要，现价按万亿埃镑换算。",
+      "refs": {
+        "2026": {
+          "source": "sum",
+          "locator": "Real Sector · Economic Growth Rate During Fiscal Year 2025/2026",
+          "kind": "摘要约数"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "现价国内需求",
+      "unit": "十亿埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "修订值",
+      "locator": "表 I · Domestic Demand",
+      "values": {
+        "2022": 8376.5,
+        "2023": 10382.7,
+        "2024": 14854.7,
+        "2025": 20257.1
+      },
+      "note": "支出法，现价市场价格口径，含间接税净额。"
+    },
+    {
+      "domain": 11,
+      "name": "现价最终消费",
+      "unit": "十亿埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "修订值",
+      "locator": "表 I · Final Consumption",
+      "values": {
+        "2022": 7041.8,
+        "2023": 8708,
+        "2024": 13047.8,
+        "2025": 17919.2
+      },
+      "note": "支出法，现价市场价格口径，含间接税净额。"
+    },
+    {
+      "domain": 11,
+      "name": "现价私人消费",
+      "unit": "十亿埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "修订值",
+      "locator": "表 I · Private Consumption",
+      "values": {
+        "2022": 6471.8,
+        "2023": 8018.7,
+        "2024": 12176.1,
+        "2025": 16931.6
+      },
+      "note": "支出法，现价市场价格口径，含间接税净额。"
+    },
+    {
+      "domain": 11,
+      "name": "现价公共消费",
+      "unit": "十亿埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "修订值",
+      "locator": "表 I · Public Consumption",
+      "values": {
+        "2022": 570,
+        "2023": 689.3,
+        "2024": 871.7,
+        "2025": 987.6
+      },
+      "note": "支出法，现价市场价格口径，含间接税净额。"
+    },
+    {
+      "domain": 11,
+      "name": "现价投资",
+      "unit": "十亿埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "修订值",
+      "locator": "表 I · Investment",
+      "values": {
+        "2022": 1334.7,
+        "2023": 1674.7,
+        "2024": 1806.9,
+        "2025": 2337.9
+      },
+      "note": "支出法，现价市场价格口径，含间接税净额。"
+    },
+    {
+      "domain": 11,
+      "name": "现价净出口",
+      "unit": "十亿埃镑",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "修订值",
+      "locator": "表 I · Net Exports",
+      "values": {
+        "2022": -534,
+        "2023": -227.3,
+        "2024": -952.1,
+        "2025": -2120.9
+      },
+      "note": "支出法，现价市场价格口径，含间接税净额。"
+    },
+    {
+      "domain": 11,
+      "name": "实际国内生产总值增速",
+      "unit": "%",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "公开统计",
+      "locator": "图 6 · Real GDP",
+      "values": {
+        "2021": 3.3,
+        "2022": 6.7,
+        "2023": 3.8,
+        "2024": 2.4,
+        "2025": 4.4,
+        "2026": 5.1
+      },
+      "note": "不变价同比，图中保留一位小数。2026 数据取自执行摘要，现价按万亿埃镑换算。",
+      "refs": {
+        "2026": {
+          "source": "sum",
+          "locator": "Real Sector · Economic Growth Rate During Fiscal Year 2025/2026",
+          "kind": "摘要约数"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "实际最终消费增速",
+      "unit": "%",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "公开统计",
+      "locator": "图 6 · Final Consumption",
+      "values": {
+        "2021": 5.9,
+        "2022": 1.7,
+        "2023": 3,
+        "2024": 7.4,
+        "2025": 8.4
+      },
+      "note": "不变价同比，图中保留一位小数。"
+    },
+    {
+      "domain": 11,
+      "name": "实际私人消费增速",
+      "unit": "%",
+      "source": "mof",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "公开统计",
+      "locator": "图 6 · Private Consumption",
+      "values": {
+        "2021": 6.2,
+        "2022": 3.8,
+        "2023": 3.6,
+        "2024": 8,
+        "2025": 9.2
+      },
+      "note": "不变价同比，图中保留一位小数。"
+    },
+    {
+      "domain": 8,
+      "name": "制造业实际增加值增速",
+      "unit": "%",
+      "source": "mp",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "公开统计",
+      "locator": "印刷页 15 表 1 财年栏 · Manufacturing Industries",
+      "values": {
+        "2025": 11.2
+      },
+      "note": "按不变价计，采用全年栏，未用第四季度代替全年。"
+    },
+    {
+      "domain": 8,
+      "name": "石油炼制实际增加值增速",
+      "unit": "%",
+      "source": "mp",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "公开统计",
+      "locator": "印刷页 15 表 1 财年栏 · Petroleum Refining",
+      "values": {
+        "2025": -1.93
+      },
+      "note": "按不变价计，采用全年栏，未用第四季度代替全年。"
+    },
+    {
+      "domain": 8,
+      "name": "非炼油制造业实际增加值增速",
+      "unit": "%",
+      "source": "mp",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "公开统计",
+      "locator": "印刷页 15 表 1 财年栏 · Other Manufacturing",
+      "values": {
+        "2025": 14.68
+      },
+      "note": "按不变价计，采用全年栏，未用第四季度代替全年。"
+    },
+    {
+      "domain": 7,
+      "name": "电力业实际增加值增速",
+      "unit": "%",
+      "source": "mp",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "公开统计",
+      "locator": "印刷页 15 表 1 财年栏 · Electricity",
+      "values": {
+        "2025": 5.3
+      },
+      "note": "按不变价计，采用全年栏，未用第四季度代替全年。"
+    },
+    {
+      "domain": 9,
+      "name": "农业林业渔业实际增加值增速",
+      "unit": "%",
+      "source": "mp",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "公开统计",
+      "locator": "印刷页 15 表 1 财年栏 · Agriculture Forestry Fishing",
+      "values": {
+        "2025": 2.76
+      },
+      "note": "按不变价计，采用全年栏，未用第四季度代替全年。"
+    },
+    {
+      "domain": 1,
+      "name": "供排水业实际增加值增速",
+      "unit": "%",
+      "source": "mp",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "公开统计",
+      "locator": "印刷页 15 表 1 财年栏 · Water Sewerage",
+      "values": {
+        "2025": 1.69
+      },
+      "note": "按不变价计，采用全年栏，未用第四季度代替全年。"
+    },
+    {
+      "domain": 10,
+      "name": "运输仓储业实际增加值增速",
+      "unit": "%",
+      "source": "mp",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "公开统计",
+      "locator": "印刷页 15 表 1 财年栏 · Transportation and Storage",
+      "values": {
+        "2025": 7.01
+      },
+      "note": "按不变价计，采用全年栏，未用第四季度代替全年。"
+    },
+    {
+      "domain": 14,
+      "name": "住宿餐饮业实际增加值增速",
+      "unit": "%",
+      "source": "mp",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "公开统计",
+      "locator": "印刷页 15 表 1 财年栏 · Accommodation and Food Service Activities",
+      "values": {
+        "2025": 17.26
+      },
+      "note": "按不变价计，采用全年栏，未用第四季度代替全年。"
+    },
+    {
+      "domain": 8,
+      "name": "非石油制造业实际增速",
+      "unit": "%",
+      "source": "sum",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "公开统计",
+      "locator": "Annual Growth Rates · Non-Petroleum Manufacturing",
+      "values": {
+        "2026": 9.1
+      },
+      "note": "沿用财政部年度摘要术语，未强行接续规划部的非炼油口径。"
+    },
+    {
+      "domain": 8,
+      "name": "非石油制造业对经济增长的贡献",
+      "unit": "百分点",
+      "source": "sum",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "公开统计",
+      "locator": "Contribution of Economic Sectors · Non-Petroleum Manufacturing",
+      "values": {
+        "2026": 1.14
+      },
+      "note": "该行业拉动的增长百分点，不能读成该行业增速。"
+    },
+    {
+      "domain": 3,
+      "name": "财年铁路客运量",
+      "unit": "百万人次",
+      "source": "gov",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "约数",
+      "locator": "Railways and the Cairo Metro · 2022/23",
+      "values": {
+        "2023": 350
+      },
+      "note": "政府披露约数，货运量由百万吨换算。"
+    },
+    {
+      "domain": 3,
+      "name": "三月铁路客运量",
+      "unit": "百万人次",
+      "source": "rail",
+      "period": "三月单月",
+      "kind": "月报",
+      "locator": "印刷页 9 · 指标 31 · 三月",
+      "values": {
+        "2024": 33.9,
+        "2025": 33.6
+      },
+      "note": "国家铁路管理局月度运输量，不能外推全年。"
+    },
+    {
+      "domain": 3,
+      "name": "四月铁路客运量",
+      "unit": "百万人次",
+      "source": "rail",
+      "period": "四月单月",
+      "kind": "月报",
+      "locator": "印刷页 9 · 指标 31 · 四月",
+      "values": {
+        "2024": 35.0,
+        "2025": 35.4
+      },
+      "note": "国家铁路管理局月度运输量，不能外推全年。"
+    },
+    {
+      "domain": 3,
+      "name": "财年铁路货运量",
+      "unit": "千吨",
+      "source": "gov",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "约数",
+      "locator": "Railways and the Cairo Metro · 2022/23",
+      "values": {
+        "2023": 4500
+      },
+      "note": "政府披露约数，货运量由百万吨换算。"
+    },
+    {
+      "domain": 3,
+      "name": "三月铁路货运量",
+      "unit": "千吨",
+      "source": "rail",
+      "period": "三月单月",
+      "kind": "月报",
+      "locator": "印刷页 9 · 指标 32 · 三月",
+      "values": {
+        "2024": 600,
+        "2025": 614
+      },
+      "note": "国家铁路管理局月度运输量，不能外推全年。"
+    },
+    {
+      "domain": 3,
+      "name": "四月铁路货运量",
+      "unit": "千吨",
+      "source": "rail",
+      "period": "四月单月",
+      "kind": "月报",
+      "locator": "印刷页 9 · 指标 32 · 四月",
+      "values": {
+        "2024": 536.4,
+        "2025": 609.4
+      },
+      "note": "国家铁路管理局月度运输量，不能外推全年。"
+    },
+    {
+      "domain": 4,
+      "name": "道路事故死亡人数",
+      "unit": "人",
+      "source": "road25",
+      "period": "自然年",
+      "kind": "转引统计公报",
+      "locator": "开头两段 · 2024、2025 年比较",
+      "values": {
+        "2021": 7326,
+        "2022": 7762,
+        "2023": 5861,
+        "2024": 5260,
+        "2025": 5829
+      },
+      "note": "全国报告人数，缺少车辆行驶里程，不能据此计算每公里事故率。",
+      "refs": {
+        "2021": {
+          "source": "road21",
+          "locator": "2021、2022 年比较"
+        },
+        "2022": {
+          "source": "road23",
+          "locator": "2023 年道路事故通报摘要",
+          "kind": "统计局公布"
+        },
+        "2023": {
+          "source": "road23",
+          "locator": "2023 年道路事故通报摘要",
+          "kind": "统计局公布"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "道路事故受伤人数",
+      "unit": "人",
+      "source": "road25",
+      "period": "自然年",
+      "kind": "转引统计公报",
+      "locator": "开头两段 · 2024、2025 年比较",
+      "values": {
+        "2021": 51511,
+        "2022": 55991,
+        "2023": 71016,
+        "2024": 76362,
+        "2025": 84553
+      },
+      "note": "全国报告人数，缺少车辆行驶里程，不能据此计算每公里事故率。",
+      "refs": {
+        "2021": {
+          "source": "road21",
+          "locator": "2021、2022 年比较"
+        },
+        "2022": {
+          "source": "road23",
+          "locator": "2023 年道路事故通报摘要",
+          "kind": "统计局公布"
+        },
+        "2023": {
+          "source": "road23",
+          "locator": "2023 年道路事故通报摘要",
+          "kind": "统计局公布"
+        }
+      }
+    },
+    {
+      "domain": 5,
+      "name": "运河过境船次",
+      "unit": "艘次",
+      "source": "sca2025",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 2 · Number of vessels",
+      "values": {
+        "2021": 20694,
+        "2022": 23851,
+        "2023": 26434,
+        "2024": 13213,
+        "2025": 12758
+      },
+      "note": "按过境次数统计，同一船舶可重复经过。",
+      "refs": {
+        "2021": {
+          "source": "sca2022",
+          "locator": "PDF 页 2 · Number of vessels"
+        },
+        "2022": {
+          "source": "sca2022",
+          "locator": "PDF 页 2 · Number of vessels"
+        },
+        "2023": {
+          "source": "sca2023",
+          "locator": "PDF 页 2 · Number of vessels"
+        },
+        "2024": {
+          "source": "sca2024",
+          "locator": "PDF 页 2 · Number of vessels"
+        }
+      }
+    },
+    {
+      "domain": 5,
+      "name": "运河过境船舶净吨位",
+      "unit": "百万净吨",
+      "source": "sca2025",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 2 · Net Ton",
+      "values": {
+        "2021": 1274.8,
+        "2022": 1409.9,
+        "2023": 1568.3,
+        "2024": 524.5,
+        "2025": 522.1
+      },
+      "note": "管理局船舶净吨口径反映船舶尺度，与实际货重有别。",
+      "refs": {
+        "2021": {
+          "source": "sca2022",
+          "locator": "PDF 页 2 · Net Ton"
+        },
+        "2022": {
+          "source": "sca2022",
+          "locator": "PDF 页 2 · Net Ton"
+        },
+        "2023": {
+          "source": "sca2023",
+          "locator": "PDF 页 2 · Net Ton"
+        },
+        "2024": {
+          "source": "sca2024",
+          "locator": "PDF 页 2 · Net Ton"
+        }
+      }
+    },
+    {
+      "domain": 5,
+      "name": "运河货运量同比变化",
+      "unit": "%",
+      "source": "sca2025",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 2 · Cargo Traffic",
+      "values": {
+        "2022": 8.1,
+        "2023": 12.3,
+        "2024": -65.4,
+        "2025": 1.4
+      },
+      "note": "货物吨数的同比变化，下降保留负号。",
+      "refs": {
+        "2022": {
+          "source": "sca2022",
+          "locator": "PDF 页 2 · Cargo Traffic"
+        },
+        "2023": {
+          "source": "sca2023",
+          "locator": "PDF 页 2 · Cargo Traffic"
+        },
+        "2024": {
+          "source": "sca2024",
+          "locator": "PDF 页 2 · Cargo Traffic"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "name": "埃及机场公司所辖机场旅客吞吐量",
+      "unit": "百万人次",
+      "source": "air",
+      "period": "自然年",
+      "kind": "主管部门年末估计",
+      "locator": "年度运营比较，第 2 至 3 段",
+      "values": {
+        "2024": 22.9,
+        "2025": 28
+      },
+      "note": "仅计埃及机场公司管理的机场。12 月 25 日公布的全年约数，可能含最后几天估算。"
+    },
+    {
+      "domain": 6,
+      "name": "埃及机场公司所辖机场进出港航班",
+      "unit": "架次",
+      "source": "air",
+      "period": "自然年",
+      "kind": "主管部门年末估计",
+      "locator": "年度运营比较，第 2 至 3 段",
+      "values": {
+        "2024": 173800,
+        "2025": 209800
+      },
+      "note": "仅计埃及机场公司管理的机场。12 月 25 日公布的全年约数，可能含最后几天估算。"
+    },
+    {
+      "domain": 7,
+      "name": "电力控股公司发电及购电合计",
+      "unit": "吉瓦时",
+      "source": "eehc",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "公开统计",
+      "locator": "Development in Generated and Purchased Energy · 历年柱状图",
+      "values": {
+        "2021": 204794,
+        "2022": 214220,
+        "2023": 216252,
+        "2024": 229284
+      },
+      "note": "公司口径含购电，不等于全国净发电量或终端售电量。"
+    },
+    {
+      "domain": 12,
+      "name": "二季度移动电话订阅数",
+      "unit": "百万户",
+      "source": "ict26q2",
+      "period": "二季度",
+      "kind": "季度公报",
+      "locator": "印刷页 1 · Indicators in Brief / Mobile Subscriptions",
+      "values": {
+        "2021": 98.6,
+        "2022": 98.34,
+        "2023": 103.64,
+        "2024": 110.41,
+        "2025": 117.52,
+        "2026": 127.89
+      },
+      "note": "同季度存量。订阅按账户计，一人可有多个账户。",
+      "refs": {
+        "2021": {
+          "source": "ict22",
+          "locator": "印刷页 1 · Indicators in Brief / Mobile Subscriptions"
+        },
+        "2022": {
+          "source": "ict22",
+          "locator": "印刷页 1 · Indicators in Brief / Mobile Subscriptions"
+        },
+        "2023": {
+          "source": "ict23",
+          "locator": "印刷页 1 · Indicators in Brief / Mobile Subscriptions"
+        },
+        "2024": {
+          "source": "ict24",
+          "locator": "印刷页 1 · Indicators in Brief / Mobile Subscriptions"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "三季度移动电话订阅数",
+      "unit": "百万户",
+      "source": "ict26",
+      "period": "三季度",
+      "kind": "季度公报",
+      "locator": "印刷页 1 · Indicators in Brief / Mobile Subscriptions",
+      "values": {
+        "2022": 99.07,
+        "2023": 105.07,
+        "2024": 111.12,
+        "2025": 120.85,
+        "2026": 127.33
+      },
+      "note": "同季度存量。订阅按账户计，一人可有多个账户。",
+      "refs": {
+        "2022": {
+          "source": "ict23",
+          "locator": "印刷页 1 · Indicators in Brief / Mobile Subscriptions"
+        },
+        "2023": {
+          "source": "ict24",
+          "locator": "印刷页 1 · Indicators in Brief / Mobile Subscriptions"
+        },
+        "2024": {
+          "source": "ict24",
+          "locator": "印刷页 1 · Indicators in Brief / Mobile Subscriptions"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "二季度移动电话普及率",
+      "unit": "每百人订阅数",
+      "source": "ict26q2",
+      "period": "二季度",
+      "kind": "季度公报",
+      "locator": "印刷页 1 · Indicators in Brief / Mobile Penetration",
+      "values": {
+        "2021": 95.96,
+        "2022": 94.01,
+        "2023": 97.35,
+        "2024": 101.92,
+        "2025": 106.66,
+        "2026": 114.15
+      },
+      "note": "同季度存量。订阅按账户计，一人可有多个账户。",
+      "refs": {
+        "2021": {
+          "source": "ict22",
+          "locator": "印刷页 1 · Indicators in Brief / Mobile Penetration"
+        },
+        "2022": {
+          "source": "ict22",
+          "locator": "印刷页 1 · Indicators in Brief / Mobile Penetration"
+        },
+        "2023": {
+          "source": "ict23",
+          "locator": "印刷页 1 · Indicators in Brief / Mobile Penetration"
+        },
+        "2024": {
+          "source": "ict24",
+          "locator": "印刷页 1 · Indicators in Brief / Mobile Penetration"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "三季度移动电话普及率",
+      "unit": "每百人订阅数",
+      "source": "ict26",
+      "period": "三季度",
+      "kind": "季度公报",
+      "locator": "印刷页 1 · Indicators in Brief / Mobile Penetration",
+      "values": {
+        "2022": 94.29,
+        "2023": 98.26,
+        "2024": 102.14,
+        "2025": 109.22,
+        "2026": 113.18
+      },
+      "note": "同季度存量。订阅按账户计，一人可有多个账户。",
+      "refs": {
+        "2022": {
+          "source": "ict23",
+          "locator": "印刷页 1 · Indicators in Brief / Mobile Penetration"
+        },
+        "2023": {
+          "source": "ict24",
+          "locator": "印刷页 1 · Indicators in Brief / Mobile Penetration"
+        },
+        "2024": {
+          "source": "ict24",
+          "locator": "印刷页 1 · Indicators in Brief / Mobile Penetration"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "二季度固定电话订阅数",
+      "unit": "百万户",
+      "source": "ict26q2",
+      "period": "二季度",
+      "kind": "季度公报",
+      "locator": "印刷页 1 · Indicators in Brief / Fixed Line Subscriptions",
+      "values": {
+        "2021": 10.3,
+        "2022": 11.28,
+        "2023": 11.82,
+        "2024": 12.84,
+        "2025": 13.61,
+        "2026": 14.38
+      },
+      "note": "同季度存量。订阅按账户计，一人可有多个账户。",
+      "refs": {
+        "2021": {
+          "source": "ict22",
+          "locator": "印刷页 1 · Indicators in Brief / Fixed Line Subscriptions"
+        },
+        "2022": {
+          "source": "ict22",
+          "locator": "印刷页 1 · Indicators in Brief / Fixed Line Subscriptions"
+        },
+        "2023": {
+          "source": "ict23",
+          "locator": "印刷页 1 · Indicators in Brief / Fixed Line Subscriptions"
+        },
+        "2024": {
+          "source": "ict24",
+          "locator": "印刷页 1 · Indicators in Brief / Fixed Line Subscriptions"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "三季度固定电话订阅数",
+      "unit": "百万户",
+      "source": "ict26",
+      "period": "三季度",
+      "kind": "季度公报",
+      "locator": "印刷页 1 · Indicators in Brief / Fixed Line Subscriptions",
+      "values": {
+        "2022": 11.41,
+        "2023": 12.4,
+        "2024": 12.94,
+        "2025": 13.86,
+        "2026": 14.63
+      },
+      "note": "同季度存量。订阅按账户计，一人可有多个账户。",
+      "refs": {
+        "2022": {
+          "source": "ict23",
+          "locator": "印刷页 1 · Indicators in Brief / Fixed Line Subscriptions"
+        },
+        "2023": {
+          "source": "ict24",
+          "locator": "印刷页 1 · Indicators in Brief / Fixed Line Subscriptions"
+        },
+        "2024": {
+          "source": "ict24",
+          "locator": "印刷页 1 · Indicators in Brief / Fixed Line Subscriptions"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "二季度邮局数",
+      "unit": "个",
+      "source": "ict26q2",
+      "period": "二季度",
+      "kind": "季度公报",
+      "locator": "印刷页 1 · Indicators in Brief / Number of Post Offices",
+      "values": {
+        "2021": 4060,
+        "2022": 4285,
+        "2023": 4412,
+        "2024": 4643,
+        "2025": 4719,
+        "2026": 4651
+      },
+      "note": "同季度存量。订阅按账户计，一人可有多个账户。",
+      "refs": {
+        "2021": {
+          "source": "ict22",
+          "locator": "印刷页 1 · Indicators in Brief / Number of Post Offices"
+        },
+        "2022": {
+          "source": "ict22",
+          "locator": "印刷页 1 · Indicators in Brief / Number of Post Offices"
+        },
+        "2023": {
+          "source": "ict23",
+          "locator": "印刷页 1 · Indicators in Brief / Number of Post Offices"
+        },
+        "2024": {
+          "source": "ict24",
+          "locator": "印刷页 1 · Indicators in Brief / Number of Post Offices"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "三季度邮局数",
+      "unit": "个",
+      "source": "ict26",
+      "period": "三季度",
+      "kind": "季度公报",
+      "locator": "印刷页 1 · Indicators in Brief / Number of Post Offices",
+      "values": {
+        "2022": 4325,
+        "2023": 4460,
+        "2024": 4668,
+        "2025": 4702,
+        "2026": 4651
+      },
+      "note": "同季度存量。订阅按账户计，一人可有多个账户。",
+      "refs": {
+        "2022": {
+          "source": "ict23",
+          "locator": "印刷页 1 · Indicators in Brief / Number of Post Offices"
+        },
+        "2023": {
+          "source": "ict24",
+          "locator": "印刷页 1 · Indicators in Brief / Number of Post Offices"
+        },
+        "2024": {
+          "source": "ict24",
+          "locator": "印刷页 1 · Indicators in Brief / Number of Post Offices"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "三季度活跃固定宽带订阅",
+      "unit": "百万户",
+      "source": "ict26",
+      "period": "三季度",
+      "kind": "季度公报",
+      "locator": "印刷页 1 · Active FBB Subscriptions",
+      "values": {
+        "2023": 10.64,
+        "2024": 11.36,
+        "2025": 12.4,
+        "2026": 13.31
+      },
+      "note": "仅取第三季度。2026 年二、三季度公报对二季度值记录不同，未拼入。",
+      "refs": {
+        "2023": {
+          "source": "ict24",
+          "locator": "印刷页 1 · Active FBB Subscriptions"
+        },
+        "2024": {
+          "source": "ict24",
+          "locator": "印刷页 1 · Active FBB Subscriptions"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "三角洲项目累计完成海岸防护工程",
+      "unit": "公里",
+      "source": "delta",
+      "period": "截至年末",
+      "kind": "项目披露",
+      "locator": "coastal protection works · by 2025",
+      "values": {
+        "2025": 69
+      },
+      "note": "项目累计完工长度，不能代表全国海岸线长度或受保护人口。"
+    },
+    {
+      "domain": 1,
+      "name": "联合国支持修复的退化土地",
+      "unit": "公顷",
+      "source": "un",
+      "period": "自然年",
+      "kind": "项目披露",
+      "locator": "印刷页 15 · Outcome 3 / Output 3.1",
+      "values": {
+        "2025": 9573
+      },
+      "note": "联合国支持项目成果，限定于报告覆盖的行动。"
+    },
+    {
+      "domain": 14,
+      "name": "支持制定的减灾、预警及应急战略",
+      "unit": "项",
+      "source": "un",
+      "period": "自然年",
+      "kind": "项目披露",
+      "locator": "印刷页 15 · Outcome 3 / Output 3.2",
+      "values": {
+        "2025": 11
+      },
+      "note": "联合国支持项目成果，限定于报告覆盖的行动。"
+    },
+    {
+      "domain": 1,
+      "name": "项目支持的节能量",
+      "unit": "百万兆焦",
+      "source": "un",
+      "period": "自然年",
+      "kind": "项目披露",
+      "locator": "印刷页 15 · Outcome 3 / Output 3.3",
+      "values": {
+        "2025": 33.7
+      },
+      "note": "联合国支持项目成果，限定于报告覆盖的行动。"
+    },
+    {
+      "domain": 2,
+      "name": "年中总人口",
+      "unit": "人",
+      "source": "dyb",
+      "period": "7 月 1 日",
+      "kind": "官方估计",
+      "locator": "PDF 页 3 · Egypt / ESDF / Total",
+      "values": {
+        "2021": 102060688,
+        "2022": 103605039,
+        "2023": 105174090,
+        "2024": 106556174,
+        "2025": 107868296
+      },
+      "note": "沿用埃及报送的人口估计与城镇定义，独立于国际统一模型估计。"
+    },
+    {
+      "domain": 2,
+      "name": "年中城镇人口",
+      "unit": "人",
+      "source": "dyb",
+      "period": "7 月 1 日",
+      "kind": "官方估计",
+      "locator": "PDF 页 3 · Egypt / ESDF / Urban",
+      "values": {
+        "2021": 43795891,
+        "2022": 44467122,
+        "2023": 45124625,
+        "2024": 45666646,
+        "2025": 46105295
+      },
+      "note": "沿用埃及报送的人口估计与城镇定义，独立于国际统一模型估计。"
+    },
+    {
+      "domain": 2,
+      "name": "年中城镇人口比重",
+      "unit": "%",
+      "source": "dyb",
+      "period": "7 月 1 日",
+      "kind": "官方估计",
+      "locator": "PDF 页 3 · Egypt / ESDF / Urban percent",
+      "values": {
+        "2021": 42.9,
+        "2022": 42.9,
+        "2023": 42.9,
+        "2024": 42.9,
+        "2025": 42.7
+      },
+      "note": "沿用埃及报送的人口估计与城镇定义，独立于国际统一模型估计。"
+    },
+    {
+      "domain": 2,
+      "name": "年中男性人口",
+      "unit": "人",
+      "source": "dyb",
+      "period": "7 月 1 日",
+      "kind": "官方估计",
+      "locator": "PDF 页 3 · Egypt / ESDF / Male Total",
+      "values": {
+        "2021": 52525117,
+        "2022": 53296801,
+        "2023": 54073783,
+        "2024": 54759749,
+        "2025": 55409094
+      },
+      "note": "沿用埃及报送的人口估计与城镇定义，独立于国际统一模型估计。"
+    },
+    {
+      "domain": 2,
+      "name": "年中女性人口",
+      "unit": "人",
+      "source": "dyb",
+      "period": "7 月 1 日",
+      "kind": "官方估计",
+      "locator": "PDF 页 3 · Egypt / ESDF / Female Total",
+      "values": {
+        "2021": 49535571,
+        "2022": 50308238,
+        "2023": 51100307,
+        "2024": 51796425,
+        "2025": 52459202
+      },
+      "note": "沿用埃及报送的人口估计与城镇定义，独立于国际统一模型估计。"
+    },
+    {
+      "domain": 11,
+      "name": "国家预算实际总支出",
+      "unit": "十亿埃镑",
+      "source": "budget",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "财政实绩",
+      "locator": "印刷页 8 表 3 · 2024/2025 Actual / Total Expenditures",
+      "values": {
+        "2025": 3870.2
+      },
+      "note": "财政支出按职能分类的实绩，与经济分类交叉，不能相加。"
+    },
+    {
+      "domain": 1,
+      "name": "环境保护职能支出",
+      "unit": "十亿埃镑",
+      "source": "budget",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "财政实绩",
+      "locator": "印刷页 8 表 3 · 2024/2025 Actual / Environmental Protection",
+      "values": {
+        "2025": 4.8
+      },
+      "note": "财政支出按职能分类的实绩，与经济分类交叉，不能相加。"
+    },
+    {
+      "domain": 2,
+      "name": "住房及社区设施职能支出",
+      "unit": "十亿埃镑",
+      "source": "budget",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "财政实绩",
+      "locator": "印刷页 8 表 3 · 2024/2025 Actual / Housing and community facilities",
+      "values": {
+        "2025": 205.5
+      },
+      "note": "财政支出按职能分类的实绩，与经济分类交叉，不能相加。"
+    },
+    {
+      "domain": 14,
+      "name": "卫生职能支出",
+      "unit": "十亿埃镑",
+      "source": "budget",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "财政实绩",
+      "locator": "印刷页 8 表 3 · 2024/2025 Actual / Health",
+      "values": {
+        "2025": 200.1
+      },
+      "note": "财政支出按职能分类的实绩，与经济分类交叉，不能相加。"
+    },
+    {
+      "domain": 14,
+      "name": "教育职能支出",
+      "unit": "十亿埃镑",
+      "source": "budget",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "财政实绩",
+      "locator": "印刷页 8 表 3 · 2024/2025 Actual / Education",
+      "values": {
+        "2025": 294.6
+      },
+      "note": "财政支出按职能分类的实绩，与经济分类交叉，不能相加。"
+    },
+    {
+      "domain": 14,
+      "name": "社会保护职能支出",
+      "unit": "十亿埃镑",
+      "source": "budget",
+      "period": "7 月至翌年 6 月，按财年末标记",
+      "kind": "财政实绩",
+      "locator": "印刷页 8 表 3 · 2024/2025 Actual / Social Protection",
+      "values": {
+        "2025": 548.7
+      },
+      "note": "财政支出按职能分类的实绩，与经济分类交叉，不能相加。"
+    },
+    {
+      "domain": 6,
+      "name": "全国机场旅客吞吐量",
+      "unit": "人次",
+      "source": "cap",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 107 · Airport Total",
+      "values": {
+        "2021": 23732888,
+        "2022": 38211514
+      },
+      "note": "含国内及国际航班，统计局全国机场口径。"
+    },
+    {
+      "domain": 6,
+      "name": "全国机场飞机起降量",
+      "unit": "架次",
+      "source": "cap",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 107 · Airport Total",
+      "values": {
+        "2021": 225462,
+        "2022": 329746
+      },
+      "note": "含国内及国际航班，统计局全国机场口径。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦收获面积",
+      "unit": "千公顷",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Wheat / Area Harvested",
+      "values": {
+        "2021": 1429,
+        "2022": 1436,
+        "2023": 1450,
+        "2024": 1350,
+        "2025": 1300,
+        "2026": 1330
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦产量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Wheat / Production",
+      "values": {
+        "2021": 9102,
+        "2022": 9842,
+        "2023": 9500,
+        "2024": 8870,
+        "2025": 9000,
+        "2026": 9200
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "小麦进口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Wheat / Imports",
+      "values": {
+        "2021": 12149,
+        "2022": 11256,
+        "2023": 11218,
+        "2024": 12440,
+        "2025": 12467,
+        "2026": 15195
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "小麦出口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Wheat / Exports",
+      "values": {
+        "2021": 705,
+        "2022": 300,
+        "2023": 661,
+        "2024": 1851,
+        "2025": 2352,
+        "2026": 1551
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦国内消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Wheat / Domestic Consumption",
+      "values": {
+        "2021": 20500,
+        "2022": 20500,
+        "2023": 20550,
+        "2024": 20500,
+        "2025": 20000,
+        "2026": 20600
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦饲用及残差",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Wheat / Feed Dom. Consumption",
+      "values": {
+        "2021": 1300,
+        "2022": 1300,
+        "2023": 1300,
+        "2024": 1300,
+        "2025": 1000,
+        "2026": 1300
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦食用、种用及工业消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Wheat / FSI Consumption",
+      "values": {
+        "2021": 19200,
+        "2022": 19200,
+        "2023": 19250,
+        "2024": 19200,
+        "2025": 19000,
+        "2026": 19300
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "玉米收获面积",
+      "unit": "千公顷",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Corn / Area Harvested",
+      "values": {
+        "2021": 800,
+        "2022": 930,
+        "2023": 930,
+        "2024": 950,
+        "2025": 920,
+        "2026": 850
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "玉米产量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Corn / Production",
+      "values": {
+        "2021": 6400,
+        "2022": 7440,
+        "2023": 7440,
+        "2024": 7200,
+        "2025": 7000,
+        "2026": 6700
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "玉米进口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Corn / Imports",
+      "values": {
+        "2021": 9633,
+        "2022": 9763,
+        "2023": 6215,
+        "2024": 8019,
+        "2025": 10564,
+        "2026": 12293
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "玉米出口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Corn / Exports",
+      "values": {
+        "2021": 10,
+        "2022": 1,
+        "2023": 1,
+        "2024": 1,
+        "2025": 1,
+        "2026": 1
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "玉米国内消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Corn / Domestic Consumption",
+      "values": {
+        "2021": 16400,
+        "2022": 17000,
+        "2023": 13700,
+        "2024": 15300,
+        "2025": 17300,
+        "2026": 18700
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "玉米饲用及残差",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Corn / Feed Dom. Consumption",
+      "values": {
+        "2021": 13900,
+        "2022": 14500,
+        "2023": 11200,
+        "2024": 12800,
+        "2025": 14700,
+        "2026": 16000
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "玉米食用、种用及工业消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Corn / FSI Consumption",
+      "values": {
+        "2021": 2500,
+        "2022": 2500,
+        "2023": 2500,
+        "2024": 2500,
+        "2025": 2600,
+        "2026": 2700
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "稻米收获面积",
+      "unit": "千公顷",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Rice, Milled / Area Harvested",
+      "values": {
+        "2021": 700,
+        "2022": 500,
+        "2023": 600,
+        "2024": 630,
+        "2025": 670,
+        "2026": 720
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。稻米数量折精米，面积按水稻计。"
+    },
+    {
+      "domain": 9,
+      "name": "稻米产量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Rice, Milled / Production",
+      "values": {
+        "2021": 4000,
+        "2022": 2900,
+        "2023": 3600,
+        "2024": 3780,
+        "2025": 3900,
+        "2026": 4200
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。稻米数量折精米，面积按水稻计。"
+    },
+    {
+      "domain": 10,
+      "name": "稻米进口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Rice, Milled / Imports",
+      "values": {
+        "2021": 232,
+        "2022": 609,
+        "2023": 392,
+        "2024": 184,
+        "2025": 160,
+        "2026": 230
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。稻米数量折精米，面积按水稻计。"
+    },
+    {
+      "domain": 10,
+      "name": "稻米出口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Rice, Milled / Exports",
+      "values": {
+        "2021": 2,
+        "2022": 10,
+        "2023": 2,
+        "2024": 60,
+        "2025": 154,
+        "2026": 105
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。稻米数量折精米，面积按水稻计。"
+    },
+    {
+      "domain": 9,
+      "name": "稻米国内消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Rice, Milled / Domestic Consumption",
+      "values": {
+        "2021": 4300,
+        "2022": 4050,
+        "2023": 4000,
+        "2024": 4050,
+        "2025": 4050,
+        "2026": 4150
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。稻米数量折精米，面积按水稻计。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦收获面积",
+      "unit": "千公顷",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Barley / Area Harvested",
+      "values": {
+        "2021": 28,
+        "2022": 22,
+        "2023": 22,
+        "2024": 22,
+        "2025": 22,
+        "2026": 22
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦产量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Barley / Production",
+      "values": {
+        "2021": 106,
+        "2022": 88,
+        "2023": 92,
+        "2024": 90,
+        "2025": 90,
+        "2026": 90
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "大麦进口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Barley / Imports",
+      "values": {
+        "2021": 7,
+        "2022": 23,
+        "2023": 4,
+        "2024": 29,
+        "2025": 18,
+        "2026": 62
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦国内消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Barley / Domestic Consumption",
+      "values": {
+        "2021": 113,
+        "2022": 111,
+        "2023": 96,
+        "2024": 119,
+        "2025": 108,
+        "2026": 152
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦饲用及残差",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Barley / Feed Dom. Consumption",
+      "values": {
+        "2021": 73,
+        "2022": 71,
+        "2023": 56,
+        "2024": 69,
+        "2025": 58,
+        "2026": 92
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦食用、种用及工业消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Barley / FSI Consumption",
+      "values": {
+        "2021": 40,
+        "2022": 40,
+        "2023": 40,
+        "2024": 50,
+        "2025": 50,
+        "2026": 60
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "高粱收获面积",
+      "unit": "千公顷",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Sorghum / Area Harvested",
+      "values": {
+        "2021": 153,
+        "2022": 151,
+        "2023": 150,
+        "2024": 150,
+        "2025": 150,
+        "2026": 150
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "高粱产量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Sorghum / Production",
+      "values": {
+        "2021": 758,
+        "2022": 794,
+        "2023": 750,
+        "2024": 780,
+        "2025": 790,
+        "2026": 780
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "高粱进口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Sorghum / Imports",
+      "values": {
+        "2021": 0,
+        "2022": 1,
+        "2023": 1,
+        "2024": 2,
+        "2025": 1,
+        "2026": 1
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "高粱出口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Sorghum / Exports",
+      "values": {
+        "2021": 0,
+        "2022": 1,
+        "2023": 1,
+        "2024": 1,
+        "2025": 1,
+        "2026": 2
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "高粱国内消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Sorghum / Domestic Consumption",
+      "values": {
+        "2021": 760,
+        "2022": 780,
+        "2023": 760,
+        "2024": 780,
+        "2025": 780,
+        "2026": 780
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "高粱饲用及残差",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Sorghum / Feed Dom. Consumption",
+      "values": {
+        "2021": 360,
+        "2022": 380,
+        "2023": 360,
+        "2024": 380,
+        "2025": 380,
+        "2026": 380
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "高粱食用、种用及工业消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Egypt / Sorghum / FSI Consumption",
+      "values": {
+        "2021": 400,
+        "2022": 400,
+        "2023": 400,
+        "2024": 400,
+        "2025": 400,
+        "2026": 400
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    }
+  ]
+}

@@ -1,0 +1,2969 @@
+{
+  "sources": [
+    {
+      "id": "pop",
+      "org": "哥伦比亚国家行政统计局（DANE）",
+      "title": "Proyecciones de población por área geográfica 2018–2070",
+      "url": "https://www.dane.gov.co/files/censo2018/proyecciones-de-poblacion/Nacional/PPED-AreaNac-2018-2070.xlsx",
+      "released": "2018 普查基准，2026-12 查阅",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "957239f522f79adaf49a2106d620b0083292297949a637aa2d4a82f4cc05bc60"
+    },
+    {
+      "id": "etup",
+      "org": "哥伦比亚国家行政统计局（DANE）",
+      "title": "Encuesta de Transporte Urbano de Pasajeros · III trimestre 2026",
+      "url": "https://www.dane.gov.co/files/operaciones/ETUP/anex-ETUP-IIItrim2026.xlsx",
+      "released": "2026-11-13",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "9f4576efe6befcc9141f464abf6764e583ca3a7c73b4ba70e9d085b6cf898e98"
+    },
+    {
+      "id": "gdp",
+      "org": "哥伦比亚国家行政统计局（DANE）",
+      "title": "Producto Interno Bruto · Producción a precios constantes · III trimestre 2026",
+      "url": "https://www.dane.gov.co/files/operaciones/PIB/anex-ProduccionConstantes-IIItrim2026.xlsx",
+      "released": "2026-11-17",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "fe9a5e7d801a8c5d6834ceda2d25dfac63b16285e0ec7329846e3dffce54757f"
+    },
+    {
+      "id": "cofog",
+      "org": "哥伦比亚国家行政统计局（DANE）",
+      "title": "Gasto del gobierno general por finalidad 2009–2025pr",
+      "url": "https://www.dane.gov.co/files/operaciones/GGF/anex-GGF-2025pr.xlsx",
+      "released": "2026-07-31",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "165a9b91777866872891fe24a60e2390a04a699bddf2da14a9a25e075f678f10"
+    },
+    {
+      "id": "clima95",
+      "org": "哥伦比亚国家行政统计局（DANE）",
+      "title": "Cuenta de Flujo de Materiales de Toda la Economía · Indicadores derivados",
+      "url": "https://www.dane.gov.co/files/operaciones/CFME/anex-CFME-2025pr.xlsx",
+      "released": "2026-11-06",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "f0721228ec10c73a3bce12e4654aeefb209ff2cbcf28db861dfed0f77ae88e21"
+    },
+    {
+      "id": "clima3",
+      "org": "哥伦比亚国家行政统计局（DANE）",
+      "title": "Cuenta Ambiental y Económica de Activos de los Recursos Minerales y Energéticos",
+      "url": "https://www.dane.gov.co/files/operaciones/CAE-ARME/anex-CAEARME-2025pr.xlsx",
+      "released": "2026-07-17",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "bac6ecd890bea06e946654f4f2ded742ef729d7c95d2f59d3be6dd7d6cdea449"
+    },
+    {
+      "id": "export3",
+      "org": "哥伦比亚国家行政统计局（DANE）",
+      "title": "Exportaciones de café, carbón, petróleo y sus derivados, ferroníquel y no tradicionales",
+      "url": "https://www.dane.gov.co/files/operaciones/EXPORTACIONES/anex-EXPORTACIONES-SerieCafeCarbonPetroleoNotradicionales-oct2026.xlsx",
+      "released": "2026-10 统计版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "21b55713438084c8412411cd814df7f47735fbec3d590f9d9c204ae8570b34b6"
+    },
+    {
+      "id": "export1",
+      "org": "哥伦比亚国家行政统计局（DANE）",
+      "title": "Exportaciones de Colombia, según países de destino · Total nacional",
+      "url": "https://www.dane.gov.co/files/operaciones/EXPORTACIONES/anex-EXPORTACIONES-SerieHistorica1970-oct2026.xlsx",
+      "released": "2026-10 统计版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "3cb0a5245cb29b9559d83ca55739239211a5d83aff955a1347b3f6a9c4979341"
+    },
+    {
+      "id": "import1",
+      "org": "哥伦比亚国家行政统计局（DANE）",
+      "title": "Importaciones de Colombia, según países de origen · Total nacional",
+      "url": "https://www.dane.gov.co/files/operaciones/IMP/anex-IMP-SerieHistoricasPais-sep2026.xlsx",
+      "released": "2026-09 统计版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "55ff2c7e554791c43ee2d3faeaeef4463d3dd0c1865790d7be02a356d126979c"
+    },
+    {
+      "id": "mode",
+      "org": "哥伦比亚交通部",
+      "title": "Plan Integral de Gestión del Cambio Climático Sector Transporte · PIGCCS Transporte",
+      "url": "https://mintransporte.gov.co/info/mintransporte/media/anexos/tA1h2KJs.pdf",
+      "released": "含 2024 年数据版本",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "truck",
+      "org": "哥伦比亚交通部",
+      "title": "Colombia movilizó más de 151 millones de toneladas de carga en 2025 y creció 3,7%",
+      "url": "https://mintransporte.gov.co/publicaciones/12268/mintransporte-colombia-movilizo-mas-de-151-millones-de-toneladas-de-carga-en-2025-y-crecio-37/",
+      "released": "2026-02-12",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "oldports",
+      "org": "哥伦比亚运输监管局",
+      "title": "Histórico movimiento de carga 2017–2024",
+      "url": "https://www.supertransporte.gov.co/documentos/2025/noviembre/Puertos_12/Historico_2017-2024.xlsx",
+      "released": "2025-02-26 数据快照",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "ee219928cd11d1053d0ac0026c1d796bc5ac3d64e7d66b80bdf06a5d42a4ba40"
+    },
+    {
+      "id": "ports",
+      "org": "哥伦比亚运输监管局",
+      "title": "Boletín Estadístico Tráfico Portuario en Colombia · enero–diciembre 2025",
+      "url": "https://www.supertransporte.gov.co/documentos/2026/Febrero/Puertos_25/BOLETIN_TRAFICO_ANUAL_Rev_DELEG_250226_ok.pdf",
+      "released": "2026-02",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "0a7003d0b22b585749e96d8653397a73d3df8ff365e5e16c13f9eb662c966af7"
+    },
+    {
+      "id": "ports26",
+      "org": "哥伦比亚运输监管局",
+      "title": "Boletín Estadístico Tráfico Portuario en Colombia · enero–junio 2026",
+      "url": "https://www.supertransporte.gov.co/documentos/2026/Agosto/DelegadaPuertos_31/BOLETIN_ESTADISTICO_TRAFICO_PORTUARIO_EN_COLOMBIA_I_SEMESTRE_2026.pdf",
+      "released": "2026-08",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "1fa1a0dbe302b5214baba32b3d5d2f7e608dcee2e7271634ed7b845f0e4b7597"
+    },
+    {
+      "id": "air",
+      "org": "哥伦比亚国家职业培训局（SENA）转引民航局",
+      "title": "Total de pasajeros aéreos en Colombia (2022–2025)",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocUniqueIdentifier=&DocumentId=892297242&InCommunity=False&InPaymentGateway=False",
+      "released": "2025 年数据表，2026 年查阅",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "apc",
+      "org": "哥伦比亚总统国际合作署（APC-Colombia）",
+      "title": "Informe de Gestión Consolidado 2025",
+      "url": "https://www.apccolombia.gov.co/sites/default/files/2026-01/Informe_de%20_Gestio%CC%81n_Consolidado_2025%20APC-Colombia%20V1.pdf",
+      "released": "2026-01",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "9d2f0fedc9e6e6a37c18e50ffca794ea0a802b4959097ec7c4e15bbfc5c93da7"
+    },
+    {
+      "id": "iota",
+      "org": "哥伦比亚总统府，转引 Findeter 进度",
+      "title": "En 97% avanza reconstrucción de viviendas afectadas por el huracán Iota",
+      "url": "https://petro.presidencia.gov.co/prensa/Paginas/En-97-avanza-reconstruccion-de-viviendas-afectadas-por-el-huracan-Iota-221213.aspx",
+      "released": "2022-12-13",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "quakes",
+      "org": "哥伦比亚住房、城市和领土部",
+      "title": "De la emergencia a las llaves en cuatro meses",
+      "url": "https://minvivienda.gov.co/sala-de-prensa/de-la-emergencia-las-llaves-en-cuatro-meses-la-reconstruccion-ya-tiene-reglas-programas-y-familias-estrenando-casa",
+      "released": "2026-12-10",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "min",
+      "org": "哥伦比亚信息技术和通信部",
+      "title": "Boletín trimestral del sector TIC · cuarto trimestre de 2025",
+      "url": "https://colombiatic.mintic.gov.co/679/articles-437023_archivo_pdf.pdf",
+      "released": "2026-03 数据版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "psd",
+      "org": "美国农业部海外农业局（USDA FAS）",
+      "title": "Production, Supply and Distribution · Grains and Pulses",
+      "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_grains_pulses_csv.zip",
+      "released": "2026-12 数据库快照，各项修订期不同",
+      "terms": "美国联邦农业统计，摘取本国供需估计值，注明 USDA FAS 和版本，不转载外部附表。",
+      "sha256": "cf7d44ea59f618f3175456e4be22c4255c682095cd65ef380055b667a7dab500"
+    }
+  ],
+  "series": [
+    {
+      "domain": 2,
+      "name": "全国人口",
+      "unit": "人",
+      "source": "pop",
+      "period": "年度",
+      "kind": "官方人口推计",
+      "locator": "PobNacionalxÁrea · Total",
+      "values": {
+        "2021": 51115637,
+        "2022": 51643565,
+        "2023": 52117067,
+        "2024": 52613753,
+        "2025": 53057212,
+        "2026": 53399171
+      },
+      "note": "按 DANE 行政地域分类及人口推计。行政中心以外仍包括集中聚落。"
+    },
+    {
+      "domain": 2,
+      "name": "市镇行政中心人口",
+      "unit": "人",
+      "source": "pop",
+      "period": "年度",
+      "kind": "官方人口推计",
+      "locator": "PobNacionalxÁrea · Cabecera",
+      "values": {
+        "2021": 38710371,
+        "2022": 39130235,
+        "2023": 39507801,
+        "2024": 39903699,
+        "2025": 40257670,
+        "2026": 40529928
+      },
+      "note": "按 DANE 行政地域分类及人口推计。行政中心以外仍包括集中聚落。"
+    },
+    {
+      "domain": 2,
+      "name": "其他聚落及分散乡村人口",
+      "unit": "人",
+      "source": "pop",
+      "period": "年度",
+      "kind": "官方人口推计",
+      "locator": "PobNacionalxÁrea · Centros Poblados y Rural Disperso",
+      "values": {
+        "2021": 12405266,
+        "2022": 12513330,
+        "2023": 12609266,
+        "2024": 12710054,
+        "2025": 12799542,
+        "2026": 12869243
+      },
+      "note": "按 DANE 行政地域分类及人口推计。行政中心以外仍包括集中聚落。"
+    },
+    {
+      "domain": 2,
+      "name": "第三季度城市公共交通月均登记车辆",
+      "unit": "辆",
+      "source": "etup",
+      "period": "第三季度",
+      "kind": "城市样本，含暂定值",
+      "locator": "Anexo 1.1 · 行 9 · 4 至 9 列",
+      "values": {
+        "2021": 36983,
+        "2022": 35774.333,
+        "2023": 35391.667,
+        "2024": 35002,
+        "2025": 34198,
+        "2026": 33900.333
+      },
+      "note": "调查覆盖的城市和都市区合计。车辆为季度内月均，客运量为季度累计。"
+    },
+    {
+      "domain": 2,
+      "name": "第三季度城市公共交通月均运营车辆",
+      "unit": "辆",
+      "source": "etup",
+      "period": "第三季度",
+      "kind": "城市样本，含暂定值",
+      "locator": "Anexo 1.1 · 行 9 · 14 至 19 列",
+      "values": {
+        "2021": 28287,
+        "2022": 28389.667,
+        "2023": 28600,
+        "2024": 29166,
+        "2025": 28412,
+        "2026": 27635.333
+      },
+      "note": "调查覆盖的城市和都市区合计。车辆为季度内月均，客运量为季度累计。"
+    },
+    {
+      "domain": 2,
+      "name": "第三季度城市公共交通客运量",
+      "unit": "千人次",
+      "source": "etup",
+      "period": "第三季度",
+      "kind": "城市样本，含暂定值",
+      "locator": "Anexo 1.1 · 行 9 · 24 至 29 列",
+      "values": {
+        "2021": 600393.889,
+        "2022": 768379.226,
+        "2023": 788837.277,
+        "2024": 789509.461,
+        "2025": 780810.362,
+        "2026": 705883.727
+      },
+      "note": "调查覆盖的城市和都市区合计。车辆为季度内月均，客运量为季度累计。"
+    },
+    {
+      "domain": 4,
+      "name": "第三季度传统公交月均登记车辆",
+      "unit": "辆",
+      "source": "etup",
+      "period": "第三季度",
+      "kind": "城市样本，含暂定值",
+      "locator": "Anexo 2.1 · 行 9 · 4 至 9 列",
+      "values": {
+        "2021": 22238.667,
+        "2022": 20096,
+        "2023": 19677,
+        "2024": 19744,
+        "2025": 19135.333,
+        "2026": 18826.667
+      },
+      "note": "调查覆盖的城市和都市区合计。车辆为季度内月均，客运量为季度累计。"
+    },
+    {
+      "domain": 4,
+      "name": "第三季度传统公交月均运营车辆",
+      "unit": "辆",
+      "source": "etup",
+      "period": "第三季度",
+      "kind": "城市样本，含暂定值",
+      "locator": "Anexo 2.1 · 行 9 · 14 至 19 列",
+      "values": {
+        "2021": 15827.333,
+        "2022": 14646,
+        "2023": 14794.667,
+        "2024": 15399.667,
+        "2025": 14663,
+        "2026": 14110.333
+      },
+      "note": "调查覆盖的城市和都市区合计。车辆为季度内月均，客运量为季度累计。"
+    },
+    {
+      "domain": 4,
+      "name": "第三季度传统公交客运量",
+      "unit": "千人次",
+      "source": "etup",
+      "period": "第三季度",
+      "kind": "城市样本，含暂定值",
+      "locator": "Anexo 2.1 · 行 9 · 24 至 29 列",
+      "values": {
+        "2021": 236338.952,
+        "2022": 249442.256,
+        "2023": 248464.03,
+        "2024": 254075.669,
+        "2025": 240252.385,
+        "2026": 214852.682
+      },
+      "note": "调查覆盖的城市和都市区合计。车辆为季度内月均，客运量为季度累计。"
+    },
+    {
+      "domain": 2,
+      "name": "第三季度综合公交、地铁及缆车月均登记车辆",
+      "unit": "辆",
+      "source": "etup",
+      "period": "第三季度",
+      "kind": "城市样本，含暂定值",
+      "locator": "Anexo 3.1 · 行 9 · 4 至 9 列",
+      "values": {
+        "2021": 14744.333,
+        "2022": 15678.333,
+        "2023": 15714.667,
+        "2024": 15258,
+        "2025": 15062.667,
+        "2026": 15073.667
+      },
+      "note": "调查覆盖的城市和都市区合计。车辆为季度内月均，客运量为季度累计。"
+    },
+    {
+      "domain": 2,
+      "name": "第三季度综合公交、地铁及缆车月均运营车辆",
+      "unit": "辆",
+      "source": "etup",
+      "period": "第三季度",
+      "kind": "城市样本，含暂定值",
+      "locator": "Anexo 3.1 · 行 9 · 14 至 19 列",
+      "values": {
+        "2021": 12459.667,
+        "2022": 13743.667,
+        "2023": 13805.333,
+        "2024": 13766.333,
+        "2025": 13749,
+        "2026": 13525
+      },
+      "note": "调查覆盖的城市和都市区合计。车辆为季度内月均，客运量为季度累计。"
+    },
+    {
+      "domain": 2,
+      "name": "第三季度综合公交、地铁及缆车客运量",
+      "unit": "千人次",
+      "source": "etup",
+      "period": "第三季度",
+      "kind": "城市样本，含暂定值",
+      "locator": "Anexo 3.1 · 行 9 · 24 至 29 列",
+      "values": {
+        "2021": 364054.937,
+        "2022": 518936.97,
+        "2023": 540373.247,
+        "2024": 535433.792,
+        "2025": 540557.977,
+        "2026": 491031.045
+      },
+      "note": "调查覆盖的城市和都市区合计。车辆为季度内月均，客运量为季度累计。"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府一般公共服务支出",
+      "unit": "十亿哥伦比亚比索",
+      "source": "cofog",
+      "period": "自然年",
+      "kind": "财政统计，含初值",
+      "locator": "Cuadro 1 · 行 9",
+      "values": {
+        "2021": 26020,
+        "2022": 30229,
+        "2023": 34535,
+        "2024": 37059,
+        "2025": 43335
+      },
+      "note": "当年价格，一般政府按职能划分，债务服务另列。2024 年暂定，2025 年初值。"
+    },
+    {
+      "domain": 13,
+      "name": "一般政府国防支出",
+      "unit": "十亿哥伦比亚比索",
+      "source": "cofog",
+      "period": "自然年",
+      "kind": "财政统计，含初值",
+      "locator": "Cuadro 1 · 行 10",
+      "values": {
+        "2021": 11831,
+        "2022": 14121,
+        "2023": 15703,
+        "2024": 18840,
+        "2025": 20406
+      },
+      "note": "当年价格，一般政府按职能划分，债务服务另列。2024 年暂定，2025 年初值。"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府公共秩序与安全支出",
+      "unit": "十亿哥伦比亚比索",
+      "source": "cofog",
+      "period": "自然年",
+      "kind": "财政统计，含初值",
+      "locator": "Cuadro 1 · 行 11",
+      "values": {
+        "2021": 25704,
+        "2022": 28209,
+        "2023": 32454,
+        "2024": 34190,
+        "2025": 38014
+      },
+      "note": "当年价格，一般政府按职能划分，债务服务另列。2024 年暂定，2025 年初值。"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府经济事务支出",
+      "unit": "十亿哥伦比亚比索",
+      "source": "cofog",
+      "period": "自然年",
+      "kind": "财政统计，含初值",
+      "locator": "Cuadro 1 · 行 12",
+      "values": {
+        "2021": 42031,
+        "2022": 82794,
+        "2023": 80479,
+        "2024": 54242,
+        "2025": 60155
+      },
+      "note": "当年价格，一般政府按职能划分，债务服务另列。2024 年暂定，2025 年初值。"
+    },
+    {
+      "domain": 1,
+      "name": "一般政府环境保护支出",
+      "unit": "十亿哥伦比亚比索",
+      "source": "cofog",
+      "period": "自然年",
+      "kind": "财政统计，含初值",
+      "locator": "Cuadro 1 · 行 13",
+      "values": {
+        "2021": 7265,
+        "2022": 8025,
+        "2023": 9486,
+        "2024": 11721,
+        "2025": 12482
+      },
+      "note": "当年价格，一般政府按职能划分，债务服务另列。2024 年暂定，2025 年初值。"
+    },
+    {
+      "domain": 2,
+      "name": "一般政府住房与相关服务支出",
+      "unit": "十亿哥伦比亚比索",
+      "source": "cofog",
+      "period": "自然年",
+      "kind": "财政统计，含初值",
+      "locator": "Cuadro 1 · 行 14",
+      "values": {
+        "2021": 7050,
+        "2022": 7288,
+        "2023": 8661,
+        "2024": 8874,
+        "2025": 9846
+      },
+      "note": "当年价格，一般政府按职能划分，债务服务另列。2024 年暂定，2025 年初值。"
+    },
+    {
+      "domain": 14,
+      "name": "一般政府卫生支出",
+      "unit": "十亿哥伦比亚比索",
+      "source": "cofog",
+      "period": "自然年",
+      "kind": "财政统计，含初值",
+      "locator": "Cuadro 1 · 行 15",
+      "values": {
+        "2021": 80898,
+        "2022": 87833,
+        "2023": 101763,
+        "2024": 111311,
+        "2025": 123498
+      },
+      "note": "当年价格，一般政府按职能划分，债务服务另列。2024 年暂定，2025 年初值。"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府文体休闲等支出",
+      "unit": "十亿哥伦比亚比索",
+      "source": "cofog",
+      "period": "自然年",
+      "kind": "财政统计，含初值",
+      "locator": "Cuadro 1 · 行 16",
+      "values": {
+        "2021": 8334,
+        "2022": 9605,
+        "2023": 11067,
+        "2024": 10865,
+        "2025": 13412
+      },
+      "note": "当年价格，一般政府按职能划分，债务服务另列。2024 年暂定，2025 年初值。"
+    },
+    {
+      "domain": 2,
+      "name": "一般政府教育支出",
+      "unit": "十亿哥伦比亚比索",
+      "source": "cofog",
+      "period": "自然年",
+      "kind": "财政统计，含初值",
+      "locator": "Cuadro 1 · 行 17",
+      "values": {
+        "2021": 45566,
+        "2022": 50372,
+        "2023": 58783,
+        "2024": 63598,
+        "2025": 76994
+      },
+      "note": "当年价格，一般政府按职能划分，债务服务另列。2024 年暂定，2025 年初值。"
+    },
+    {
+      "domain": 14,
+      "name": "一般政府社会保护支出",
+      "unit": "十亿哥伦比亚比索",
+      "source": "cofog",
+      "period": "自然年",
+      "kind": "财政统计，含初值",
+      "locator": "Cuadro 1 · 行 18",
+      "values": {
+        "2021": 123783,
+        "2022": 122775,
+        "2023": 147938,
+        "2024": 181671,
+        "2025": 199663
+      },
+      "note": "当年价格，一般政府按职能划分，债务服务另列。2024 年暂定，2025 年初值。"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府债务服务支出",
+      "unit": "十亿哥伦比亚比索",
+      "source": "cofog",
+      "period": "自然年",
+      "kind": "财政统计，含初值",
+      "locator": "Cuadro 1 · 行 19",
+      "values": {
+        "2021": 46016,
+        "2022": 69832,
+        "2023": 79368,
+        "2024": 74790,
+        "2025": 93014
+      },
+      "note": "当年价格，一般政府按职能划分，债务服务另列。2024 年暂定，2025 年初值。"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府总支出",
+      "unit": "十亿哥伦比亚比索",
+      "source": "cofog",
+      "period": "自然年",
+      "kind": "财政统计，含初值",
+      "locator": "Cuadro 1 · 行 20",
+      "values": {
+        "2021": 424498,
+        "2022": 511083,
+        "2023": 580237,
+        "2024": 607161,
+        "2025": 690819
+      },
+      "note": "当年价格，一般政府按职能划分，债务服务另列。2024 年暂定，2025 年初值。"
+    },
+    {
+      "domain": 1,
+      "name": "国内材料提取量",
+      "unit": "吨",
+      "source": "clima95",
+      "period": "自然年",
+      "kind": "环境账户，含初值",
+      "locator": "Cuadro 4 · 行 11",
+      "values": {
+        "2021": 650798023.3429,
+        "2022": 652372796.0417,
+        "2023": 694436188.4783,
+        "2024": 707658221.2587,
+        "2025": 588353472.1333
+      },
+      "note": "DANE 环境经济账户，材料实物贸易按进口减出口，不能等同海关货值差额。矿物以原表计量单位为准。"
+    },
+    {
+      "domain": 10,
+      "name": "材料进口量",
+      "unit": "吨",
+      "source": "clima95",
+      "period": "自然年",
+      "kind": "环境账户，含初值",
+      "locator": "Cuadro 4 · 行 12",
+      "values": {
+        "2021": 40420583.0556,
+        "2022": 43436654.2486,
+        "2023": 40913869.0273,
+        "2024": 44574549.4501,
+        "2025": 48896001.9018
+      },
+      "note": "DANE 环境经济账户，材料实物贸易按进口减出口，不能等同海关货值差额。矿物以原表计量单位为准。"
+    },
+    {
+      "domain": 10,
+      "name": "材料出口量",
+      "unit": "吨",
+      "source": "clima95",
+      "period": "自然年",
+      "kind": "环境账户，含初值",
+      "locator": "Cuadro 4 · 行 13",
+      "values": {
+        "2021": 106457075.6707,
+        "2022": 107179637.5607,
+        "2023": 108702750.6263,
+        "2024": 109977549.3288,
+        "2025": 98669485.0495
+      },
+      "note": "DANE 环境经济账户，材料实物贸易按进口减出口，不能等同海关货值差额。矿物以原表计量单位为准。"
+    },
+    {
+      "domain": 1,
+      "name": "材料直接投入量",
+      "unit": "吨",
+      "source": "clima95",
+      "period": "自然年",
+      "kind": "环境账户，含初值",
+      "locator": "Cuadro 4 · 行 14",
+      "values": {
+        "2021": 691218606.3985,
+        "2022": 695809450.2902,
+        "2023": 735350057.5057,
+        "2024": 752232770.7088,
+        "2025": 637249474.0351
+      },
+      "note": "DANE 环境经济账户，材料实物贸易按进口减出口，不能等同海关货值差额。矿物以原表计量单位为准。"
+    },
+    {
+      "domain": 10,
+      "name": "材料实物贸易差额",
+      "unit": "吨",
+      "source": "clima95",
+      "period": "自然年",
+      "kind": "环境账户，含初值",
+      "locator": "Cuadro 4 · 行 15",
+      "values": {
+        "2021": -66036492.6151,
+        "2022": -63742983.3121,
+        "2023": -67788881.599,
+        "2024": -65402999.8788,
+        "2025": -49773483.1476
+      },
+      "note": "DANE 环境经济账户，材料实物贸易按进口减出口，不能等同海关货值差额。矿物以原表计量单位为准。"
+    },
+    {
+      "domain": 1,
+      "name": "国内材料消费量",
+      "unit": "吨",
+      "source": "clima95",
+      "period": "自然年",
+      "kind": "环境账户，含初值",
+      "locator": "Cuadro 4 · 行 16",
+      "values": {
+        "2021": 584761530.7278,
+        "2022": 588629812.7295,
+        "2023": 626647306.8793,
+        "2024": 642255221.38,
+        "2025": 538579988.9857
+      },
+      "note": "DANE 环境经济账户，材料实物贸易按进口减出口，不能等同海关货值差额。矿物以原表计量单位为准。"
+    },
+    {
+      "domain": 1,
+      "name": "人均材料消费量",
+      "unit": "吨/人",
+      "source": "clima95",
+      "period": "自然年",
+      "kind": "环境账户，含初值",
+      "locator": "Cuadro 4 · 行 17",
+      "values": {
+        "2021": 11.44,
+        "2022": 11.3979,
+        "2023": 12.0238,
+        "2024": 12.207,
+        "2025": 10.1509
+      },
+      "note": "DANE 环境经济账户，材料实物贸易按进口减出口，不能等同海关货值差额。矿物以原表计量单位为准。"
+    },
+    {
+      "domain": 7,
+      "name": "煤炭开采量",
+      "unit": "百万吨",
+      "source": "clima3",
+      "period": "自然年",
+      "kind": "环境账户，含初值",
+      "locator": "Cuadro 1 · 行 8",
+      "values": {
+        "2021": 64.3268,
+        "2022": 67.8537,
+        "2023": 69.6138,
+        "2024": 62.9242,
+        "2025": 55.357
+      },
+      "note": "DANE 环境经济账户，材料实物贸易按进口减出口，不能等同海关货值差额。矿物以原表计量单位为准。"
+    },
+    {
+      "domain": 7,
+      "name": "原油开采量",
+      "unit": "百万桶",
+      "source": "clima3",
+      "period": "自然年",
+      "kind": "环境账户，含初值",
+      "locator": "Cuadro 1 · 行 9",
+      "values": {
+        "2021": 269,
+        "2022": 275,
+        "2023": 284,
+        "2024": 283,
+        "2025": 272
+      },
+      "note": "DANE 环境经济账户，材料实物贸易按进口减出口，不能等同海关货值差额。矿物以原表计量单位为准。"
+    },
+    {
+      "domain": 7,
+      "name": "天然气开采量",
+      "unit": "十亿立方英尺",
+      "source": "clima3",
+      "period": "自然年",
+      "kind": "环境账户，含初值",
+      "locator": "Cuadro 1 · 行 10",
+      "values": {
+        "2021": 461.1713,
+        "2022": 456.1452,
+        "2023": 445.958,
+        "2024": 407.113,
+        "2025": 345.3821
+      },
+      "note": "DANE 环境经济账户，材料实物贸易按进口减出口，不能等同海关货值差额。矿物以原表计量单位为准。"
+    },
+    {
+      "domain": 8,
+      "name": "铁矿开采量",
+      "unit": "千吨",
+      "source": "clima3",
+      "period": "自然年",
+      "kind": "环境账户，含初值",
+      "locator": "Cuadro 1 · 行 11",
+      "values": {
+        "2021": 750.3815,
+        "2022": 497.6467,
+        "2023": 652.7568,
+        "2024": 516.8204,
+        "2025": 717.6983
+      },
+      "note": "DANE 环境经济账户，材料实物贸易按进口减出口，不能等同海关货值差额。矿物以原表计量单位为准。"
+    },
+    {
+      "domain": 8,
+      "name": "铜矿开采量",
+      "unit": "千吨",
+      "source": "clima3",
+      "period": "自然年",
+      "kind": "环境账户，含初值",
+      "locator": "Cuadro 1 · 行 12",
+      "values": {
+        "2021": 8.1937,
+        "2022": 6.8159,
+        "2023": 6.0054,
+        "2024": 5.9746,
+        "2025": 4.1859
+      },
+      "note": "DANE 环境经济账户，材料实物贸易按进口减出口，不能等同海关货值差额。矿物以原表计量单位为准。"
+    },
+    {
+      "domain": 8,
+      "name": "镍矿开采量",
+      "unit": "千吨",
+      "source": "clima3",
+      "period": "自然年",
+      "kind": "环境账户，含初值",
+      "locator": "Cuadro 1 · 行 13",
+      "values": {
+        "2021": 38.293,
+        "2022": 41.808,
+        "2023": 38.701,
+        "2024": 40.178,
+        "2025": 36.416
+      },
+      "note": "DANE 环境经济账户，材料实物贸易按进口减出口，不能等同海关货值差额。矿物以原表计量单位为准。"
+    },
+    {
+      "domain": 11,
+      "name": "国内生产总值实际总量",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 1 · Datos originales · 行 29",
+      "values": {
+        "2021": 906243.0,
+        "2022": 972655.0,
+        "2023": 980843.0,
+        "2024": 995490.0,
+        "2025": 1021072.924
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 11,
+      "name": "前三季度国内生产总值实际总量",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 1 · Datos originales · 行 29",
+      "values": {
+        "2021": 654725.19,
+        "2022": 715127.835,
+        "2023": 721616.838,
+        "2024": 729505.118,
+        "2025": 749537.602,
+        "2026": 764924.793
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 8,
+      "name": "制造业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 1 · Datos originales · 行 17",
+      "values": {
+        "2021": 107066.0,
+        "2022": 115802.0,
+        "2023": 113925.0,
+        "2024": 111003.0,
+        "2025": 113083.046
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 8,
+      "name": "前三季度制造业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 1 · Datos originales · 行 17",
+      "values": {
+        "2021": 77875.904,
+        "2022": 85801.875,
+        "2023": 84984.866,
+        "2024": 82178.869,
+        "2025": 83913.194,
+        "2026": 84819.97
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 11,
+      "name": "建筑业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 1 · Datos originales · 行 19",
+      "values": {
+        "2021": 41039.0,
+        "2022": 43765.0,
+        "2023": 42412.0,
+        "2024": 42448.0,
+        "2025": 41320.334
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 11,
+      "name": "前三季度建筑业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 1 · Datos originales · 行 19",
+      "values": {
+        "2021": 29779.615,
+        "2022": 32618.654,
+        "2023": 31453.125,
+        "2024": 31610.386,
+        "2025": 30569.361,
+        "2026": 30357.013
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 11,
+      "name": "金融保险业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 1 · Datos originales · 行 22",
+      "values": {
+        "2021": 44003.0,
+        "2022": 46940.0,
+        "2023": 51135.0,
+        "2024": 51684.0,
+        "2025": 53112.342
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 11,
+      "name": "前三季度金融保险业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 1 · Datos originales · 行 22",
+      "values": {
+        "2021": 32616.308,
+        "2022": 34550.781,
+        "2023": 37930.252,
+        "2024": 38543.07,
+        "2025": 39903.679,
+        "2026": 40734.85
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 12,
+      "name": "信息通信业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 1 · Datos originales · 行 21",
+      "values": {
+        "2021": 27210.0,
+        "2022": 30564.0,
+        "2023": 31034.0,
+        "2024": 30969.0,
+        "2025": 31286.883
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 12,
+      "name": "前三季度信息通信业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 1 · Datos originales · 行 21",
+      "values": {
+        "2021": 19308.881,
+        "2022": 22505.483,
+        "2023": 22667.757,
+        "2024": 22530.881,
+        "2025": 22934.441,
+        "2026": 22817.003
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 9,
+      "name": "农林牧渔业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 15",
+      "values": {
+        "2021": 57968.0,
+        "2022": 57442.0,
+        "2023": 58389.0,
+        "2024": 61967.0,
+        "2025": 63894.791
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 9,
+      "name": "前三季度农林牧渔业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 15",
+      "values": {
+        "2021": 43209.997,
+        "2022": 43167.156,
+        "2023": 43297.047,
+        "2024": 46018.995,
+        "2025": 48007.272,
+        "2026": 46035.702
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 9,
+      "name": "咖啡种植业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 17",
+      "values": {
+        "2021": 5140.0,
+        "2022": 4232.0,
+        "2023": 4399.0,
+        "2024": 5113.0,
+        "2025": 5000.924
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 9,
+      "name": "前三季度咖啡种植业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 17",
+      "values": {
+        "2021": 3734.771,
+        "2022": 3132.204,
+        "2023": 3068.433,
+        "2024": 3432.435,
+        "2025": 3670.526,
+        "2026": 3268.684
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 9,
+      "name": "畜牧业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 18",
+      "values": {
+        "2021": 15223.0,
+        "2022": 15300.0,
+        "2023": 15125.0,
+        "2024": 16017.0,
+        "2025": 17320.411
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 9,
+      "name": "前三季度畜牧业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 18",
+      "values": {
+        "2021": 11283.812,
+        "2022": 11421.695,
+        "2023": 11165.565,
+        "2024": 11773.251,
+        "2025": 12764.627,
+        "2026": 13309.684
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 9,
+      "name": "渔业与水产养殖实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 20",
+      "values": {
+        "2021": 2059.0,
+        "2022": 2325.0,
+        "2023": 2331.0,
+        "2024": 2336.0,
+        "2025": 2598.039
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 9,
+      "name": "前三季度渔业与水产养殖实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 20",
+      "values": {
+        "2021": 1472.283,
+        "2022": 1533.512,
+        "2023": 1658.376,
+        "2024": 1692.117,
+        "2025": 2095.321,
+        "2026": 1452.4
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 8,
+      "name": "食品饮料烟草业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 27",
+      "values": {
+        "2021": 30075.0,
+        "2022": 32252.0,
+        "2023": 32057.0,
+        "2024": 32379.0,
+        "2025": 33458.196
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 8,
+      "name": "前三季度食品饮料烟草业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 27",
+      "values": {
+        "2021": 21917.226,
+        "2022": 23882.133,
+        "2023": 23944.848,
+        "2024": 23834.691,
+        "2025": 24866.209,
+        "2026": 25248.901
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 8,
+      "name": "乳制品制造业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 30",
+      "values": {
+        "2021": 3127.0,
+        "2022": 3159.0,
+        "2023": 2981.0,
+        "2024": 3046.0,
+        "2025": 3285.584
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 8,
+      "name": "前三季度乳制品制造业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 30",
+      "values": {
+        "2021": 2343.338,
+        "2022": 2400.421,
+        "2023": 2258.823,
+        "2024": 2259.733,
+        "2025": 2467.964,
+        "2026": 2559.901
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 8,
+      "name": "电气电子及光学设备制造业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 51",
+      "values": {
+        "2021": 2318.0,
+        "2022": 2618.0,
+        "2023": 2637.0,
+        "2024": 2719.0,
+        "2025": 2860.753
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 8,
+      "name": "前三季度电气电子及光学设备制造业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 51",
+      "values": {
+        "2021": 1685.16,
+        "2022": 1956.63,
+        "2023": 1939.633,
+        "2024": 2002.255,
+        "2025": 2152.035,
+        "2026": 2085.448
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 8,
+      "name": "汽车及其他运输设备制造业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 53",
+      "values": {
+        "2021": 2171.0,
+        "2022": 2718.0,
+        "2023": 2004.0,
+        "2024": 1898.0,
+        "2025": 2236.925
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 8,
+      "name": "前三季度汽车及其他运输设备制造业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 53",
+      "values": {
+        "2021": 1605.556,
+        "2022": 1975.732,
+        "2023": 1553.4,
+        "2024": 1388.616,
+        "2025": 1616.105,
+        "2026": 1871.495
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 7,
+      "name": "电力业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 58",
+      "values": {
+        "2021": 16295.0,
+        "2022": 16930.0,
+        "2023": 17688.0,
+        "2024": 18178.0,
+        "2025": 18549.861
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 7,
+      "name": "前三季度电力业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 58",
+      "values": {
+        "2021": 12069.396,
+        "2022": 12639.326,
+        "2023": 13146.237,
+        "2024": 13624.215,
+        "2025": 13810.598,
+        "2026": 14608.541
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 1,
+      "name": "取水净水供水业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 61",
+      "values": {
+        "2021": 2324.0,
+        "2022": 2368.0,
+        "2023": 2421.0,
+        "2024": 2395.0,
+        "2025": 2427.133
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 1,
+      "name": "前三季度取水净水供水业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 61",
+      "values": {
+        "2021": 1741.796,
+        "2022": 1774.696,
+        "2023": 1809.261,
+        "2024": 1802.805,
+        "2025": 1809.534,
+        "2026": 1874.787
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 1,
+      "name": "材料回收业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 63",
+      "values": {
+        "2021": 1371.0,
+        "2022": 1483.0,
+        "2023": 1470.0,
+        "2024": 1547.0,
+        "2025": 1439.238
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 1,
+      "name": "前三季度材料回收业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 63",
+      "values": {
+        "2021": 999.177,
+        "2022": 1101.19,
+        "2023": 1102.103,
+        "2024": 1168.336,
+        "2025": 1085.257,
+        "2026": 1025.658
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 10,
+      "name": "运输仓储业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 73",
+      "values": {
+        "2021": 40654.0,
+        "2022": 48072.0,
+        "2023": 48358.0,
+        "2024": 48690.0,
+        "2025": 49775.562
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 10,
+      "name": "前三季度运输仓储业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 73",
+      "values": {
+        "2021": 28968.883,
+        "2022": 35528.67,
+        "2023": 36003.073,
+        "2024": 35790.129,
+        "2025": 37036.008,
+        "2026": 36896.554
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 10,
+      "name": "陆路与管道运输业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 74",
+      "values": {
+        "2021": 26795.0,
+        "2022": 30626.0,
+        "2023": 31495.0,
+        "2024": 31529.0,
+        "2025": 31811.564
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 10,
+      "name": "前三季度陆路与管道运输业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 74",
+      "values": {
+        "2021": 19379.945,
+        "2022": 22671.255,
+        "2023": 23376.436,
+        "2024": 23279.694,
+        "2025": 23644.547,
+        "2026": 23686.017
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 5,
+      "name": "水运业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 75",
+      "values": {
+        "2021": 233.0,
+        "2022": 252.0,
+        "2023": 257.0,
+        "2024": 221.0,
+        "2025": 207.102
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 5,
+      "name": "前三季度水运业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 75",
+      "values": {
+        "2021": 179.813,
+        "2022": 187.914,
+        "2023": 193.34,
+        "2024": 153.528,
+        "2025": 163.127,
+        "2026": 102.153
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 6,
+      "name": "航空运输业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 76",
+      "values": {
+        "2021": 4133.0,
+        "2022": 6856.0,
+        "2023": 6922.0,
+        "2024": 7227.0,
+        "2025": 7684.741
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 6,
+      "name": "前三季度航空运输业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 76",
+      "values": {
+        "2021": 2616.479,
+        "2022": 5059.721,
+        "2023": 5155.495,
+        "2024": 5244.968,
+        "2025": 5701.055,
+        "2026": 5798.092
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 10,
+      "name": "仓储及运输辅助业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 77",
+      "values": {
+        "2021": 8147.0,
+        "2022": 9639.0,
+        "2023": 9054.0,
+        "2024": 9103.0,
+        "2025": 9521.506
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 10,
+      "name": "前三季度仓储及运输辅助业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 77",
+      "values": {
+        "2021": 5755.779,
+        "2022": 7098.778,
+        "2023": 6829.033,
+        "2024": 6662.748,
+        "2025": 7139.074,
+        "2026": 6904.2
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 12,
+      "name": "邮政快递业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "自然年",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 78",
+      "values": {
+        "2021": 1119.0,
+        "2022": 1186.0,
+        "2023": 1100.0,
+        "2024": 1171.0,
+        "2025": 1224.568
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 12,
+      "name": "前三季度邮政快递业实际增加值",
+      "unit": "十亿链式哥伦比亚比索",
+      "source": "gdp",
+      "period": "1 至 9 月",
+      "kind": "季度汇总，含初值",
+      "locator": "Cuadro 3 · Datos originales · 行 78",
+      "values": {
+        "2021": 791.728,
+        "2022": 866.896,
+        "2023": 802.106,
+        "2024": 835.852,
+        "2025": 885.284,
+        "2026": 935.5
+      },
+      "note": "2015 年参照的链式物量，未季调季度加总。不同部门链式值不能直接加总。"
+    },
+    {
+      "domain": 10,
+      "name": "咖啡出口额",
+      "unit": "百万美元",
+      "source": "export3",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 3 列月行",
+      "values": {
+        "2021": 3091.838,
+        "2022": 3962.32,
+        "2023": 2791.95,
+        "2024": 3393.409,
+        "2025": 5788.222
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "咖啡出口量",
+      "unit": "吨",
+      "source": "export3",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 4 列月行",
+      "values": {
+        "2021": 685073.315,
+        "2022": 624807.673,
+        "2023": 575803.525,
+        "2024": 647961.723,
+        "2025": 734289.122
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "前十个月咖啡出口额",
+      "unit": "百万美元",
+      "source": "export3",
+      "period": "1 至 10 月",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 3 列月行",
+      "values": {
+        "2021": 2422.746,
+        "2022": 3344.416,
+        "2023": 2258.067,
+        "2024": 2636.334,
+        "2025": 4703.735,
+        "2026": 4305.192
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "前十个月咖啡出口量",
+      "unit": "吨",
+      "source": "export3",
+      "period": "1 至 10 月",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 4 列月行",
+      "values": {
+        "2021": 564823.926,
+        "2022": 521633.833,
+        "2023": 452873.55,
+        "2024": 523068.952,
+        "2025": 611412.544,
+        "2026": 533923.867
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "煤炭出口额",
+      "unit": "百万美元",
+      "source": "export3",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 6 列月行",
+      "values": {
+        "2021": 5652.258,
+        "2022": 12288.827,
+        "2023": 9163.265,
+        "2024": 7106.63,
+        "2025": 4901.591
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "煤炭出口量",
+      "unit": "吨",
+      "source": "export3",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 7 列月行",
+      "values": {
+        "2021": 59632793.064,
+        "2022": 60935029.782,
+        "2023": 60294823.912,
+        "2024": 64620920.996,
+        "2025": 51485496.771
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "前十个月煤炭出口额",
+      "unit": "百万美元",
+      "source": "export3",
+      "period": "1 至 10 月",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 6 列月行",
+      "values": {
+        "2021": 4127.011,
+        "2022": 10072.86,
+        "2023": 7529.19,
+        "2024": 5783.94,
+        "2025": 4045.54,
+        "2026": 4439.536
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "前十个月煤炭出口量",
+      "unit": "吨",
+      "source": "export3",
+      "period": "1 至 10 月",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 7 列月行",
+      "values": {
+        "2021": 48769388.45,
+        "2022": 50529842.896,
+        "2023": 46475312.151,
+        "2024": 52514987.769,
+        "2025": 41085335.526,
+        "2026": 44266385.608
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "石油及制品出口额",
+      "unit": "百万美元",
+      "source": "export3",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 9 列月行",
+      "values": {
+        "2021": 13514.411,
+        "2022": 18724.034,
+        "2023": 15836.355,
+        "2024": 15032.66,
+        "2025": 12481.905
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "石油及制品出口量",
+      "unit": "吨",
+      "source": "export3",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 10 列月行",
+      "values": {
+        "2021": 31043175.142,
+        "2022": 31133775.122,
+        "2023": 32834117.085,
+        "2024": 31757617.526,
+        "2025": 30062124.876
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "前十个月石油及制品出口额",
+      "unit": "百万美元",
+      "source": "export3",
+      "period": "1 至 10 月",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 9 列月行",
+      "values": {
+        "2021": 10684.843,
+        "2022": 15949.886,
+        "2023": 13160.93,
+        "2024": 12688.235,
+        "2025": 10593.802,
+        "2026": 12980.448
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "前十个月石油及制品出口量",
+      "unit": "吨",
+      "source": "export3",
+      "period": "1 至 10 月",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 10 列月行",
+      "values": {
+        "2021": 25196036.859,
+        "2022": 25535578.973,
+        "2023": 27300346.485,
+        "2024": 26386287.116,
+        "2025": 25005038.354,
+        "2026": 24586313.266
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "镍铁出口额",
+      "unit": "百万美元",
+      "source": "export3",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 12 列月行",
+      "values": {
+        "2021": 528.448,
+        "2022": 908.438,
+        "2023": 637.337,
+        "2024": 542.147,
+        "2025": 475.477
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "镍铁出口量",
+      "unit": "吨",
+      "source": "export3",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 13 列月行",
+      "values": {
+        "2021": 108537.437,
+        "2022": 144008.563,
+        "2023": 146426.091,
+        "2024": 151519.987,
+        "2025": 144548.607
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "前十个月镍铁出口额",
+      "unit": "百万美元",
+      "source": "export3",
+      "period": "1 至 10 月",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 12 列月行",
+      "values": {
+        "2021": 386.6,
+        "2022": 792.222,
+        "2023": 557.601,
+        "2024": 452.489,
+        "2025": 387.878,
+        "2026": 302.699
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "前十个月镍铁出口量",
+      "unit": "吨",
+      "source": "export3",
+      "period": "1 至 10 月",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 13 列月行",
+      "values": {
+        "2021": 82416.748,
+        "2022": 120363.617,
+        "2023": 122720.94,
+        "2024": 125646.929,
+        "2025": 116807.008,
+        "2026": 83303.134
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "货物合计出口额",
+      "unit": "百万美元",
+      "source": "export3",
+      "period": "自然年",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 19 列月行",
+      "values": {
+        "2021": 41389.989,
+        "2022": 56910.137,
+        "2023": 49769.126,
+        "2024": 49556.521,
+        "2025": 50201.499
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "前十个月货物合计出口额",
+      "unit": "百万美元",
+      "source": "export3",
+      "period": "1 至 10 月",
+      "kind": "月度汇总",
+      "locator": "Tra y Notra · 第 19 列月行",
+      "values": {
+        "2021": 32689.634,
+        "2022": 47705.805,
+        "2023": 41126.759,
+        "2024": 40949.913,
+        "2025": 41637.823,
+        "2026": 47420.008
+      },
+      "note": "出口货值按 FOB，数量按公吨。仅取分品及总计原始月行。"
+    },
+    {
+      "domain": 10,
+      "name": "货物进口到岸货值",
+      "unit": "百万美元",
+      "source": "import1",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "1980-2026 · Total / CIF",
+      "values": {
+        "2021": 61101.362,
+        "2022": 77413.351,
+        "2023": 62796.636,
+        "2024": 64104.684,
+        "2025": 70502.068
+      },
+      "note": "按进口原产国表全国合计。FOB 和 CIF 的差额包含运费、保险等。"
+    },
+    {
+      "domain": 10,
+      "name": "货物进口离岸货值",
+      "unit": "百万美元",
+      "source": "import1",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "1980-2026 · Total / FOB",
+      "values": {
+        "2021": 56648.799,
+        "2022": 71446.374,
+        "2023": 59445.305,
+        "2024": 60363.268,
+        "2025": 66577.221
+      },
+      "note": "按进口原产国表全国合计。FOB 和 CIF 的差额包含运费、保险等。"
+    },
+    {
+      "domain": 10,
+      "name": "海关出口净重",
+      "unit": "吨",
+      "source": "export1",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "Serie 1970-2026 · Total / Kilos Netos",
+      "values": {
+        "2021": 99834808.11,
+        "2022": 102131628.696,
+        "2023": 103191548.967,
+        "2024": 106818434.922,
+        "2025": 92706516.258
+      },
+      "note": "出口净重由千克换算公吨，与环境账户范围不同。"
+    },
+    {
+      "domain": 3,
+      "name": "交通部分方式统计·铁路货运量",
+      "unit": "百万吨",
+      "source": "mode",
+      "period": "自然年",
+      "kind": "图示约数",
+      "locator": "页 15 图 2 · Ferroviario",
+      "values": {
+        "2021": 31.86,
+        "2022": 30.8,
+        "2023": 31.13,
+        "2024": 32.43
+      },
+      "note": "交通部汇编的国内货物运输量，跨方式转运时可重复计重。"
+    },
+    {
+      "domain": 3,
+      "name": "交通部分方式统计·铁路客运量",
+      "unit": "百万人次",
+      "source": "mode",
+      "period": "自然年",
+      "kind": "图示约数",
+      "locator": "页 15 图 3 · Ferroviario",
+      "values": {
+        "2021": 0.11,
+        "2022": 0.46,
+        "2023": 0.49,
+        "2024": 0.59
+      },
+      "note": "各方式业务范围不同。航空栏目与民航起讫点统计有差别，未拼接。"
+    },
+    {
+      "domain": 4,
+      "name": "交通部分方式统计·公路货运量",
+      "unit": "百万吨",
+      "source": "mode",
+      "period": "自然年",
+      "kind": "图示约数",
+      "locator": "页 15 图 2 · Carretero",
+      "values": {
+        "2021": 123.71,
+        "2022": 135.63,
+        "2023": 135.97,
+        "2024": 145.05
+      },
+      "note": "交通部汇编的国内货物运输量，跨方式转运时可重复计重。"
+    },
+    {
+      "domain": 4,
+      "name": "交通部分方式统计·公路客运量",
+      "unit": "百万人次",
+      "source": "mode",
+      "period": "自然年",
+      "kind": "图示约数",
+      "locator": "页 15 图 3 · Carretero",
+      "values": {
+        "2021": 50.3,
+        "2022": 82.72,
+        "2023": 89.4,
+        "2024": 80.66
+      },
+      "note": "各方式业务范围不同。航空栏目与民航起讫点统计有差别，未拼接。"
+    },
+    {
+      "domain": 5,
+      "name": "交通部分方式统计·内河货运量",
+      "unit": "百万吨",
+      "source": "mode",
+      "period": "自然年",
+      "kind": "图示约数",
+      "locator": "页 15 图 2 · Fluvial",
+      "values": {
+        "2021": 4.8,
+        "2022": 5.3,
+        "2023": 5.27,
+        "2024": 4.3
+      },
+      "note": "交通部汇编的国内货物运输量，跨方式转运时可重复计重。"
+    },
+    {
+      "domain": 5,
+      "name": "交通部分方式统计·内河客运量",
+      "unit": "百万人次",
+      "source": "mode",
+      "period": "自然年",
+      "kind": "图示约数",
+      "locator": "页 15 图 3 · Fluvial",
+      "values": {
+        "2021": 2.4,
+        "2022": 2.88,
+        "2023": 3.05,
+        "2024": 3.49
+      },
+      "note": "各方式业务范围不同。航空栏目与民航起讫点统计有差别，未拼接。"
+    },
+    {
+      "domain": 6,
+      "name": "交通部分方式统计·航空货运量",
+      "unit": "百万吨",
+      "source": "mode",
+      "period": "自然年",
+      "kind": "图示约数",
+      "locator": "页 15 图 2 · Aéreo",
+      "values": {
+        "2021": 0.16,
+        "2022": 0.15,
+        "2023": 0.13,
+        "2024": 0.14
+      },
+      "note": "交通部汇编的国内货物运输量，跨方式转运时可重复计重。"
+    },
+    {
+      "domain": 6,
+      "name": "交通部分方式统计·航空客运量",
+      "unit": "百万人次",
+      "source": "mode",
+      "period": "自然年",
+      "kind": "图示约数",
+      "locator": "页 15 图 3 · Aéreo",
+      "values": {
+        "2021": 32.63,
+        "2022": 52.6,
+        "2023": 53.55,
+        "2024": 60.91
+      },
+      "note": "各方式业务范围不同。航空栏目与民航起讫点统计有差别，未拼接。"
+    },
+    {
+      "domain": 5,
+      "name": "交通部分方式统计·沿海内贸货运量",
+      "unit": "百万吨",
+      "source": "mode",
+      "period": "自然年",
+      "kind": "图示约数",
+      "locator": "页 15 图 2 · Cabotaje",
+      "values": {
+        "2021": 7.04,
+        "2022": 7.59,
+        "2023": 10.85,
+        "2024": 6.73
+      },
+      "note": "交通部汇编的国内货物运输量，跨方式转运时可重复计重。"
+    },
+    {
+      "domain": 4,
+      "name": "全国货运派车登记运输量增速",
+      "unit": "%",
+      "source": "truck",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "RNDC · resumen 2025",
+      "values": {
+        "2025": 3.7
+      },
+      "note": "公路货运派车登记 RNDC 汇总，交通部同时报告超过 1.51 亿吨。"
+    },
+    {
+      "domain": 5,
+      "name": "全国港区货物吞吐量",
+      "unit": "百万吨",
+      "source": "ports",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 4 §1.1",
+      "values": {
+        "2021": 171.6,
+        "2022": 167.5,
+        "2023": 176.2,
+        "2024": 180.2,
+        "2025": 174.2
+      },
+      "note": "历史表按四季度汇总至百万吨一位小数，后续公报可修订。包含多种货流。",
+      "refs": {
+        "2021": {
+          "source": "oldports",
+          "locator": "Tabla histórica · 行 16 TOTAL，四季度累计"
+        },
+        "2022": {
+          "source": "oldports",
+          "locator": "Tabla histórica · 行 16 TOTAL，四季度累计"
+        },
+        "2023": {
+          "source": "oldports",
+          "locator": "Tabla histórica · 行 16 TOTAL，四季度累计"
+        },
+        "2024": {
+          "source": "oldports",
+          "locator": "Tabla histórica · 行 16 TOTAL，四季度累计"
+        }
+      }
+    },
+    {
+      "domain": 5,
+      "name": "上半年全国港区货物吞吐量",
+      "unit": "百万吨",
+      "source": "ports26",
+      "period": "1 至 6 月",
+      "kind": "公开统计",
+      "locator": "PDF 页 4 §1.1",
+      "values": {
+        "2026": 88.2
+      },
+      "note": "仅上半年，不外推下半年。"
+    },
+    {
+      "domain": 5,
+      "name": "港区集装箱货重",
+      "unit": "百万吨",
+      "source": "ports",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 8 §1.4",
+      "values": {
+        "2025": 50.4
+      },
+      "note": "按货物重量计。仅列所选类别，不能相加为全港总额。"
+    },
+    {
+      "domain": 5,
+      "name": "上半年港区集装箱货重",
+      "unit": "百万吨",
+      "source": "ports26",
+      "period": "1 至 6 月",
+      "kind": "公开统计",
+      "locator": "PDF 页 8 §1.4",
+      "values": {
+        "2026": 26.1
+      },
+      "note": "按货物重量计。仅列所选类别，不能相加为全港总额。"
+    },
+    {
+      "domain": 5,
+      "name": "港区散装煤炭货重",
+      "unit": "百万吨",
+      "source": "ports",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 8 §1.4",
+      "values": {
+        "2025": 49.7
+      },
+      "note": "按货物重量计。仅列所选类别，不能相加为全港总额。"
+    },
+    {
+      "domain": 5,
+      "name": "上半年港区散装煤炭货重",
+      "unit": "百万吨",
+      "source": "ports26",
+      "period": "1 至 6 月",
+      "kind": "公开统计",
+      "locator": "PDF 页 8 §1.4",
+      "values": {
+        "2026": 25.5
+      },
+      "note": "按货物重量计。仅列所选类别，不能相加为全港总额。"
+    },
+    {
+      "domain": 5,
+      "name": "港区普通货物货重",
+      "unit": "百万吨",
+      "source": "ports",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 8 §1.4",
+      "values": {
+        "2025": 4.8
+      },
+      "note": "按货物重量计。仅列所选类别，不能相加为全港总额。"
+    },
+    {
+      "domain": 5,
+      "name": "上半年港区普通货物货重",
+      "unit": "百万吨",
+      "source": "ports26",
+      "period": "1 至 6 月",
+      "kind": "公开统计",
+      "locator": "PDF 页 8 §1.4",
+      "values": {
+        "2026": 2.1
+      },
+      "note": "按货物重量计。仅列所选类别，不能相加为全港总额。"
+    },
+    {
+      "domain": 6,
+      "name": "民航起讫点客运量",
+      "unit": "人次",
+      "source": "air",
+      "period": "自然年",
+      "kind": "转引民航统计",
+      "locator": "页 10 · Total pasajeros",
+      "values": {
+        "2022": 48072802,
+        "2023": 49463122,
+        "2024": 56575554,
+        "2025": 57520767
+      },
+      "note": "按航空公司报告的起讫点数据，含国内和国际，保留暂定值。"
+    },
+    {
+      "domain": 6,
+      "name": "民航起讫点客运量·国内",
+      "unit": "人次",
+      "source": "air",
+      "period": "自然年",
+      "kind": "转引民航统计",
+      "locator": "页 10 · vuelos nacionales / rutas internacionales",
+      "values": {
+        "2025": 32864282
+      },
+      "note": "按航空公司报告的起讫点数据。"
+    },
+    {
+      "domain": 6,
+      "name": "民航起讫点客运量·国际",
+      "unit": "人次",
+      "source": "air",
+      "period": "自然年",
+      "kind": "转引民航统计",
+      "locator": "页 10 · vuelos nacionales / rutas internacionales",
+      "values": {
+        "2025": 24656485
+      },
+      "note": "按航空公司报告的起讫点数据。"
+    },
+    {
+      "domain": 15,
+      "name": "登记国际无偿合作资源",
+      "unit": "百万美元",
+      "source": "apc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 2 图 1 · Histórico de recursos",
+      "values": {
+        "2022": 2016.3,
+        "2023": 1283.6,
+        "2024": 1003.8,
+        "2025": 781.2
+      },
+      "note": "APC 记录的技术与资金合作项目，登记金额不能当作当年财政实际到账。"
+    },
+    {
+      "domain": 15,
+      "name": "国际合作登记项目数",
+      "unit": "项",
+      "source": "apc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 2 图 1 · Histórico de recursos",
+      "values": {
+        "2022": 775,
+        "2023": 505,
+        "2024": 543,
+        "2025": 628
+      },
+      "note": "APC 记录的技术与资金合作项目，登记金额不能当作当年财政实际到账。"
+    },
+    {
+      "domain": 14,
+      "name": "飓风伊奥塔后 Findeter 负责住房总数",
+      "unit": "套",
+      "source": "iota",
+      "period": "截至 12 月 13 日",
+      "kind": "项目进展",
+      "locator": "正文 · viviendas intervenidas",
+      "values": {
+        "2022": 1831
+      },
+      "note": "限定于机构在灾区两岛承担的住房项目，分项标题和正文存在出入，按正文区分干预与交付。"
+    },
+    {
+      "domain": 14,
+      "name": "飓风伊奥塔后 Findeter 已实施干预住房",
+      "unit": "套",
+      "source": "iota",
+      "period": "截至 12 月 13 日",
+      "kind": "项目进展",
+      "locator": "正文 · viviendas intervenidas",
+      "values": {
+        "2022": 1784
+      },
+      "note": "限定于机构在灾区两岛承担的住房项目，分项标题和正文存在出入，按正文区分干预与交付。"
+    },
+    {
+      "domain": 14,
+      "name": "飓风伊奥塔后 Findeter 其中已修复住房",
+      "unit": "套",
+      "source": "iota",
+      "period": "截至 12 月 13 日",
+      "kind": "项目进展",
+      "locator": "正文 · viviendas intervenidas",
+      "values": {
+        "2022": 765
+      },
+      "note": "限定于机构在灾区两岛承担的住房项目，分项标题和正文存在出入，按正文区分干预与交付。"
+    },
+    {
+      "domain": 12,
+      "name": "固定互联网接入·光纤",
+      "unit": "百万个",
+      "source": "min",
+      "period": "第四季度末",
+      "kind": "公报约数",
+      "locator": "PDF 页 16 · tecnologías de acceso fijo",
+      "values": {
+        "2025": 5.9
+      },
+      "note": "运营商报告的接入数量，非独立用户数。"
+    },
+    {
+      "domain": 12,
+      "name": "固定互联网接入·有线电缆",
+      "unit": "百万个",
+      "source": "min",
+      "period": "第四季度末",
+      "kind": "公报约数",
+      "locator": "PDF 页 16 · tecnologías de acceso fijo",
+      "values": {
+        "2025": 3.9
+      },
+      "note": "运营商报告的接入数量，非独立用户数。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦收获面积",
+      "unit": "千公顷",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Wheat / Area Harvested",
+      "values": {
+        "2021": 3,
+        "2022": 3,
+        "2023": 5,
+        "2024": 3,
+        "2025": 2,
+        "2026": 1
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦产量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Wheat / Production",
+      "values": {
+        "2021": 6,
+        "2022": 7,
+        "2023": 13,
+        "2024": 8,
+        "2025": 5,
+        "2026": 4
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "小麦进口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Wheat / Imports",
+      "values": {
+        "2021": 1902,
+        "2022": 1999,
+        "2023": 2036,
+        "2024": 1973,
+        "2025": 1899,
+        "2026": 1926
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "小麦出口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Wheat / Exports",
+      "values": {
+        "2021": 25,
+        "2022": 19,
+        "2023": 22,
+        "2024": 18,
+        "2025": 26,
+        "2026": 21
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦国内消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Wheat / Domestic Consumption",
+      "values": {
+        "2021": 2000,
+        "2022": 2060,
+        "2023": 2060,
+        "2024": 2050,
+        "2025": 1950,
+        "2026": 1920
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦饲用及残差",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Wheat / Feed Dom. Consumption",
+      "values": {
+        "2021": 100,
+        "2022": 110,
+        "2023": 110,
+        "2024": 100,
+        "2025": 100,
+        "2026": 70
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦食用、种用及工业消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Wheat / FSI Consumption",
+      "values": {
+        "2021": 1900,
+        "2022": 1950,
+        "2023": 1950,
+        "2024": 1950,
+        "2025": 1850,
+        "2026": 1850
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "玉米收获面积",
+      "unit": "千公顷",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Corn / Area Harvested",
+      "values": {
+        "2021": 345,
+        "2022": 389,
+        "2023": 463,
+        "2024": 428,
+        "2025": 343,
+        "2026": 360
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "玉米产量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Corn / Production",
+      "values": {
+        "2021": 1393,
+        "2022": 1551,
+        "2023": 1921,
+        "2024": 1726,
+        "2025": 1490,
+        "2026": 1450
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "玉米进口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Corn / Imports",
+      "values": {
+        "2021": 5795,
+        "2022": 6512,
+        "2023": 6343,
+        "2024": 6622,
+        "2025": 7463,
+        "2026": 8732
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "玉米出口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Corn / Exports",
+      "values": {
+        "2021": 2,
+        "2022": 1,
+        "2023": 1,
+        "2024": 2,
+        "2025": 11,
+        "2026": 5
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "玉米国内消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Corn / Domestic Consumption",
+      "values": {
+        "2021": 7200,
+        "2022": 7950,
+        "2023": 8200,
+        "2024": 8300,
+        "2025": 9000,
+        "2026": 10100
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "玉米饲用及残差",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Corn / Feed Dom. Consumption",
+      "values": {
+        "2021": 5800,
+        "2022": 6500,
+        "2023": 6600,
+        "2024": 6700,
+        "2025": 7400,
+        "2026": 8500
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "玉米食用、种用及工业消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Corn / FSI Consumption",
+      "values": {
+        "2021": 1400,
+        "2022": 1450,
+        "2023": 1600,
+        "2024": 1600,
+        "2025": 1600,
+        "2026": 1600
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "稻米收获面积",
+      "unit": "千公顷",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Rice, Milled / Area Harvested",
+      "values": {
+        "2021": 580,
+        "2022": 587,
+        "2023": 509,
+        "2024": 568,
+        "2025": 627,
+        "2026": 588
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。稻米数量折精米，面积按水稻计。"
+    },
+    {
+      "domain": 9,
+      "name": "稻米产量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Rice, Milled / Production",
+      "values": {
+        "2021": 1997,
+        "2022": 1945,
+        "2023": 1718,
+        "2024": 1865,
+        "2025": 2048,
+        "2026": 1889
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。稻米数量折精米，面积按水稻计。"
+    },
+    {
+      "domain": 10,
+      "name": "稻米进口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Rice, Milled / Imports",
+      "values": {
+        "2021": 139,
+        "2022": 45,
+        "2023": 243,
+        "2024": 81,
+        "2025": 174,
+        "2026": 108
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。稻米数量折精米，面积按水稻计。"
+    },
+    {
+      "domain": 10,
+      "name": "稻米出口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Rice, Milled / Exports",
+      "values": {
+        "2021": 55,
+        "2022": 60,
+        "2023": 65,
+        "2024": 50,
+        "2025": 100,
+        "2026": 80
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。稻米数量折精米，面积按水稻计。"
+    },
+    {
+      "domain": 9,
+      "name": "稻米国内消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Rice, Milled / Domestic Consumption",
+      "values": {
+        "2021": 2000,
+        "2022": 2050,
+        "2023": 2000,
+        "2024": 1950,
+        "2025": 2000,
+        "2026": 2000
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。稻米数量折精米，面积按水稻计。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦收获面积",
+      "unit": "千公顷",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Barley / Area Harvested",
+      "values": {
+        "2021": 3,
+        "2022": 3,
+        "2023": 3,
+        "2024": 3,
+        "2025": 4,
+        "2026": 3
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦产量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Barley / Production",
+      "values": {
+        "2021": 6,
+        "2022": 6,
+        "2023": 7,
+        "2024": 8,
+        "2025": 10,
+        "2026": 6
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "大麦进口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Barley / Imports",
+      "values": {
+        "2021": 336,
+        "2022": 333,
+        "2023": 353,
+        "2024": 329,
+        "2025": 385,
+        "2026": 348
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦国内消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Colombia / Barley / Domestic Consumption",
+      "values": {
+        "2021": 340,
+        "2022": 330,
+        "2023": 350,
+        "2024": 340,
+        "2025": 385,
+        "2026": 348
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    }
+  ],
+  "id": "COL",
+  "title": "哥伦比亚",
+  "local": "República de Colombia",
+  "lead": "2025 年咖啡出口额超过煤炭，主要港区的集装箱货物重量也略高于散装煤炭。2026 年前三季度实际经济继续增长，第三季度城市公共交通客流却低于上年同期。",
+  "sections": [
+    {
+      "domain": 1,
+      "text": "2024 至 2025 年，国内材料提取量从约 7.08 亿吨降至 5.88 亿吨，人均材料消费由 12.21 吨降至 10.15 吨。材料账户把国内提取加进口、再减出口，得到国内材料消费。这条实物链能显示货币指标中看不出的重量变化。",
+      "limit": "材料包括多类生物质、矿物和能源资源。消费吨数变化不能直接折算成碳排放或生态损害，2025 年为初值。",
+      "sources": [
+        "clima95"
+      ]
+    },
+    {
+      "domain": 2,
+      "text": "按统计局推计，2021 至 2026 年全国人口从约 5,112 万增至 5,340 万，新增人口中约 182 万在市镇行政中心。城市公共交通调查中，2026 年第三季度客流约 7.06 亿人次，较上年同期减少约 9.6%。",
+      "limit": "行政中心是官方地理分类。交通调查只覆盖所列都市区及城市，不能用全国人口除以调查客流推算人均出行。",
+      "sources": [
+        "pop",
+        "etup"
+      ]
+    },
+    {
+      "domain": 3,
+      "text": "交通部汇编显示，铁路货运量在 2022 年降至 3,080 万吨，2024 年回到 3,243 万吨。同期铁路客运从约 46 万增至 59 万人次，仍低于该图所列 2019 年的约 70 万人次。",
+      "limit": "全国分方式年图目前核实到 2024 年。城市综合公交和地铁属于另一套调查，未并入铁路旅客数。",
+      "sources": [
+        "mode",
+        "etup"
+      ]
+    },
+    {
+      "domain": 4,
+      "text": "交通部对 2025 年公路货运的登记汇总显示，货物运输量超过 1.51 亿吨，按同一登记口径增长 3.7%。城市传统公交方面，2026 年第三季度客运量约 2.15 亿人次，较上年同期下降约 10.6%。",
+      "limit": "公路派车登记、交通部分方式图与城市公交调查的业务范围不同。未用两种公路货运资料相除推算增长。",
+      "sources": [
+        "truck",
+        "mode",
+        "etup"
+      ]
+    },
+    {
+      "domain": 5,
+      "text": "2025 年全国港区吞吐量约 1.742 亿吨，集装箱货物重 5,040 万吨，略高于散装煤炭的 4,970 万吨。2026 年上半年港区吞吐约 8,820 万吨，两类货物仍各占三成左右。",
+      "limit": "集装箱按货重统计。吞吐量与国内内河运输、沿海运输不能相加。历史表季度加总与后续公报可能因修订不同。",
+      "sources": [
+        "ports",
+        "ports26",
+        "oldports",
+        "mode"
+      ]
+    },
+    {
+      "domain": 6,
+      "text": "按民航起讫点暂定统计，2022 至 2025 年旅客运输从约 4,807 万增至 5,752 万人次，2025 年其中国际旅客约 2,466 万人次。交通部另一本分方式汇编给出的 2024 年航空客流为 6,091 万，高于起讫点统计的约 5,658 万。",
+      "limit": "起讫点统计在 SENA 文件中转引，原表标为暂定。两组统计未给出完整衔接说明，未用较早汇编外推 2025 年。",
+      "sources": [
+        "air",
+        "mode"
+      ]
+    },
+    {
+      "domain": 7,
+      "text": "2023 至 2025 年，煤炭开采量由约 6,961 万吨降至 5,536 万吨，原油由 2.84 亿桶降至 2.72 亿桶。同期电力行业链式实际增加值仍由约 17.69 万亿增至 18.55 万亿哥伦比亚比索。",
+      "limit": "煤炭、油气按实物计，电力业增加值包括发输配售环节，不能由此还原发电量或燃料构成。",
+      "sources": [
+        "clima3",
+        "gdp"
+      ]
+    },
+    {
+      "domain": 8,
+      "text": "2024 至 2025 年制造业实际增加值回升约 1.9%，仍低于 2022 年的水平。2026 年前三季度，汽车及其他运输设备制造的实际增加值同比增长约 15.8%，电气电子及光学设备制造则下降约 3.1%。",
+      "limit": "取未季调季度合计做同期比较。链式物量使用 2015 年参照价，各行业数值相加可能不等于总量。",
+      "sources": [
+        "gdp"
+      ]
+    },
+    {
+      "domain": 9,
+      "text": "据美国农业部 2025/26 市场年度估计，玉米产量 145 万吨，进口量 873.2 万吨。出口端，2025 年咖啡出口约 73.4 万吨，比 2024 年增加约 13%，同期出口额增长约 71%。数量和货值变化明显不同。",
+      "limit": "玉米按作物市场年度，咖啡按海关自然年。咖啡平均出口单位价值受品种与品质组合影响，不能当作农户实际售价。",
+      "sources": [
+        "psd",
+        "export3"
+      ]
+    },
+    {
+      "domain": 10,
+      "text": "2025 年货物出口约 502 亿美元，按离岸价计的进口约 666 亿美元。进口若改按到岸价计则约 705 亿美元，差额反映运保费用等口径差异。2026 年前十个月出口约 474 亿美元，较上年同期增加约 58 亿。",
+      "limit": "2026 年出口分品表的一处传统产品小计与分项不合，保留月度总额与可验证的单品，不使用该小计。2021 至 2025 年总额已与按目的地汇总表逐年交叉核对。",
+      "sources": [
+        "export3",
+        "export1",
+        "import1"
+      ]
+    },
+    {
+      "domain": 11,
+      "text": "2025 年实际国内生产总值较上年增长约 2.6%，2026 年前三季度同比增长约 2.1%。2025 年一般政府名义支出约 690.82 万亿比索，社会保护占约 29%。",
+      "limit": "财政按当年价格计，实际产出采用链式物量。两组金额不能直接相除计算政府支出占经济总量的比例。",
+      "sources": [
+        "gdp",
+        "cofog"
+      ]
+    },
+    {
+      "domain": 12,
+      "text": "2025 年第四季度末，固定互联网光纤接入约 590 万个，有线电缆约 390 万个。信息通信业实际增加值则在 2026 年前三季度较上年同期略降约 0.5%。",
+      "limit": "接入量只覆盖固定网络的一部分技术，增加值覆盖更广的行业活动。二者不能直接换算为用户平均收入。",
+      "sources": [
+        "min",
+        "gdp"
+      ]
+    },
+    {
+      "domain": 13,
+      "text": "2025 年一般政府按职能列示的国防支出为 20.406 万亿比索，约占一般政府支出 2.95%。2024 年占比约为 3.10%，因此名义金额增长的同时，支出比重略降。",
+      "limit": "本表列年度职能支出，另有公共秩序及安全分类。金额按现价，未做通胀调整，2025 年为初值。",
+      "sources": [
+        "cofog"
+      ]
+    },
+    {
+      "domain": 14,
+      "text": "飓风伊奥塔过后，发展融资机构 Findeter 承担两岛 1,831 套住房项目。总统府 2022 年通报正文称其中 1,784 套已实施干预，包括 765 套修复住房。2026 年地震后的另一项通报则分别列出交付的住房和改善补贴。",
+      "limit": "不同灾害、机构和项目的对象彼此独立。已实施干预与最终交房有别，不能按同一口径相加。",
+      "sources": [
+        "iota",
+        "quakes"
+      ]
+    },
+    {
+      "domain": 15,
+      "text": "国际合作署登记的无偿合作资源从 2024 年约 10.04 亿美元降至 2025 年约 7.81 亿，同期登记项目数由 543 项增至 628 项。简单相除，平均每项规模由约 185 万降至 124 万美元。",
+      "limit": "登记资源包含技术与资金合作，未必在同年全部拨付。平均值也不能代表项目金额的中位数。",
+      "sources": [
+        "apc"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "name": "伊奥塔飓风后的住房修复",
+      "date": "2020-11 至 2022-12",
+      "text": "2020 年 11 月飓风影响普罗维登西亚与圣卡塔利娜两岛。2022 年 12 月总统府通报正文所列已干预住房数除以承担任务数，1,784 除以 1,831 约为 97.4%，与报告的 97% 进度相符。",
+      "limit": "通报提要中的新建和修复数相加等于全部任务量，与正文进度不一致。按正文记录干预数量，不把全部任务计为完工。",
+      "sources": [
+        "iota"
+      ]
+    },
+    {
+      "name": "八月地震后的分批住房援助",
+      "date": "2026-08 至 2026-12",
+      "text": "住房部门 12 月 10 日回顾 8 月 10 日地震后四个月的行动。9 月 1 日首批四套捐赠公寓交付。乔科省一项乡村住房工程在 10 月 13 日复工，其后已交付 25 套。另有改善住房的补贴，单独计算。",
+      "limit": "这份进度清单选取了不同地域的项目，不能用这些批次相加估算全部受灾家庭安置率。",
+      "sources": [
+        "quakes"
+      ]
+    },
+    {
+      "name": "城市客流回升后再次下降",
+      "date": "2021 至 2026 年第三季度",
+      "text": "在同季度城市公共交通调查中，客流从 2021 年的约 6.00 亿人次回升到 2024 年的 7.90 亿。到 2026 年同期降为约 7.06 亿，低于 2019 年同表的 9.68 亿。",
+      "limit": "只比较受调查的都市区和城市，受服务网络及出行习惯变化影响，不能将所有差异都归于疫情。",
+      "sources": [
+        "etup"
+      ]
+    }
+  ]
+}

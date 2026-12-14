@@ -1,0 +1,3735 @@
+{
+  "id": "THA",
+  "title": "泰国",
+  "local": "ประเทศไทย · Thailand",
+  "lead": "2025 年泰国国内货运量回落约 0.8%，铁路货运小幅增加，内河货运量下降逾一成。同期电子产品出口额增长约 37%，制造业实际增加值仅增长 0.5%。",
+  "sources": [
+    {
+      "id": "gdp",
+      "org": "泰国国家经济与社会发展委员会办公室 NESDC",
+      "title": "All Tables QGDP · Gross Domestic Product Q3/2026",
+      "released": "2026-11-17 工作簿",
+      "url": "https://www.nesdc.go.th/?p=122021&ddl=122135",
+      "sha256": "2769e2ca132202e320c327fb2a08f1d1bad46e05c7d6a00fabf473294f3ba3c1",
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "macro",
+      "org": "泰国国家经济与社会发展委员会办公室 NESDC",
+      "title": "Gross Domestic Product · Q3/2026",
+      "released": "2026-11-16",
+      "url": "https://www.nesdc.go.th/?p=122036&ddl=122037",
+      "sha256": "400e74c61cc34ddabbb800d906fe4a9634364d49c823526c21a9ef9aff6be6f2",
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "log",
+      "org": "泰国国家经济与社会发展委员会办公室 NESDC",
+      "title": "รายงานโลจิสติกส์ของประเทศไทย ประจำปี 2568",
+      "released": "2026-09 · 2025 年报告",
+      "url": "https://www.nesdc.go.th/wp-content/uploads/2026/09/logistics-2568-Full-Report-TH-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%9C%E0%B8%A2%E0%B9%81%E0%B8%9E%E0%B8%A3%E0%B9%88.pdf",
+      "sha256": "f0d7a2fd8f3c1f3a4b86358b31aa00f90008d010bcfbb0b6e0ad50c3d26cc5dd",
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "prior",
+      "org": "泰国国家经济与社会发展委员会办公室 NESDC",
+      "title": "Thailand’s Logistics Report 2024",
+      "released": "2025-09",
+      "url": "https://www.nesdc.go.th/wordpress/wp-content/uploads/2025/09/logistics-2567-Full-Report-ENG-F.pdf",
+      "sha256": "f320c392966fc5ec94daa323ad7b460acb6faa7515d9b1d9b14a4112970a71d0",
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "social",
+      "org": "泰国国家经济与社会发展委员会办公室 NESDC",
+      "title": "รายงานภาวะสังคมไทย ไตรมาสสาม ปี 2569",
+      "released": "2026-11-23",
+      "url": "https://www.nesdc.go.th/?p=122544&ddl=122550",
+      "sha256": "6e0c7cb7c993db5c0c5c2eb3ced16a90b2ea2a444221da07c60bed9727e8f290",
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "socialq",
+      "org": "泰国国家经济与社会发展委员会办公室 NESDC",
+      "title": "Thailand’s Social Outlook in the Third Quarter of 2026",
+      "released": "2026-11-23",
+      "url": "https://www.nesdc.go.th/?p=122543&ddl=122546",
+      "sha256": "beeed983ec9b2cadf33abffa5e8c75dd28b4abee4763d386a1323b85ea821bd1",
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "e2",
+      "org": "泰国能源政策与规划办公室 EPPO",
+      "title": "Table 5.2-1 Power Generation by Type of Fuel",
+      "released": "2026-11-13 文件更新时间",
+      "url": "https://www.eppo.go.th/wp-content/uploads/2026/04/T05_02_01.xls",
+      "sha256": "2855e9e76a01df392a79aac037bf82d8b76fc09ce69781dc6027b3988baa2c86",
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "e24",
+      "org": "泰国能源政策与规划办公室 EPPO",
+      "title": "Table 5.3-4 Electricity Consumption for the Whole Country (Classified by Sector)",
+      "released": "2026-11-13 文件更新时间",
+      "url": "https://www.eppo.go.th/wp-content/uploads/2026/04/T05_03_04.xls",
+      "sha256": "9ec754987f081a9b3328287a4794af4ea283634b3d956106fa3d4b9d08b2e550",
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "e45",
+      "org": "泰国能源政策与规划办公室 EPPO",
+      "title": "Table 5.5-1 Import of Electricity",
+      "released": "2026-11-13 文件更新时间",
+      "url": "https://www.eppo.go.th/wp-content/uploads/2026/04/T05_05_01.xls",
+      "sha256": "50c972597b763cfc7b4af4e9799adeaab7ea0c50ef2b283cf05be80514848353",
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "e47",
+      "org": "泰国能源政策与规划办公室 EPPO",
+      "title": "Table 5.5-2 Export of Electricity",
+      "released": "2026-11-13 文件更新时间",
+      "url": "https://www.eppo.go.th/wp-content/uploads/2026/04/T05_05_02.xls",
+      "sha256": "019a52beb0ec9b524b6571779145f15ae6609f93a51764eb0bff82907db57fc3",
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "e101",
+      "org": "泰国能源政策与规划办公室 EPPO",
+      "title": "Table 9.1-1 CO₂ Emission by Energy Type",
+      "released": "2026-11-13 文件更新时间",
+      "url": "https://www.eppo.go.th/wp-content/uploads/2026/04/T09_01_01.xls",
+      "sha256": "ca109cb0c9773f1bd4ad0d1adc52c279a32f47e9b965bc2199e15579b1d4210a",
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "e104",
+      "org": "泰国能源政策与规划办公室 EPPO",
+      "title": "Table 9.1-2 CO₂ Emission from Energy Consumption by Sector",
+      "released": "2026-11-13 文件更新时间",
+      "url": "https://www.eppo.go.th/wp-content/uploads/2026/04/T09_01_02.xls",
+      "sha256": "7e7c07d444c5873827eb6e22feb06db106bce651310a9fa8a179eb8beba83de6",
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "bot638",
+      "org": "泰国银行 BOT · 泰国国家统计局",
+      "title": "EC_RL_009_S4 Labour Force Survey (New Series ISIC Rev.4)",
+      "released": "2026-11-30",
+      "url": "https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=638",
+      "sha256": null,
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "bot875",
+      "org": "泰国银行 BOT · 泰国旅游与体育部",
+      "title": "EC_EI_028_S2 Tourism Indicators",
+      "released": "2026-12-01",
+      "url": "https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875",
+      "sha256": null,
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "bot949",
+      "org": "泰国银行 BOT · 支付系统统计",
+      "title": "PS_PT_009_S2 Use of Mobile Banking and Internet Banking",
+      "released": "2026-12-01",
+      "url": "https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=949",
+      "sha256": null,
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "bot973",
+      "org": "泰国银行 BOT · 泰国财政部主计厅及公共债务管理局",
+      "title": "EC_PF_010_S3 Government Expenditure Classified by Function",
+      "released": "2026-11-30",
+      "url": "https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=973",
+      "sha256": null,
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "bot978",
+      "org": "泰国银行 BOT · 泰国海关",
+      "title": "EC_XT_008_S3 Total Value and Quantity of Exports Classified by Product Group",
+      "released": "2026-11-30",
+      "url": "https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=978",
+      "sha256": null,
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "nso",
+      "org": "泰国国家统计局及内政部地方行政厅",
+      "title": "Statistical Yearbook Thailand 2026",
+      "released": "2026 年版",
+      "url": "https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2026_webPage/File_SYB/2026/Full/Statistical_Yearbook_Thailand_2026.pdf",
+      "sha256": null,
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "caat",
+      "org": "泰国民航局 CAAT",
+      "title": "Thailand’s Aviation Industry Status Report 2025",
+      "released": "2026-06 · 2025 年报告",
+      "url": "https://www.caat.or.th/wp-content/uploads/2026/06/CAAT-%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E0%B8%9B%E0%B8%B5-2568_50M_U.pdf",
+      "sha256": null,
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "wb",
+      "org": "世界银行及泰国政府",
+      "title": "Thai Flood 2011 · Rapid Assessment for Resilient Recovery and Reconstruction Planning",
+      "released": "2012 年版",
+      "url": "https://openknowledge.worldbank.org/bitstream/10986/26862/1/698220WP0v20P10se0Only060Box370022B.pdf",
+      "sha256": null,
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "oda",
+      "org": "经济合作与发展组织 OECD",
+      "title": "Development Co-operation Profiles · Thailand",
+      "released": "2026-06-16",
+      "url": "https://www.oecd.org/en/publications/development-co-operation-profiles_04b376d7-en/thailand_701f6430-en.html",
+      "sha256": null,
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    },
+    {
+      "id": "mfa",
+      "org": "泰国外交部",
+      "title": "Royal Thai Government presents financial contribution in support of humanitarian assistance for earthquake-affected communities in Myanmar",
+      "released": "2025-05-10",
+      "url": "https://www.mfa.go.th/en/content/fin-contrib-assist-mm-earthquake-en",
+      "sha256": null,
+      "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+    }
+  ],
+  "series": [
+    {
+      "domain": 1,
+      "name": "石油消费二氧化碳排放",
+      "unit": "千吨",
+      "source": "e101",
+      "locator": "EMI3 · B11:B15",
+      "values": {
+        "2021": 93690.13,
+        "2022": 105827.91,
+        "2023": 104343.02,
+        "2024": 105336.48,
+        "2025": 104612.59
+      },
+      "note": "按能源消费口径核算二氧化碳，不含其他温室气体及非能源过程。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 1,
+      "name": "煤炭与褐煤消费二氧化碳排放",
+      "unit": "千吨",
+      "source": "e101",
+      "locator": "EMI3 · C11:C15",
+      "values": {
+        "2021": 76647.52,
+        "2022": 69809.38,
+        "2023": 59327.1,
+        "2024": 60216.33,
+        "2025": 58261.63
+      },
+      "note": "按能源消费口径核算二氧化碳，不含其他温室气体及非能源过程。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 1,
+      "name": "天然气消费二氧化碳排放",
+      "unit": "千吨",
+      "source": "e101",
+      "locator": "EMI3 · D11:D15",
+      "values": {
+        "2021": 76467.93,
+        "2022": 74248.65,
+        "2023": 79621.24,
+        "2024": 82288.85,
+        "2025": 76762.29
+      },
+      "note": "按能源消费口径核算二氧化碳，不含其他温室气体及非能源过程。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 1,
+      "name": "能源消费二氧化碳排放总量",
+      "unit": "千吨",
+      "source": "e101",
+      "locator": "EMI3 · E11:E15",
+      "values": {
+        "2021": 246805.58,
+        "2022": 249885.94,
+        "2023": 243291.35,
+        "2024": 247841.66,
+        "2025": 239636.51
+      },
+      "note": "按能源消费口径核算二氧化碳，不含其他温室气体及非能源过程。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 1,
+      "name": "发电部门二氧化碳排放",
+      "unit": "千吨",
+      "source": "e104",
+      "locator": "EMI5 · B11:B15",
+      "values": {
+        "2021": 90854.82,
+        "2022": 89060.65,
+        "2023": 89310.94,
+        "2024": 93885.49,
+        "2025": 87141.6
+      },
+      "note": "按能源消费口径核算二氧化碳，不含其他温室气体及非能源过程。按部门加总，供与按能源品种统计的总量交叉核对。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 1,
+      "name": "运输部门二氧化碳排放",
+      "unit": "千吨",
+      "source": "e104",
+      "locator": "EMI5 · C11:C15",
+      "values": {
+        "2021": 71378.17,
+        "2022": 81518.04,
+        "2023": 81781.29,
+        "2024": 82220.68,
+        "2025": 81294.48
+      },
+      "note": "按能源消费口径核算二氧化碳，不含其他温室气体及非能源过程。按部门加总，供与按能源品种统计的总量交叉核对。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 1,
+      "name": "工业部门二氧化碳排放",
+      "unit": "千吨",
+      "source": "e104",
+      "locator": "EMI5 · D11:D15",
+      "values": {
+        "2021": 71462.63,
+        "2022": 65605.34,
+        "2023": 58906.28,
+        "2024": 58377.2,
+        "2025": 57874.62
+      },
+      "note": "按能源消费口径核算二氧化碳，不含其他温室气体及非能源过程。按部门加总，供与按能源品种统计的总量交叉核对。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 1,
+      "name": "其他部门二氧化碳排放",
+      "unit": "千吨",
+      "source": "e104",
+      "locator": "EMI5 · E11:E15",
+      "values": {
+        "2021": 13109.96,
+        "2022": 13701.91,
+        "2023": 13292.83,
+        "2024": 13358.28,
+        "2025": 13325.82
+      },
+      "note": "按能源消费口径核算二氧化碳，不含其他温室气体及非能源过程。按部门加总，供与按能源品种统计的总量交叉核对。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 1,
+      "name": "按部门合计的能源消费二氧化碳排放",
+      "unit": "千吨",
+      "source": "e104",
+      "locator": "EMI5 · F11:F15",
+      "values": {
+        "2021": 246805.58,
+        "2022": 249885.94,
+        "2023": 243291.35,
+        "2024": 247841.66,
+        "2025": 239636.51
+      },
+      "note": "按能源消费口径核算二氧化碳，不含其他温室气体及非能源过程。按部门加总，供与按能源品种统计的总量交叉核对。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 1,
+      "name": "前三季度能源消费二氧化碳排放",
+      "unit": "千吨",
+      "source": "e104",
+      "locator": "EMI5 · F18 / EMI5 · F17",
+      "values": {
+        "2025": 180762.34,
+        "2026": 177035.28
+      },
+      "note": "取 EPPO 工作簿标为 9 MTHS 的同期累计行。",
+      "period": "1—9 月",
+      "kind": "公布值"
+    },
+    {
+      "domain": 1,
+      "name": "政府环境保护费用",
+      "unit": "百万泰铢",
+      "source": "bot973",
+      "locator": "Annual 2021—2025 · 第 5 行 · 705 Environment protection",
+      "values": {
+        "2021": 14705,
+        "2022": 9996,
+        "2023": 9421,
+        "2024": 10728,
+        "2025": 12937
+      },
+      "note": "央行按政府功能列示的费用，不含资产购置、偿还本金与补足国库余额等项目。",
+      "period": "央行年度统计",
+      "kind": "公布值"
+    },
+    {
+      "domain": 2,
+      "name": "全国登记人口",
+      "unit": "人",
+      "source": "nso",
+      "locator": "第 13 页表 1.3 · Total",
+      "values": {
+        "2021": 66171439,
+        "2022": 66090475,
+        "2023": 66052615,
+        "2024": 65951210,
+        "2025": 65809011
+      },
+      "note": "内政部登记记录，覆盖登记名册人口，与常住人口调查口径有别。",
+      "period": "年度登记",
+      "kind": "公布值"
+    },
+    {
+      "domain": 2,
+      "name": "男性登记人口",
+      "unit": "人",
+      "source": "nso",
+      "locator": "第 13 页表 1.3 · Male",
+      "values": {
+        "2021": 32339118,
+        "2022": 32270615,
+        "2023": 32224008,
+        "2024": 32145282,
+        "2025": 32045088
+      },
+      "note": "内政部登记记录，覆盖登记名册人口，与常住人口调查口径有别。",
+      "period": "年度登记",
+      "kind": "公布值"
+    },
+    {
+      "domain": 2,
+      "name": "女性登记人口",
+      "unit": "人",
+      "source": "nso",
+      "locator": "第 13 页表 1.3 · Female",
+      "values": {
+        "2021": 33832321,
+        "2022": 33819860,
+        "2023": 33828607,
+        "2024": 33805928,
+        "2025": 33763923
+      },
+      "note": "内政部登记记录，覆盖登记名册人口，与常住人口调查口径有别。",
+      "period": "年度登记",
+      "kind": "公布值"
+    },
+    {
+      "domain": 2,
+      "name": "劳动力调查中年满15岁人口",
+      "unit": "千人",
+      "source": "bot638",
+      "locator": "Annual 2021—2025 · 第 1 行 · 1.Population 15 years and over 2/",
+      "values": {
+        "2021": 57091.81,
+        "2022": 58623.73,
+        "2023": 58920.72,
+        "2024": 59200.46,
+        "2025": 59458.13
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。国家统计局劳动力调查，年龄下限 15 岁，劳动力合计含季节性未活动者。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "name": "劳动力总数",
+      "unit": "千人",
+      "source": "bot638",
+      "locator": "Annual 2021—2025 · 第 2 行 · 2.Labour Force (2.1 + 2.2 + 2.3) 3/",
+      "values": {
+        "2021": 38699.63,
+        "2022": 39903.31,
+        "2023": 40447.22,
+        "2024": 40356.57,
+        "2025": 40132.27
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。国家统计局劳动力调查，年龄下限 15 岁，劳动力合计含季节性未活动者。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "name": "就业人数",
+      "unit": "千人",
+      "source": "bot638",
+      "locator": "Annual 2021—2025 · 第 3 行 · 2.1.Employment 4/",
+      "values": {
+        "2021": 37751.3,
+        "2022": 39221.05,
+        "2023": 39912.03,
+        "2024": 39806.36,
+        "2025": 39624.55
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。国家统计局劳动力调查，年龄下限 15 岁，劳动力合计含季节性未活动者。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "name": "失业人数",
+      "unit": "千人",
+      "source": "bot638",
+      "locator": "Annual 2021—2025 · 第 29 行 · 2.2.Unemployed Persons",
+      "values": {
+        "2021": 748.27,
+        "2022": 527.02,
+        "2023": 395.17,
+        "2024": 402.21,
+        "2025": 328.43
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。国家统计局劳动力调查，年龄下限 15 岁，劳动力合计含季节性未活动者。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "name": "季节性未活动劳动力",
+      "unit": "千人",
+      "source": "bot638",
+      "locator": "Annual 2021—2025 · 第 32 行 · 2.3.Seasonal Inactive Labour Force",
+      "values": {
+        "2021": 200.06,
+        "2022": 155.24,
+        "2023": 140.02,
+        "2024": 148.01,
+        "2025": 179.28
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。国家统计局劳动力调查，年龄下限 15 岁，劳动力合计含季节性未活动者。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "name": "非劳动力人数",
+      "unit": "千人",
+      "source": "bot638",
+      "locator": "Annual 2021—2025 · 第 34 行 · 3. Persons not in labour force, age 15 years or over",
+      "values": {
+        "2021": 18392.19,
+        "2022": 18720.41,
+        "2023": 18473.5,
+        "2024": 18843.89,
+        "2025": 19325.86
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。国家统计局劳动力调查，年龄下限 15 岁，劳动力合计含季节性未活动者。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "name": "劳动力调查失业率",
+      "unit": "%",
+      "source": "bot638",
+      "locator": "Annual 2021—2025 · 第 30 行 · (rate of unemployment)",
+      "values": {
+        "2021": 1.93,
+        "2022": 1.32,
+        "2023": 0.98,
+        "2024": 1,
+        "2025": 0.82
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。国家统计局劳动力调查，年龄下限 15 岁，劳动力合计含季节性未活动者。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "name": "非农业就业人数",
+      "unit": "千人",
+      "source": "bot638",
+      "locator": "Annual 2021—2025 · 第 7 行 · 2.1.2.Non-Agriculture",
+      "values": {
+        "2021": 25725.99,
+        "2022": 27302.17,
+        "2023": 27862.21,
+        "2024": 28286.53,
+        "2025": 28404.81
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。国家统计局劳动力调查，年龄下限 15 岁，劳动力合计含季节性未活动者。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "name": "第三季度就业人数",
+      "unit": "百万人",
+      "source": "socialq",
+      "locator": "第 1 页 Labour",
+      "values": {
+        "2026": 42.1
+      },
+      "note": "按季度公布的调查结果，2026 年同比增加 5.7%。",
+      "period": "第三季度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 2,
+      "name": "第三季度失业率",
+      "unit": "%",
+      "source": "socialq",
+      "locator": "第 1 页 Labour",
+      "values": {
+        "2025": 0.76,
+        "2026": 1.02
+      },
+      "note": "上一年同季数据为报告中的比较基数。",
+      "period": "第三季度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 2,
+      "name": "人口年龄抚养比",
+      "unit": "%",
+      "source": "social",
+      "locator": "年度社会指标附表 · อัตราส่วนพึ่งพิงทางอายุ，注 10",
+      "values": {
+        "2021": 54.81,
+        "2022": 55.97,
+        "2023": 57.22,
+        "2024": 58.58,
+        "2025": 60.05
+      },
+      "note": "取自 NESDC 修订人口推算，不能用登记人口直接重构。",
+      "period": "自然年",
+      "kind": "推算值"
+    },
+    {
+      "domain": 3,
+      "name": "国内铁路货运量",
+      "unit": "千吨",
+      "source": "log",
+      "locator": "表 1 · ทางราง",
+      "values": {
+        "2021": 11456,
+        "2022": 11367,
+        "2023": 12117,
+        "2024": 12861,
+        "2025": 12955
+      },
+      "note": "泰国国家铁路局口径，最新年表补齐了 2024 全年。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路货运成本",
+      "unit": "十亿泰铢",
+      "source": "log",
+      "locator": "附表 1 · Rail",
+      "values": {
+        "2021": 1.8,
+        "2022": 1.9,
+        "2023": 2.1,
+        "2024": 2.1,
+        "2025": 2.2
+      },
+      "note": "物流成本核算包括多种相关服务，与国内实物运量统计范围不同。GDP 分母取该报告同期版本。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2022": {
+          "kind": "修订值 r"
+        },
+        "2023": {
+          "kind": "修订值 r"
+        },
+        "2024": {
+          "kind": "初步值 p"
+        },
+        "2025": {
+          "kind": "估计值 e"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "国内道路货运量",
+      "unit": "千吨",
+      "source": "log",
+      "locator": "表 1 · ทางถนน",
+      "values": {
+        "2021": 456489,
+        "2022": 460316,
+        "2023": 428426,
+        "2024": 516870,
+        "2025": 515628
+      },
+      "note": "交通部货运模型给出的估计值。",
+      "period": "自然年",
+      "kind": "模型估计"
+    },
+    {
+      "domain": 4,
+      "name": "道路货运成本",
+      "unit": "十亿泰铢",
+      "source": "log",
+      "locator": "附表 1 · Road",
+      "values": {
+        "2021": 518.6,
+        "2022": 521.8,
+        "2023": 558.1,
+        "2024": 525.5,
+        "2025": 518.4
+      },
+      "note": "物流成本核算包括多种相关服务，与国内实物运量统计范围不同。GDP 分母取该报告同期版本。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2022": {
+          "kind": "修订值 r"
+        },
+        "2023": {
+          "kind": "修订值 r"
+        },
+        "2024": {
+          "kind": "初步值 p"
+        },
+        "2025": {
+          "kind": "估计值 e"
+        }
+      }
+    },
+    {
+      "domain": 5,
+      "name": "国内水运货运量",
+      "unit": "千吨",
+      "source": "log",
+      "locator": "表 1 · ทางน้ำ",
+      "values": {
+        "2021": 111852,
+        "2022": 107425,
+        "2023": 106509,
+        "2024": 104048,
+        "2025": 100107
+      },
+      "note": "海事厅统计，水运含内河与沿海货运。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内内河货运量",
+      "unit": "千吨",
+      "source": "log",
+      "locator": "表 1 · ลำน้ำ",
+      "values": {
+        "2021": 46405,
+        "2022": 38994,
+        "2023": 32916,
+        "2024": 32438,
+        "2025": 28801
+      },
+      "note": "海事厅统计，水运含内河与沿海货运。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内沿海货运量",
+      "unit": "千吨",
+      "source": "log",
+      "locator": "表 1 · ชายฝั่ง",
+      "values": {
+        "2021": 65447,
+        "2022": 68431,
+        "2023": 73593,
+        "2024": 71610,
+        "2025": 71306
+      },
+      "note": "海事厅统计，水运含内河与沿海货运。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "水运货运成本",
+      "unit": "十亿泰铢",
+      "source": "log",
+      "locator": "附表 1 · Water",
+      "values": {
+        "2021": 275.3,
+        "2022": 318.8,
+        "2023": 285.5,
+        "2024": 305.7,
+        "2025": 298.7
+      },
+      "note": "物流成本核算包括多种相关服务，与国内实物运量统计范围不同。GDP 分母取该报告同期版本。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2022": {
+          "kind": "修订值 r"
+        },
+        "2023": {
+          "kind": "修订值 r"
+        },
+        "2024": {
+          "kind": "初步值 p"
+        },
+        "2025": {
+          "kind": "估计值 e"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "name": "国内航空货运量",
+      "unit": "千吨",
+      "source": "log",
+      "locator": "表 1 · ทางอากาศ",
+      "values": {
+        "2021": 20,
+        "2022": 31,
+        "2023": 30,
+        "2024": 31,
+        "2025": 33
+      },
+      "note": "交通部汇编的国内航空货运，按千吨列示。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "航空货运成本",
+      "unit": "十亿泰铢",
+      "source": "log",
+      "locator": "附表 1 · Air",
+      "values": {
+        "2021": 14.1,
+        "2022": 32.5,
+        "2023": 35.5,
+        "2024": 42.5,
+        "2025": 42
+      },
+      "note": "物流成本核算包括多种相关服务，与国内实物运量统计范围不同。GDP 分母取该报告同期版本。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2022": {
+          "kind": "修订值 r"
+        },
+        "2023": {
+          "kind": "修订值 r"
+        },
+        "2024": {
+          "kind": "初步值 p"
+        },
+        "2025": {
+          "kind": "估计值 e"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "name": "全国航空旅客量",
+      "unit": "百万人次",
+      "source": "caat",
+      "locator": "Thailand’s Air Transport Situation §1 · Total",
+      "values": {
+        "2021": 21,
+        "2022": 76,
+        "2023": 122,
+        "2024": 141,
+        "2025": 145.09
+      },
+      "note": "2021—2024 年采用十年回顾图的整数，2025 年采用正文给出的两位小数。",
+      "period": "自然年",
+      "kind": "图示约数",
+      "refs": {
+        "2025": {
+          "kind": "正文公布值",
+          "locator": "Passenger Overview · Total"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "name": "国内航空旅客量",
+      "unit": "百万人次",
+      "source": "caat",
+      "locator": "Thailand’s Air Transport Situation §1 · Domestic",
+      "values": {
+        "2021": 19,
+        "2022": 52,
+        "2023": 61,
+        "2024": 63,
+        "2025": 67.04
+      },
+      "note": "2021—2024 年采用十年回顾图的整数，2025 年采用正文给出的两位小数。",
+      "period": "自然年",
+      "kind": "图示约数",
+      "refs": {
+        "2025": {
+          "kind": "正文公布值",
+          "locator": "Passenger Overview · Domestic"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "name": "国际航空旅客量",
+      "unit": "百万人次",
+      "source": "caat",
+      "locator": "Thailand’s Air Transport Situation §1 · International",
+      "values": {
+        "2021": 2,
+        "2022": 24,
+        "2023": 61,
+        "2024": 78,
+        "2025": 78.05
+      },
+      "note": "2021—2024 年采用十年回顾图的整数，2025 年采用正文给出的两位小数。",
+      "period": "自然年",
+      "kind": "图示约数",
+      "refs": {
+        "2025": {
+          "kind": "正文公布值",
+          "locator": "Passenger Overview · International"
+        }
+      }
+    },
+    {
+      "domain": 7,
+      "name": "前三季度全国用电量",
+      "unit": "吉瓦时",
+      "source": "e24",
+      "locator": "MEA+PEA+DIR · J15 / MEA+PEA+DIR · J16",
+      "values": {
+        "2025": 158042.708,
+        "2026": 166919.191
+      },
+      "note": "取 EPPO 工作簿标为 9 MTHS 的同期累计行。",
+      "period": "1—9 月",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "前三季度含进口的供电总量",
+      "unit": "吉瓦时",
+      "source": "e2",
+      "locator": "tab63 · N12 / tab63 · N11",
+      "values": {
+        "2025": 173080.754,
+        "2026": 181025.591
+      },
+      "note": "取 EPPO 工作簿标为 9 MTHS 的同期累计行。",
+      "period": "1—9 月",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "含进口的供电总量",
+      "unit": "吉瓦时",
+      "source": "e2",
+      "locator": "tab63 · N6:N10",
+      "values": {
+        "2021": 209716.768,
+        "2022": 215837.844,
+        "2023": 223283.262,
+        "2024": 235512.416,
+        "2025": 227424.073
+      },
+      "note": "原表发电合计明确包含进口电量，不可直接当作本国发电量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "住宅用电量",
+      "unit": "吉瓦时",
+      "source": "e24",
+      "locator": "MEA+PEA+DIR · B10:B14",
+      "values": {
+        "2021": 54290.478,
+        "2022": 53747.374,
+        "2023": 57725.872,
+        "2024": 62187.513,
+        "2025": 58863.047
+      },
+      "note": "EPPO 全国汇总。原表 Grand Total 等于各部门小计加免费用电量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "商业用电量",
+      "unit": "吉瓦时",
+      "source": "e24",
+      "locator": "MEA+PEA+DIR · C10:C14",
+      "values": {
+        "2021": 41528.868,
+        "2022": 46097.438,
+        "2023": 49961.908,
+        "2024": 54306.253,
+        "2025": 52810.512
+      },
+      "note": "EPPO 全国汇总。原表 Grand Total 等于各部门小计加免费用电量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "工业用电量",
+      "unit": "吉瓦时",
+      "source": "e24",
+      "locator": "MEA+PEA+DIR · D10:D14",
+      "values": {
+        "2021": 86427.115,
+        "2022": 88574.489,
+        "2023": 86274.261,
+        "2024": 88326.268,
+        "2025": 86785.942
+      },
+      "note": "EPPO 全国汇总。原表 Grand Total 等于各部门小计加免费用电量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "政府与非营利用电量",
+      "unit": "吉瓦时",
+      "source": "e24",
+      "locator": "MEA+PEA+DIR · E10:E14",
+      "values": {
+        "2021": 200.551,
+        "2022": 215.786,
+        "2023": 222.462,
+        "2024": 248.687,
+        "2025": 244.049
+      },
+      "note": "EPPO 全国汇总。原表 Grand Total 等于各部门小计加免费用电量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "农业用电量",
+      "unit": "吉瓦时",
+      "source": "e24",
+      "locator": "MEA+PEA+DIR · F10:F14",
+      "values": {
+        "2021": 397.955,
+        "2022": 335.284,
+        "2023": 484.357,
+        "2024": 476.151,
+        "2025": 419.538
+      },
+      "note": "EPPO 全国汇总。原表 Grand Total 等于各部门小计加免费用电量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "其他用电量",
+      "unit": "吉瓦时",
+      "source": "e24",
+      "locator": "MEA+PEA+DIR · G10:G14",
+      "values": {
+        "2021": 3829.301,
+        "2022": 4218.509,
+        "2023": 4825.673,
+        "2024": 4262.942,
+        "2025": 4455.586
+      },
+      "note": "EPPO 全国汇总。原表 Grand Total 等于各部门小计加免费用电量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "不含免费电的用电量",
+      "unit": "吉瓦时",
+      "source": "e24",
+      "locator": "MEA+PEA+DIR · H10:H14",
+      "values": {
+        "2021": 186674.27,
+        "2022": 193188.881,
+        "2023": 199494.534,
+        "2024": 209807.815,
+        "2025": 203578.677
+      },
+      "note": "EPPO 全国汇总。原表 Grand Total 等于各部门小计加免费用电量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "免费供电量",
+      "unit": "吉瓦时",
+      "source": "e24",
+      "locator": "MEA+PEA+DIR · I10:I14",
+      "values": {
+        "2021": 3793.788,
+        "2022": 4067.616,
+        "2023": 4428.116,
+        "2024": 4661.153,
+        "2025": 4849.671
+      },
+      "note": "EPPO 全国汇总。原表 Grand Total 等于各部门小计加免费用电量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "全国用电量",
+      "unit": "吉瓦时",
+      "source": "e24",
+      "locator": "MEA+PEA+DIR · J10:J14",
+      "values": {
+        "2021": 190468.058,
+        "2022": 197256.497,
+        "2023": 203922.65,
+        "2024": 214468.968,
+        "2025": 208428.348
+      },
+      "note": "EPPO 全国汇总。原表 Grand Total 等于各部门小计加免费用电量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "进口电量",
+      "unit": "吉瓦时",
+      "source": "e45",
+      "locator": "T5.5-1M · N41:N45",
+      "values": {
+        "2021": 33356.287,
+        "2022": 35471.757,
+        "2023": 32805.154,
+        "2024": 35985.046,
+        "2025": 39135.875
+      },
+      "note": "电力进出口年表 Total 列。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "出口电量",
+      "unit": "吉瓦时",
+      "source": "e47",
+      "locator": "T5.5-2M · N41:N45",
+      "values": {
+        "2021": 1969.137,
+        "2022": 2061.92,
+        "2023": 2256.257,
+        "2024": 3585.41,
+        "2025": 2241.356
+      },
+      "note": "电力进出口年表 Total 列。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "制造业就业人数",
+      "unit": "千人",
+      "source": "bot638",
+      "locator": "Annual 2021—2025 · 第 9 行 · 2) Manufacturing",
+      "values": {
+        "2021": 5920.59,
+        "2022": 6276.33,
+        "2023": 6259.92,
+        "2024": 6287.38,
+        "2025": 6341.14
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。国家统计局劳动力调查，年龄下限 15 岁，劳动力合计含季节性未活动者。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "建筑业就业人数",
+      "unit": "千人",
+      "source": "bot638",
+      "locator": "Annual 2021—2025 · 第 12 行 · 5) Construction",
+      "values": {
+        "2021": 2208.72,
+        "2022": 2204.9,
+        "2023": 2259.69,
+        "2024": 2303.79,
+        "2025": 2180.78
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。国家统计局劳动力调查，年龄下限 15 岁，劳动力合计含季节性未活动者。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "工业名义增加值",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 3 · Industrial (4) · 年度行",
+      "values": {
+        "2021": 5232894,
+        "2022": 5666434,
+        "2023": 5482780,
+        "2024": 5500135,
+        "2025": 5418812
+      },
+      "note": "国家经济与社会发展委员会按生产法编制，现价计。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "采矿采石业名义增加值",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 3 · Mining and Quarrying (5) · 年度行",
+      "values": {
+        "2021": 357561,
+        "2022": 388252,
+        "2023": 352569,
+        "2024": 379802,
+        "2025": 355008
+      },
+      "note": "国家经济与社会发展委员会按生产法编制，现价计。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "制造业名义增加值",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 3 · Manufacturing (6) · 年度行",
+      "values": {
+        "2021": 4394933,
+        "2022": 4697770,
+        "2023": 4495573,
+        "2024": 4528830,
+        "2025": 4506077
+      },
+      "note": "国家经济与社会发展委员会按生产法编制，现价计。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "制造业实际增加值",
+      "unit": "百万泰铢（2002 年链量）",
+      "source": "gdp",
+      "locator": "Table 4 · Manufacturing (6) · 年度行",
+      "values": {
+        "2021": 2857174,
+        "2022": 2895878,
+        "2023": 2823786,
+        "2024": 2815355,
+        "2025": 2828074
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "制造业实际增加值同比增速",
+      "unit": "%",
+      "source": "gdp",
+      "locator": "Table 4.1 · Manufacturing (6) · 年度行",
+      "values": {
+        "2021": 4.7,
+        "2022": 1.4,
+        "2023": -2.5,
+        "2024": -0.3,
+        "2025": 0.5
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "第三季度制造业实际增加值同比增速",
+      "unit": "%",
+      "source": "gdp",
+      "locator": "Table 4.1 · Manufacturing (6) · 第三季度行",
+      "values": {
+        "2021": -1.2,
+        "2022": 7.1,
+        "2023": -3.3,
+        "2024": 0.4,
+        "2025": -1.4,
+        "2026": 3.7
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。未季调，上年同季为基期。",
+      "period": "第三季度同比",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        },
+        "2026": {
+          "kind": "季度公布值"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "制造品出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 24 行 · Manufacturing",
+      "values": {
+        "2021": 7676516.58,
+        "2022": 8855898.66,
+        "2023": 8729489.45,
+        "2024": 9266266.48,
+        "2025": 9746961.57
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "食品加工品出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 26 行 · Food",
+      "values": {
+        "2021": 593145.9,
+        "2022": 768946.83,
+        "2023": 744429.61,
+        "2024": 775578.04,
+        "2025": 735269.59
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "糖出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 27 行 · Sugar",
+      "values": {
+        "2021": 59417.17,
+        "2022": 124452.99,
+        "2023": 150800.92,
+        "2024": 125943.54,
+        "2025": 95789.22
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "橡胶制品出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 43 行 · Rubber products",
+      "values": {
+        "2021": 240689.42,
+        "2022": 233058.24,
+        "2023": 200809.83,
+        "2024": 223524.29,
+        "2025": 246494.97
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "电子产品出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 51 行 · Electronics",
+      "values": {
+        "2021": 1042123.97,
+        "2022": 1189341.68,
+        "2023": 1139538.31,
+        "2024": 1419563.01,
+        "2025": 1945402.07
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "计算机出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 52 行 · Computer",
+      "values": {
+        "2021": 28689.27,
+        "2022": 31589.94,
+        "2023": 62060.06,
+        "2024": 152698.39,
+        "2025": 340011.94
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "计算机零附件出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 53 行 · Computer parts & accessories",
+      "values": {
+        "2021": 505653.1,
+        "2022": 491739.11,
+        "2023": 372441.1,
+        "2024": 476480.27,
+        "2025": 592619.92
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "集成电路及零件出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 54 行 · Integrated circuits & parts",
+      "values": {
+        "2021": 268402.62,
+        "2022": 323182.63,
+        "2023": 334178.46,
+        "2024": 304453.38,
+        "2025": 363792.79
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "电器出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 57 行 · Electrical Appliances",
+      "values": {
+        "2021": 806535.46,
+        "2022": 913532.65,
+        "2023": 943647.93,
+        "2024": 931912.41,
+        "2025": 943822.74
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "汽车产业产品出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 70 行 · Automotive",
+      "values": {
+        "2021": 1307332.46,
+        "2022": 1431048.89,
+        "2023": 1567436.79,
+        "2024": 1535948.19,
+        "2025": 1470588.49
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "机械设备出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 77 行 · Machinery & Equipment",
+      "values": {
+        "2021": 704549.55,
+        "2022": 826019.77,
+        "2023": 813664.59,
+        "2024": 910469.98,
+        "2025": 973647.53
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "农业就业人数",
+      "unit": "千人",
+      "source": "bot638",
+      "locator": "Annual 2021—2025 · 第 5 行 · 2.1.1.Agriculture",
+      "values": {
+        "2021": 12025.32,
+        "2022": 11918.88,
+        "2023": 12049.82,
+        "2024": 11519.83,
+        "2025": 11219.74
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。国家统计局劳动力调查，年龄下限 15 岁，劳动力合计含季节性未活动者。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "农林渔业名义增加值",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 3 · Agriculture (1) · 年度行",
+      "values": {
+        "2021": 1407089,
+        "2022": 1514789,
+        "2023": 1539345,
+        "2024": 1661421,
+        "2025": 1660464
+      },
+      "note": "国家经济与社会发展委员会按生产法编制，现价计。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "农林渔业实际增加值",
+      "unit": "百万泰铢（2002 年链量）",
+      "source": "gdp",
+      "locator": "Table 4 · Agriculture (1) · 年度行",
+      "values": {
+        "2021": 663775,
+        "2022": 679269,
+        "2023": 695489,
+        "2024": 708974,
+        "2025": 735370
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "农林渔业实际增加值同比增速",
+      "unit": "%",
+      "source": "gdp",
+      "locator": "Table 4.1 · Agriculture (1) · 年度行",
+      "values": {
+        "2021": 2.2,
+        "2022": 2.3,
+        "2023": 2.4,
+        "2024": 1.9,
+        "2025": 3.7
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "第三季度农林渔业实际增加值同比增速",
+      "unit": "%",
+      "source": "gdp",
+      "locator": "Table 4.1 · Agriculture (1) · 第三季度行",
+      "values": {
+        "2021": 4.5,
+        "2022": -2,
+        "2023": 1.6,
+        "2024": 2,
+        "2025": 2.1,
+        "2026": 1.3
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。未季调，上年同季为基期。",
+      "period": "第三季度同比",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        },
+        "2026": {
+          "kind": "季度公布值"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "农产品出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 1 行 · Agriculture",
+      "values": {
+        "2021": 615231.02,
+        "2022": 682932.46,
+        "2023": 706374.57,
+        "2024": 781540.27,
+        "2025": 706812.21
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "大米出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 2 行 · Rice",
+      "values": {
+        "2021": 109771.15,
+        "2022": 138697.52,
+        "2023": 178234.8,
+        "2024": 226404.4,
+        "2025": 154708.28
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "天然橡胶出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 4 行 · Rubber",
+      "values": {
+        "2021": 176005.86,
+        "2022": 177664.64,
+        "2023": 125922.52,
+        "2024": 175206.61,
+        "2025": 164961.34
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "榴莲出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 6 行 · Durian",
+      "values": {
+        "2021": 109186.12,
+        "2022": 110146.21,
+        "2023": 141055.19,
+        "2024": 134852.3,
+        "2025": 125751.53
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "渔产品出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 12 行 · Fishery",
+      "values": {
+        "2021": 54455.93,
+        "2022": 58654.87,
+        "2023": 53279.33,
+        "2024": 54807.51,
+        "2025": 51350.3
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "大米出口量",
+      "unit": "吨",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 3 行 · : Quantity (Metric Ton)",
+      "values": {
+        "2021": 6296680.6,
+        "2022": 7710236.23,
+        "2023": 8769043.83,
+        "2024": 9987265.24,
+        "2025": 8339610.69
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，数量行对应前一项大米。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "天然橡胶出口量",
+      "unit": "吨",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 5 行 · : Quantity (Metric Ton)",
+      "values": {
+        "2021": 3418052.4,
+        "2022": 3280890.52,
+        "2023": 2723653.92,
+        "2024": 2816944.14,
+        "2025": 2669432.85
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，数量行对应前一项天然橡胶。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "榴莲出口量",
+      "unit": "吨",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 7 行 · : Quantity (Metric Ton)",
+      "values": {
+        "2021": 875149.87,
+        "2022": 827219.27,
+        "2023": 991577.22,
+        "2024": 859156.88,
+        "2025": 979145
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，数量行对应前一项榴莲。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "批发零售与车辆维修业就业人数",
+      "unit": "千人",
+      "source": "bot638",
+      "locator": "Annual 2021—2025 · 第 13 行 · 6) Wholesale and retail trade; repair of motor vehicles and motorcycles",
+      "values": {
+        "2021": 6254.17,
+        "2022": 6749.47,
+        "2023": 6893.16,
+        "2024": 6845.25,
+        "2025": 6782.35
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。国家统计局劳动力调查，年龄下限 15 岁，劳动力合计含季节性未活动者。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "运输仓储业就业人数",
+      "unit": "千人",
+      "source": "bot638",
+      "locator": "Annual 2021—2025 · 第 14 行 · 7) Transportation and storage",
+      "values": {
+        "2021": 1362.16,
+        "2022": 1462.86,
+        "2023": 1462.71,
+        "2024": 1610.38,
+        "2025": 1693.09
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。国家统计局劳动力调查，年龄下限 15 岁，劳动力合计含季节性未活动者。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "国内四种方式货运总量",
+      "unit": "千吨",
+      "source": "log",
+      "locator": "表 1 · รวม",
+      "values": {
+        "2021": 579817,
+        "2022": 579139,
+        "2023": 547082,
+        "2024": 633810,
+        "2025": 628722
+      },
+      "note": "道路、铁路、水运、航空合计，含模型估计，2025 年分项合计多 1 千吨。",
+      "period": "自然年",
+      "kind": "含模型估计"
+    },
+    {
+      "domain": 10,
+      "name": "货物运输总成本",
+      "unit": "十亿泰铢",
+      "source": "log",
+      "locator": "附表 1 · Transportation Cost",
+      "values": {
+        "2021": 1139.1,
+        "2022": 1215.1,
+        "2023": 1221.4,
+        "2024": 1257.1,
+        "2025": 1250.9
+      },
+      "note": "物流成本核算包括多种相关服务，与国内实物运量统计范围不同。GDP 分母取该报告同期版本。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2022": {
+          "kind": "修订值 r"
+        },
+        "2023": {
+          "kind": "修订值 r"
+        },
+        "2024": {
+          "kind": "初步值 p"
+        },
+        "2025": {
+          "kind": "估计值 e"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "库存持有与仓储成本",
+      "unit": "十亿泰铢",
+      "source": "log",
+      "locator": "附表 1 · Inventory Holding Costs",
+      "values": {
+        "2021": 1001.1,
+        "2022": 1107.6,
+        "2023": 1143,
+        "2024": 1101.3,
+        "2025": 1025.3
+      },
+      "note": "物流成本核算包括多种相关服务，与国内实物运量统计范围不同。GDP 分母取该报告同期版本。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2022": {
+          "kind": "修订值 r"
+        },
+        "2023": {
+          "kind": "修订值 r"
+        },
+        "2024": {
+          "kind": "初步值 p"
+        },
+        "2025": {
+          "kind": "估计值 e"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "物流管理成本",
+      "unit": "十亿泰铢",
+      "source": "log",
+      "locator": "附表 1 · Logistics Administration Cost",
+      "values": {
+        "2021": 172.1,
+        "2022": 186.7,
+        "2023": 190.1,
+        "2024": 189.6,
+        "2025": 183
+      },
+      "note": "物流成本核算包括多种相关服务，与国内实物运量统计范围不同。GDP 分母取该报告同期版本。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2022": {
+          "kind": "修订值 r"
+        },
+        "2023": {
+          "kind": "修订值 r"
+        },
+        "2024": {
+          "kind": "初步值 p"
+        },
+        "2025": {
+          "kind": "估计值 e"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "物流总成本",
+      "unit": "十亿泰铢",
+      "source": "log",
+      "locator": "附表 1 · Total Logistics Cost",
+      "values": {
+        "2021": 2312.3,
+        "2022": 2509.5,
+        "2023": 2554.4,
+        "2024": 2548,
+        "2025": 2459.2
+      },
+      "note": "物流成本核算包括多种相关服务，与国内实物运量统计范围不同。GDP 分母取该报告同期版本。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2022": {
+          "kind": "修订值 r"
+        },
+        "2023": {
+          "kind": "修订值 r"
+        },
+        "2024": {
+          "kind": "初步值 p"
+        },
+        "2025": {
+          "kind": "估计值 e"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "物流总成本占GDP比重",
+      "unit": "%",
+      "source": "log",
+      "locator": "附表 1 · Logistics Costs to GDP",
+      "values": {
+        "2021": 14.3,
+        "2022": 14.4,
+        "2023": 14.2,
+        "2024": 13.6,
+        "2025": 13
+      },
+      "note": "物流成本核算包括多种相关服务，与国内实物运量统计范围不同。GDP 分母取该报告同期版本。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2022": {
+          "kind": "修订值 r"
+        },
+        "2023": {
+          "kind": "修订值 r"
+        },
+        "2024": {
+          "kind": "初步值 p"
+        },
+        "2025": {
+          "kind": "估计值 e"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "货物与服务出口额",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 1 · Exports of goods and services (5) · 年度行",
+      "values": {
+        "2021": 9453705,
+        "2022": 11354775,
+        "2023": 11787989,
+        "2024": 13017556,
+        "2025": 13508867
+      },
+      "note": "支出法国民账户，按当期价格计。货物跨境交易口径与海关统计存在差异。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "国民账户货物出口额",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 1 · Exports of goods (6) · 年度行",
+      "values": {
+        "2021": 8665055,
+        "2022": 9989604,
+        "2023": 9777621,
+        "2024": 10483259,
+        "2025": 11008161
+      },
+      "note": "支出法国民账户，按当期价格计。货物跨境交易口径与海关统计存在差异。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "货物与服务进口额",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 1 · Imports of goods and services (8) · 年度行",
+      "values": {
+        "2021": 9500511,
+        "2022": 11727706,
+        "2023": 11385874,
+        "2024": 12341139,
+        "2025": 12777041
+      },
+      "note": "支出法国民账户，按当期价格计。货物跨境交易口径与海关统计存在差异。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "国民账户货物进口额",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 1 · Imports of goods (9) · 年度行",
+      "values": {
+        "2021": 7644246,
+        "2022": 9524430,
+        "2023": 9100892,
+        "2024": 9733461,
+        "2025": 10241177
+      },
+      "note": "支出法国民账户，按当期价格计。货物跨境交易口径与海关统计存在差异。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "批发零售及车辆维修名义增加值",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 3 · Wholesale and Retail Trade, Repair of Vehicles and Personal and Household Goods (11) · 年度行",
+      "values": {
+        "2021": 2629209,
+        "2022": 2681301,
+        "2023": 2848193,
+        "2024": 2943229,
+        "2025": 3162565
+      },
+      "note": "国家经济与社会发展委员会按生产法编制，现价计。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "运输仓储业名义增加值",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 3 · Transport, and storage (12) · 年度行",
+      "values": {
+        "2021": 744455,
+        "2022": 819645,
+        "2023": 900157,
+        "2024": 994432,
+        "2025": 1036095
+      },
+      "note": "国家经济与社会发展委员会按生产法编制，现价计。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "运输仓储业实际增加值",
+      "unit": "百万泰铢（2002 年链量）",
+      "source": "gdp",
+      "locator": "Table 4 · Transport, and storage (12) · 年度行",
+      "values": {
+        "2021": 558716,
+        "2022": 602761,
+        "2023": 656728,
+        "2024": 723198,
+        "2025": 752181
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "运输仓储业实际增加值同比增速",
+      "unit": "%",
+      "source": "gdp",
+      "locator": "Table 4.1 · Transport, and storage (12) · 年度行",
+      "values": {
+        "2021": -2.3,
+        "2022": 7.9,
+        "2023": 9,
+        "2024": 10.1,
+        "2025": 4
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "第三季度运输仓储业实际增加值同比增速",
+      "unit": "%",
+      "source": "gdp",
+      "locator": "Table 4.1 · Transport, and storage (12) · 第三季度行",
+      "values": {
+        "2021": -0.4,
+        "2022": 11.1,
+        "2023": 7.6,
+        "2024": 10.3,
+        "2025": 3,
+        "2026": 3.1
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。未季调，上年同季为基期。",
+      "period": "第三季度同比",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        },
+        "2026": {
+          "kind": "季度公布值"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "石油产品出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 80 行 · Petroleum products",
+      "values": {
+        "2021": 288967.11,
+        "2022": 361279.05,
+        "2023": 361203.14,
+        "2024": 331904.54,
+        "2025": 247192.09
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "非货币黄金出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 87 行 · Non-monetary gold (excl. articles of goldsmiths)",
+      "values": {
+        "2021": 124905.21,
+        "2022": 241100.8,
+        "2023": 208534.09,
+        "2024": 305880.17,
+        "2025": 429611.09
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "再出口货物出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 89 行 · Re-Exports 1/",
+      "values": {
+        "2021": 5480.69,
+        "2022": 10753.16,
+        "2023": 14158.69,
+        "2024": 10668.71,
+        "2025": 23652.02
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "海关商品出口额",
+      "unit": "百万泰铢",
+      "source": "bot978",
+      "locator": "Annual 2021—2025 · 第 90 行 · Total Exports (Customs basis)",
+      "values": {
+        "2021": 8568939.92,
+        "2022": 9957072.66,
+        "2023": 9827324.58,
+        "2024": 10555970.62,
+        "2025": 11157953.63
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。海关商品分类，上级类别包含部分细项。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "私人最终消费支出",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 1 · Private final consumption expenditure (1) · 年度行",
+      "values": {
+        "2021": 8455846,
+        "2022": 9486628,
+        "2023": 10300432,
+        "2024": 10805680,
+        "2025": 11091576
+      },
+      "note": "支出法国民账户，按当期价格计。货物跨境交易口径与海关统计存在差异。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "政府最终消费支出",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 1 · General government final consumption expenditure (2) · 年度行",
+      "values": {
+        "2021": 2951661,
+        "2022": 3078956,
+        "2023": 2984387,
+        "2024": 3102910,
+        "2025": 3159711
+      },
+      "note": "支出法国民账户，按当期价格计。货物跨境交易口径与海关统计存在差异。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "固定资本形成总额",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 1 · Gross fixed capital formation (3) · 年度行",
+      "values": {
+        "2021": 3805121,
+        "2022": 4060097,
+        "2023": 4116900,
+        "2024": 4122952,
+        "2025": 4300120
+      },
+      "note": "支出法国民账户，按当期价格计。货物跨境交易口径与海关统计存在差异。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "存货变化",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 1 · Change in inventories (4) · 年度行",
+      "values": {
+        "2021": 835432,
+        "2022": 775487,
+        "2023": -87497,
+        "2024": -114732,
+        "2025": -112329
+      },
+      "note": "支出法国民账户，按当期价格计。货物跨境交易口径与海关统计存在差异。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "支出法统计差额",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 1 · Statistical discrepancy (12) · 年度行",
+      "values": {
+        "2021": 180747,
+        "2022": 351388,
+        "2023": 276860,
+        "2024": 90661,
+        "2025": -199168
+      },
+      "note": "支出法国民账户，按当期价格计。货物跨境交易口径与海关统计存在差异。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "名义国内生产总值",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 1 · Gross domestic product (13) · 年度行",
+      "values": {
+        "2021": 16182001,
+        "2022": 17379625,
+        "2023": 17993197,
+        "2024": 18683888,
+        "2025": 18971736
+      },
+      "note": "支出法国民账户，按当期价格计。货物跨境交易口径与海关统计存在差异。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "服务业名义增加值",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 3 · Services (9) · 年度行",
+      "values": {
+        "2021": 9542018,
+        "2022": 10198402,
+        "2023": 10971072,
+        "2024": 11522332,
+        "2025": 11892460
+      },
+      "note": "国家经济与社会发展委员会按生产法编制，现价计。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "建筑业名义增加值",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 3 · Construction (10) · 年度行",
+      "values": {
+        "2021": 437561,
+        "2022": 438504,
+        "2023": 439562,
+        "2024": 448212,
+        "2025": 477136
+      },
+      "note": "国家经济与社会发展委员会按生产法编制，现价计。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "金融保险业名义增加值",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 3 · Financial and insurance activities (15) · 年度行",
+      "values": {
+        "2021": 1347525,
+        "2022": 1455885,
+        "2023": 1593437,
+        "2024": 1612923,
+        "2025": 1546431
+      },
+      "note": "国家经济与社会发展委员会按生产法编制，现价计。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "境外要素收入净额",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 3 · Plus : Net Factor Income Payment from the Rest of the World (26) · 年度行",
+      "values": {
+        "2021": -531557,
+        "2022": -534916,
+        "2023": -443428,
+        "2024": -596331,
+        "2025": -519260.2
+      },
+      "note": "国家经济与社会发展委员会按生产法编制，现价计。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "名义国民总收入",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 3 · Gross National Income (27) · 年度行",
+      "values": {
+        "2021": 15650444,
+        "2022": 16844709,
+        "2023": 17549769,
+        "2024": 18087557,
+        "2025": 18452475.8
+      },
+      "note": "国家经济与社会发展委员会按生产法编制，现价计。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "服务业实际增加值",
+      "unit": "百万泰铢（2002 年链量）",
+      "source": "gdp",
+      "locator": "Table 4 · Services (9) · 年度行",
+      "values": {
+        "2021": 6458690,
+        "2022": 6703439,
+        "2023": 7000104,
+        "2024": 7287161,
+        "2025": 7523321
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "服务业实际增加值同比增速",
+      "unit": "%",
+      "source": "gdp",
+      "locator": "Table 4.1 · Services (9) · 年度行",
+      "values": {
+        "2021": 0.4,
+        "2022": 3.8,
+        "2023": 4.4,
+        "2024": 4.1,
+        "2025": 3.2
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "第三季度服务业实际增加值同比增速",
+      "unit": "%",
+      "source": "gdp",
+      "locator": "Table 4.1 · Services (9) · 第三季度行",
+      "values": {
+        "2021": 0.1,
+        "2022": 4.8,
+        "2023": 3.9,
+        "2024": 4.4,
+        "2025": 2.2,
+        "2026": 2.6
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。未季调，上年同季为基期。",
+      "period": "第三季度同比",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        },
+        "2026": {
+          "kind": "季度公布值"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "实际GDP",
+      "unit": "百万泰铢（2002 年链量）",
+      "source": "gdp",
+      "locator": "Table 4 · Gross Domestic Product (CVM) (28) · 年度行",
+      "values": {
+        "2021": 10413815,
+        "2022": 10688515,
+        "2023": 10928882,
+        "2024": 11251131,
+        "2025": 11525803
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "实际GDP同比增速",
+      "unit": "%",
+      "source": "gdp",
+      "locator": "Table 4.1 · Gross Domestic Product (CVM) (25) · 年度行",
+      "values": {
+        "2021": 1.6,
+        "2022": 2.6,
+        "2023": 2.2,
+        "2024": 2.9,
+        "2025": 2.4
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "第三季度实际GDP同比增速",
+      "unit": "%",
+      "source": "gdp",
+      "locator": "Table 4.1 · Gross Domestic Product (CVM) (25) · 第三季度行",
+      "values": {
+        "2021": -0.1,
+        "2022": 4.6,
+        "2023": 1.8,
+        "2024": 3.3,
+        "2025": 1.2,
+        "2026": 2.9
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。未季调，上年同季为基期。",
+      "period": "第三季度同比",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        },
+        "2026": {
+          "kind": "季度公布值"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "政府一般公共服务费用",
+      "unit": "百万泰铢",
+      "source": "bot973",
+      "locator": "Annual 2021—2025 · 第 1 行 · 701 General public service",
+      "values": {
+        "2021": 615591,
+        "2022": 635238,
+        "2023": 671785,
+        "2024": 734512,
+        "2025": 748231
+      },
+      "note": "央行按政府功能列示的费用，不含资产购置、偿还本金与补足国库余额等项目。",
+      "period": "央行年度统计",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "政府公共秩序与安全费用",
+      "unit": "百万泰铢",
+      "source": "bot973",
+      "locator": "Annual 2021—2025 · 第 3 行 · 703 Public order and safety",
+      "values": {
+        "2021": 195870,
+        "2022": 195234,
+        "2023": 192625,
+        "2024": 201998,
+        "2025": 207365
+      },
+      "note": "央行按政府功能列示的费用，不含资产购置、偿还本金与补足国库余额等项目。",
+      "period": "央行年度统计",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "政府经济事务费用",
+      "unit": "百万泰铢",
+      "source": "bot973",
+      "locator": "Annual 2021—2025 · 第 4 行 · 704 Economic affairs",
+      "values": {
+        "2021": 684167,
+        "2022": 736902,
+        "2023": 708083,
+        "2024": 857515,
+        "2025": 849489
+      },
+      "note": "央行按政府功能列示的费用，不含资产购置、偿还本金与补足国库余额等项目。",
+      "period": "央行年度统计",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "政府住房与社区费用",
+      "unit": "百万泰铢",
+      "source": "bot973",
+      "locator": "Annual 2021—2025 · 第 6 行 · 706 Housing and community",
+      "values": {
+        "2021": 141717,
+        "2022": 131577,
+        "2023": 143671,
+        "2024": 215478,
+        "2025": 250828
+      },
+      "note": "央行按政府功能列示的费用，不含资产购置、偿还本金与补足国库余额等项目。",
+      "period": "央行年度统计",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "政府文娱文化与宗教费用",
+      "unit": "百万泰铢",
+      "source": "bot973",
+      "locator": "Annual 2021—2025 · 第 8 行 · 708 Recreation, culture and religion",
+      "values": {
+        "2021": 19441,
+        "2022": 17970,
+        "2023": 16995,
+        "2024": 18551,
+        "2025": 20202
+      },
+      "note": "央行按政府功能列示的费用，不含资产购置、偿还本金与补足国库余额等项目。",
+      "period": "央行年度统计",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "政府教育费用",
+      "unit": "百万泰铢",
+      "source": "bot973",
+      "locator": "Annual 2021—2025 · 第 9 行 · 709 Education",
+      "values": {
+        "2021": 478402,
+        "2022": 455876,
+        "2023": 464010,
+        "2024": 491486,
+        "2025": 497266
+      },
+      "note": "央行按政府功能列示的费用，不含资产购置、偿还本金与补足国库余额等项目。",
+      "period": "央行年度统计",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "政府费用总额",
+      "unit": "百万泰铢",
+      "source": "bot973",
+      "locator": "Annual 2021—2025 · 第 11 行 · 7 Total Government Expense 1/ 2/",
+      "values": {
+        "2021": 3153005,
+        "2022": 3065857,
+        "2023": 3143279,
+        "2024": 3542734,
+        "2025": 3626923
+      },
+      "note": "央行按政府功能列示的费用，不含资产购置、偿还本金与补足国库余额等项目。",
+      "period": "央行年度统计",
+      "kind": "公布值"
+    },
+    {
+      "domain": 12,
+      "name": "信息通信业就业人数",
+      "unit": "千人",
+      "source": "bot638",
+      "locator": "Annual 2021—2025 · 第 16 行 · 9) Information and communication",
+      "values": {
+        "2021": 201.11,
+        "2022": 238.42,
+        "2023": 200.15,
+        "2024": 184.29,
+        "2025": 188.64
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。国家统计局劳动力调查，年龄下限 15 岁，劳动力合计含季节性未活动者。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "信息通信业名义增加值",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 3 · Information and communication (14) · 年度行",
+      "values": {
+        "2021": 458397,
+        "2022": 489319,
+        "2023": 506170,
+        "2024": 536765,
+        "2025": 556363
+      },
+      "note": "国家经济与社会发展委员会按生产法编制，现价计。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "信息通信业实际增加值",
+      "unit": "百万泰铢（2002 年链量）",
+      "source": "gdp",
+      "locator": "Table 4 · Information and communication (14) · 年度行",
+      "values": {
+        "2021": 646386,
+        "2022": 679751,
+        "2023": 704722,
+        "2024": 750162,
+        "2025": 782223
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "信息通信业实际增加值同比增速",
+      "unit": "%",
+      "source": "gdp",
+      "locator": "Table 4.1 · Information and communication (14) · 年度行",
+      "values": {
+        "2021": 5.5,
+        "2022": 5.2,
+        "2023": 3.7,
+        "2024": 6.4,
+        "2025": 4.3
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "第三季度信息通信业实际增加值同比增速",
+      "unit": "%",
+      "source": "gdp",
+      "locator": "Table 4.1 · Information and communication (14) · 第三季度行",
+      "values": {
+        "2021": 6.8,
+        "2022": 4.8,
+        "2023": 3.6,
+        "2024": 4.5,
+        "2025": 4.3,
+        "2026": 4.9
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。未季调，上年同季为基期。",
+      "period": "第三季度同比",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        },
+        "2026": {
+          "kind": "季度公布值"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "网上银行协议量",
+      "unit": "份",
+      "source": "bot949",
+      "locator": "Annual 2021—2025 · 第 2 行 · No. of agreements 2/",
+      "values": {
+        "2021": 38941665,
+        "2022": 41568362,
+        "2023": 28816836,
+        "2024": 33165368,
+        "2025": 39035337
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。协议按申请服务的协议数计，一人可以持有多个协议。交易包含转账、支付和取现。原表总计与分项之和最多相差 3 千笔或 20 亿泰铢，按公布值分别保留。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "手机银行协议量",
+      "unit": "份",
+      "source": "bot949",
+      "locator": "Annual 2021—2025 · 第 6 行 · No. of agreements 2/",
+      "values": {
+        "2021": 84291262,
+        "2022": 96699938,
+        "2023": 107240928,
+        "2024": 120639856,
+        "2025": 140710676
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。协议按申请服务的协议数计，一人可以持有多个协议。交易包含转账、支付和取现。原表总计与分项之和最多相差 3 千笔或 20 亿泰铢，按公布值分别保留。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "网上银行交易笔数",
+      "unit": "千笔",
+      "source": "bot949",
+      "locator": "Annual 2021—2025 · 第 3 行 · Volume of transactions (Thousand Transactions)",
+      "values": {
+        "2021": 580822,
+        "2022": 603835,
+        "2023": 599088,
+        "2024": 828244,
+        "2025": 948051
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。协议按申请服务的协议数计，一人可以持有多个协议。交易包含转账、支付和取现。原表总计与分项之和最多相差 3 千笔或 20 亿泰铢，按公布值分别保留。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "手机银行交易笔数",
+      "unit": "千笔",
+      "source": "bot949",
+      "locator": "Annual 2021—2025 · 第 7 行 · Volume of transactions (Thousand Transactions)",
+      "values": {
+        "2021": 16041378,
+        "2022": 22841523,
+        "2023": 29551805,
+        "2024": 35697622,
+        "2025": 39601020
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。协议按申请服务的协议数计，一人可以持有多个协议。交易包含转账、支付和取现。原表总计与分项之和最多相差 3 千笔或 20 亿泰铢，按公布值分别保留。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "手机银行转账及支付笔数",
+      "unit": "千笔",
+      "source": "bot949",
+      "locator": "Annual 2021—2025 · 第 8 行 · for fund transfer and payment",
+      "values": {
+        "2021": 15495435,
+        "2022": 22126278,
+        "2023": 28749319,
+        "2024": 34911476,
+        "2025": 38865093
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。协议按申请服务的协议数计，一人可以持有多个协议。交易包含转账、支付和取现。原表总计与分项之和最多相差 3 千笔或 20 亿泰铢，按公布值分别保留。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "手机银行取现笔数",
+      "unit": "千笔",
+      "source": "bot949",
+      "locator": "Annual 2021—2025 · 第 9 行 · for cash withdrawal",
+      "values": {
+        "2021": 545942,
+        "2022": 715245,
+        "2023": 802489,
+        "2024": 786145,
+        "2025": 735928
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。协议按申请服务的协议数计，一人可以持有多个协议。交易包含转账、支付和取现。原表总计与分项之和最多相差 3 千笔或 20 亿泰铢，按公布值分别保留。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "网上银行交易金额",
+      "unit": "十亿泰铢",
+      "source": "bot949",
+      "locator": "Annual 2021—2025 · 第 4 行 · Value of transactions (Billions of Baht)",
+      "values": {
+        "2021": 27174,
+        "2022": 32404,
+        "2023": 33737,
+        "2024": 38454,
+        "2025": 43178
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。协议按申请服务的协议数计，一人可以持有多个协议。交易包含转账、支付和取现。原表总计与分项之和最多相差 3 千笔或 20 亿泰铢，按公布值分别保留。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "手机银行交易金额",
+      "unit": "十亿泰铢",
+      "source": "bot949",
+      "locator": "Annual 2021—2025 · 第 10 行 · Value of transactions (Billions of Baht)",
+      "values": {
+        "2021": 57264,
+        "2022": 67700,
+        "2023": 71066,
+        "2024": 74346,
+        "2025": 77023
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。协议按申请服务的协议数计，一人可以持有多个协议。交易包含转账、支付和取现。原表总计与分项之和最多相差 3 千笔或 20 亿泰铢，按公布值分别保留。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "手机银行转账及支付金额",
+      "unit": "十亿泰铢",
+      "source": "bot949",
+      "locator": "Annual 2021—2025 · 第 11 行 · for fund transfer and payment",
+      "values": {
+        "2021": 56170,
+        "2022": 66231,
+        "2023": 69342,
+        "2024": 72593,
+        "2025": 75302
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。协议按申请服务的协议数计，一人可以持有多个协议。交易包含转账、支付和取现。原表总计与分项之和最多相差 3 千笔或 20 亿泰铢，按公布值分别保留。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "手机银行取现金额",
+      "unit": "十亿泰铢",
+      "source": "bot949",
+      "locator": "Annual 2021—2025 · 第 12 行 · for cash withdrawal",
+      "values": {
+        "2021": 1093,
+        "2022": 1470,
+        "2023": 1725,
+        "2024": 1755,
+        "2025": 1720
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。协议按申请服务的协议数计，一人可以持有多个协议。交易包含转账、支付和取现。原表总计与分项之和最多相差 3 千笔或 20 亿泰铢，按公布值分别保留。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 13,
+      "name": "政府国防费用",
+      "unit": "百万泰铢",
+      "source": "bot973",
+      "locator": "Annual 2021—2025 · 第 2 行 · 702 Defense",
+      "values": {
+        "2021": 205337,
+        "2022": 196913,
+        "2023": 183229,
+        "2024": 188251,
+        "2025": 197328
+      },
+      "note": "央行按政府功能列示的费用，不含资产购置、偿还本金与补足国库余额等项目。",
+      "period": "央行年度统计",
+      "kind": "公布值"
+    },
+    {
+      "domain": 14,
+      "name": "政府卫生费用",
+      "unit": "百万泰铢",
+      "source": "bot973",
+      "locator": "Annual 2021—2025 · 第 7 行 · 707 Health",
+      "values": {
+        "2021": 377309,
+        "2022": 294166,
+        "2023": 321202,
+        "2024": 363756,
+        "2025": 374471
+      },
+      "note": "央行按政府功能列示的费用，不含资产购置、偿还本金与补足国库余额等项目。",
+      "period": "央行年度统计",
+      "kind": "公布值"
+    },
+    {
+      "domain": 14,
+      "name": "政府社会保护费用",
+      "unit": "百万泰铢",
+      "source": "bot973",
+      "locator": "Annual 2021—2025 · 第 10 行 · 710 Social protection",
+      "values": {
+        "2021": 420466,
+        "2022": 391986,
+        "2023": 432256,
+        "2024": 460461,
+        "2025": 468805
+      },
+      "note": "央行按政府功能列示的费用，不含资产购置、偿还本金与补足国库余额等项目。",
+      "period": "央行年度统计",
+      "kind": "公布值"
+    },
+    {
+      "domain": 14,
+      "name": "卫生保障覆盖率",
+      "unit": "%",
+      "source": "social",
+      "locator": "年度社会指标附表 · ร้อยละของการมีหลักประกันสุขภาพ，注 16",
+      "values": {
+        "2021": 99.57,
+        "2022": 99.56,
+        "2023": 99.56,
+        "2024": 99.73,
+        "2025": 99.65
+      },
+      "note": "据泰国国家卫生保障办公室，衡量保障覆盖，未反映各地就医便利性。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 15,
+      "name": "住宿餐饮服务业就业人数",
+      "unit": "千人",
+      "source": "bot638",
+      "locator": "Annual 2021—2025 · 第 15 行 · 8) Accommodation and food service activities",
+      "values": {
+        "2021": 2782.4,
+        "2022": 2907.86,
+        "2023": 3171.12,
+        "2024": 3415.57,
+        "2025": 3457.6
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。国家统计局劳动力调查，年龄下限 15 岁，劳动力合计含季节性未活动者。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "服务出口额",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 1 · Exports of services (7) · 年度行",
+      "values": {
+        "2021": 788650,
+        "2022": 1365171,
+        "2023": 2010368,
+        "2024": 2534297,
+        "2025": 2500706
+      },
+      "note": "支出法国民账户，按当期价格计。货物跨境交易口径与海关统计存在差异。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "服务进口额",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 1 · Imports of services (10) · 年度行",
+      "values": {
+        "2021": 1856265,
+        "2022": 2203276,
+        "2023": 2284982,
+        "2024": 2607678,
+        "2025": 2535864
+      },
+      "note": "支出法国民账户，按当期价格计。货物跨境交易口径与海关统计存在差异。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "住宿餐饮业名义增加值",
+      "unit": "百万泰铢",
+      "source": "gdp",
+      "locator": "Table 3 · Accommodation and food service activities (13) · 年度行",
+      "values": {
+        "2021": 510672,
+        "2022": 741575,
+        "2023": 977783,
+        "2024": 1149854,
+        "2025": 1192956
+      },
+      "note": "国家经济与社会发展委员会按生产法编制，现价计。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "住宿餐饮业实际增加值",
+      "unit": "百万泰铢（2002 年链量）",
+      "source": "gdp",
+      "locator": "Table 4 · Accommodation and food service activities (13) · 年度行",
+      "values": {
+        "2021": 370001,
+        "2022": 502858,
+        "2023": 610558,
+        "2024": 683712,
+        "2025": 701058
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "住宿餐饮业实际增加值同比增速",
+      "unit": "%",
+      "source": "gdp",
+      "locator": "Table 4.1 · Accommodation and food service activities (13) · 年度行",
+      "values": {
+        "2021": -15,
+        "2022": 35.9,
+        "2023": 21.4,
+        "2024": 12,
+        "2025": 2.5
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。",
+      "period": "自然年",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "第三季度住宿餐饮业实际增加值同比增速",
+      "unit": "%",
+      "source": "gdp",
+      "locator": "Table 4.1 · Accommodation and food service activities (13) · 第三季度行",
+      "values": {
+        "2021": -19.7,
+        "2022": 50.1,
+        "2023": 18.1,
+        "2024": 10.9,
+        "2025": 0.8,
+        "2026": 1.9
+      },
+      "note": "采用以 2002 年为参照年的链量，行业分项不宜直接加总。未季调，上年同季为基期。",
+      "period": "第三季度同比",
+      "kind": "修订值 r",
+      "refs": {
+        "2024": {
+          "kind": "据年度初值 p"
+        },
+        "2025": {
+          "kind": "季度核算 p1"
+        },
+        "2026": {
+          "kind": "季度公布值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "入境外国游客量",
+      "unit": "千人次",
+      "source": "bot875",
+      "locator": "Annual 2021—2025 · 第 1 行 · 1. Number of foreign tourists visiting Thailand (in thousands)",
+      "values": {
+        "2021": 427.87,
+        "2022": 11065.23,
+        "2023": 28150.02,
+        "2024": 35545.71,
+        "2025": 32694.3
+      },
+      "note": "央行报表选择 Annual，2021 至 2025 年。旅游与体育部统计。入境外国游客数与航空国际客运量的统计范围不同。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "初步值 p"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "官方发展援助总额",
+      "unit": "百万美元",
+      "source": "oda",
+      "locator": "Development co-operation at a glance · 2024",
+      "values": {
+        "2024": 65.8
+      },
+      "note": "经合组织该版以不变美元列示，约占当年国民总收入的 0.01%。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 15,
+      "name": "官方发展援助中赠款占比",
+      "unit": "%",
+      "source": "oda",
+      "locator": "2024 ODA portfolio · grants",
+      "values": {
+        "2024": 78.3
+      },
+      "note": "援助组合中另有 21.7% 为贷款。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 15,
+      "name": "通过多边体系提供的援助毛额",
+      "unit": "百万美元",
+      "source": "oda",
+      "locator": "2024 gross ODA to the multilateral system",
+      "values": {
+        "2024": 31.7
+      },
+      "note": "包括核心及指定用途的多边捐款，不单独加到官方发展援助总额。",
+      "period": "自然年",
+      "kind": "公布值"
+    }
+  ],
+  "sections": [
+    {
+      "domain": 1,
+      "sources": [
+        "e101",
+        "e104",
+        "bot973"
+      ],
+      "text": "2025 年，泰国能源消费相关二氧化碳排放为 2.396 亿吨，较 2024 年减少约 3.3%。发电部门减少约 674 万吨，是四组中降幅最大的一组。2026 年前三季度能源消费相关排放又从上年同期的 1.808 亿吨降到 1.770 亿吨。",
+      "limit": "燃料分类和部门分类描述同一总量。这里未纳入农林土地变化或其他温室气体，不能替代完整的排放清单。"
+    },
+    {
+      "domain": 2,
+      "sources": [
+        "nso",
+        "bot638",
+        "social",
+        "socialq"
+      ],
+      "text": "2021 至 2025 年，全国登记人口从 66,171,439 人减至 65,809,011 人，减少 362,428 人。同期劳动力调查中的就业人数从 3,775 万增至 3,962 万。2026 年第三季度就业人数达到 4,210 万，失业率也从上年同季的 0.76% 升至 1.02%。",
+      "limit": "登记名册、抽样调查和人口推算各有分母。就业人数与失业率可以同时增加，不宜将二者简单相减。"
+    },
+    {
+      "domain": 3,
+      "sources": [
+        "log",
+        "prior"
+      ],
+      "text": "2025 年泰国国家铁路货运量为 1,295.5 万吨，较 2024 年增加 9.4 万吨。新版报告补列 2024 全年 1,286.1 万吨，旧版的 969.6 万吨只覆盖 1 至 9 月。若直接沿用旧数，会高估 2025 年的增幅。",
+      "limit": "该项是国家铁路承运的国内货物吨数，未统计城市客运。2025 年的铁路成本为估计值。"
+    },
+    {
+      "domain": 4,
+      "sources": [
+        "log",
+        "prior"
+      ],
+      "text": "交通部估算 2025 年国内道路货运量为 5.156 亿吨，较上年减少约 0.2%。用表 1 的道路吨数除以四种运输方式总吨数得到约 82.0%，原表占比列为 81.9%。同年道路货运成本估计为 5,184 亿泰铢。",
+      "limit": "体量取模型估计，份额的轻微差异保留。新版同期表还修订了上一年度道路货运量，不能将不同版次直接拼接。"
+    },
+    {
+      "domain": 5,
+      "sources": [
+        "log"
+      ],
+      "text": "2021 至 2025 年，国内水运货运量从 1.119 亿吨降至约 1 亿吨。内河货量减少 1,760.4 万吨，沿海货量增加 585.9 万吨，部分抵消了内河降幅。到 2025 年，内河货量仅占国内水运的约 28.8%。",
+      "limit": "表中沿海与内河为国内运输分类，未覆盖国际海运，也不能与港口装卸吞吐量等同。"
+    },
+    {
+      "domain": 6,
+      "sources": [
+        "caat",
+        "log"
+      ],
+      "text": "2025 年全国航空旅客量为 1.4509 亿人次，其中 6,704 万为国内、7,805 万为国际。按民航局正文，国内客运同比增长 6.68%，国际客运增长 0.46%。另据国内物流表，航空货量约 3.3 万吨。",
+      "limit": "客运与国内货运的地理范围不同。航空旅客量早年只取图中整百万人次数，精确同比使用报告正文公布值。"
+    },
+    {
+      "domain": 7,
+      "sources": [
+        "e2",
+        "e24",
+        "e45",
+        "e47"
+      ],
+      "text": "全国用电量从 2024 年的 2,144.69 亿千瓦时降至 2025 年的 2,084.28 亿千瓦时，降幅约 2.8%。其中工业用电减少约 15.4 亿千瓦时。2026 年前九个月全国用电量又比上年同期增长约 5.6%。",
+      "limit": "供电总量含进口电力，部门用电小计另加免费用电才得到全国总数。未将供用电差额视作电网损耗。"
+    },
+    {
+      "domain": 8,
+      "sources": [
+        "gdp",
+        "bot978",
+        "bot638"
+      ],
+      "text": "2025 年制造业实际增加值回升 0.5%，此前两年分别下降 2.5% 和 0.3%。海关口径下，电子产品出口额从 1.420 万亿泰铢升至 1.945 万亿，增长约 37.0%。同期汽车产业产品出口额下降约 4.3%。",
+      "limit": "出口额按现价计，增加值增速按链量计。电子、汽车等海关分类不与生产行业一一对应。"
+    },
+    {
+      "domain": 9,
+      "sources": [
+        "bot978",
+        "bot638",
+        "gdp"
+      ],
+      "text": "2025 年农林渔业实际增加值增长 3.7%。同年大米出口量从 998.7 万吨降到 834 万吨，降幅约 16.5%。榴莲出口量则从 85.9 万吨增至 97.9 万吨，但出口额由 1,348.52 亿泰铢降至 1,257.52 亿泰铢。",
+      "limit": "出口数量受库存、产品构成与国内销售影响，不能当作当年产量或灌溉用水量。"
+    },
+    {
+      "domain": 10,
+      "sources": [
+        "log",
+        "bot978",
+        "gdp",
+        "bot638"
+      ],
+      "text": "2025 年四种方式合计国内货运量约 6.29 亿吨，较上年减少约 0.8%。国家经济与社会发展委员会估计，物流总成本占 GDP 的比重由 13.6% 降至 13%。同期海关商品出口额增长约 5.7%，达到 11.16 万亿泰铢。",
+      "limit": "运输成本还涵盖管道、邮包及相关服务，统计范围宽于四种方式的货量。国民账户与海关口径分别列示，不能直接相减推导贸易余额。"
+    },
+    {
+      "domain": 11,
+      "sources": [
+        "gdp",
+        "macro",
+        "bot973"
+      ],
+      "text": "2025 年名义 GDP 约为 18.97 万亿泰铢，实际 GDP 增长 2.4%，低于上年的 2.9%。2026 年第三季度实际 GDP 同比增长 2.9%，其中服务业增长 2.6%。央行年度政府费用表另列 2025 年费用合计约 3.63 万亿泰铢。",
+      "limit": "季度同比不作全年推算。政府费用按功能分类，不含资产购置及债务本金偿还等项目，也不直接对应财政拨款。"
+    },
+    {
+      "domain": 12,
+      "sources": [
+        "bot949",
+        "bot638",
+        "gdp"
+      ],
+      "text": "手机银行交易量由 2021 年的约 160 亿笔增至 2025 年的约 396 亿笔，相当于原来的 2.47 倍。2025 年手机银行转账及支付约 389 亿笔，取现约 7.36 亿笔。同期信息通信业实际增加值增长 4.3%。",
+      "limit": "银行服务协议按协议份数统计，一位用户可能有多份。银行交易总额也不能直接作为数字经济增加值。"
+    },
+    {
+      "domain": 13,
+      "sources": [
+        "bot973"
+      ],
+      "text": "央行按功能编制的政府费用年表中，国防科目从 2021 年的 2,053.37 亿泰铢降至 2023 年的 1,832.29 亿泰铢，2025 年回升到 1,973.28 亿泰铢，约占同表政府费用的 5.44%。",
+      "limit": "仅列全国年度 702 类政府费用。功能分类与部门预算范围不同，不能据此还原全部国防拨款或资产购置金额。"
+    },
+    {
+      "domain": 14,
+      "sources": [
+        "wb",
+        "gdp",
+        "social",
+        "bot973"
+      ],
+      "text": "全国卫生保障覆盖率从 2021 年的 99.57% 变为 2025 年的 99.65%。同一时期，央行年度政府费用表中的社会保护支出从 4,204.66 亿泰铢增至 4,688.05 亿泰铢。历史洪灾评估展示了突发损失和随后重建需求之间的差异。",
+      "limit": "卫生保障率和社会保护费用反映平时的制度覆盖与资金规模，不能衡量单次灾害响应速度或个人获援概率。"
+    },
+    {
+      "domain": 15,
+      "sources": [
+        "oda",
+        "mfa",
+        "bot875",
+        "gdp",
+        "bot638"
+      ],
+      "text": "经合组织 2026 年版报告显示，泰国 2024 年官方发展援助约为 6,580 万美元，其中 78.3% 为赠款。2025 年泰国另通过联合国机构向缅甸地震灾区提供专项援助。同年入境外国游客约 3,269 万人次，比上年减少约 8.0%。",
+      "limit": "援助、跨境服务交易与旅游反映不同类型的对外联系。经合组织该版的援助总额止于 2024 年，未按 2025 年的零星公告推算全年金额。"
+    }
+  ],
+  "cases": [
+    {
+      "name": "洪灾后的制造业恢复",
+      "date": "2011—2012 年",
+      "text": "泰国政府与世界银行的灾后评估估计，2011 年洪灾造成约 1.43 万亿泰铢的损害和损失，其中制造业约占七成。按国家经济与社会发展委员会后续修订的链量数据，制造业实际增加值从 2011 年下降 4.9% 转为 2012 年增长 6.9%，全国实际 GDP 增速从 0.8% 升至 7.2%。",
+      "limit": "评估中的资产损害和经济损失不能直接从 GDP 扣除。全国增速回升还受基数和其他经济因素影响，不能归因于单一重建项目。",
+      "sources": [
+        "wb",
+        "gdp"
+      ]
+    },
+    {
+      "name": "国际客流尚未恢复到疫情前水平",
+      "date": "2019—2025 年",
+      "text": "民航局回顾图显示，2019 年泰国航空旅客约 1.65 亿人次，2021 年降至约 2,100 万人次。2025 年回升到 1.4509 亿人次，约为疫情前的 87.9%。其中，2024 年和 2025 年国际客运量分别为约 7,800 万人次和 7,805 万人次，同期入境外国游客却从约 3,555 万人次减至 3,269 万人次。",
+      "limit": "国际航空客流包括出境等多种情形，入境外国游客还可能经陆路抵达。2024 年的航空旅客量按图表取整，两年间的细小变化无法精确判定。",
+      "sources": [
+        "caat",
+        "bot875"
+      ]
+    },
+    {
+      "name": "经联合国机构提供震后援助",
+      "date": "2025 年 5 月",
+      "text": "泰国外交部 5 月 10 日的公告载明，泰方向联合国儿童基金会与世界粮食计划署各提供 300 万泰铢，用于缅甸地震后的供水、环境卫生和个人卫生服务，以及食品援助。",
+      "limit": "两笔款项按公告合计为 600 万泰铢。公告未提供最终覆盖人数和服务恢复进度，不能用作灾后效果评估。",
+      "sources": [
+        "mfa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+[
+  {
+    "id": "sdg_13_10",
+    "title": "Domestic net greenhouse gas emissions",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_13_10?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-12-09 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "demo_gind",
+    "title": "Population change - Demographic balance and crude rates at national level",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-11-26 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_go_typepas",
+    "title": "Goods transported by type of transport (detailed reporting only )",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_go_typepas?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-10-28 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_pa_typepas",
+    "title": "Passenger transport by type of transport (detailed reporting only)",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_pa_typepas?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-10-29 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_go_quartal",
+    "title": "Goods transported (detailed reporting only ) - quarterly data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_go_quartal?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-12-01 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rail_pa_quartal",
+    "title": "Passengers transported (detailed reporting only) - quarterly data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_pa_quartal?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-12-04 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "road_go_ta_tott",
+    "title": "Road freight transport by type of operation and type of transport (t, tkm, vehicle-km) - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_go_ta_tott?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-07-30 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "mar_go_aa",
+    "title": "Gross weight of goods handled in all ports by direction - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/mar_go_aa?lang=en&rep_mar=DK&sinceTimePeriod=2021",
+    "released": "2026-11-20 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "avia_paoc",
+    "title": "Air passenger transport by type of schedule, transport coverage and country",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_paoc?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-12-03 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "avia_gooc",
+    "title": "Freight and mail air transport by type of schedule, transport coverage and country",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_gooc?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-12-03 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nrg_bal_peh",
+    "title": "Electricity and derived heat production by type of fuel",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-12-10 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nrg_ind_id",
+    "title": "Energy imports dependency",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_id?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-12-11 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "apro_cpsh1",
+    "title": "Crop production in EU standard humidity",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-12-11 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "apro_mk_cola",
+    "title": "Production of main cows' milk products - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_mk_cola?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-11-05 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "env_wat_abs",
+    "title": "Annual freshwater abstraction by source and sector",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_wat_abs?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-09-16 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nama_10_gdp",
+    "title": "Gross domestic product (GDP) and main components (output, expenditure and income) - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-12-09 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nama_10_pc",
+    "title": "Gross domestic product (GDP) and main components per capita - annual data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-12-10 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "nama_10_a64",
+    "title": "Gross value added and income by detailed industry (NACE Rev.2 )",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-11-30 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10a_main",
+    "title": "Government revenue, expenditure and main aggregates",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-10-21 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10dd_edpt1",
+    "title": "Government deficit/surplus, debt and associated data",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-10-21 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10q_ggdebt",
+    "title": "Quarterly government debt",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggdebt?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-11-12 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "gov_10a_exp",
+    "title": "General government expenditure by function (COFOG)",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?lang=en&sector=S13&unit=MIO_EUR&na_item=TE&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-10-21 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "rd_e_gerdtot",
+    "title": "Gross domestic expenditure on R&D (GERD) by sector of performance",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rd_e_gerdtot?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-12-07 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "isoc_ci_in_h",
+    "title": "Households - level of internet access",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_in_h?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-06-25 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "sdg_01_10",
+    "title": "Persons at risk of poverty or social exclusion",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_01_10?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-12-08 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "dac",
+    "org": "经合组织发展援助委员会（OECD DAC）",
+    "title": "DAC1 · Flows by provider, Denmark",
+    "terms": "OECD (2026), OECD Data Explorer，2026-12-14检索，按OECD数据条款保留来源及后续署名义务。",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1,/DNK......?startPeriod=2021&endPeriod=2025&format=csvfilewithlabels",
+    "released": "2026-12-14检索",
+    "extract": true
+  },
+  {
+    "id": "itf",
+    "org": "国际交通论坛（ITF／OECD）",
+    "title": "Annual transport trends · Denmark",
+    "terms": "OECD (2026), OECD Data Explorer，2026-12-14检索，按OECD数据条款保留来源及后续署名义务。",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ITF,DSD_TRENDS@DF_TRENDS,/DNK.A.....?startPeriod=2021&endPeriod=2025&format=csvfilewithlabels",
+    "released": "2026-12-14检索",
+    "extract": true
+  },
+  {
+    "id": "train",
+    "title": "Goods and passenger train traffic performance",
+    "org": "欧盟委员会统计局（Eurostat）",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_tf_trainmv?lang=en&geo=DK&sinceTimePeriod=2021",
+    "released": "2026-12-01 数据库更新",
+    "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+    "extract": true
+  },
+  {
+    "id": "BANE21",
+    "org": "丹麦统计局 Statistics Denmark",
+    "title": "BANE21 · Rail transport of passengers",
+    "url": "https://api.statbank.dk/v1/data/BANE21/CSV?lang=en&valuePresentation=Code&ENHED=0150,0160&TRANSPORT=10010,10040,10130,10140&Tid=2021,2022,2023,2024,2025",
+    "released": "2026-08-28",
+    "extract": true,
+    "terms": "Statistics Denmark，CC BY 4.0。2026-12-14按全国合计选列、翻译，部分月值加总。"
+  },
+  {
+    "id": "BANE25",
+    "org": "丹麦统计局 Statistics Denmark",
+    "title": "BANE25 · Rail transport of passengers · quarterly",
+    "url": "https://api.statbank.dk/v1/data/BANE25/CSV?lang=en&valuePresentation=Code&ENHED=0150,0160&TRANSPORT=10010,10040,10130,10140&Tid=2021K3,2022K3,2023K3,2024K3,2025K3,2026K3",
+    "released": "2026-12-04",
+    "extract": true,
+    "terms": "Statistics Denmark，CC BY 4.0。2026-12-14按全国合计选列、翻译，部分月值加总。"
+  },
+  {
+    "id": "BANE1",
+    "org": "丹麦统计局 Statistics Denmark",
+    "title": "BANE1 · Rail transport of goods",
+    "url": "https://api.statbank.dk/v1/data/BANE1/CSV?lang=en&valuePresentation=Code&ENHED=0075,0076&TRANSPORT=1000,1500,1600,8000&BANE=10010&Tid=2021,2022,2023,2024,2025",
+    "released": "2026-08-28",
+    "extract": true,
+    "terms": "Statistics Denmark，CC BY 4.0。2026-12-14按全国合计选列、翻译，部分月值加总。"
+  },
+  {
+    "id": "BANE9A",
+    "org": "丹麦统计局 Statistics Denmark",
+    "title": "BANE9A · Rail transport of goods · quarterly",
+    "url": "https://api.statbank.dk/v1/data/BANE9A/CSV?lang=en&valuePresentation=Code&ENHED=0075,0076&TRANSPORT=1000,1500,1600,8000&Tid=2021K3,2022K3,2023K3,2024K3,2025K3,2026K3",
+    "released": "2026-12-04",
+    "extract": true,
+    "terms": "Statistics Denmark，CC BY 4.0。2026-12-14按全国合计选列、翻译，部分月值加总。"
+  },
+  {
+    "id": "BANE41",
+    "org": "丹麦统计局 Statistics Denmark",
+    "title": "BANE41 · Railway network 1st January",
+    "url": "https://api.statbank.dk/v1/data/BANE41/CSV?lang=en&valuePresentation=Code&BANE=10010&ENHED=2010,2020,2030&Tid=2021,2022,2023,2024,2025,2026",
+    "released": "2026-08-28",
+    "extract": true,
+    "terms": "Statistics Denmark，CC BY 4.0。2026-12-14按全国合计选列、翻译，部分月值加总。"
+  },
+  {
+    "id": "VEJ11",
+    "org": "丹麦统计局 Statistics Denmark",
+    "title": "VEJ11 · Road network 1st January",
+    "url": "https://api.statbank.dk/v1/data/VEJ11/CSV?lang=en&valuePresentation=Code&LANDDEL=000&VEJTYPE=0000,0010,0015,0020,0025,0065,0070&Tid=2021,2022,2023,2024,2025,2026",
+    "released": "2026-10-30",
+    "extract": true,
+    "terms": "Statistics Denmark，CC BY 4.0。2026-12-14按全国合计选列、翻译，部分月值加总。"
+  },
+  {
+    "id": "VEJ23",
+    "org": "丹麦统计局 Statistics Denmark",
+    "title": "VEJ23 · Road traffic of Danish vehicles on Danish roads",
+    "url": "https://api.statbank.dk/v1/data/VEJ23/CSV?lang=en&valuePresentation=Code&TRANSMID=0000,0005,0010,0015,0020,0025,0035&Tid=2021,2022,2023,2024,2025",
+    "released": "2026-10-30",
+    "extract": true,
+    "terms": "Statistics Denmark，CC BY 4.0。2026-12-14按全国合计选列、翻译，部分月值加总。"
+  },
+  {
+    "id": "SKIB31",
+    "org": "丹麦统计局 Statistics Denmark",
+    "title": "SKIB31 · Domestic transport by ferry",
+    "url": "https://api.statbank.dk/v1/data/SKIB31/CSV?lang=en&valuePresentation=Code&F%C3%86RGE=10002&ENHED=8005,8010,8015,8020,8025,8060,8065,8085&Tid=2021,2022,2023,2024,2025",
+    "released": "2026-05-12",
+    "extract": true,
+    "terms": "Statistics Denmark，CC BY 4.0。2026-12-14按全国合计选列、翻译，部分月值加总。"
+  },
+  {
+    "id": "SKIB33",
+    "org": "丹麦统计局 Statistics Denmark",
+    "title": "SKIB33 · Domestic ferry transport · monthly",
+    "url": "https://api.statbank.dk/v1/data/SKIB33/CSV?lang=en&valuePresentation=Code&F%C3%86RGE=10002&ENHED=8005,8010,8015,8020,8025,8060,8065,8085&Tid=2021M07,2021M08,2021M09,2022M07,2022M08,2022M09,2023M07,2023M08,2023M09,2024M07,2024M08,2024M09,2025M07,2025M08,2025M09,2026M07,2026M08,2026M09",
+    "released": "2026-11-24",
+    "extract": true,
+    "terms": "Statistics Denmark，CC BY 4.0。2026-12-14按全国合计选列、翻译，部分月值加总。"
+  },
+  {
+    "id": "VANDRG2",
+    "org": "丹麦统计局 Statistics Denmark",
+    "title": "VANDRG2 · Consumption of water (Physical water accounts)",
+    "url": "https://api.statbank.dk/v1/data/VANDRG2/CSV?lang=en&valuePresentation=Code&ERHVERV=ETOT,EHUSHOLD,EV,V01000&VANDTYP=VAFO,INDVA,KOVA&Tid=2021,2022,2023,2024,2025",
+    "released": "2026-11-23",
+    "extract": true,
+    "terms": "Statistics Denmark，CC BY 4.0。2026-12-14按全国合计选列、翻译，部分月值加总。"
+  },
+  {
+    "id": "FOLK1A",
+    "org": "丹麦统计局 Statistics Denmark",
+    "title": "FOLK1A · Population at the first day of the quarter",
+    "url": "https://api.statbank.dk/v1/data/FOLK1A/CSV?lang=en&valuePresentation=Code&OMR%C3%85DE=000&K%C3%98N=TOT&ALDER=IALT&CIVILSTAND=TOT&Tid=2021K4,2022K4,2023K4,2024K4,2025K4,2026K4",
+    "released": "2026-11-10",
+    "extract": true,
+    "terms": "Statistics Denmark，CC BY 4.0。2026-12-14按全国合计选列、翻译，部分月值加总。"
+  },
+  {
+    "id": "met",
+    "org": "丹麦气象研究所 DMI",
+    "title": "Sammendrag af året 2025 · p.6",
+    "url": "https://www.dmi.dk/fileadmin/user_upload/Afrapportering/Aarssammendrag/Sammendrag_2025.pdf#page=6",
+    "released": "2025年气候报告",
+    "extract": false,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "wat",
+    "org": "丹麦统计局 Statistics Denmark",
+    "title": "Vandforbrug i 2025 tilbage på normalt niveau",
+    "url": "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=54741",
+    "released": "2026-11版",
+    "extract": false,
+    "terms": "Statistics Denmark，CC BY 4.0。2026-12-14按全国合计选列、翻译，部分月值加总。"
+  },
+  {
+    "id": "storm",
+    "org": "丹麦自然灾害委员会 Naturskaderådet",
+    "title": "Årsberetning 2023 · Årets hændelser",
+    "url": "https://naturskaderaadet.dk/media/gazonlfy/naturskaderaadets-aarsberetning-2023.pdf#page=5",
+    "released": "2023年事件，跟踪至2025-10-06",
+    "extract": false,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "flood",
+    "org": "丹麦自然灾害委员会 Naturskaderådet",
+    "title": "Årsrapport 2024 · Ledelsesberetning",
+    "url": "https://naturskaderaadet.dk/media/fapd3j1h/aarsrapport_2024_naturskaderaadet.pdf#page=7",
+    "released": "2024年报告",
+    "extract": false,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "oecd",
+    "org": "OECD",
+    "title": "Development Co-operation Profiles · Denmark",
+    "url": "https://www.oecd.org/en/publications/development-co-operation-profiles_04b376d7-en/denmark_49b42438-en.html",
+    "released": "2026-06版",
+    "extract": false,
+    "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。"
+  },
+  {
+    "id": "UHELD10",
+    "org": "丹麦统计局 Statistics Denmark",
+    "title": "UHELD10 · Injured and killed in road traffic accidents",
+    "url": "https://api.statbank.dk/v1/data/UHELD10/CSV?lang=en&valuePresentation=Code&UHELDA=0000&UHELDSIT=000,100,200,300,400,500,600,700,800,900,999&UHELD=0,1,2,3&TRANSMID=00&MODPART=00&Tid=2021,2022,2023,2024,2025",
+    "released": "2026-09-18",
+    "extract": true,
+    "terms": true
+  }
+]

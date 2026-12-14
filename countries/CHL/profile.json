@@ -1,0 +1,3112 @@
+{
+  "sources": [
+    {
+      "id": "mo",
+      "org": "智利国家统计局（INE）",
+      "title": "Transporte de pasajeros y carga en ferrocarriles",
+      "url": "https://www.ine.gob.cl/docs/default-source/transporte-y-comunicaciones/cuadros-estadisticos/ferrocarriles/ferrocarriles-mensual/transporte-de-pasajeros-y-carga-en-ferrocarriles.xlsx?sfvrsn=7f21dc13_202",
+      "released": "2026-10 月度版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "29f7b2c8d3409b338216451ddc31dd744d2dacc60d9523d12da11b64416c1714"
+    },
+    {
+      "id": "metro",
+      "org": "智利国家统计局（INE）",
+      "title": "Transporte de pasajeros en Metro",
+      "url": "https://www.ine.gob.cl/docs/default-source/transporte-y-comunicaciones/cuadros-estadisticos/metro/transporte-metro-2019.xlsx?sfvrsn=913cfd27_191",
+      "released": "2026-10 月度版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "432bed61102b97049b81884285c15242c9de60f610a8163054b19937e3c8bde2"
+    },
+    {
+      "id": "toll",
+      "org": "智利国家统计局（INE）",
+      "title": "Plazas de peaje nacional y pórticos de autopistas urbanas",
+      "url": "https://www.ine.gob.cl/docs/default-source/transporte-y-comunicaciones/cuadros-estadisticos/documentos/plazas-de-peaje-nacional-y-p%C3%B3rticos-de-autopistas-urbanas.xlsx?sfvrsn=8db59d31_204",
+      "released": "2026-10 月度版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "99786f4de74fc9c21717f7c55874a4feeb6d697b6bf58053fe0428a0c828b0ed"
+    },
+    {
+      "id": "trav",
+      "org": "智利国家统计局（INE）",
+      "title": "Movimiento internacional de pasajeros",
+      "url": "https://www.ine.gob.cl/docs/default-source/transporte-y-comunicaciones/cuadros-estadisticos/movimiento-internacional-de-pasajeros/movimiento-internacional-de-pasajeros.xlsx?sfvrsn=cae75862_184",
+      "released": "2026-08 月度版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "655dfbc068fd1dd44ee83deb77420c0ac83280d31b6540577fd766201c249095"
+    },
+    {
+      "id": "pop",
+      "org": "智利国家统计局（INE）",
+      "title": "Estimaciones y proyecciones de población 1992–2070 · Tabulados",
+      "url": "https://www.ine.gob.cl/docs/default-source/proyecciones-de-poblacion/cuadros-estadisticos/proyecci%C3%B3n-base-2024/estimaciones-y-proyecciones-de-poblaci%C3%B3n-1992-2070_base-2024_tabulados.xlsx?sfvrsn=2508a40e_13",
+      "released": "2024 普查基准，2026 年版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "2a3bc5a62a33038befd81b2613837f8fcb2362b77798087f6a73e19c626a7e01"
+    },
+    {
+      "id": "budget",
+      "org": "智利财政部预算局（DIPRES）",
+      "title": "Estadísticas de las Finanzas Públicas 2016–2025",
+      "url": "https://www.dipres.gob.cl/598/articles-416513_doc_pdf.pdf",
+      "released": "2026-05",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "3500ea5ed423d463f6a132dbfb28e73df96a75b60907d36ac2d807c455aa7f15"
+    },
+    {
+      "id": "ict",
+      "org": "智利电信副部长办公室（SUBTEL）",
+      "title": "Series conexiones Internet fija",
+      "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/1_SERIES_CONEXIONES_INTERNET_FIJA_SEP26_091126.xlsx",
+      "released": "2026-12，数据至 9 月",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "b8517a797fb3581f51547414ae481d624c1208ccf28ead56c2ab74cfa2f5c1c4"
+    },
+    {
+      "id": "mob",
+      "org": "智利电信副部长办公室（SUBTEL）",
+      "title": "Series conexiones Internet móvil",
+      "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/2_SERIES_CONEXIONES_INTERNET_MOVIL_SEP26_091126.xlsx",
+      "released": "2026-12，数据至 9 月",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "e5922bf305e604ba848fd78d5af41379f8122729c01ad73eabce1edd871a4c91"
+    },
+    {
+      "id": "mar",
+      "org": "智利海事主管部门 DIRECTEMAR",
+      "title": "Boletín Estadístico Marítimo 2025",
+      "url": "https://www.directemar.cl/directemar/site/docs/20250626/20250626151340/bem2025_baja.pdf",
+      "released": "2025 年版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "5f52c53423b37a5cbdb0b7f976d04b3bed72d172f298e46838dac688412efad9"
+    },
+    {
+      "id": "log",
+      "org": "智利交通和电信部物流观察站",
+      "title": "Perspectivas del transporte ferroviario de carga",
+      "url": "https://filesprod.observatoriologistico.cl/assets/publicados/advance_charts/perspectivas_transporte_ferroviario/",
+      "released": "2025 年数据版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "road",
+      "org": "智利国家交通安全委员会（CONASET）",
+      "title": "Observatorio de Seguridad Vial",
+      "url": "https://www.conaset.cl/programa/observatorio-datos-estadistica/index.html",
+      "released": "2025 年度摘要",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "clima",
+      "org": "智利气象局",
+      "title": "Reporte de la Evolución del Clima en Chile 2024",
+      "url": "https://climatologia.meteochile.gob.cl/publicaciones/reporteEvolucionClima/reporteEvolucionClima2024.pdf",
+      "released": "2024 年度报告",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "sen",
+      "org": "智利国家电力协调机构",
+      "title": "Resumen Ejecutivo de Operación · 31-12-2025",
+      "url": "https://www.coordinador.cl/wp-content/uploads/2026/01/Resumen-Ejecutivo-de-Operacion-31-12-2025-V1.pdf",
+      "released": "2025-12-31 全年累计版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "bc",
+      "org": "智利中央银行",
+      "title": "Boletín Estadístico · 7 de agosto 2026",
+      "url": "https://www.bcentral.cl/documents/33528/0/Bolet%C3%ADn%2BEstad%C3%ADstico%2B7%2Bde%2Bagosto%2B2026.pdf/5a604eec-248a-8d23-603f-69c867f2fc46?t=1786116794183",
+      "released": "2026-08-07",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "bc21",
+      "org": "智利中央银行",
+      "title": "Boletín Estadístico · Cuadro 2.26, 2021–2024",
+      "url": "https://www.bcentral.cl/documents/33528/2573800/BE20240423.pdf/2dff3fb2-d5fa-62d8-00f1-947d67085110?t=1713965477936",
+      "released": "2021–2024 年度表版本",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "trade",
+      "org": "智利国际经济关系副部长办公室（SUBREI）",
+      "title": "Informe Comercial · enero–diciembre 2025",
+      "url": "https://www.subrei.gob.cl/docs/default-source/estudios-y-documentos/fichas/informe-comercial_enero_diciembre_2025.pdf",
+      "released": "2025 年全年版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "fire",
+      "org": "智利住房和城市规划部（MINVU）",
+      "title": "Balance del Plan de Reconstrucción · megaincendio de 2024",
+      "url": "https://www.minvu.gob.cl/noticia/ministros-montes-y-toro-encabezan-dialogo-con-dirigencias-de-barrios-afectados-por-megaincendio-de-2024-para-proyectar-desafios-de-la-reconstruccion/",
+      "released": "2026-01-31",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": "ea1fa124e8e8dc5016b46990f6210cf9bb2146be0ee1ced051dcc165fd9150fd"
+    },
+    {
+      "id": "jac2021",
+      "org": "智利民航委员会（JAC）",
+      "title": "Informe Mensual de Tráfico Aéreo en Chile · diciembre 2021",
+      "url": "https://www.jac.gob.cl/wp-content/uploads/2022/01/INFORME-Diciembre-2021.pdf",
+      "released": "2021 年 12 月版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "jac2022",
+      "org": "智利民航委员会（JAC）",
+      "title": "Informe Mensual de Tráfico Aéreo en Chile · diciembre 2022",
+      "url": "https://www.jac.gob.cl/wp-content/uploads/2023/01/INFORME-Diciembre-2022.pdf",
+      "released": "2022 年 12 月版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "jac2023",
+      "org": "智利民航委员会（JAC）",
+      "title": "Informe Mensual de Tráfico Aéreo en Chile · diciembre 2023",
+      "url": "https://www.jac.gob.cl/wp-content/uploads/2024/01/INFORME-Diciembre-2023.pdf",
+      "released": "2023 年 12 月版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "jac2024",
+      "org": "智利民航委员会（JAC）",
+      "title": "Informe Mensual de Tráfico Aéreo en Chile · diciembre 2024",
+      "url": "https://www.jac.gob.cl/wp-content/uploads/2025/01/202412-Informe.pdf",
+      "released": "2024 年 12 月版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "jac2025",
+      "org": "智利民航委员会（JAC）",
+      "title": "Informe Mensual de Tráfico Aéreo en Chile · diciembre 2025",
+      "url": "https://www.jac.gob.cl/wp-content/uploads/2026/01/202512-Informe.pdf",
+      "released": "2025 年 12 月版",
+      "terms": "仅摘录公开事实，原文、表格与图像不随代码转授权。",
+      "sha256": null
+    },
+    {
+      "id": "psd",
+      "org": "美国农业部海外农业局（USDA FAS）",
+      "title": "Production, Supply and Distribution · Grains and Pulses",
+      "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_grains_pulses_csv.zip",
+      "released": "2026-12 数据库快照，各项修订期不同",
+      "terms": "美国联邦农业统计，摘取本国供需估计值，注明 USDA FAS 和版本，不转载外部附表。",
+      "sha256": "cf7d44ea59f618f3175456e4be22c4255c682095cd65ef380055b667a7dab500"
+    }
+  ],
+  "series": [
+    {
+      "domain": 3,
+      "name": "铁路客运量",
+      "unit": "人次",
+      "source": "mo",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "Transporte-Ferroviario 及 2010–2024 历史表 · 按日期列后第 1 列",
+      "values": {
+        "2021": 32017742,
+        "2022": 55958146,
+        "2023": 64927477,
+        "2024": 61679337,
+        "2025": 66076024
+      },
+      "note": "国营及私营铁路。客运周转量不含只登记上车的服务，同一批货物跨企业转运时可能重复计吨。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路旅客周转量",
+      "unit": "人公里",
+      "source": "mo",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "Transporte-Ferroviario 及 2010–2024 历史表 · 按日期列后第 2 列",
+      "values": {
+        "2021": 532839832,
+        "2022": 956278904,
+        "2023": 1053935130,
+        "2024": 1035711282,
+        "2025": 1151150860
+      },
+      "note": "国营及私营铁路。客运周转量不含只登记上车的服务，同一批货物跨企业转运时可能重复计吨。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路货运量",
+      "unit": "吨",
+      "source": "mo",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "Transporte-Ferroviario 及 2010–2024 历史表 · 按日期列后第 3 列",
+      "values": {
+        "2021": 26043323,
+        "2022": 25639214,
+        "2023": 24537921,
+        "2024": 23350666,
+        "2025": 22956836
+      },
+      "note": "国营及私营铁路。客运周转量不含只登记上车的服务，同一批货物跨企业转运时可能重复计吨。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路货物周转量",
+      "unit": "吨公里",
+      "source": "mo",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "Transporte-Ferroviario 及 2010–2024 历史表 · 按日期列后第 4 列",
+      "values": {
+        "2021": 3960976678,
+        "2022": 4045718712,
+        "2023": 3665953335,
+        "2024": 3790506764,
+        "2025": 3656165224
+      },
+      "note": "国营及私营铁路。客运周转量不含只登记上车的服务，同一批货物跨企业转运时可能重复计吨。"
+    },
+    {
+      "domain": 3,
+      "name": "前十个月铁路客运量",
+      "unit": "人次",
+      "source": "mo",
+      "period": "1 至 10 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "Transporte-Ferroviario 及 2010–2024 历史表 · 按日期列后第 1 列",
+      "values": {
+        "2021": 24398070,
+        "2022": 45691962,
+        "2023": 53766810,
+        "2024": 50748026,
+        "2025": 54741847,
+        "2026": 58543263
+      },
+      "note": "国营及私营铁路。客运周转量不含只登记上车的服务，同一批货物跨企业转运时可能重复计吨。"
+    },
+    {
+      "domain": 3,
+      "name": "前十个月铁路旅客周转量",
+      "unit": "人公里",
+      "source": "mo",
+      "period": "1 至 10 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "Transporte-Ferroviario 及 2010–2024 历史表 · 按日期列后第 2 列",
+      "values": {
+        "2021": 405395381,
+        "2022": 780332177,
+        "2023": 885508716,
+        "2024": 847369547,
+        "2025": 955892625,
+        "2026": 1027172050
+      },
+      "note": "国营及私营铁路。客运周转量不含只登记上车的服务，同一批货物跨企业转运时可能重复计吨。"
+    },
+    {
+      "domain": 3,
+      "name": "前十个月铁路货运量",
+      "unit": "吨",
+      "source": "mo",
+      "period": "1 至 10 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "Transporte-Ferroviario 及 2010–2024 历史表 · 按日期列后第 3 列",
+      "values": {
+        "2021": 21576438,
+        "2022": 21091479,
+        "2023": 20371719,
+        "2024": 19624597,
+        "2025": 18795364,
+        "2026": 18255231
+      },
+      "note": "国营及私营铁路。客运周转量不含只登记上车的服务，同一批货物跨企业转运时可能重复计吨。"
+    },
+    {
+      "domain": 3,
+      "name": "前十个月铁路货物周转量",
+      "unit": "吨公里",
+      "source": "mo",
+      "period": "1 至 10 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "Transporte-Ferroviario 及 2010–2024 历史表 · 按日期列后第 4 列",
+      "values": {
+        "2021": 3285117298,
+        "2022": 3338001805,
+        "2023": 3067052655,
+        "2024": 3172651189,
+        "2025": 3069276508,
+        "2026": 2903325396
+      },
+      "note": "国营及私营铁路。客运周转量不含只登记上车的服务，同一批货物跨企业转运时可能重复计吨。"
+    },
+    {
+      "domain": 3,
+      "name": "圣地亚哥地铁客运量",
+      "unit": "人次",
+      "source": "metro",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "Metro 及 Mensual_2010-2024 · 按日期列后第 1 列",
+      "values": {
+        "2021": 359376710,
+        "2022": 544409774,
+        "2023": 599078807,
+        "2024": 640058964,
+        "2025": 660987016
+      },
+      "note": "只计圣地亚哥地铁网络。原学生票项含合并统计的老年优惠票。"
+    },
+    {
+      "domain": 3,
+      "name": "圣地亚哥地铁普通票类客流",
+      "unit": "人次",
+      "source": "metro",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "Metro 及 Mensual_2010-2024 · 按日期列后第 2 列",
+      "values": {
+        "2021": 281039291,
+        "2022": 380700349,
+        "2023": 403628584,
+        "2024": 422692372,
+        "2025": 428204556
+      },
+      "note": "只计圣地亚哥地铁网络。原学生票项含合并统计的老年优惠票。"
+    },
+    {
+      "domain": 3,
+      "name": "圣地亚哥地铁学生及合并优惠票客流",
+      "unit": "人次",
+      "source": "metro",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "Metro 及 Mensual_2010-2024 · 按日期列后第 3 列",
+      "values": {
+        "2021": 78337419,
+        "2022": 163709425,
+        "2023": 195450223,
+        "2024": 217366592,
+        "2025": 232782460
+      },
+      "note": "只计圣地亚哥地铁网络。原学生票项含合并统计的老年优惠票。"
+    },
+    {
+      "domain": 3,
+      "name": "前十个月圣地亚哥地铁客运量",
+      "unit": "人次",
+      "source": "metro",
+      "period": "1 至 10 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "Metro 及 Mensual_2010-2024 · 按日期列后第 1 列",
+      "values": {
+        "2021": 275846644,
+        "2022": 447966516,
+        "2023": 491640816,
+        "2024": 529270827,
+        "2025": 548128350,
+        "2026": 558008763
+      },
+      "note": "只计圣地亚哥地铁网络。原学生票项含合并统计的老年优惠票。"
+    },
+    {
+      "domain": 3,
+      "name": "前十个月圣地亚哥地铁普通票类客流",
+      "unit": "人次",
+      "source": "metro",
+      "period": "1 至 10 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "Metro 及 Mensual_2010-2024 · 按日期列后第 2 列",
+      "values": {
+        "2021": 217208313,
+        "2022": 314052211,
+        "2023": 331361365,
+        "2024": 350063774,
+        "2025": 355312408,
+        "2026": 358477720
+      },
+      "note": "只计圣地亚哥地铁网络。原学生票项含合并统计的老年优惠票。"
+    },
+    {
+      "domain": 3,
+      "name": "前十个月圣地亚哥地铁学生及合并优惠票客流",
+      "unit": "人次",
+      "source": "metro",
+      "period": "1 至 10 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "Metro 及 Mensual_2010-2024 · 按日期列后第 3 列",
+      "values": {
+        "2021": 58638331,
+        "2022": 133914305,
+        "2023": 160279451,
+        "2024": 179207053,
+        "2025": 192815942,
+        "2026": 199531043
+      },
+      "note": "只计圣地亚哥地铁网络。原学生票项含合并统计的老年优惠票。"
+    },
+    {
+      "domain": 4,
+      "name": "城际公路收费通行总量",
+      "unit": "车次",
+      "source": "toll",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "CUADRO1 和 CUADRO8 · 按日期列后第 1 列",
+      "values": {
+        "2021": 548831962,
+        "2022": 604812011,
+        "2023": 583900705,
+        "2024": 660204609,
+        "2025": 720903235
+      },
+      "note": "国营及特许收费站和城际电子收费点的通过次数，排除首都大区城市高速电子收费点。客货大车按轴数合并。"
+    },
+    {
+      "domain": 4,
+      "name": "小汽车及轻型货车收费通行量",
+      "unit": "车次",
+      "source": "toll",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "CUADRO1 和 CUADRO8 · 按日期列后第 2 列",
+      "values": {
+        "2021": 452297142,
+        "2022": 506202124,
+        "2023": 489665551,
+        "2024": 554296457,
+        "2025": 604993535
+      },
+      "note": "国营及特许收费站和城际电子收费点的通过次数，排除首都大区城市高速电子收费点。客货大车按轴数合并。"
+    },
+    {
+      "domain": 4,
+      "name": "带挂车小汽车及轻型货车通行量",
+      "unit": "车次",
+      "source": "toll",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "CUADRO1 和 CUADRO8 · 按日期列后第 3 列",
+      "values": {
+        "2021": 1468699,
+        "2022": 1628646,
+        "2023": 1449863,
+        "2024": 1643724,
+        "2025": 1837023
+      },
+      "note": "国营及特许收费站和城际电子收费点的通过次数，排除首都大区城市高速电子收费点。客货大车按轴数合并。"
+    },
+    {
+      "domain": 4,
+      "name": "双轴卡车及客车收费通行量",
+      "unit": "车次",
+      "source": "toll",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "CUADRO1 和 CUADRO8 · 按日期列后第 4 列",
+      "values": {
+        "2021": 36013061,
+        "2022": 37301885,
+        "2023": 35905185,
+        "2024": 40190521,
+        "2025": 44637328
+      },
+      "note": "国营及特许收费站和城际电子收费点的通过次数，排除首都大区城市高速电子收费点。客货大车按轴数合并。"
+    },
+    {
+      "domain": 4,
+      "name": "三轴及以上卡车与客车收费通行量",
+      "unit": "车次",
+      "source": "toll",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "CUADRO1 和 CUADRO8 · 按日期列后第 5 列",
+      "values": {
+        "2021": 55789067,
+        "2022": 55980008,
+        "2023": 53194703,
+        "2024": 59306847,
+        "2025": 63828984
+      },
+      "note": "国营及特许收费站和城际电子收费点的通过次数，排除首都大区城市高速电子收费点。客货大车按轴数合并。"
+    },
+    {
+      "domain": 4,
+      "name": "摩托车等收费通行量",
+      "unit": "车次",
+      "source": "toll",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "CUADRO1 和 CUADRO8 · 按日期列后第 7 列，2025 起第 6 列",
+      "values": {
+        "2021": 3263993,
+        "2022": 3699348,
+        "2023": 3685403,
+        "2024": 4767060,
+        "2025": 5606365
+      },
+      "note": "国营及特许收费站和城际电子收费点的通过次数，排除首都大区城市高速电子收费点。客货大车按轴数合并。"
+    },
+    {
+      "domain": 4,
+      "name": "前十个月城际公路收费通行总量",
+      "unit": "车次",
+      "source": "toll",
+      "period": "1 至 10 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "CUADRO1 和 CUADRO8 · 按日期列后第 1 列",
+      "values": {
+        "2021": 440579578,
+        "2022": 503806045,
+        "2023": 485064077,
+        "2024": 536971246,
+        "2025": 594313348,
+        "2026": 608511843
+      },
+      "note": "国营及特许收费站和城际电子收费点的通过次数，排除首都大区城市高速电子收费点。客货大车按轴数合并。"
+    },
+    {
+      "domain": 4,
+      "name": "前十个月小汽车及轻型货车收费通行量",
+      "unit": "车次",
+      "source": "toll",
+      "period": "1 至 10 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "CUADRO1 和 CUADRO8 · 按日期列后第 2 列",
+      "values": {
+        "2021": 361536265,
+        "2022": 422073317,
+        "2023": 406842266,
+        "2024": 450938494,
+        "2025": 498818162,
+        "2026": 510828432
+      },
+      "note": "国营及特许收费站和城际电子收费点的通过次数，排除首都大区城市高速电子收费点。客货大车按轴数合并。"
+    },
+    {
+      "domain": 4,
+      "name": "前十个月带挂车小汽车及轻型货车通行量",
+      "unit": "车次",
+      "source": "toll",
+      "period": "1 至 10 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "CUADRO1 和 CUADRO8 · 按日期列后第 3 列",
+      "values": {
+        "2021": 1174206,
+        "2022": 1368797,
+        "2023": 1201431,
+        "2024": 1346134,
+        "2025": 1527705,
+        "2026": 1726474
+      },
+      "note": "国营及特许收费站和城际电子收费点的通过次数，排除首都大区城市高速电子收费点。客货大车按轴数合并。"
+    },
+    {
+      "domain": 4,
+      "name": "前十个月双轴卡车及客车收费通行量",
+      "unit": "车次",
+      "source": "toll",
+      "period": "1 至 10 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "CUADRO1 和 CUADRO8 · 按日期列后第 4 列",
+      "values": {
+        "2021": 29358969,
+        "2022": 30702496,
+        "2023": 29668986,
+        "2024": 32558406,
+        "2025": 36570395,
+        "2026": 37067060
+      },
+      "note": "国营及特许收费站和城际电子收费点的通过次数，排除首都大区城市高速电子收费点。客货大车按轴数合并。"
+    },
+    {
+      "domain": 4,
+      "name": "前十个月三轴及以上卡车与客车收费通行量",
+      "unit": "车次",
+      "source": "toll",
+      "period": "1 至 10 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "CUADRO1 和 CUADRO8 · 按日期列后第 5 列",
+      "values": {
+        "2021": 45964556,
+        "2022": 46683619,
+        "2023": 44378768,
+        "2024": 48429125,
+        "2025": 52915724,
+        "2026": 53416574
+      },
+      "note": "国营及特许收费站和城际电子收费点的通过次数，排除首都大区城市高速电子收费点。客货大车按轴数合并。"
+    },
+    {
+      "domain": 4,
+      "name": "前十个月摩托车等收费通行量",
+      "unit": "车次",
+      "source": "toll",
+      "period": "1 至 10 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "CUADRO1 和 CUADRO8 · 按日期列后第 7 列，2025 起第 6 列",
+      "values": {
+        "2021": 2545582,
+        "2022": 2977816,
+        "2023": 2972626,
+        "2024": 3699087,
+        "2025": 4481362,
+        "2026": 5473303
+      },
+      "note": "国营及特许收费站和城际电子收费点的通过次数，排除首都大区城市高速电子收费点。客货大车按轴数合并。"
+    },
+    {
+      "domain": 15,
+      "name": "国际入境总量",
+      "unit": "人次",
+      "source": "trav",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "MOV. INT. PASAJEROS 及 Series Historicas 2005–2024 · 按日期列后第 1 列",
+      "values": {
+        "2021": 1679219,
+        "2022": 6622013,
+        "2023": 11267768,
+        "2024": 12956453,
+        "2025": 13533199
+      },
+      "note": "国际出入境事件计数，含不同旅行方式及身份。同一人可能多次往返，不能视作常住移民。"
+    },
+    {
+      "domain": 15,
+      "name": "外国人入境总量",
+      "unit": "人次",
+      "source": "trav",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "MOV. INT. PASAJEROS 及 Series Historicas 2005–2024 · 按日期列后第 3 列",
+      "values": {
+        "2021": 1026078,
+        "2022": 3768684,
+        "2023": 5980998,
+        "2024": 7784489,
+        "2025": 8717269
+      },
+      "note": "国际出入境事件计数，含不同旅行方式及身份。同一人可能多次往返，不能视作常住移民。"
+    },
+    {
+      "domain": 15,
+      "name": "国际出境总量",
+      "unit": "人次",
+      "source": "trav",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "MOV. INT. PASAJEROS 及 Series Historicas 2005–2024 · 按日期列后第 7 列",
+      "values": {
+        "2021": 1733499,
+        "2022": 6450642,
+        "2023": 10651144,
+        "2024": 12190851,
+        "2025": 13109613
+      },
+      "note": "国际出入境事件计数，含不同旅行方式及身份。同一人可能多次往返，不能视作常住移民。"
+    },
+    {
+      "domain": 15,
+      "name": "外国人出境总量",
+      "unit": "人次",
+      "source": "trav",
+      "period": "自然年",
+      "kind": "月度汇总，含暂定值",
+      "locator": "MOV. INT. PASAJEROS 及 Series Historicas 2005–2024 · 按日期列后第 9 列",
+      "values": {
+        "2021": 1017412,
+        "2022": 3424217,
+        "2023": 5239084,
+        "2024": 6661163,
+        "2025": 7811078
+      },
+      "note": "国际出入境事件计数，含不同旅行方式及身份。同一人可能多次往返，不能视作常住移民。"
+    },
+    {
+      "domain": 15,
+      "name": "前八个月国际入境总量",
+      "unit": "人次",
+      "source": "trav",
+      "period": "1 至 8 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "MOV. INT. PASAJEROS 及 Series Historicas 2005–2024 · 按日期列后第 1 列",
+      "values": {
+        "2021": 820590,
+        "2022": 3534274,
+        "2023": 7246923,
+        "2024": 8381200,
+        "2025": 9200041,
+        "2026": 8448850
+      },
+      "note": "国际出入境事件计数，含不同旅行方式及身份。同一人可能多次往返，不能视作常住移民。"
+    },
+    {
+      "domain": 15,
+      "name": "前八个月外国人入境总量",
+      "unit": "人次",
+      "source": "trav",
+      "period": "1 至 8 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "MOV. INT. PASAJEROS 及 Series Historicas 2005–2024 · 按日期列后第 3 列",
+      "values": {
+        "2021": 543143,
+        "2022": 1957587,
+        "2023": 3841243,
+        "2024": 4915436,
+        "2025": 5924052,
+        "2026": 5194405
+      },
+      "note": "国际出入境事件计数，含不同旅行方式及身份。同一人可能多次往返，不能视作常住移民。"
+    },
+    {
+      "domain": 15,
+      "name": "前八个月国际出境总量",
+      "unit": "人次",
+      "source": "trav",
+      "period": "1 至 8 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "MOV. INT. PASAJEROS 及 Series Historicas 2005–2024 · 按日期列后第 7 列",
+      "values": {
+        "2021": 847334,
+        "2022": 3463011,
+        "2023": 6899508,
+        "2024": 7941588,
+        "2025": 8856142,
+        "2026": 8460640
+      },
+      "note": "国际出入境事件计数，含不同旅行方式及身份。同一人可能多次往返，不能视作常住移民。"
+    },
+    {
+      "domain": 15,
+      "name": "前八个月外国人出境总量",
+      "unit": "人次",
+      "source": "trav",
+      "period": "1 至 8 月",
+      "kind": "月度汇总，含暂定值",
+      "locator": "MOV. INT. PASAJEROS 及 Series Historicas 2005–2024 · 按日期列后第 9 列",
+      "values": {
+        "2021": 536016,
+        "2022": 1847692,
+        "2023": 3385501,
+        "2024": 4268054,
+        "2025": 5141939,
+        "2026": 5189878
+      },
+      "note": "国际出入境事件计数，含不同旅行方式及身份。同一人可能多次往返，不能视作常住移民。"
+    },
+    {
+      "domain": 2,
+      "name": "年中总人口",
+      "unit": "人",
+      "source": "pop",
+      "period": "6 月 30 日",
+      "kind": "官方估计或投影",
+      "locator": "Población al 30 de junio · 行 9 至 9",
+      "values": {
+        "2021": 19391613,
+        "2022": 19581575,
+        "2023": 19756365,
+        "2024": 19904328,
+        "2025": 20036669,
+        "2026": 20150948
+      },
+      "note": "2024 年普查基准，年龄组由单岁数据加总，最新年为推计。"
+    },
+    {
+      "domain": 2,
+      "name": "年中男性人口",
+      "unit": "人",
+      "source": "pop",
+      "period": "6 月 30 日",
+      "kind": "官方估计或投影",
+      "locator": "Población al 30 de junio · 行 113 至 113",
+      "values": {
+        "2021": 9552060,
+        "2022": 9642348,
+        "2023": 9726085,
+        "2024": 9796678,
+        "2025": 9859180,
+        "2026": 9912927
+      },
+      "note": "2024 年普查基准，年龄组由单岁数据加总，最新年为推计。"
+    },
+    {
+      "domain": 2,
+      "name": "年中女性人口",
+      "unit": "人",
+      "source": "pop",
+      "period": "6 月 30 日",
+      "kind": "官方估计或投影",
+      "locator": "Población al 30 de junio · 行 217 至 217",
+      "values": {
+        "2021": 9839553,
+        "2022": 9939227,
+        "2023": 10030280,
+        "2024": 10107650,
+        "2025": 10177489,
+        "2026": 10238021
+      },
+      "note": "2024 年普查基准，年龄组由单岁数据加总，最新年为推计。"
+    },
+    {
+      "domain": 2,
+      "name": "0 至 14 岁人口",
+      "unit": "人",
+      "source": "pop",
+      "period": "6 月 30 日",
+      "kind": "官方估计或投影",
+      "locator": "Población al 30 de junio · 行 10 至 24",
+      "values": {
+        "2021": 3626575,
+        "2022": 3597557,
+        "2023": 3552003,
+        "2024": 3477904,
+        "2025": 3384753,
+        "2026": 3280170
+      },
+      "note": "2024 年普查基准，年龄组由单岁数据加总，最新年为推计。"
+    },
+    {
+      "domain": 2,
+      "name": "15 至 64 岁人口",
+      "unit": "人",
+      "source": "pop",
+      "period": "6 月 30 日",
+      "kind": "官方估计或投影",
+      "locator": "Población al 30 de junio · 行 25 至 74",
+      "values": {
+        "2021": 13299237,
+        "2022": 13427739,
+        "2023": 13542434,
+        "2024": 13644595,
+        "2025": 13745455,
+        "2026": 13836350
+      },
+      "note": "2024 年普查基准，年龄组由单岁数据加总，最新年为推计。"
+    },
+    {
+      "domain": 2,
+      "name": "65 岁及以上人口",
+      "unit": "人",
+      "source": "pop",
+      "period": "6 月 30 日",
+      "kind": "官方估计或投影",
+      "locator": "Población al 30 de junio · 行 75 至 110",
+      "values": {
+        "2021": 2465801,
+        "2022": 2556279,
+        "2023": 2661928,
+        "2024": 2781829,
+        "2025": 2906461,
+        "2026": 3034428
+      },
+      "note": "2024 年普查基准，年龄组由单岁数据加总，最新年为推计。"
+    },
+    {
+      "domain": 11,
+      "name": "现价中央政府总支出",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 7",
+      "values": {
+        "2021": 76379807,
+        "2022": 65690848,
+        "2023": 71418533,
+        "2024": 76807969,
+        "2025": 82941751
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 11,
+      "name": "不变价中央政府总支出",
+      "unit": "百万 2025 年智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 40 · Gobierno Central Total · 7",
+      "values": {
+        "2021": 99359047,
+        "2022": 76545175,
+        "2023": 77349247,
+        "2024": 80043843,
+        "2025": 82941751
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按 2025 年价格。"
+    },
+    {
+      "domain": 11,
+      "name": "现价中央政府一般公共服务",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 701",
+      "values": {
+        "2021": 4307806,
+        "2022": 5210290,
+        "2023": 5708491,
+        "2024": 7011251,
+        "2025": 7529577
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 15,
+      "name": "现价中央政府对外经济援助",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 7012",
+      "values": {
+        "2021": 350,
+        "2022": 281,
+        "2023": 248,
+        "2024": 249,
+        "2025": 641
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 15,
+      "name": "不变价中央政府对外经济援助",
+      "unit": "百万 2025 年智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 40 · Gobierno Central Total · 7012",
+      "values": {
+        "2021": 455,
+        "2022": 327,
+        "2023": 269,
+        "2024": 259,
+        "2025": 641
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按 2025 年价格。"
+    },
+    {
+      "domain": 12,
+      "name": "现价中央政府基础研究",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 7014",
+      "values": {
+        "2021": 376670,
+        "2022": 396222,
+        "2023": 442659,
+        "2024": 470320,
+        "2025": 488877
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 11,
+      "name": "现价中央政府公共债务交易",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 7017",
+      "values": {
+        "2021": 2033159,
+        "2022": 2621598,
+        "2023": 2959945,
+        "2024": 3764121,
+        "2025": 4202538
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 13,
+      "name": "现价中央政府国防",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 702",
+      "values": {
+        "2021": 1328147,
+        "2022": 1397032,
+        "2023": 1516802,
+        "2024": 1623529,
+        "2025": 1692477
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 13,
+      "name": "不变价中央政府国防",
+      "unit": "百万 2025 年智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 40 · Gobierno Central Total · 702",
+      "values": {
+        "2021": 1727727,
+        "2022": 1627869,
+        "2023": 1642759,
+        "2024": 1691928,
+        "2025": 1692477
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按 2025 年价格。"
+    },
+    {
+      "domain": 14,
+      "name": "现价中央政府消防服务",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 7032",
+      "values": {
+        "2021": 50271,
+        "2022": 57289,
+        "2023": 63406,
+        "2024": 59378,
+        "2025": 59845
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 11,
+      "name": "现价中央政府经济事务",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 704",
+      "values": {
+        "2021": 7544211,
+        "2022": 8320496,
+        "2023": 8311347,
+        "2024": 8398943,
+        "2025": 9016853
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 9,
+      "name": "现价中央政府农林渔猎",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 7042",
+      "values": {
+        "2021": 815414,
+        "2022": 980848,
+        "2023": 962005,
+        "2024": 1014758,
+        "2025": 1061549
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 7,
+      "name": "现价中央政府燃料与能源",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 7043",
+      "values": {
+        "2021": 148535,
+        "2022": 174890,
+        "2023": 160491,
+        "2024": 159962,
+        "2025": 174073
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 8,
+      "name": "现价中央政府采矿制造与建筑",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 7044",
+      "values": {
+        "2021": 46327,
+        "2022": 48780,
+        "2023": 52270,
+        "2024": 55715,
+        "2025": 55591
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 10,
+      "name": "现价中央政府运输",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 7045",
+      "values": {
+        "2021": 4068211,
+        "2022": 5912466,
+        "2023": 5666761,
+        "2024": 5861244,
+        "2025": 6411553
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 10,
+      "name": "不变价中央政府运输",
+      "unit": "百万 2025 年智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 40 · Gobierno Central Total · 7045",
+      "values": {
+        "2021": 5292152,
+        "2022": 6889403,
+        "2023": 6137338,
+        "2024": 6108174,
+        "2025": 6411553
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按 2025 年价格。"
+    },
+    {
+      "domain": 12,
+      "name": "现价中央政府通信",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 7046",
+      "values": {
+        "2021": 33228,
+        "2022": 35135,
+        "2023": 38576,
+        "2024": 45522,
+        "2025": 46009
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 1,
+      "name": "现价中央政府环境保护",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 705",
+      "values": {
+        "2021": 210062,
+        "2022": 230013,
+        "2023": 282134,
+        "2024": 326600,
+        "2025": 342745
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 1,
+      "name": "不变价中央政府环境保护",
+      "unit": "百万 2025 年智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 40 · Gobierno Central Total · 705",
+      "values": {
+        "2021": 273260,
+        "2022": 268019,
+        "2023": 305563,
+        "2024": 340359,
+        "2025": 342745
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按 2025 年价格。"
+    },
+    {
+      "domain": 1,
+      "name": "现价中央政府减少污染",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 7053",
+      "values": {
+        "2021": 33236,
+        "2022": 36999,
+        "2023": 46665,
+        "2024": 52568,
+        "2025": 51247
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 1,
+      "name": "现价中央政府生物多样性及景观保护",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 38 · Gobierno Central Total · 7054",
+      "values": {
+        "2021": 138846,
+        "2022": 160528,
+        "2023": 196474,
+        "2024": 231491,
+        "2025": 245525
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 2,
+      "name": "现价中央政府住房与社区服务",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 39 · Gobierno Central Total · 706",
+      "values": {
+        "2021": 773915,
+        "2022": 900010,
+        "2023": 953013,
+        "2024": 895053,
+        "2025": 958100
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 14,
+      "name": "现价中央政府卫生",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 39 · Gobierno Central Total · 707",
+      "values": {
+        "2021": 13819132,
+        "2022": 13975285,
+        "2023": 14926339,
+        "2024": 16528850,
+        "2025": 18548387
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 14,
+      "name": "不变价中央政府卫生",
+      "unit": "百万 2025 年智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 41 · Gobierno Central Total · 707",
+      "values": {
+        "2021": 17976686,
+        "2022": 16284470,
+        "2023": 16165847,
+        "2024": 17225200,
+        "2025": 18548387
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按 2025 年价格。"
+    },
+    {
+      "domain": 2,
+      "name": "现价中央政府教育",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 39 · Gobierno Central Total · 709",
+      "values": {
+        "2021": 11503857,
+        "2022": 12330387,
+        "2023": 13910466,
+        "2024": 15211636,
+        "2025": 16474095
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 2,
+      "name": "不变价中央政府教育",
+      "unit": "百万 2025 年智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 41 · Gobierno Central Total · 709",
+      "values": {
+        "2021": 14964848,
+        "2022": 14367780,
+        "2023": 15065614,
+        "2024": 15852493,
+        "2025": 16474095
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按 2025 年价格。"
+    },
+    {
+      "domain": 14,
+      "name": "现价中央政府社会保护",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 39 · Gobierno Central Total · 710",
+      "values": {
+        "2021": 32970626,
+        "2022": 19108498,
+        "2023": 20746941,
+        "2024": 21802358,
+        "2025": 22870641
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 14,
+      "name": "不变价中央政府社会保护",
+      "unit": "百万 2025 年智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 41 · Gobierno Central Total · 710",
+      "values": {
+        "2021": 42890001,
+        "2022": 22265861,
+        "2023": 22469801,
+        "2024": 22720878,
+        "2025": 22870641
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按 2025 年价格。"
+    },
+    {
+      "domain": 2,
+      "name": "现价中央政府老年保障",
+      "unit": "百万智利比索",
+      "source": "budget",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 39 · Gobierno Central Total · 7102",
+      "values": {
+        "2021": 8806665,
+        "2022": 11830297,
+        "2023": 13204338,
+        "2024": 13936910,
+        "2025": 14909335
+      },
+      "note": "中央政府合计，按支出职能分类，内含项目不得与上级分类相加。按当年价格。"
+    },
+    {
+      "domain": 12,
+      "name": "固定互联网接入",
+      "unit": "个",
+      "source": "ict",
+      "period": "9 月末",
+      "kind": "公开统计",
+      "locator": "7.7.CO_TEC_FIJAS · Sep 列序 4",
+      "values": {
+        "2021": 4198448,
+        "2022": 4481174,
+        "2023": 4507269,
+        "2024": 4650991,
+        "2025": 4773941,
+        "2026": 4935966
+      },
+      "note": "每年 9 月末连接数，按连接而非独立自然人计。"
+    },
+    {
+      "domain": 12,
+      "name": "ADSL 接入",
+      "unit": "个",
+      "source": "ict",
+      "period": "9 月末",
+      "kind": "公开统计",
+      "locator": "7.7.CO_TEC_FIJAS · Sep 列序 5",
+      "values": {
+        "2021": 164003,
+        "2022": 83349,
+        "2023": 49753,
+        "2024": 25596,
+        "2025": 10552,
+        "2026": 8897
+      },
+      "note": "每年 9 月末连接数，按连接而非独立自然人计。"
+    },
+    {
+      "domain": 12,
+      "name": "有线电视网宽带接入",
+      "unit": "个",
+      "source": "ict",
+      "period": "9 月末",
+      "kind": "公开统计",
+      "locator": "7.7.CO_TEC_FIJAS · Sep 列序 6",
+      "values": {
+        "2021": 1636433,
+        "2022": 1421620,
+        "2023": 1219257,
+        "2024": 1185070,
+        "2025": 995848,
+        "2026": 357049
+      },
+      "note": "每年 9 月末连接数，按连接而非独立自然人计。"
+    },
+    {
+      "domain": 12,
+      "name": "光纤接入",
+      "unit": "个",
+      "source": "ict",
+      "period": "9 月末",
+      "kind": "公开统计",
+      "locator": "7.7.CO_TEC_FIJAS · Sep 列序 8",
+      "values": {
+        "2021": 2222441,
+        "2022": 2835451,
+        "2023": 3111784,
+        "2024": 3299901,
+        "2025": 3605729,
+        "2026": 4363160
+      },
+      "note": "每年 9 月末连接数，按连接而非独立自然人计。"
+    },
+    {
+      "domain": 12,
+      "name": "2G 移动接入",
+      "unit": "个",
+      "source": "mob",
+      "period": "9 月末",
+      "kind": "公开统计",
+      "locator": "8.1.CO_TEC_MOVIL · Sep 列序 4",
+      "values": {
+        "2021": 146707,
+        "2022": 187581,
+        "2023": 193975,
+        "2024": 130567,
+        "2025": 48961,
+        "2026": 26661
+      },
+      "note": "每年 9 月末连接数，按连接而非独立自然人计。"
+    },
+    {
+      "domain": 12,
+      "name": "3G 移动接入",
+      "unit": "个",
+      "source": "mob",
+      "period": "9 月末",
+      "kind": "公开统计",
+      "locator": "8.1.CO_TEC_MOVIL · Sep 列序 5",
+      "values": {
+        "2021": 1714138,
+        "2022": 1168512,
+        "2023": 1014391,
+        "2024": 846912,
+        "2025": 396308,
+        "2026": 301784
+      },
+      "note": "每年 9 月末连接数，按连接而非独立自然人计。"
+    },
+    {
+      "domain": 12,
+      "name": "4G 移动接入",
+      "unit": "个",
+      "source": "mob",
+      "period": "9 月末",
+      "kind": "公开统计",
+      "locator": "8.1.CO_TEC_MOVIL · Sep 列序 6",
+      "values": {
+        "2021": 20536636,
+        "2022": 19674370,
+        "2023": 18395381,
+        "2024": 16597762,
+        "2025": 13178691,
+        "2026": 11261353
+      },
+      "note": "每年 9 月末连接数，按连接而非独立自然人计。"
+    },
+    {
+      "domain": 12,
+      "name": "移动互联网接入",
+      "unit": "个",
+      "source": "mob",
+      "period": "9 月末",
+      "kind": "公开统计",
+      "locator": "8.1.CO_TEC_MOVIL · Sep 列序 8",
+      "values": {
+        "2021": 22397481,
+        "2022": 22616986,
+        "2023": 22747785,
+        "2024": 22928860,
+        "2025": 22417237,
+        "2026": 22913065
+      },
+      "note": "每年 9 月末连接数，按连接而非独立自然人计。"
+    },
+    {
+      "domain": 12,
+      "name": "5G 移动接入",
+      "unit": "个",
+      "source": "mob",
+      "period": "9 月末",
+      "kind": "公开统计",
+      "locator": "8.1.CO_TEC_MOVIL · Sep / G",
+      "values": {
+        "2022": 1586523,
+        "2023": 3144038,
+        "2024": 5353619,
+        "2025": 8793277,
+        "2026": 11323267
+      },
+      "note": "每年 9 月末连接数，不以缺报代替零值。"
+    },
+    {
+      "domain": 5,
+      "name": "港口外贸货物吞吐量",
+      "unit": "吨",
+      "source": "mar",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "PDF 页 49 图 12 · COMEX",
+      "values": {
+        "2021": 115802102,
+        "2022": 125423615,
+        "2023": 108633006,
+        "2024": 112803391
+      },
+      "note": "进出口货物合计，不含沿海内贸及国际转运。"
+    },
+    {
+      "domain": 5,
+      "name": "全国港口出口货物量",
+      "unit": "吨",
+      "source": "mar",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 49 表 2.10 · TOTAL",
+      "values": {
+        "2024": 63567013
+      },
+      "note": "全国港口总计，外贸货物统计来自海关，国际过境量来自港口企业。"
+    },
+    {
+      "domain": 5,
+      "name": "全国港口进口货物量",
+      "unit": "吨",
+      "source": "mar",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 49 表 2.10 · TOTAL",
+      "values": {
+        "2024": 49236378
+      },
+      "note": "全国港口总计，外贸货物统计来自海关，国际过境量来自港口企业。"
+    },
+    {
+      "domain": 5,
+      "name": "全国港口国际过境货物量",
+      "unit": "吨",
+      "source": "mar",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 49 表 2.10 · TOTAL",
+      "values": {
+        "2024": 9049797
+      },
+      "note": "全国港口总计，外贸货物统计来自海关，国际过境量来自港口企业。"
+    },
+    {
+      "domain": 5,
+      "name": "以港口为起点或终点的铁路货运量",
+      "unit": "百万吨",
+      "source": "log",
+      "period": "自然年",
+      "kind": "概数",
+      "locator": "Indicadores generales · Desde y hacia puertos",
+      "values": {
+        "2025": 14.1
+      },
+      "note": "按铁路区段起点或终点是否为港口界定。"
+    },
+    {
+      "domain": 4,
+      "name": "道路交通事故",
+      "unit": "起",
+      "source": "road",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "2025 年全国概要",
+      "values": {
+        "2025": 73081
+      },
+      "note": "交通警务登记，死亡统计按事故发生后 48 小时口径。"
+    },
+    {
+      "domain": 4,
+      "name": "道路事故死亡人数",
+      "unit": "人",
+      "source": "road",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "2025 年全国概要",
+      "values": {
+        "2025": 1507
+      },
+      "note": "交通警务登记，死亡统计按事故发生后 48 小时口径。"
+    },
+    {
+      "domain": 1,
+      "name": "大陆部分年平均降水量",
+      "unit": "毫米",
+      "source": "clima",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 30 §3.1 图 17a",
+      "values": {
+        "2024": 622.7
+      },
+      "note": "智利大陆区域统计，基准期为 1961 至 1990 年。"
+    },
+    {
+      "domain": 1,
+      "name": "大陆部分年降水量距平百分率",
+      "unit": "%",
+      "source": "clima",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 30 §3.1",
+      "values": {
+        "2024": -12
+      },
+      "note": "全年降水量较 1961 至 1990 年平均值偏低，按负号列出。"
+    },
+    {
+      "domain": 7,
+      "name": "国家电力系统电量·统计合计",
+      "unit": "太瓦时",
+      "source": "sen",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 2 · Generación por Fuente Total del SEN / Acumulado Anual · Total",
+      "values": {
+        "2024": 86.24,
+        "2025": 87.38
+      },
+      "note": "SEN 全年累计。合计含储能放电，不能理解为全部来自一次能源的净发电量。"
+    },
+    {
+      "domain": 7,
+      "name": "国家电力系统电量·风电",
+      "unit": "太瓦时",
+      "source": "sen",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 2 · Generación por Fuente Total del SEN / Acumulado Anual · Eólica",
+      "values": {
+        "2024": 11.15,
+        "2025": 12.19
+      },
+      "note": "SEN 全年累计。合计含储能放电，不能理解为全部来自一次能源的净发电量。"
+    },
+    {
+      "domain": 7,
+      "name": "国家电力系统电量·水电",
+      "unit": "太瓦时",
+      "source": "sen",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 2 · Generación por Fuente Total del SEN / Acumulado Anual · Hidráulica",
+      "values": {
+        "2024": 27.09,
+        "2025": 20.78
+      },
+      "note": "SEN 全年累计。合计含储能放电，不能理解为全部来自一次能源的净发电量。"
+    },
+    {
+      "domain": 7,
+      "name": "国家电力系统电量·太阳能",
+      "unit": "太瓦时",
+      "source": "sen",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 2 · Generación por Fuente Total del SEN / Acumulado Anual · Solar",
+      "values": {
+        "2024": 18.56,
+        "2025": 20.74
+      },
+      "note": "SEN 全年累计。合计含储能放电，不能理解为全部来自一次能源的净发电量。"
+    },
+    {
+      "domain": 7,
+      "name": "国家电力系统电量·热电",
+      "unit": "太瓦时",
+      "source": "sen",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 2 · Generación por Fuente Total del SEN / Acumulado Anual · Térmica",
+      "values": {
+        "2024": 28.36,
+        "2025": 31.57
+      },
+      "note": "SEN 全年累计。合计含储能放电，不能理解为全部来自一次能源的净发电量。"
+    },
+    {
+      "domain": 7,
+      "name": "国家电力系统电量·地热",
+      "unit": "太瓦时",
+      "source": "sen",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 2 · Generación por Fuente Total del SEN / Acumulado Anual · Geotérmica",
+      "values": {
+        "2024": 0.31,
+        "2025": 0.12
+      },
+      "note": "SEN 全年累计。合计含储能放电，不能理解为全部来自一次能源的净发电量。"
+    },
+    {
+      "domain": 7,
+      "name": "国家电力系统电量·电池储能放电",
+      "unit": "太瓦时",
+      "source": "sen",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 2 · Generación por Fuente Total del SEN / Acumulado Anual · Bess",
+      "values": {
+        "2024": 0.77,
+        "2025": 1.98
+      },
+      "note": "SEN 全年累计。合计含储能放电，不能理解为全部来自一次能源的净发电量。"
+    },
+    {
+      "domain": 11,
+      "name": "国内生产总值实际增速",
+      "unit": "%",
+      "source": "bc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "表 2.26 · PIB",
+      "values": {
+        "2021": 11.3,
+        "2022": 2.1,
+        "2023": 0.7,
+        "2024": 2.8,
+        "2025": 2.5
+      },
+      "note": "按上年价格链式衔接的实际同比。2021 年采用上一版年度表，2022 年起采用 2026 年 8 月刊。",
+      "refs": {
+        "2021": {
+          "source": "bc21",
+          "locator": "表 2.26 · PIB"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "农牧林业实际增速",
+      "unit": "%",
+      "source": "bc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "表 2.26 · Agropecuario-silvícola",
+      "values": {
+        "2021": 3.7,
+        "2022": -0.4,
+        "2023": -0.8,
+        "2024": 9.3,
+        "2025": 6.3
+      },
+      "note": "按上年价格链式衔接的实际同比。2021 年采用上一版年度表，2022 年起采用 2026 年 8 月刊。",
+      "refs": {
+        "2021": {
+          "source": "bc21",
+          "locator": "表 2.26 · Agropecuario-silvícola"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "渔业实际增速",
+      "unit": "%",
+      "source": "bc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "表 2.26 · Pesca",
+      "values": {
+        "2021": 4.5,
+        "2022": 1.4,
+        "2023": 5.2,
+        "2024": 0.3,
+        "2025": 15.8
+      },
+      "note": "按上年价格链式衔接的实际同比。2021 年采用上一版年度表，2022 年起采用 2026 年 8 月刊。",
+      "refs": {
+        "2021": {
+          "source": "bc21",
+          "locator": "表 2.26 · Pesca"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "采矿业实际增速",
+      "unit": "%",
+      "source": "bc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "表 2.26 · Minería",
+      "values": {
+        "2021": -4.5,
+        "2022": -7.1,
+        "2023": 0.8,
+        "2024": 5.9,
+        "2025": -1.3
+      },
+      "note": "按上年价格链式衔接的实际同比。2021 年采用上一版年度表，2022 年起采用 2026 年 8 月刊。",
+      "refs": {
+        "2021": {
+          "source": "bc21",
+          "locator": "表 2.26 · Minería"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "铜矿开采实际增速",
+      "unit": "%",
+      "source": "bc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "表 2.26 · Minería del cobre",
+      "values": {
+        "2021": -6.1,
+        "2022": -9.2,
+        "2023": -3.6,
+        "2024": 5.8,
+        "2025": -2.9
+      },
+      "note": "按上年价格链式衔接的实际同比。2021 年采用上一版年度表，2022 年起采用 2026 年 8 月刊。",
+      "refs": {
+        "2021": {
+          "source": "bc21",
+          "locator": "表 2.26 · Minería del cobre"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "制造业实际增速",
+      "unit": "%",
+      "source": "bc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "表 2.26 · Industria manufacturera",
+      "values": {
+        "2021": 5.7,
+        "2022": -2.4,
+        "2023": 2.9,
+        "2024": 2.5,
+        "2025": 3.1
+      },
+      "note": "按上年价格链式衔接的实际同比。2021 年采用上一版年度表，2022 年起采用 2026 年 8 月刊。",
+      "refs": {
+        "2021": {
+          "source": "bc21",
+          "locator": "表 2.26 · Industria manufacturera"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "食品制造业实际增速",
+      "unit": "%",
+      "source": "bc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "表 2.26 · Alimentos",
+      "values": {
+        "2021": -0.3,
+        "2022": 2,
+        "2023": 2.9,
+        "2024": 1.3,
+        "2025": 6.7
+      },
+      "note": "按上年价格链式衔接的实际同比。2021 年采用上一版年度表，2022 年起采用 2026 年 8 月刊。",
+      "refs": {
+        "2021": {
+          "source": "bc21",
+          "locator": "表 2.26 · Alimentos"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "纺织服装皮革鞋业实际增速",
+      "unit": "%",
+      "source": "bc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "表 2.26 · Textil, prendas de vestir, cuero y calzado",
+      "values": {
+        "2021": 20.7,
+        "2022": 1.4,
+        "2023": 7.9,
+        "2024": -0.6,
+        "2025": 6
+      },
+      "note": "按上年价格链式衔接的实际同比。2021 年采用上一版年度表，2022 年起采用 2026 年 8 月刊。",
+      "refs": {
+        "2021": {
+          "source": "bc21",
+          "locator": "表 2.26 · Textil, prendas de vestir, cuero y calzado"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "木材家具业实际增速",
+      "unit": "%",
+      "source": "bc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "表 2.26 · Maderas y muebles",
+      "values": {
+        "2021": 2.2,
+        "2022": -6.7,
+        "2023": -11.1,
+        "2024": 5.5,
+        "2025": 0.3
+      },
+      "note": "按上年价格链式衔接的实际同比。2021 年采用上一版年度表，2022 年起采用 2026 年 8 月刊。",
+      "refs": {
+        "2021": {
+          "source": "bc21",
+          "locator": "表 2.26 · Maderas y muebles"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "纸浆造纸与印刷业实际增速",
+      "unit": "%",
+      "source": "bc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "表 2.26 · Celulosa, papel e imprentas",
+      "values": {
+        "2021": 0.6,
+        "2022": -13,
+        "2023": 2.3,
+        "2024": 10.8,
+        "2025": 1.5
+      },
+      "note": "按上年价格链式衔接的实际同比。2021 年采用上一版年度表，2022 年起采用 2026 年 8 月刊。",
+      "refs": {
+        "2021": {
+          "source": "bc21",
+          "locator": "表 2.26 · Celulosa, papel e imprentas"
+        }
+      }
+    },
+    {
+      "domain": 7,
+      "name": "电力燃气供水与废物管理实际增速",
+      "unit": "%",
+      "source": "bc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "表 2.26 · Electricidad, gas, agua y gestión de desechos",
+      "values": {
+        "2021": 0.6,
+        "2022": 7.5,
+        "2023": 14.3,
+        "2024": 7,
+        "2025": -2.7
+      },
+      "note": "按上年价格链式衔接的实际同比。2021 年采用上一版年度表，2022 年起采用 2026 年 8 月刊。",
+      "refs": {
+        "2021": {
+          "source": "bc21",
+          "locator": "表 2.26 · Electricidad, gas, agua y gestión de desechos"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "建筑业实际增速",
+      "unit": "%",
+      "source": "bc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "表 2.26 · Construcción",
+      "values": {
+        "2021": 5.7,
+        "2022": 2.4,
+        "2023": 1,
+        "2024": 0.7,
+        "2025": 0.9
+      },
+      "note": "按上年价格链式衔接的实际同比。2021 年采用上一版年度表，2022 年起采用 2026 年 8 月刊。",
+      "refs": {
+        "2021": {
+          "source": "bc21",
+          "locator": "表 2.26 · Construcción"
+        }
+      }
+    },
+    {
+      "domain": 14,
+      "name": "餐饮住宿业实际增速",
+      "unit": "%",
+      "source": "bc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "表 2.26 · Restaurantes y hoteles",
+      "values": {
+        "2021": 35.4,
+        "2022": 18.5,
+        "2023": 4.7,
+        "2024": 1.2,
+        "2025": 4
+      },
+      "note": "按上年价格链式衔接的实际同比。2021 年采用上一版年度表，2022 年起采用 2026 年 8 月刊。",
+      "refs": {
+        "2021": {
+          "source": "bc21",
+          "locator": "表 2.26 · Restaurantes y hoteles"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "运输业实际增速",
+      "unit": "%",
+      "source": "bc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "表 2.26 · Transporte",
+      "values": {
+        "2021": 14.5,
+        "2022": 10.1,
+        "2023": 9.7,
+        "2024": 8.1,
+        "2025": 3.4
+      },
+      "note": "按上年价格链式衔接的实际同比。2021 年采用上一版年度表，2022 年起采用 2026 年 8 月刊。",
+      "refs": {
+        "2021": {
+          "source": "bc21",
+          "locator": "表 2.26 · Transporte"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "通信与信息服务业实际增速",
+      "unit": "%",
+      "source": "bc",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "表 2.26 · Comunicaciones y servicios de información",
+      "values": {
+        "2021": 11,
+        "2022": 10.4,
+        "2023": -0.4,
+        "2024": 1.2,
+        "2025": 2.2
+      },
+      "note": "按上年价格链式衔接的实际同比。2021 年采用上一版年度表，2022 年起采用 2026 年 8 月刊。",
+      "refs": {
+        "2021": {
+          "source": "bc21",
+          "locator": "表 2.26 · Comunicaciones y servicios de información"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "name": "货物出口额",
+      "unit": "百万美元",
+      "source": "trade",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 13 · Exportaciones de Chile",
+      "values": {
+        "2021": 94604,
+        "2022": 98475,
+        "2023": 92973,
+        "2024": 99165,
+        "2025": 107004
+      },
+      "note": "按该年度公报时点列示的现价出口金额。"
+    },
+    {
+      "domain": 10,
+      "name": "铜出口额",
+      "unit": "百万美元",
+      "source": "trade",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 16 · Cobre",
+      "values": {
+        "2024": 49708,
+        "2025": 55188
+      },
+      "note": "按货值计，既受成交价格影响也受数量影响。"
+    },
+    {
+      "domain": 10,
+      "name": "碳酸锂出口额",
+      "unit": "百万美元",
+      "source": "trade",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 16 · Carbonato de litio",
+      "values": {
+        "2024": 2493,
+        "2025": 1903
+      },
+      "note": "按货值计，既受成交价格影响也受数量影响。"
+    },
+    {
+      "domain": 10,
+      "name": "纸浆出口额",
+      "unit": "百万美元",
+      "source": "trade",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 16 · Celulosa",
+      "values": {
+        "2024": 3043,
+        "2025": 2869
+      },
+      "note": "按货值计，既受成交价格影响也受数量影响。"
+    },
+    {
+      "domain": 14,
+      "name": "瓦尔帕莱索大火重建·住房补助已分配家庭",
+      "unit": "户",
+      "source": "fire",
+      "period": "截至 1 月",
+      "kind": "项目披露",
+      "locator": "2026 年 1 月进展通报",
+      "values": {
+        "2026": 2716
+      },
+      "note": "区域项目时点快照。进度口径包括在建，不能当作交付率。"
+    },
+    {
+      "domain": 14,
+      "name": "瓦尔帕莱索大火重建·完工或已交付住房方案",
+      "unit": "项",
+      "source": "fire",
+      "period": "截至 1 月",
+      "kind": "项目披露",
+      "locator": "2026 年 1 月进展通报",
+      "values": {
+        "2026": 452
+      },
+      "note": "区域项目时点快照。进度口径包括在建，不能当作交付率。"
+    },
+    {
+      "domain": 14,
+      "name": "瓦尔帕莱索大火重建·在建住房方案",
+      "unit": "项",
+      "source": "fire",
+      "period": "截至 1 月",
+      "kind": "项目披露",
+      "locator": "2026 年 1 月进展通报",
+      "values": {
+        "2026": 781
+      },
+      "note": "区域项目时点快照。进度口径包括在建，不能当作交付率。"
+    },
+    {
+      "domain": 6,
+      "name": "航空客运量·总计",
+      "unit": "人次",
+      "source": "jac2025",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 1 · Acumulado",
+      "values": {
+        "2021": 11201843,
+        "2022": 20343476,
+        "2023": 24925660,
+        "2024": 28169121,
+        "2025": 28386490
+      },
+      "note": "按民航委员会十二月报告的年累计运输人次。",
+      "refs": {
+        "2021": {
+          "source": "jac2021",
+          "locator": "enero–diciembre · pasajeros domésticos e internacionales"
+        },
+        "2022": {
+          "source": "jac2022",
+          "locator": "enero–diciembre · pasajeros domésticos e internacionales"
+        },
+        "2023": {
+          "source": "jac2023",
+          "locator": "enero–diciembre · pasajeros domésticos e internacionales"
+        },
+        "2024": {
+          "source": "jac2024",
+          "locator": "enero–diciembre · pasajeros domésticos e internacionales"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "name": "航空客运量·国内",
+      "unit": "人次",
+      "source": "jac2025",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 1 · Acumulado",
+      "values": {
+        "2021": 9114243,
+        "2022": 13337785,
+        "2023": 15186047,
+        "2024": 16350408,
+        "2025": 16108293
+      },
+      "note": "按民航委员会十二月报告的年累计运输人次。",
+      "refs": {
+        "2021": {
+          "source": "jac2021",
+          "locator": "enero–diciembre · pasajeros domésticos e internacionales"
+        },
+        "2022": {
+          "source": "jac2022",
+          "locator": "enero–diciembre · pasajeros domésticos e internacionales"
+        },
+        "2023": {
+          "source": "jac2023",
+          "locator": "enero–diciembre · pasajeros domésticos e internacionales"
+        },
+        "2024": {
+          "source": "jac2024",
+          "locator": "enero–diciembre · pasajeros domésticos e internacionales"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "name": "航空客运量·国际",
+      "unit": "人次",
+      "source": "jac2025",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 1 · Acumulado",
+      "values": {
+        "2021": 2087600,
+        "2022": 7005691,
+        "2023": 9739613,
+        "2024": 11818713,
+        "2025": 12278197
+      },
+      "note": "按民航委员会十二月报告的年累计运输人次。",
+      "refs": {
+        "2021": {
+          "source": "jac2021",
+          "locator": "enero–diciembre · pasajeros domésticos e internacionales"
+        },
+        "2022": {
+          "source": "jac2022",
+          "locator": "enero–diciembre · pasajeros domésticos e internacionales"
+        },
+        "2023": {
+          "source": "jac2023",
+          "locator": "enero–diciembre · pasajeros domésticos e internacionales"
+        },
+        "2024": {
+          "source": "jac2024",
+          "locator": "enero–diciembre · pasajeros domésticos e internacionales"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "name": "航空客运量全年同比",
+      "unit": "%",
+      "source": "jac2025",
+      "period": "自然年",
+      "kind": "公开统计",
+      "locator": "页 1 · Transporte de pasajeros",
+      "values": {
+        "2025": 0.8
+      },
+      "note": "国内与国际航班总计，按报告所列累计同比，未倒算绝对量。"
+    },
+    {
+      "domain": 6,
+      "name": "十二月航空客运量",
+      "unit": "人次",
+      "source": "jac2025",
+      "period": "12 月",
+      "kind": "月报",
+      "locator": "页 1 · dic-24 及正文",
+      "values": {
+        "2024": 2549311,
+        "2025": 2545841
+      },
+      "note": "十二月单月，与全年累计另列。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦收获面积",
+      "unit": "千公顷",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Wheat / Area Harvested",
+      "values": {
+        "2021": 226,
+        "2022": 188,
+        "2023": 217,
+        "2024": 198,
+        "2025": 173,
+        "2026": 195
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦产量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Wheat / Production",
+      "values": {
+        "2021": 1354,
+        "2022": 1107,
+        "2023": 1290,
+        "2024": 1189,
+        "2025": 1085,
+        "2026": 1170
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "小麦进口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Wheat / Imports",
+      "values": {
+        "2021": 1477,
+        "2022": 1429,
+        "2023": 1188,
+        "2024": 968,
+        "2025": 1258,
+        "2026": 1350
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "小麦出口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Wheat / Exports",
+      "values": {
+        "2021": 7,
+        "2022": 6,
+        "2023": 5,
+        "2024": 5,
+        "2025": 5,
+        "2026": 5
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦国内消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Wheat / Domestic Consumption",
+      "values": {
+        "2021": 2800,
+        "2022": 2600,
+        "2023": 2500,
+        "2024": 2200,
+        "2025": 2300,
+        "2026": 2450
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦饲用及残差",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Wheat / Feed Dom. Consumption",
+      "values": {
+        "2021": 300,
+        "2022": 250,
+        "2023": 200,
+        "2024": 200,
+        "2025": 200,
+        "2026": 250
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "小麦食用、种用及工业消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Wheat / FSI Consumption",
+      "values": {
+        "2021": 2500,
+        "2022": 2350,
+        "2023": 2300,
+        "2024": 2000,
+        "2025": 2100,
+        "2026": 2200
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "玉米收获面积",
+      "unit": "千公顷",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Corn / Area Harvested",
+      "values": {
+        "2021": 67,
+        "2022": 55,
+        "2023": 50,
+        "2024": 49,
+        "2025": 46,
+        "2026": 50
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "玉米产量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Corn / Production",
+      "values": {
+        "2021": 794,
+        "2022": 608,
+        "2023": 543,
+        "2024": 531,
+        "2025": 550,
+        "2026": 550
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "玉米进口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Corn / Imports",
+      "values": {
+        "2021": 2263,
+        "2022": 2449,
+        "2023": 2449,
+        "2024": 2733,
+        "2025": 2539,
+        "2026": 2700
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "玉米出口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Corn / Exports",
+      "values": {
+        "2021": 30,
+        "2022": 21,
+        "2023": 21,
+        "2024": 19,
+        "2025": 14,
+        "2026": 15
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "玉米国内消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Corn / Domestic Consumption",
+      "values": {
+        "2021": 3020,
+        "2022": 3020,
+        "2023": 2970,
+        "2024": 3225,
+        "2025": 3040,
+        "2026": 3280
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "玉米饲用及残差",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Corn / Feed Dom. Consumption",
+      "values": {
+        "2021": 2700,
+        "2022": 2700,
+        "2023": 2650,
+        "2024": 2900,
+        "2025": 2715,
+        "2026": 2950
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "玉米食用、种用及工业消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Corn / FSI Consumption",
+      "values": {
+        "2021": 320,
+        "2022": 320,
+        "2023": 320,
+        "2024": 325,
+        "2025": 325,
+        "2026": 330
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "稻米收获面积",
+      "unit": "千公顷",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Rice, Milled / Area Harvested",
+      "values": {
+        "2021": 23,
+        "2022": 21,
+        "2023": 18,
+        "2024": 17,
+        "2025": 19,
+        "2026": 20
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。稻米数量折精米，面积按水稻计。"
+    },
+    {
+      "domain": 9,
+      "name": "稻米产量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Rice, Milled / Production",
+      "values": {
+        "2021": 93,
+        "2022": 64,
+        "2023": 70,
+        "2024": 76,
+        "2025": 83,
+        "2026": 80
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。稻米数量折精米，面积按水稻计。"
+    },
+    {
+      "domain": 10,
+      "name": "稻米进口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Rice, Milled / Imports",
+      "values": {
+        "2021": 201,
+        "2022": 171,
+        "2023": 196,
+        "2024": 191,
+        "2025": 215,
+        "2026": 207
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。稻米数量折精米，面积按水稻计。"
+    },
+    {
+      "domain": 10,
+      "name": "稻米出口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Rice, Milled / Exports",
+      "values": {
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 2,
+        "2025": 0,
+        "2026": 0
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。稻米数量折精米，面积按水稻计。"
+    },
+    {
+      "domain": 9,
+      "name": "稻米国内消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Rice, Milled / Domestic Consumption",
+      "values": {
+        "2021": 275,
+        "2022": 266,
+        "2023": 265,
+        "2024": 270,
+        "2025": 285,
+        "2026": 290
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。稻米数量折精米，面积按水稻计。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦收获面积",
+      "unit": "千公顷",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Barley / Area Harvested",
+      "values": {
+        "2021": 27,
+        "2022": 21,
+        "2023": 22,
+        "2024": 25,
+        "2025": 28,
+        "2026": 25
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦产量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Barley / Production",
+      "values": {
+        "2021": 158,
+        "2022": 109,
+        "2023": 151,
+        "2024": 189,
+        "2025": 197,
+        "2026": 165
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "大麦进口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Barley / Imports",
+      "values": {
+        "2021": 21,
+        "2022": 52,
+        "2023": 1,
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦国内消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Barley / Domestic Consumption",
+      "values": {
+        "2021": 205,
+        "2022": 180,
+        "2023": 160,
+        "2024": 185,
+        "2025": 195,
+        "2026": 165
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦饲用及残差",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Barley / Feed Dom. Consumption",
+      "values": {
+        "2021": 35,
+        "2022": 30,
+        "2023": 20,
+        "2024": 25,
+        "2025": 15,
+        "2026": 15
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "大麦食用、种用及工业消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Barley / FSI Consumption",
+      "values": {
+        "2021": 170,
+        "2022": 150,
+        "2023": 140,
+        "2024": 160,
+        "2025": 180,
+        "2026": 150
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "燕麦收获面积",
+      "unit": "千公顷",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Oats / Area Harvested",
+      "values": {
+        "2021": 113,
+        "2022": 123,
+        "2023": 72,
+        "2024": 85,
+        "2025": 97,
+        "2026": 90
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "燕麦产量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Oats / Production",
+      "values": {
+        "2021": 525,
+        "2022": 578,
+        "2023": 333,
+        "2024": 458,
+        "2025": 508,
+        "2026": 450
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "燕麦进口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Oats / Imports",
+      "values": {
+        "2021": 140,
+        "2022": 1,
+        "2023": 93,
+        "2024": 7,
+        "2025": 0,
+        "2026": 1
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 10,
+      "name": "燕麦出口量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Oats / Exports",
+      "values": {
+        "2021": 3,
+        "2022": 69,
+        "2023": 3,
+        "2024": 6,
+        "2025": 8,
+        "2026": 6
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "燕麦国内消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Oats / Domestic Consumption",
+      "values": {
+        "2021": 615,
+        "2022": 570,
+        "2023": 420,
+        "2024": 455,
+        "2025": 505,
+        "2026": 445
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "燕麦饲用及残差",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Oats / Feed Dom. Consumption",
+      "values": {
+        "2021": 225,
+        "2022": 200,
+        "2023": 100,
+        "2024": 100,
+        "2025": 130,
+        "2026": 95
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    },
+    {
+      "domain": 9,
+      "name": "燕麦食用、种用及工业消费量",
+      "unit": "千吨",
+      "source": "psd",
+      "period": "作物市场年度（标签后一年）",
+      "kind": "供需估计",
+      "locator": "psd_grains_pulses.csv · Chile / Oats / FSI Consumption",
+      "values": {
+        "2021": 390,
+        "2022": 370,
+        "2023": 320,
+        "2024": 355,
+        "2025": 375,
+        "2026": 350
+      },
+      "note": "USDA 估计，按市场年度标签后一年展示，如 2024/25 记作 2025。不同作物起始月不同，最新年度可修订。"
+    }
+  ],
+  "id": "CHL",
+  "title": "智利",
+  "local": "República de Chile",
+  "lead": "智利铁路客运量在 2021 至 2025 年间翻倍，货运量同期持续下降。2025 年太阳能电量已接近水电，铜出口额仍占全国货物出口的一半以上。",
+  "sections": [
+    {
+      "domain": 1,
+      "text": "2024 年智利大陆部分平均降水量为 622.7 毫米，低于 1961 至 1990 年均值约 12%。同年按 2025 年价格计的中央政府环境保护支出约为 3,404 亿比索，2025 年约为 3,427 亿，实际增幅不到 1%。",
+      "limit": "全国降水均值掩盖区域差异。环境保护支出覆盖污染削减与生态保护等项目，不能全部归为抗旱投入。",
+      "sources": [
+        "clima",
+        "budget"
+      ]
+    },
+    {
+      "domain": 2,
+      "text": "2021 至 2026 年，年中人口估计由约 1,939 万增至 2,015 万。零至十四岁人口减少约 35 万，六十五岁及以上人口增加约 57 万，两组规模之差由 116 万缩小到约 25 万。",
+      "limit": "采用 2024 年普查基准的全国估计及投影。各年龄组面对的教育和照护需求，还取决于家庭结构与地区分布。",
+      "sources": [
+        "pop"
+      ]
+    },
+    {
+      "domain": 3,
+      "text": "2021 至 2025 年，统计局口径的铁路客运量从 3,202 万人次升至 6,608 万，货运量则从 2,604 万吨降至 2,296 万吨。2026 年前十个月铁路客运同比增长约 6.9%，同期货运下降约 2.9%。圣地亚哥地铁另计 5.58 亿人次。",
+      "limit": "不同铁路企业可能重复计入同一批货物，部分只登记入站的客运服务缺少出站信息，旅客周转量覆盖较窄，不能直接倒算全网平均行程。",
+      "sources": [
+        "mo",
+        "metro"
+      ]
+    },
+    {
+      "domain": 4,
+      "text": "2025 年城际公路收费通行量达到 7.21 亿车次，较 2024 年增长约 9.2%。2026 年前十个月同比增加约 2.4%，其中三轴及以上卡车与客车合并类别只增长约 0.9%。",
+      "limit": "通行量累计收费点通过次数，同车可重复计数，并排除首都大区城市高速收费门架。客货车辆合并统计，无法推算货运吨数。",
+      "sources": [
+        "toll"
+      ]
+    },
+    {
+      "domain": 5,
+      "text": "2024 年港口外贸吞吐量约为 1.128 亿吨，其中出口约 6,357 万吨、进口约 4,924 万吨。物流观察站另报 2025 年以港口为起点或终点的铁路货运量约 1,410 万吨，说明港口集疏运是铁路货运的重要用途。",
+      "limit": "观察站报 2025 年铁路总量约 2,280 万吨，统计局月报加总为 2,296 万吨，未确认差额成因。没有把两套资料混用来计算占比。",
+      "sources": [
+        "mar",
+        "log",
+        "mo"
+      ]
+    },
+    {
+      "domain": 6,
+      "text": "2025 年航空客运量约 2,839 万人次，较上年增长 0.8%。其中国际客运增加约 46 万人次，抵消国内客运减少的约 24 万人次。相比 2021 年，国际客运占比从约 19% 升至约 43%。",
+      "limit": "按民航委员会运输人次计，无法识别独立旅客数量，也不等同于边检入境记录。",
+      "sources": [
+        "jac2021",
+        "jac2022",
+        "jac2023",
+        "jac2024",
+        "jac2025"
+      ]
+    },
+    {
+      "domain": 7,
+      "text": "2024 至 2025 年国家电力系统统计总电量从 86.24 增至 87.38 太瓦时。水电减少 6.31 太瓦时，太阳能、风电和热电分别增加 2.18、1.04 和 3.21 太瓦时，储能放电量也上升。",
+      "limit": "系统汇总含电池放电，储能在充放电环节转移电量。统计口径不覆盖所有独立系统，不能直接解释为全国终端用电量。",
+      "sources": [
+        "sen"
+      ]
+    },
+    {
+      "domain": 8,
+      "text": "2025 年制造业实际增加值增长 3.1%，食品制造业增幅为 6.7%，木材家具业仅增长 0.3%。同期铜矿开采下降 2.9%，但铜出口额增长约 11%，行业产量和出口收入并不同步。",
+      "limit": "链式实际增加值与名义出口额涵盖不同加工阶段，价格、品种和交付时间都会影响对比。",
+      "sources": [
+        "bc",
+        "bc21",
+        "trade"
+      ]
+    },
+    {
+      "domain": 9,
+      "text": "美国农业部估计 2025/26 市场年度玉米产量 55 万吨，进口 270 万吨。小麦产量 117 万吨，进口 135 万吨。与小麦相比，玉米进口对国内供应的数量影响更大。",
+      "limit": "不同作物市场年度起始月不同。消费还受库存变动和出口影响，未将进口量与产量之比解释成市场份额。",
+      "sources": [
+        "psd"
+      ]
+    },
+    {
+      "domain": 10,
+      "text": "2025 年货物出口额为 1,070 亿美元，其中铜占约 52%。相较 2024 年，铜出口增加约 54.8 亿美元，碳酸锂和纸浆出口却分别下降约 5.9 亿与 1.7 亿美元。",
+      "limit": "金额以当年美元计，不能单独据此判断出口实物量、实际增加值或企业盈利变化。",
+      "sources": [
+        "trade",
+        "bc"
+      ]
+    },
+    {
+      "domain": 11,
+      "text": "实际经济增速从 2023 年的 0.7% 升至 2024 年的 2.8%，2025 年为 2.5%。同一时期，按 2025 年价格计算的中央政府支出从约 77.35 万亿比索增至 82.94 万亿比索。",
+      "limit": "中央政府职能支出不包含全部地方公共支出。财政总额扣除价格因素后仍会受一次性项目影响。",
+      "sources": [
+        "bc",
+        "budget"
+      ]
+    },
+    {
+      "domain": 12,
+      "text": "2021 至 2026 年的九月，光纤接入从 222 万增至 436 万，占固定互联网接入的比重由约 53% 升至约 88%。2026 年九月 5G 移动接入约 1,132 万，略多于 4G 的 1,126 万。",
+      "limit": "按同月连接数比较。多卡、企业订阅及多人共享都会使连接数与使用人数不同。",
+      "sources": [
+        "ict",
+        "mob"
+      ]
+    },
+    {
+      "domain": 13,
+      "text": "2025 年中央政府国防职能支出为 1.692 万亿比索，约占中央政府总支出的 2.04%。与 2021 年相比，现价金额增加约 27%，但折成 2025 年价格后则下降约 2%。",
+      "limit": "采用预算局中央政府职能分类 702 的年度支出总额。其他职能中的公共安全支出未合并，也未按其他国际定义重新估算。",
+      "sources": [
+        "budget"
+      ]
+    },
+    {
+      "domain": 14,
+      "text": "2024 年大火后的住房重建，政府在 2026 年 1 月公布约 45% 的进展。分项显示 2,716 户获分配补助，对应的住房方案中 452 项已完工或交付，781 项在建。仅按完工或交付数与获补助户数比较，比例约 16.6%。",
+      "limit": "两种比例使用不同进度定义。这是通报时点的地区项目数据，无法据此确定后续入住情况。",
+      "sources": [
+        "fire"
+      ]
+    },
+    {
+      "domain": 15,
+      "text": "2025 年中央政府对外经济援助这一职能项为 6.41 亿比索，较 2024 年的 2.49 亿明显增加。跨境人口流动方面，2026 年前八个月入境记录约 845 万人次，较上年同期减少约 8%。",
+      "limit": "该财政分项不等于全部国际发展合作经费。口岸人次包含重复往返及本国公民，不等于新增移民人数。",
+      "sources": [
+        "budget",
+        "trav"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "name": "瓦尔帕莱索大火后的住房进度",
+      "date": "2024-02 至 2026-01",
+      "text": "2024 年二月大火后，住房主管部门在两周年前公布重建情况。452 项完工或已交付方案和 781 项在建方案合计 1,233 项，相对 2,716 户已分配补助的家庭约为 45.4%，与通报的进展比例一致。",
+      "limit": "完工、交付、入住属于不同阶段。通报没有将完工和交付再拆分，不能按 1,233 户计算实际入住率。",
+      "sources": [
+        "fire"
+      ]
+    },
+    {
+      "name": "客运恢复在不同方式间有别",
+      "date": "2021 至 2025 年",
+      "text": "2021 至 2023 年，铁路与航空客运均超过原水平两倍。2024 年铁路客运一度回落约 5%，航空客运则上升约 13%。2025 年铁路客流重返增长，航空增速降至不足 1%。",
+      "limit": "2021 年是本窗口内的低基数，未把它当作疫情前正常年份。各方式统计范围不同，未相加推算全国出行人数。",
+      "sources": [
+        "mo",
+        "jac2021",
+        "jac2023",
+        "jac2024",
+        "jac2025"
+      ]
+    },
+    {
+      "name": "外贸货物吞吐量的部分恢复",
+      "date": "2022 至 2024 年",
+      "text": "全国港口外贸货物吞吐量在 2022 年达到约 1.254 亿吨，2023 年降至 1.086 亿吨。2024 年回升至约 1.128 亿吨，仅收复上一年减少量的四分之一左右。",
+      "limit": "只比较海事统计公报同一张图的外贸口径，没有加入沿海内贸与过境货物，也未假定单一原因。",
+      "sources": [
+        "mar"
+      ]
+    }
+  ]
+}

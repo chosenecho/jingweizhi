@@ -1,0 +1,3318 @@
+{
+  "id": "GBR",
+  "title": "英国",
+  "local": "United Kingdom",
+  "lead": "英国 2025 年港口货物吞吐量略降，报送机场货物吞吐量却有所增加。到 2026 年 3 月结束的财年，大不列颠铁路客运量同比增长 5.8%，货物周转量下降 3.2%。分清全英国与大不列颠的范围，才能把这些变化放在一起解读。",
+  "sources": [
+    {
+      "id": "temp",
+      "org": "Met Office",
+      "title": "HadUK-Grid · Monthly, seasonal and annual mean air temperature for UK",
+      "released": "2026-12-01",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://www.metoffice.gov.uk/pub/data/weather/uk/climate/datasets/Tmean/date/UK.txt",
+      "sha256": "45a177205a51b9289d4b70440dd1b3ada0271786e166dc7702c82553d8626fd7"
+    },
+    {
+      "id": "rain",
+      "org": "Met Office",
+      "title": "HadUK-Grid · Monthly, seasonal and annual total precipitation amount for UK",
+      "released": "2026-12-01",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://www.metoffice.gov.uk/pub/data/weather/uk/climate/datasets/Rainfall/date/UK.txt",
+      "sha256": "6ce53ccf96fad192a9d910a878f7fabb5091f745ca6167939ce050122ea948ef"
+    },
+    {
+      "id": "ukpop58",
+      "org": "Office for National Statistics",
+      "title": "UK population estimates, 1838 to 2025",
+      "released": "2026-10-01",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland/ukpopulationestimates1838to2025/ukpopulationestimates18382025.xlsx",
+      "sha256": "5f2b92d0c9191198f5fd0d9515928f8d48c13aba1b52d8e7399c82cc2dd25bb0"
+    },
+    {
+      "id": "rail122072",
+      "org": "Office of Rail and Road",
+      "title": "Table 1220 · Passenger journeys, Great Britain",
+      "released": "2026-06-18",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://dataportal.orr.gov.uk/media/1652/table-1220-passenger-journeys.ods?cb=dbe76200-c8ed-499a-9129-cff5d9dd92ba",
+      "sha256": "4c279741df9d542514acbe3def2bdb88c56db1b0246223ffa2bde672b54c869c"
+    },
+    {
+      "id": "rail123072",
+      "org": "Office of Rail and Road",
+      "title": "Table 1230 · Passenger kilometres, Great Britain",
+      "released": "2026-06-18",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://dataportal.orr.gov.uk/media/1477/table-1230-passenger-kilometres.ods?cb=d2efdd13-a71b-45c5-b95f-7686f94ea566",
+      "sha256": "33f123c2f5b2c46d11705d7907c7353184141c38dd2a2f9218dc184469b5cba6"
+    },
+    {
+      "id": "rail131072",
+      "org": "Office of Rail and Road",
+      "title": "Table 1310 · Freight moved by commodity, Great Britain",
+      "released": "2026-09-22",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://dataportal.orr.gov.uk/media/1998/table-1310-freight-moved-by-commodity.ods?cb=0f6c443f-b414-438e-8271-18708cc22121",
+      "sha256": "9d6528ec72404e79abe63348e8a3e5e8e06bfe6f2412a5fa3452cca3bf8ea504"
+    },
+    {
+      "id": "rail131572",
+      "org": "Office of Rail and Road",
+      "title": "Table 1315 · Freight lifted, Great Britain",
+      "released": "2026-09-22",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://dataportal.orr.gov.uk/media/1828/table-1315-freight-lifted.ods?cb=424a2bf5-9e29-4553-bf53-89335e1c7740",
+      "sha256": "7666e33b6107d51d8d64cf3e2b0ef800f41369841416d15f5581341140bcd5da"
+    },
+    {
+      "id": "rail133072",
+      "org": "Office of Rail and Road",
+      "title": "Table 1330 · Freight trains run, Great Britain",
+      "released": "2026-06-11",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://dataportal.orr.gov.uk/media/1821/table-1330-freight-trains-run.ods?cb=e4ff6a3c-56c8-45fa-87ce-aef28dde89df",
+      "sha256": "f6d11f87fb3fec8e1623e269d44b2bcfee16838cb340ad0925cc143b55f50252"
+    },
+    {
+      "id": "rail134072",
+      "org": "Office of Rail and Road",
+      "title": "Table 1340 · Rail freight impact on road haulage, Great Britain",
+      "released": "2026-09-22",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://dataportal.orr.gov.uk/media/1822/table-1340-rail-freight-impact-on-road-haulage.ods?cb=27429bd1-3bb3-4bcb-96fb-64859fbbeb08",
+      "sha256": "6045278b0d3da37244f7da2211451f58060324515e377a3f331a5d0ab8f58c93"
+    },
+    {
+      "id": "traffic48",
+      "org": "Department for Transport",
+      "title": "TRA0101 · Road traffic by vehicle type in Great Britain",
+      "released": "2026-05-20",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://assets.publishing.service.gov.uk/media/6a0b7b9ec75cc34a8ff8f481/tra0101-miles-by-vehicle-type.ods",
+      "sha256": "dd1297ab05d0ff0c6dfb8cf60b41e27d8f594f39f028c0f246d3148fae725303"
+    },
+    {
+      "id": "traffic49",
+      "org": "Department for Transport",
+      "title": "TRA0102 · Motor vehicle traffic by road class in Great Britain",
+      "released": "2026-05-20",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://assets.publishing.service.gov.uk/media/6a0b7bbac75cc34a8ff8f482/tra0102-miles-by-road-class.ods",
+      "sha256": "5b79ab4b0f09d2e256d4a24c9800d16a07c9c15b0b95ad2c9c33422255ab328e"
+    },
+    {
+      "id": "rfs48",
+      "org": "Department for Transport",
+      "title": "RFS0101 · Goods moved, goods lifted and vehicle distance",
+      "released": "2026-11-04",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://assets.publishing.service.gov.uk/media/6ae88ceb5b14ba0182a2721e/rfs0101.ods",
+      "sha256": "36fcb0b1de7eae8b6dd55e0079d6174c5da1f43c48afaca414bdbea313c4d15d"
+    },
+    {
+      "id": "rdf",
+      "org": "Department for Transport",
+      "title": "Domestic road freight statistics, United Kingdom: 2025",
+      "released": "2026-05-27",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://www.gov.uk/government/statistics/road-freight-statistics-2025/domestic-road-freight-statistics-united-kingdom-2025",
+      "sha256": "62bd85275e090199e9b3b7752d0a7f854f466e072e42a40ffe36c98949b0ac1d"
+    },
+    {
+      "id": "marine48",
+      "org": "Department for Transport",
+      "title": "PORT0102 · All UK major and minor port freight tonnage traffic",
+      "released": "2026-07 年表",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://assets.publishing.service.gov.uk/media/6a6220359a419980593b2b17/port0102.ods",
+      "sha256": "c30a792fd99afff87410d5fadd1c207e17ebc6e74d2cd07064aabf1d1e6792aa"
+    },
+    {
+      "id": "marine49",
+      "org": "Department for Transport",
+      "title": "PORT0103 · All UK major and minor unitised port freight traffic",
+      "released": "2026-07 年表",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://assets.publishing.service.gov.uk/media/6a622041243ee000f7127ec5/port0103.ods",
+      "sha256": "37deefe38531604cb8498075e6850fd4305dd6a1393c9a4ff77049353c0b3f85"
+    },
+    {
+      "id": "caa202148",
+      "org": "UK Civil Aviation Authority",
+      "title": "Annual airport data 2021 · Table 09 · Terminal and Transit Passengers",
+      "released": "CSV 生成于 3/25/2022（月/日/年）",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://www.caa.co.uk/Documents/Download/9115/8cce8a5d-a76b-4652-8fab-41ae2288f104/4647",
+      "sha256": "96db1dd72b535d8661c1a9d730ab163c3bdcdcac33c52f259d63e6bf32035229"
+    },
+    {
+      "id": "caa202248",
+      "org": "UK Civil Aviation Authority",
+      "title": "Annual airport data 2022 · Table 09 · Terminal and Transit Passengers",
+      "released": "CSV 生成于 3/20/2023（月/日/年）",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://www.caa.co.uk/Documents/Download/9116/47a460b2-0592-4ef7-b24b-aa5e27ccfce4/5635",
+      "sha256": "2a09e2b5f7193259cb3ca86b0bc26b76087e0eca3c9bf5193d7345bba2ef50ed"
+    },
+    {
+      "id": "caa202348",
+      "org": "UK Civil Aviation Authority",
+      "title": "Annual airport data 2023 · Table 09 · Terminal and Transit Passengers",
+      "released": "CSV 生成于 3/19/2024（月/日/年）",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://www.caa.co.uk/Documents/Download/10288/81d07410-dbcd-46e7-aacc-d0a5accf0d90/16467",
+      "sha256": "a0adc075d709a5eebf7a7174a9ad724b6ce8640d09256eb43c982a823d9d53d1"
+    },
+    {
+      "id": "caa202448",
+      "org": "UK Civil Aviation Authority",
+      "title": "Annual airport data 2024 · Table 09 · Terminal and Transit Passengers",
+      "released": "CSV 生成于 3/14/2025（月/日/年）",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://www.caa.co.uk/Documents/Download/11911/0af1d44e-1648-4fd7-94e3-0b9697934148/17016",
+      "sha256": "f6c133b17ebb6af2704a79bffdd4c7de55f4d751878be00d15155ce556536cd8"
+    },
+    {
+      "id": "caa48",
+      "org": "UK Civil Aviation Authority",
+      "title": "Annual airport data 2025 · Table 09 · Terminal and Transit Passengers",
+      "released": "CSV 生成于 2/25/2026（月/日/年）",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://www.caa.co.uk/Documents/Download/24007/87fb7670-4e10-4aeb-942d-509238aa25a1/17551",
+      "sha256": "0b96d31d7b51ecf7f1159516c3984aa6b91f99e66603a86b2d8b6333689d417e"
+    },
+    {
+      "id": "caa202164",
+      "org": "UK Civil Aviation Authority",
+      "title": "Annual airport data 2021 · Table 13.2 · Freight",
+      "released": "CSV 生成于 25/03/2022（日/月/年）",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://www.caa.co.uk/Documents/Download/9115/8cce8a5d-a76b-4652-8fab-41ae2288f104/4663",
+      "sha256": "ad1add2e3ed6c710c14e5f00decb0723af7e22d279784a177624cdfa769af2e6"
+    },
+    {
+      "id": "caa202264",
+      "org": "UK Civil Aviation Authority",
+      "title": "Annual airport data 2022 · Table 13.2 · Freight",
+      "released": "CSV 生成于 23/10/2023（日/月/年）",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://www.caa.co.uk/Documents/Download/9116/47a460b2-0592-4ef7-b24b-aa5e27ccfce4/5652",
+      "sha256": "b6acf3834fcf6db4112973ccf926de5935c80d8e6ca40f493b72226dc306bda5"
+    },
+    {
+      "id": "caa202364",
+      "org": "UK Civil Aviation Authority",
+      "title": "Annual airport data 2023 · Table 13.2 · Freight",
+      "released": "CSV 生成于 19/03/2024（日/月/年）",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://www.caa.co.uk/Documents/Download/10288/81d07410-dbcd-46e7-aacc-d0a5accf0d90/16431",
+      "sha256": "931a6d8335ce57de7a23f44fc220ac29a15f4280349dbb98942a53eb3fa9fd21"
+    },
+    {
+      "id": "caa202464",
+      "org": "UK Civil Aviation Authority",
+      "title": "Annual airport data 2024 · Table 13.2 · Freight",
+      "released": "CSV 生成于 14/03/2025（日/月/年）",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://www.caa.co.uk/Documents/Download/11911/0af1d44e-1648-4fd7-94e3-0b9697934148/17032",
+      "sha256": "ba2f9c6a272b5b9e17a06eff79b81b0f3fb67b01c36b0de3a699813d376824dd"
+    },
+    {
+      "id": "caa64",
+      "org": "UK Civil Aviation Authority",
+      "title": "Annual airport data 2025 · Table 13.2 · Freight",
+      "released": "CSV 生成于 25/02/2026（日/月/年）",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://www.caa.co.uk/Documents/Download/24007/87fb7670-4e10-4aeb-942d-509238aa25a1/17515",
+      "sha256": "7a511b7254c46500db9412ca32bf4a20ed2dbb41476df59c3a810ae6da2993b7"
+    },
+    {
+      "id": "energy56",
+      "org": "Department for Energy Security and Net Zero",
+      "title": "DUKES 1.1.3 · Comparison of net imports of fuel with total consumption",
+      "released": "2026-07-30",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://assets.publishing.service.gov.uk/media/6a69ee6216bc92f51e1a4332/DUKES_1.1.3.xlsx",
+      "sha256": "1026603dc5cb19089ea8b8ee28d71810ca609f496b67d5c5b02ff27ba02a3632"
+    },
+    {
+      "id": "energy62",
+      "org": "Department for Energy Security and Net Zero",
+      "title": "DUKES 1.1.5 · Energy consumption by final user",
+      "released": "2026-07-30",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://assets.publishing.service.gov.uk/media/6a69ee7c229c578debc1a874/DUKES_1.1.5.xlsx",
+      "sha256": "726ee46fffa0e3138aa03a1bdb5f1b938bbc96f982196bafff6c53bf9a9aa21f"
+    },
+    {
+      "id": "power38",
+      "org": "Department for Energy Security and Net Zero",
+      "title": "DUKES 5.1 · Electricity commodity balance",
+      "released": "2026-07-30",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://assets.publishing.service.gov.uk/media/6a6a35d80ddb7e4831c629ef/DUKES_5.1.xlsx",
+      "sha256": "eef166729893ce49b8885c7bdd1ba86f390c56c4f450cba89a33eaa9b0215cca"
+    },
+    {
+      "id": "ukmfg56",
+      "org": "Office for National Statistics",
+      "title": "Index of Production time series · DIOP",
+      "released": "2026-12-11",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/indexofproduction/current/diop.csv",
+      "sha256": "9c507dd7d976ccb0f5c72dc165d06ca2599da451e85485714cb2f6ff599d2822"
+    },
+    {
+      "id": "uksvc56",
+      "org": "Office for National Statistics",
+      "title": "Index of Services time series · IOS1",
+      "released": "2026-12-11",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/indexofservices/current/ios1.csv",
+      "sha256": "9d9d762127441e8616204d36d8150a8c25da13bb47a580637f622dd73a614d60"
+    },
+    {
+      "id": "uknat55",
+      "org": "Office for National Statistics",
+      "title": "Quarterly national accounts time series · QNA",
+      "released": "2026-09-30",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv",
+      "sha256": "8dfccc4c35c0ede47b77b9ad3783db82223da44823d93c6eabc0f33641f79583"
+    },
+    {
+      "id": "agdata34",
+      "org": "Department for Environment, Food & Rural Affairs",
+      "title": "Agriculture in the United Kingdom 2025 · Chapter 2 Structure of industry",
+      "released": "2026-07-09",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://assets.publishing.service.gov.uk/media/6a4cd6787abea59ac13fd2bc/AUK-chapter2-20260709.ods",
+      "sha256": "09d9533c45dab902381f64686f96f263977580df5829e16cc0c88e6366ff3e48"
+    },
+    {
+      "id": "agdata39",
+      "org": "Department for Environment, Food & Rural Affairs",
+      "title": "Agriculture in the United Kingdom 2025 · Chapter 7 Crops",
+      "released": "2026-07-09",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://assets.publishing.service.gov.uk/media/6a462c34045e1108aaa5e974/AUK-chapter7-20260709.ods",
+      "sha256": "5bdb534e35d2c18571e08bc7fc61676d78c0554e2f20b658c6e5a20379a0b76d"
+    },
+    {
+      "id": "agdata40",
+      "org": "Department for Environment, Food & Rural Affairs",
+      "title": "Agriculture in the United Kingdom 2025 · Chapter 8 Livestock",
+      "released": "2026-09-03",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://assets.publishing.service.gov.uk/media/6a994f51f5b35599aec19158/AUK-chapter8-20260709i.ods",
+      "sha256": "b742e48495c49e924a56d6f040d59892d6175fa6cb64b445e936ac53f0866c1c"
+    },
+    {
+      "id": "pesa51",
+      "org": "HM Treasury",
+      "title": "Public Expenditure Statistical Analyses 2026 · Chapter 5",
+      "released": "2026-07-16",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://assets.publishing.service.gov.uk/media/6a5772f59e63154454413701/PESA_2026_CP_Chapter_5_tables.xlsx",
+      "sha256": "ccb4539bb837c2b6a7f9509da49bd409eb9e5a910f3332311b494291fbd33107"
+    },
+    {
+      "id": "aid42",
+      "org": "Foreign, Commonwealth & Development Office",
+      "title": "Statistics on International Development · Final UK ODA Spend 2025, Chart Tables",
+      "released": "2026-10-28 修订",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://assets.publishing.service.gov.uk/media/6adf3aadd798ae11e9bc5cd5/Chart-tables-Statistics-on-International-Development-final-UK-ODA-spend-2025.ods",
+      "sha256": "f8b29ab338ae3424d2dfa17204bbcb8968b0d10ae62f18fafdff3deaf086182a"
+    },
+    {
+      "id": "water",
+      "org": "Environment Agency",
+      "title": "Water resources 2025 to 2026: analysis of the water industry’s annual water resources performance",
+      "released": "2026-10-29",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://www.gov.uk/government/publications/water-resources-2025-2026-analysis-of-the-water-industrys-annual-water-resources-performance/water-resources-2025-to-2026-analysis-of-the-water-industrys-annual-water-resources-performance",
+      "sha256": "1b031109f8308b9d0356a1c84277ae960c1631701fdfc865f4584828cab080e5"
+    },
+    {
+      "id": "ea",
+      "org": "Environment Agency",
+      "title": "Annual report and accounts for the financial year 2025 to 2026 · HC 257",
+      "released": "2026-07-09",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://assets.publishing.service.gov.uk/media/6a4fd7392467584757371cb7/EA-ARA-2025-26-Accessible_v2-E03579986.pdf",
+      "sha256": "17013ae59ec76e7de2b8408cda4cb41bd321e23f46afd8b236aae8691df4e263"
+    },
+    {
+      "id": "agfund",
+      "org": "Department for Environment, Food & Rural Affairs",
+      "title": "Government pays out £57 million to farmers affected by flooding",
+      "released": "2024-11-28",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://www.gov.uk/government/news/government-pays-out-57-million-to-farmers-affected-by-flooding",
+      "sha256": "8a756927dd2a69b77f7e704ecb7f0a32720b6a2f02631a54b40f6c97a32cddfc"
+    },
+    {
+      "id": "agrev",
+      "org": "Rural Payments Agency",
+      "title": "Rural Payments Agency annual report and accounts 2024-25",
+      "released": "2025-08-05",
+      "terms": "Contains public sector information licensed under the Open Government Licence v3.0. 仅用公开统计与事实，例外内容不转载。",
+      "url": "https://www.gov.uk/government/publications/rural-payments-agency-annual-report-and-accounts-2024-to-2025/rural-payments-agency-annual-report-and-accounts-2024-25",
+      "sha256": "b33fbb06ffe0179f34de80511de9e7bd63216764c88ddbf38f4f2e39b01960cb"
+    },
+    {
+      "id": "arwen",
+      "org": "Ofgem",
+      "title": "Interim report on the review into the networks’ response to Storm Arwen",
+      "released": "2022-02-17",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2022-02/Interim%20report%20on%20the%20review%20into%20the%20networks%27%20response%20to%20Storm%20Arwen_0.pdf",
+      "sha256": "a82c6f30299d991c9be595ff7482cdee31354a9db89b6c382e98affdfa991d9b"
+    },
+    {
+      "id": "arwenfin",
+      "org": "Ofgem",
+      "title": "Office of Gas and Electricity Markets Annual Report and Accounts 2022-23 · HC 1471",
+      "released": "2023-07-13",
+      "terms": "仅据公开统计摘录事实并自行汇总，不附原表、图件或正文。",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2023-07/Ofgem%20ARA%202023.pdf",
+      "sha256": "5fa44d5b62c9e1fc8aafceb0614ee32ad86e2f10587223d89e200d20d403eb00"
+    }
+  ],
+  "sections": [
+    {
+      "domain": 1,
+      "text": "英国 2025 年平均气温为 10.10 ℃，在 2021 至 2025 年中最高，同年降水量 1,061.3 毫米，为这五年最低。与 2024 年相比，全年少雨 207.6 毫米，单是春季就少了 173.2 毫米。2026 年春雨回升至 196.6 毫米，夏季平均气温则升至 16.51 ℃。",
+      "limit": "全国陆地格网平均会平滑地区差异。气象季按整月统计，2026 年只比较完整季节。",
+      "sources": [
+        "temp",
+        "rain"
+      ]
+    },
+    {
+      "domain": 2,
+      "text": "2025 年中英国人口约 6,948 万，比上年增加 22.8 万。65 岁及以上人口增加 25.8 万，增量超过全国净增量，原因之一是 16 岁以下人口同期减少约 12.1 万。65 岁及以上人口占比从 2021 年的 18.73% 上升到 19.37%。大不列颠城镇次要道路 2025 年行驶量为 680 亿车英里，可用来观察城市出行的一部分。",
+      "limit": "人口是全英国年中估计，城镇道路统计不含北爱尔兰和主要道路。后者无法换算城镇人口占比。",
+      "sources": [
+        "ukpop58",
+        "traffic49"
+      ]
+    },
+    {
+      "domain": 3,
+      "text": "截至 2026 年 3 月的财年，大不列颠铁路客运约 18.29 亿人次，同比增长 5.8%，旅客周转量增长 4.9%。由此折算每次行程从约 37.4 公里缩至 37.0 公里。同期货运列次减少 7.4%，承运吨数减少 5.4%，净吨公里减少 3.2%。其中建筑物资周转量减少约 3.98 亿净吨公里，海运联运则略有上升。",
+      "limit": "客运含暂定值，2021 和 2022 结束的财年有统计断点。货物周转量按原表排除铁路工程运输，运距折算不表示每列车的实际载荷。",
+      "sources": [
+        "rail122072",
+        "rail123072",
+        "rail131072",
+        "rail131572",
+        "rail133072"
+      ]
+    },
+    {
+      "domain": 4,
+      "text": "2025 年大不列颠机动车行驶量达 3,426 亿车英里，同比增长 1.9%。其中轿车和出租车增加 63 亿车英里，重型货车减少 3 亿车英里。另一项调查显示，大不列颠注册的重型货车在英国境内完成 1,615 亿吨公里，比 2024 年少 4.0%。截至 2026 年 6 月的十二个月则为 1,646 亿吨公里。",
+      "limit": "路面交通量按行驶地点归集，货运调查按注册地和运输范围筛选。2021 年调查方式改变，连续自然年表从 2022 年开始。",
+      "sources": [
+        "traffic48",
+        "traffic49",
+        "rfs48",
+        "rdf"
+      ]
+    },
+    {
+      "domain": 5,
+      "text": "英国港口 2025 年吞吐量约 4.28 亿吨，比上年少 167 万吨。国际货物增加约 159 万吨，国内货物减少约 326 万吨，合并后呈小幅回落。同期吊装及常规运输的集装箱货重从 6,114 万吨增至 6,728 万吨。不同货类的变化方向并不一致。",
+      "limit": "沿海运输可能在装卸两端各算一次。集装箱这里按货重统计，不能直接推算标准箱数量。",
+      "sources": [
+        "marine48",
+        "marine49"
+      ]
+    },
+    {
+      "domain": 6,
+      "text": "按民航局每一年实际报送的英国机场加总，2025 年旅客吞吐量为 2.994 亿人次，较 2024 年增加约 683 万人次。其中到离港旅客增加约 686 万，过境旅客减少约 3.5 万。2021 至 2025 年，旅客吞吐量增至原来的 4.65 倍，货物吞吐量仅增长约 14.6%，两者从低谷恢复的节奏不同。",
+      "limit": "原表还列有英国以外的报送机场，已按机构分组排除。国内航段两端可以分别计数，合计无法表示独立旅客人数。",
+      "sources": [
+        "caa202148",
+        "caa202448",
+        "caa48",
+        "caa202164",
+        "caa202464",
+        "caa64"
+      ]
+    },
+    {
+      "domain": 7,
+      "text": "2025 年英国终端用电 2,755 亿千瓦时，较 2024 年增长 1.7%。其中交通用电增幅约 20.7%，工业用电下降约 2.0%。在全部燃料口径下，净进口从 7,484 万吨油当量降到 7,304 万吨油当量，进口依赖度从 43.71% 降至 43.33%。终端能源中的石油消费量仍高于 2021 年。",
+      "limit": "电力平衡表按电能计量，燃料进口依赖度使用一次能源内陆总消费与船用燃料之和作为分母。",
+      "sources": [
+        "power38",
+        "energy56",
+        "energy62"
+      ]
+    },
+    {
+      "domain": 8,
+      "text": "以 2024 年为 100，英国 2025 年制造业产出指数为 99.4。汽车及挂车为 86.5，金属及金属制品为 91.6，机械设备则为 105.8，制药业为 104.7。出口营业额按现价从约 1,975 亿英镑升至 2,078 亿英镑。销售额上升与产出数量指数回落可以同时出现。",
+      "limit": "行业指数有各自权重，简单平均不能重建总指数。营业额既受价格影响，也受销售结构变化影响。",
+      "sources": [
+        "ukmfg56"
+      ]
+    },
+    {
+      "domain": 9,
+      "text": "2025 年小麦收获量约 1,196 万吨，比上年回升 7.3%。种植面积从 153.1 万公顷增至 167 万公顷，足以抵消单产从每公顷 7.28 吨降至 7.16 吨的影响。同期大麦面积和单产均下滑。另据环境署，2025/26 年度英格兰家庭人均日用水量为 136.9 升，较上年度多 0.4 升。",
+      "limit": "2025 年作物数据为暂定值。供水企业数据只覆盖英格兰，家庭用水与农业灌溉口径不同。",
+      "sources": [
+        "agdata34",
+        "agdata39",
+        "agdata40",
+        "water"
+      ]
+    },
+    {
+      "domain": 10,
+      "text": "2025 年英国货物贸易逆差为 2,342.66 亿英镑，服务贸易顺差为 1,948.19 亿英镑，两者合计仍有 394.47 亿英镑逆差。与 2024 年相比，货物逆差扩大约 363 亿英镑，超过服务顺差约 179 亿英镑的增量。同期仓储及运输辅助活动的实际产出指数升至 105.9。",
+      "limit": "国际收支按交易价值记录，货物含贵金属。国内服务业产出按物量编制，与进口货物在港口的重量没有直接换算关系。",
+      "sources": [
+        "uknat55",
+        "uksvc56"
+      ]
+    },
+    {
+      "domain": 11,
+      "text": "2025 年英国实际国内生产总值增长约 1.2%，实际人均值增长约 0.9%。截至 2026 年 3 月的财年，公共部门服务支出为 12,276.48 亿英镑，其中社会保护 4,072.70 亿英镑，卫生 2,575.42 亿英镑。计入会计调整后，总管理支出为 13,601.22 亿英镑。",
+      "limit": "国内生产总值按自然年、2024 年参照价格计算实际增速。财政数据为当期价格、财年实支，两个期间相差三个月。",
+      "sources": [
+        "uknat55",
+        "pesa51"
+      ]
+    },
+    {
+      "domain": 12,
+      "text": "2025 年英国信息通信业实际产出比 2024 年增加 4.1%。信息服务和电信分别上升 15.9% 与 13.5%，软件编程及咨询上升 2.2%。同期大不列颠编程、咨询及相关服务营业额接近 1,991 亿英镑，高于电信服务约 736 亿英镑的规模。",
+      "limit": "营业额按大不列颠现价统计，产出指数覆盖全英国。行业产出不能推断家庭宽带覆盖率。",
+      "sources": [
+        "uksvc56"
+      ]
+    },
+    {
+      "domain": 13,
+      "text": "按财政部政府职能分类，2025/26 年度英国公共部门国防支出为 654.18 亿英镑，比上一财年增加 17.17 亿英镑。由于同口径服务支出总额增长更快，国防占服务支出的比重从 5.46% 降至 5.33%。",
+      "limit": "只采用联合国政府职能分类的年度公共财政合计。表 5.2 注 4 说明其范围与北约支出定义不同。这里的占比以公共部门服务支出为分母。",
+      "sources": [
+        "pesa51"
+      ]
+    },
+    {
+      "domain": 14,
+      "text": "环境署在截至 2026 年 3 月的两个财年内改善了英格兰 61,898 处物业的防洪保护，超过两年目标 9,898 处。同期可回查到的农田恢复基金账目显示，2024/25 年度列支 5,890 万英镑。防洪工程的覆盖数与灾后补助的支出额，分别回答了保护范围与资金落实的问题。",
+      "limit": "工程保护改善数不能代替灾损、理赔或实际复耕面积。下列风暴案例另采用大不列颠监管报告。",
+      "sources": [
+        "ea",
+        "agfund",
+        "agrev",
+        "arwen",
+        "arwenfin"
+      ]
+    },
+    {
+      "domain": 15,
+      "text": "英国官方发展援助从 2024 年的 140.82 亿英镑降至 2025 年的 130.95 亿英镑，约占当年国民总收入的 0.437%。援助中有 24.03 亿英镑用于符合条件的英国境内难民费用，占 18.35%。从 2023 年至 2025 年，境内难民费用减少约 18.70 亿英镑，解释了同期援助总额减少 22.49 亿英镑中的大部分。",
+      "limit": "双边与多边按交付渠道区分，境内难民费用已含在总额内。采用外交部门 2026 年 10 月修订口径。",
+      "sources": [
+        "aid42"
+      ]
+    }
+  ],
+  "series": [
+    {
+      "domain": 1,
+      "source": "temp",
+      "name": "英国年平均气温",
+      "unit": "℃",
+      "locator": "UK.txt · ann",
+      "values": {
+        "2021": 9.28,
+        "2022": 10.03,
+        "2023": 9.97,
+        "2024": 9.79,
+        "2025": 10.1
+      },
+      "note": "1 公里格网陆地面积统计。季节取气象季，2026 年尚无全年值。",
+      "period": "自然年",
+      "kind": "格网估计"
+    },
+    {
+      "domain": 1,
+      "source": "temp",
+      "name": "英国春季平均气温",
+      "unit": "℃",
+      "locator": "UK.txt · spr",
+      "values": {
+        "2021": 7.07,
+        "2022": 8.87,
+        "2023": 8.38,
+        "2024": 9.38,
+        "2025": 9.53,
+        "2026": 9.33
+      },
+      "note": "1 公里格网陆地面积统计。季节取气象季，2026 年尚无全年值。",
+      "period": "当年3至5月",
+      "kind": "格网估计"
+    },
+    {
+      "domain": 1,
+      "source": "temp",
+      "name": "英国夏季平均气温",
+      "unit": "℃",
+      "locator": "UK.txt · sum",
+      "values": {
+        "2021": 15.28,
+        "2022": 15.71,
+        "2023": 15.36,
+        "2024": 14.38,
+        "2025": 16.12,
+        "2026": 16.51
+      },
+      "note": "1 公里格网陆地面积统计。季节取气象季，2026 年尚无全年值。",
+      "period": "当年6至8月",
+      "kind": "格网估计"
+    },
+    {
+      "domain": 1,
+      "source": "rain",
+      "name": "英国全年降水量",
+      "unit": "毫米",
+      "locator": "UK.txt · ann",
+      "values": {
+        "2021": 1105.8,
+        "2022": 1090.8,
+        "2023": 1322.2,
+        "2024": 1268.9,
+        "2025": 1061.3
+      },
+      "note": "1 公里格网陆地面积统计。季节取气象季，2026 年尚无全年值。",
+      "period": "自然年",
+      "kind": "格网估计"
+    },
+    {
+      "domain": 1,
+      "source": "rain",
+      "name": "英国春季降水量",
+      "unit": "毫米",
+      "locator": "UK.txt · spr",
+      "values": {
+        "2021": 228.5,
+        "2022": 176.9,
+        "2023": 247,
+        "2024": 300.8,
+        "2025": 127.6,
+        "2026": 196.6
+      },
+      "note": "1 公里格网陆地面积统计。季节取气象季，2026 年尚无全年值。",
+      "period": "当年3至5月",
+      "kind": "格网估计"
+    },
+    {
+      "domain": 1,
+      "source": "rain",
+      "name": "英国夏季降水量",
+      "unit": "毫米",
+      "locator": "UK.txt · sum",
+      "values": {
+        "2021": 186.1,
+        "2022": 161.6,
+        "2023": 286,
+        "2024": 244.1,
+        "2025": 214.9,
+        "2026": 195.4
+      },
+      "note": "1 公里格网陆地面积统计。季节取气象季，2026 年尚无全年值。",
+      "period": "当年6至8月",
+      "kind": "格网估计"
+    },
+    {
+      "domain": 1,
+      "source": "pesa51",
+      "name": "英国公共部门环境保护支出",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第64行",
+      "values": {
+        "2022": 13785,
+        "2023": 14355,
+        "2024": 15952,
+        "2025": 17253,
+        "2026": 19157
+      },
+      "note": "全英国公共部门财年实支，现价。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 2,
+      "source": "ukpop58",
+      "name": "英国年中人口",
+      "unit": "人",
+      "locator": "Table 1 · Total Population",
+      "values": {
+        "2021": 66977988,
+        "2022": 67679974,
+        "2023": 68588048,
+        "2024": 69256274,
+        "2025": 69483939
+      },
+      "note": "采用 2025 年中版回溯估计，按通常居住人口计算。",
+      "period": "年中",
+      "kind": "官方估计"
+    },
+    {
+      "domain": 2,
+      "source": "ukpop58",
+      "name": "大不列颠年中人口",
+      "unit": "人",
+      "locator": "Table 4 · Persons",
+      "values": {
+        "2021": 65073424,
+        "2022": 65769431,
+        "2023": 66667666,
+        "2024": 67328419,
+        "2025": 67555493
+      },
+      "note": "采用 2025 年中版回溯估计，按通常居住人口计算。范围不含北爱尔兰。",
+      "period": "年中",
+      "kind": "官方估计"
+    },
+    {
+      "domain": 2,
+      "source": "ukpop58",
+      "name": "英国0 至 15 岁人口",
+      "unit": "人",
+      "locator": "Table 3 · Persons 第4至19行",
+      "values": {
+        "2021": 12296414,
+        "2022": 12370395,
+        "2023": 12447044,
+        "2024": 12451636,
+        "2025": 12330454
+      },
+      "note": "采用 2025 年中版回溯估计，按通常居住人口计算。按单岁组加总，90 岁及以上为开口组。",
+      "period": "年中",
+      "kind": "据官方估计加总"
+    },
+    {
+      "domain": 2,
+      "source": "ukpop58",
+      "name": "英国16 至 64 岁人口",
+      "unit": "人",
+      "locator": "Table 3 · Persons 第20至68行",
+      "values": {
+        "2021": 42137842,
+        "2022": 42560520,
+        "2023": 43185770,
+        "2024": 43601738,
+        "2025": 43692781
+      },
+      "note": "采用 2025 年中版回溯估计，按通常居住人口计算。按单岁组加总，90 岁及以上为开口组。",
+      "period": "年中",
+      "kind": "据官方估计加总"
+    },
+    {
+      "domain": 2,
+      "source": "ukpop58",
+      "name": "英国65 岁及以上人口",
+      "unit": "人",
+      "locator": "Table 3 · Persons 第69至94行",
+      "values": {
+        "2021": 12543732,
+        "2022": 12749059,
+        "2023": 12955234,
+        "2024": 13202900,
+        "2025": 13460704
+      },
+      "note": "采用 2025 年中版回溯估计，按通常居住人口计算。按单岁组加总，90 岁及以上为开口组。",
+      "period": "年中",
+      "kind": "据官方估计加总"
+    },
+    {
+      "domain": 2,
+      "source": "ukpop58",
+      "name": "英国85 岁及以上人口",
+      "unit": "人",
+      "locator": "Table 3 · Persons 第89至94行",
+      "values": {
+        "2021": 1647795,
+        "2022": 1682747,
+        "2023": 1709026,
+        "2024": 1752673,
+        "2025": 1790867
+      },
+      "note": "采用 2025 年中版回溯估计，按通常居住人口计算。按单岁组加总，90 岁及以上为开口组。",
+      "period": "年中",
+      "kind": "据官方估计加总"
+    },
+    {
+      "domain": 2,
+      "source": "pesa51",
+      "name": "英国公共部门住房与社区设施支出",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第74行",
+      "values": {
+        "2022": 15273,
+        "2023": 17404,
+        "2024": 20908,
+        "2025": 21700,
+        "2026": 22470
+      },
+      "note": "全英国公共部门财年实支，现价。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 3,
+      "source": "rail122072",
+      "name": "大不列颠铁路客运量",
+      "unit": "百万人次",
+      "locator": "Table 1220 年表 · B 列",
+      "values": {
+        "2021": 387.885,
+        "2022": 990.062,
+        "2023": 1384.752,
+        "2024": 1612.028,
+        "2025": 1728.704,
+        "2026": 1829.468
+      },
+      "note": "不含欧洲之星、地铁和轻轨。2021、2022 结束财年有统计断点，2023 结束财年部分优惠票估计偏低。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "暂定值"
+    },
+    {
+      "domain": 3,
+      "source": "rail123072",
+      "name": "大不列颠铁路旅客周转量",
+      "unit": "十亿人公里",
+      "locator": "Table 1230 年表 · B 列",
+      "values": {
+        "2021": 12.502,
+        "2022": 39.118,
+        "2023": 53.011,
+        "2024": 60.158,
+        "2025": 64.568,
+        "2026": 67.715
+      },
+      "note": "不含欧洲之星、地铁和轻轨。2021、2022 结束财年有断点，2023 结束财年起为暂定值。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "含暂定值"
+    },
+    {
+      "domain": 3,
+      "source": "rail131072",
+      "name": "大不列颠铁路货物周转量",
+      "unit": "百万净吨公里",
+      "locator": "Table 1310 年表 · N 列",
+      "values": {
+        "2021": 15160.444,
+        "2022": 16874.753,
+        "2023": 15725.22,
+        "2024": 15729.153,
+        "2025": 16581.036,
+        "2026": 16055.496
+      },
+      "note": "净载货吨乘运距。总计按 ORR 表注剔除铁路工程运输，分项仅选列部分货类。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "修订值"
+    },
+    {
+      "domain": 3,
+      "source": "rail131072",
+      "name": "大不列颠铁路建筑物资周转量",
+      "unit": "百万净吨公里",
+      "locator": "Table 1310 年表 · D 列",
+      "values": {
+        "2021": 4151.156,
+        "2022": 5132.913,
+        "2023": 4903.386,
+        "2024": 5332.744,
+        "2025": 5481.116,
+        "2026": 5082.758
+      },
+      "note": "净载货吨乘运距。总计按 ORR 表注剔除铁路工程运输，分项仅选列部分货类。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "修订值"
+    },
+    {
+      "domain": 3,
+      "source": "rail131072",
+      "name": "大不列颠铁路海运联运周转量",
+      "unit": "百万净吨公里",
+      "locator": "Table 1310 年表 · F 列",
+      "values": {
+        "2021": 5487.648,
+        "2022": 5780.463,
+        "2023": 5513.522,
+        "2024": 5816.052,
+        "2025": 6332.812,
+        "2026": 6385.869
+      },
+      "note": "净载货吨乘运距。总计按 ORR 表注剔除铁路工程运输，分项仅选列部分货类。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "修订值"
+    },
+    {
+      "domain": 3,
+      "source": "rail131072",
+      "name": "大不列颠铁路非海运联运周转量",
+      "unit": "百万净吨公里",
+      "locator": "Table 1310 年表 · G 列",
+      "values": {
+        "2021": 799.56,
+        "2022": 721.775,
+        "2023": 742.445,
+        "2024": 704.081,
+        "2025": 794.985,
+        "2026": 872.607
+      },
+      "note": "净载货吨乘运距。总计按 ORR 表注剔除铁路工程运输，分项仅选列部分货类。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "修订值"
+    },
+    {
+      "domain": 3,
+      "source": "rail131572",
+      "name": "大不列颠铁路货运量",
+      "unit": "百万吨",
+      "locator": "Table 1315 年表 · D 列",
+      "values": {
+        "2021": 68.686,
+        "2022": 79.962,
+        "2023": 72.738,
+        "2024": 69.164,
+        "2025": 73.478,
+        "2026": 69.519
+      },
+      "note": "指承运货物重量。2021 至 2024 结束财年列为估计，之后为修订值。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "估计与修订"
+    },
+    {
+      "domain": 3,
+      "source": "rail133072",
+      "name": "大不列颠铁路货运列次",
+      "unit": "列次",
+      "locator": "Table 1330 年表 · B 列",
+      "values": {
+        "2021": 189371,
+        "2022": 213513,
+        "2023": 197870,
+        "2024": 194896,
+        "2025": 200929,
+        "2026": 186131
+      },
+      "note": "全年开行的货运列车，列次与货重衡量不同。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 3,
+      "source": "rail134072",
+      "name": "大不列颠铁路货运折合卡车行程",
+      "unit": "百万车次",
+      "locator": "Table 1340 年表 · B 列",
+      "values": {
+        "2021": 5.564,
+        "2022": 6.573,
+        "2023": 5.577,
+        "2024": 5.344,
+        "2025": 5.625
+      },
+      "note": "铁路货运量折算成公路运输的假设值。2022 结束财年按 2021 年 7 月至 2022 年 6 月公路调查折算，序列有断点。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "等效估算"
+    },
+    {
+      "domain": 3,
+      "source": "rail134072",
+      "name": "大不列颠铁路货运折合卡车行驶里程",
+      "unit": "十亿车公里",
+      "locator": "Table 1340 年表 · C 列",
+      "values": {
+        "2021": 1.367,
+        "2022": 1.425,
+        "2023": 1.304,
+        "2024": 1.31,
+        "2025": 1.421
+      },
+      "note": "铁路货运量折算成公路运输的假设值。2022 结束财年按 2021 年 7 月至 2022 年 6 月公路调查折算，序列有断点。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "等效估算"
+    },
+    {
+      "domain": 3,
+      "source": "pesa51",
+      "name": "英国公共部门铁路支出",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第50行",
+      "values": {
+        "2022": 25862,
+        "2023": 27101,
+        "2024": 28663,
+        "2025": 26251,
+        "2026": 26479
+      },
+      "note": "全英国公共部门财年实支，现价。该项为交通职能支出的子集，含经常与资本支出。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 4,
+      "source": "traffic48",
+      "name": "大不列颠机动车合计行驶里程",
+      "unit": "十亿车英里",
+      "locator": "TRA0101 · J 列",
+      "values": {
+        "2021": 297.6,
+        "2022": 323.7,
+        "2023": 330.8,
+        "2024": 336.2,
+        "2025": 342.6
+      },
+      "note": "全年车辆行驶距离，保留原表英里。分项独立取整，按车型与道路等级是同一总体的两种分类。",
+      "period": "自然年",
+      "kind": "交通量估计"
+    },
+    {
+      "domain": 4,
+      "source": "traffic48",
+      "name": "大不列颠轿车和出租车行驶里程",
+      "unit": "十亿车英里",
+      "locator": "TRA0101 · D 列",
+      "values": {
+        "2021": 221.4,
+        "2022": 244,
+        "2023": 251.3,
+        "2024": 256.1,
+        "2025": 262.4
+      },
+      "note": "全年车辆行驶距离，保留原表英里。分项独立取整，按车型与道路等级是同一总体的两种分类。",
+      "period": "自然年",
+      "kind": "交通量估计"
+    },
+    {
+      "domain": 4,
+      "source": "traffic48",
+      "name": "大不列颠轻型商用车行驶里程",
+      "unit": "十亿车英里",
+      "locator": "TRA0101 · E 列",
+      "values": {
+        "2021": 54.4,
+        "2022": 57.5,
+        "2023": 57.8,
+        "2024": 58.5,
+        "2025": 58.8
+      },
+      "note": "全年车辆行驶距离，保留原表英里。分项独立取整，按车型与道路等级是同一总体的两种分类。",
+      "period": "自然年",
+      "kind": "交通量估计"
+    },
+    {
+      "domain": 4,
+      "source": "traffic48",
+      "name": "大不列颠重型货车行驶里程",
+      "unit": "十亿车英里",
+      "locator": "TRA0101 · F 列",
+      "values": {
+        "2021": 17.5,
+        "2022": 17.4,
+        "2023": 16.9,
+        "2024": 16.6,
+        "2025": 16.3
+      },
+      "note": "全年车辆行驶距离，保留原表英里。分项独立取整，按车型与道路等级是同一总体的两种分类。",
+      "period": "自然年",
+      "kind": "交通量估计"
+    },
+    {
+      "domain": 4,
+      "source": "traffic48",
+      "name": "大不列颠摩托车行驶里程",
+      "unit": "十亿车英里",
+      "locator": "TRA0101 · G 列",
+      "values": {
+        "2021": 2.5,
+        "2022": 2.8,
+        "2023": 2.9,
+        "2024": 3,
+        "2025": 3
+      },
+      "note": "全年车辆行驶距离，保留原表英里。分项独立取整，按车型与道路等级是同一总体的两种分类。",
+      "period": "自然年",
+      "kind": "交通量估计"
+    },
+    {
+      "domain": 4,
+      "source": "traffic48",
+      "name": "大不列颠巴士及长途客车行驶里程",
+      "unit": "十亿车英里",
+      "locator": "TRA0101 · H 列",
+      "values": {
+        "2021": 1.8,
+        "2022": 2,
+        "2023": 1.9,
+        "2024": 2,
+        "2025": 2
+      },
+      "note": "全年车辆行驶距离，保留原表英里。分项独立取整，按车型与道路等级是同一总体的两种分类。",
+      "period": "自然年",
+      "kind": "交通量估计"
+    },
+    {
+      "domain": 4,
+      "source": "traffic49",
+      "name": "大不列颠高速公路行驶里程",
+      "unit": "十亿车英里",
+      "locator": "TRA0102 · D 列",
+      "values": {
+        "2021": 60.3,
+        "2022": 68.2,
+        "2023": 69.9,
+        "2024": 70.2,
+        "2025": 71.9
+      },
+      "note": "全年车辆行驶距离，保留原表英里。分项独立取整，按车型与道路等级是同一总体的两种分类。",
+      "period": "自然年",
+      "kind": "交通量估计"
+    },
+    {
+      "domain": 4,
+      "source": "traffic49",
+      "name": "大不列颠 A 级道路行驶里程",
+      "unit": "十亿车英里",
+      "locator": "TRA0102 · G 列",
+      "values": {
+        "2021": 129.7,
+        "2022": 142,
+        "2023": 145.6,
+        "2024": 148.7,
+        "2025": 151.6
+      },
+      "note": "全年车辆行驶距离，保留原表英里。分项独立取整，按车型与道路等级是同一总体的两种分类。",
+      "period": "自然年",
+      "kind": "交通量估计"
+    },
+    {
+      "domain": 4,
+      "source": "traffic49",
+      "name": "大不列颠主要道路行驶里程",
+      "unit": "十亿车英里",
+      "locator": "TRA0102 · H 列",
+      "values": {
+        "2021": 190,
+        "2022": 210.2,
+        "2023": 215.4,
+        "2024": 218.9,
+        "2025": 223.5
+      },
+      "note": "全年车辆行驶距离，保留原表英里。分项独立取整，按车型与道路等级是同一总体的两种分类。",
+      "period": "自然年",
+      "kind": "交通量估计"
+    },
+    {
+      "domain": 4,
+      "source": "traffic49",
+      "name": "大不列颠乡村次要道路行驶里程",
+      "unit": "十亿车英里",
+      "locator": "TRA0102 · I 列",
+      "values": {
+        "2021": 46,
+        "2022": 48.1,
+        "2023": 48.9,
+        "2024": 49.7,
+        "2025": 51.1
+      },
+      "note": "全年车辆行驶距离，保留原表英里。分项独立取整，按车型与道路等级是同一总体的两种分类。",
+      "period": "自然年",
+      "kind": "交通量估计"
+    },
+    {
+      "domain": 4,
+      "source": "traffic49",
+      "name": "大不列颠城镇次要道路行驶里程",
+      "unit": "十亿车英里",
+      "locator": "TRA0102 · J 列",
+      "values": {
+        "2021": 61.6,
+        "2022": 65.3,
+        "2023": 66.4,
+        "2024": 67.6,
+        "2025": 68
+      },
+      "note": "全年车辆行驶距离，保留原表英里。分项独立取整，按车型与道路等级是同一总体的两种分类。",
+      "period": "自然年",
+      "kind": "交通量估计"
+    },
+    {
+      "domain": 4,
+      "source": "traffic49",
+      "name": "大不列颠次要道路行驶里程",
+      "unit": "十亿车英里",
+      "locator": "TRA0102 · K 列",
+      "values": {
+        "2021": 107.6,
+        "2022": 113.5,
+        "2023": 115.4,
+        "2024": 117.2,
+        "2025": 119
+      },
+      "note": "全年车辆行驶距离，保留原表英里。分项独立取整，按车型与道路等级是同一总体的两种分类。",
+      "period": "自然年",
+      "kind": "交通量估计"
+    },
+    {
+      "domain": 4,
+      "source": "rfs48",
+      "name": "英国境内货运调查货物周转量",
+      "unit": "十亿吨公里",
+      "locator": "RFS0101_Annual · B 列",
+      "values": {
+        "2022": 175.1,
+        "2023": 166.7,
+        "2024": 168.2,
+        "2025": 161.5
+      },
+      "note": "仅含大不列颠注册重型货车在英国境内的运输，2021 年调查从纸本过渡到线上。",
+      "period": "自然年",
+      "kind": "调查估计"
+    },
+    {
+      "domain": 4,
+      "source": "rfs48",
+      "name": "截至6月英国境内货运调查货物周转量",
+      "unit": "十亿吨公里",
+      "locator": "RFS0101_Quarterly · 末两行 B 列",
+      "values": {
+        "2025": 164.8,
+        "2026": 164.6
+      },
+      "note": "仅含大不列颠注册重型货车在英国境内的运输，2021 年调查从纸本过渡到线上。滚动十二个月值与自然年重叠。",
+      "period": "上年7月至当年6月",
+      "kind": "调查估计"
+    },
+    {
+      "domain": 4,
+      "source": "rfs48",
+      "name": "英国境内货运调查货运量",
+      "unit": "百万吨",
+      "locator": "RFS0101_Annual · C 列",
+      "values": {
+        "2022": 1640.3,
+        "2023": 1552.1,
+        "2024": 1585.9,
+        "2025": 1531.9
+      },
+      "note": "仅含大不列颠注册重型货车在英国境内的运输，2021 年调查从纸本过渡到线上。",
+      "period": "自然年",
+      "kind": "调查估计"
+    },
+    {
+      "domain": 4,
+      "source": "rfs48",
+      "name": "截至6月英国境内货运调查货运量",
+      "unit": "百万吨",
+      "locator": "RFS0101_Quarterly · 末两行 C 列",
+      "values": {
+        "2025": 1576.4,
+        "2026": 1548.3
+      },
+      "note": "仅含大不列颠注册重型货车在英国境内的运输，2021 年调查从纸本过渡到线上。滚动十二个月值与自然年重叠。",
+      "period": "上年7月至当年6月",
+      "kind": "调查估计"
+    },
+    {
+      "domain": 4,
+      "source": "rfs48",
+      "name": "英国境内货运调查车辆里程",
+      "unit": "百万车公里",
+      "locator": "RFS0101_Annual · D 列",
+      "values": {
+        "2022": 19531.7,
+        "2023": 18985.3,
+        "2024": 19392.3,
+        "2025": 18974.9
+      },
+      "note": "仅含大不列颠注册重型货车在英国境内的运输，2021 年调查从纸本过渡到线上。",
+      "period": "自然年",
+      "kind": "调查估计"
+    },
+    {
+      "domain": 4,
+      "source": "rfs48",
+      "name": "截至6月英国境内货运调查车辆里程",
+      "unit": "百万车公里",
+      "locator": "RFS0101_Quarterly · 末两行 D 列",
+      "values": {
+        "2025": 19204.6,
+        "2026": 18530.6
+      },
+      "note": "仅含大不列颠注册重型货车在英国境内的运输，2021 年调查从纸本过渡到线上。滚动十二个月值与自然年重叠。",
+      "period": "上年7月至当年6月",
+      "kind": "调查估计"
+    },
+    {
+      "domain": 4,
+      "source": "pesa51",
+      "name": "英国公共部门国家道路支出",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第47行",
+      "values": {
+        "2022": 5438,
+        "2023": 5667,
+        "2024": 6119,
+        "2025": 6475,
+        "2026": 6128
+      },
+      "note": "全英国公共部门财年实支，现价。该项为交通职能支出的子集，含经常与资本支出。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 4,
+      "source": "pesa51",
+      "name": "英国公共部门地方道路支出",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第48行",
+      "values": {
+        "2022": 5811,
+        "2023": 6103,
+        "2024": 6982,
+        "2025": 7139,
+        "2026": 8111
+      },
+      "note": "全英国公共部门财年实支，现价。该项为交通职能支出的子集，含经常与资本支出。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 4,
+      "source": "pesa51",
+      "name": "英国公共部门地方公共交通支出",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第49行",
+      "values": {
+        "2022": 4983,
+        "2023": 4161,
+        "2024": 4463,
+        "2025": 5078,
+        "2026": 5552
+      },
+      "note": "全英国公共部门财年实支，现价。该项为交通职能支出的子集，含经常与资本支出。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 5,
+      "source": "marine48",
+      "name": "英国港口吞吐量",
+      "unit": "百万吨",
+      "locator": "PORT0102 第18行",
+      "values": {
+        "2021": 445.653,
+        "2022": 458.985,
+        "2023": 434.873,
+        "2024": 429.961,
+        "2025": 428.291
+      },
+      "note": "含主要及小型港口，沿海运输在两端可能分别记录。采用当版回溯修订。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 5,
+      "source": "marine48",
+      "name": "英国港口国际进口量",
+      "unit": "百万吨",
+      "locator": "PORT0102 第6行",
+      "values": {
+        "2021": 236.283,
+        "2022": 247.529,
+        "2023": 234.776,
+        "2024": 236.291,
+        "2025": 241.279
+      },
+      "note": "含主要及小型港口，沿海运输在两端可能分别记录。采用当版回溯修订。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 5,
+      "source": "marine48",
+      "name": "英国港口国际出口量",
+      "unit": "百万吨",
+      "locator": "PORT0102 第7行",
+      "values": {
+        "2021": 111.209,
+        "2022": 112.968,
+        "2023": 104.148,
+        "2024": 103.377,
+        "2025": 99.981
+      },
+      "note": "含主要及小型港口，沿海运输在两端可能分别记录。采用当版回溯修订。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 5,
+      "source": "marine48",
+      "name": "英国港口国际吞吐量",
+      "unit": "百万吨",
+      "locator": "PORT0102 第8行",
+      "values": {
+        "2021": 347.492,
+        "2022": 360.498,
+        "2023": 338.925,
+        "2024": 339.668,
+        "2025": 341.26
+      },
+      "note": "含主要及小型港口，沿海运输在两端可能分别记录。采用当版回溯修订。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 5,
+      "source": "marine48",
+      "name": "英国港口国内吞吐量",
+      "unit": "百万吨",
+      "locator": "PORT0102 第15行",
+      "values": {
+        "2021": 98.161,
+        "2022": 98.487,
+        "2023": 95.948,
+        "2024": 90.292,
+        "2025": 87.031
+      },
+      "note": "含主要及小型港口，沿海运输在两端可能分别记录。采用当版回溯修订。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 5,
+      "source": "marine48",
+      "name": "英国港口沿海运输吞吐量",
+      "unit": "百万吨",
+      "locator": "PORT0102 第11行",
+      "values": {
+        "2021": 78.442,
+        "2022": 80.518,
+        "2023": 79.354,
+        "2024": 74.59,
+        "2025": 73.149
+      },
+      "note": "含主要及小型港口，沿海运输在两端可能分别记录。采用当版回溯修订。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 5,
+      "source": "marine48",
+      "name": "英国港口单港运输吞吐量",
+      "unit": "百万吨",
+      "locator": "PORT0102 第14行",
+      "values": {
+        "2021": 19.72,
+        "2022": 17.969,
+        "2023": 16.593,
+        "2024": 15.703,
+        "2025": 13.883
+      },
+      "note": "含主要及小型港口，沿海运输在两端可能分别记录。采用当版回溯修订。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 5,
+      "source": "marine49",
+      "name": "英国港口吊装及常规运输集装箱货重",
+      "unit": "千吨",
+      "locator": "PORT0103 第10行",
+      "values": {
+        "2021": 60762.204,
+        "2022": 59251.727,
+        "2023": 58688.635,
+        "2024": 61135.588,
+        "2025": 67276.017
+      },
+      "note": "含主要及小型港口，沿海运输在两端可能分别记录。提取 Tonnage 重量字段，不是箱数。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 5,
+      "source": "marine49",
+      "name": "英国港口无人随行拖车货重",
+      "unit": "千吨",
+      "locator": "PORT0103 第13行",
+      "values": {
+        "2021": 49147.172,
+        "2022": 51318.81,
+        "2023": 47402.1,
+        "2024": 47988.538,
+        "2025": 46729.9
+      },
+      "note": "含主要及小型港口，沿海运输在两端可能分别记录。提取 Tonnage 重量字段，不是箱数。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 5,
+      "source": "marine49",
+      "name": "英国港口主要单元货物重量",
+      "unit": "千吨",
+      "locator": "PORT0103 第15行",
+      "values": {
+        "2021": 154464.298,
+        "2022": 156058.958,
+        "2023": 151692.092,
+        "2024": 155060.85,
+        "2025": 158882.064
+      },
+      "note": "含主要及小型港口，沿海运输在两端可能分别记录。提取 Tonnage 重量字段，不是箱数。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 5,
+      "source": "marine49",
+      "name": "英国港口单元货物总重",
+      "unit": "千吨",
+      "locator": "PORT0103 第18行",
+      "values": {
+        "2021": 159131.357,
+        "2022": 161431.195,
+        "2023": 157671.452,
+        "2024": 160844.502,
+        "2025": 164717.803
+      },
+      "note": "含主要及小型港口，沿海运输在两端可能分别记录。提取 Tonnage 重量字段，不是箱数。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 6,
+      "source": "caa48",
+      "name": "英国报送机场旅客总吞吐量",
+      "unit": "人次",
+      "locator": "Table 09 · total_pax_tp",
+      "values": {
+        "2021": 64442194,
+        "2022": 221856414,
+        "2023": 272917842,
+        "2024": 292589038,
+        "2025": 299416629
+      },
+      "note": "按各年当期报送名单合计，排除 Non UK Reporting Airports。国内段两端均可计入。过境与到离港在原表分列。",
+      "period": "自然年",
+      "kind": "当期英国组加总",
+      "refs": {
+        "2021": {
+          "source": "caa202148"
+        },
+        "2022": {
+          "source": "caa202248"
+        },
+        "2023": {
+          "source": "caa202348"
+        },
+        "2024": {
+          "source": "caa202448"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "source": "caa48",
+      "name": "英国报送机场到离港旅客量",
+      "unit": "人次",
+      "locator": "Table 09 · term_pax_tp",
+      "values": {
+        "2021": 64383158,
+        "2022": 221778105,
+        "2023": 272829990,
+        "2024": 292488416,
+        "2025": 299351416
+      },
+      "note": "按各年当期报送名单合计，排除 Non UK Reporting Airports。国内段两端均可计入。过境与到离港在原表分列。",
+      "period": "自然年",
+      "kind": "当期英国组加总",
+      "refs": {
+        "2021": {
+          "source": "caa202148"
+        },
+        "2022": {
+          "source": "caa202248"
+        },
+        "2023": {
+          "source": "caa202348"
+        },
+        "2024": {
+          "source": "caa202448"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "source": "caa48",
+      "name": "英国报送机场过境旅客量",
+      "unit": "人次",
+      "locator": "Table 09 · tran_pax_tp",
+      "values": {
+        "2021": 59036,
+        "2022": 78309,
+        "2023": 87852,
+        "2024": 100622,
+        "2025": 65213
+      },
+      "note": "按各年当期报送名单合计，排除 Non UK Reporting Airports。国内段两端均可计入。过境与到离港在原表分列。",
+      "period": "自然年",
+      "kind": "当期英国组加总",
+      "refs": {
+        "2021": {
+          "source": "caa202148"
+        },
+        "2022": {
+          "source": "caa202248"
+        },
+        "2023": {
+          "source": "caa202348"
+        },
+        "2024": {
+          "source": "caa202448"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "source": "caa64",
+      "name": "英国报送机场货物吞吐量（不含邮件）",
+      "unit": "吨",
+      "locator": "Table 13.2 · yr11",
+      "values": {
+        "2021": 2322602.069,
+        "2022": 2216836.318,
+        "2023": 2244389.647,
+        "2024": 2549209.754,
+        "2025": 2660570.605
+      },
+      "note": "按各年当期报送名单合计，排除 Non UK Reporting Airports。国内段两端均可计入。货物不含邮件。",
+      "period": "自然年",
+      "kind": "当期英国组加总",
+      "refs": {
+        "2021": {
+          "source": "caa202164"
+        },
+        "2022": {
+          "source": "caa202264"
+        },
+        "2023": {
+          "source": "caa202364"
+        },
+        "2024": {
+          "source": "caa202464"
+        }
+      }
+    },
+    {
+      "domain": 7,
+      "source": "energy56",
+      "name": "英国一次能源内陆总消费加船用燃料",
+      "unit": "百万吨油当量",
+      "locator": "1.1.3 · B 列",
+      "values": {
+        "2021": 178.21,
+        "2022": 175.25,
+        "2023": 170.22,
+        "2024": 171.21,
+        "2025": 168.55
+      },
+      "note": "按能源当量计，依赖度采用原表净进口占内陆总消费与船用燃料合计的百分比。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "energy56",
+      "name": "英国燃料净进口量",
+      "unit": "百万吨油当量",
+      "locator": "1.1.3 · C 列",
+      "values": {
+        "2021": 67.76,
+        "2022": 64.49,
+        "2023": 68.68,
+        "2024": 74.84,
+        "2025": 73.04
+      },
+      "note": "按能源当量计，依赖度采用原表净进口占内陆总消费与船用燃料合计的百分比。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "energy56",
+      "name": "英国燃料进口依赖度",
+      "unit": "%",
+      "locator": "1.1.3 · D 列",
+      "values": {
+        "2021": 38.02,
+        "2022": 36.8,
+        "2023": 40.35,
+        "2024": 43.71,
+        "2025": 43.33
+      },
+      "note": "按能源当量计，依赖度采用原表净进口占内陆总消费与船用燃料合计的百分比。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "energy62",
+      "name": "英国终端消费量（天然气）",
+      "unit": "千吨油当量",
+      "locator": "1.1.5 All Final Users · G 列",
+      "values": {
+        "2021": 43077.57,
+        "2022": 38545.46,
+        "2023": 35792.53,
+        "2024": 36821.33,
+        "2025": 35526.59
+      },
+      "note": "最终用户能源供应口径，仅选部分品类，不能与一次能源量相加。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "energy62",
+      "name": "英国终端消费量（电力）",
+      "unit": "千吨油当量",
+      "locator": "1.1.5 All Final Users · H 列",
+      "values": {
+        "2021": 24480.77,
+        "2022": 23287.35,
+        "2023": 23211.37,
+        "2024": 23298.55,
+        "2025": 23691.1
+      },
+      "note": "最终用户能源供应口径，仅选部分品类，不能与一次能源量相加。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "energy62",
+      "name": "英国终端消费量（生物能源及废物）",
+      "unit": "千吨油当量",
+      "locator": "1.1.5 All Final Users · J 列",
+      "values": {
+        "2021": 6165.15,
+        "2022": 6684.5,
+        "2023": 7352.57,
+        "2024": 7723.18,
+        "2025": 7669.85
+      },
+      "note": "最终用户能源供应口径，仅选部分品类，不能与一次能源量相加。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "energy62",
+      "name": "英国终端消费量（石油）",
+      "unit": "千吨油当量",
+      "locator": "1.1.5 All Final Users · K 列",
+      "values": {
+        "2021": 50225.65,
+        "2022": 54652.07,
+        "2023": 56397.27,
+        "2024": 58167.74,
+        "2025": 58960.57
+      },
+      "note": "最终用户能源供应口径，仅选部分品类，不能与一次能源量相加。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "energy62",
+      "name": "英国终端消费量（全部能源）",
+      "unit": "千吨油当量",
+      "locator": "1.1.5 All Final Users · L 列",
+      "values": {
+        "2021": 126893.11,
+        "2022": 125993.06,
+        "2023": 125202.24,
+        "2024": 128064.22,
+        "2025": 127688.54
+      },
+      "note": "最终用户能源供应口径，仅选部分品类，不能与一次能源量相加。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "power38",
+      "name": "英国发电量",
+      "unit": "吉瓦时",
+      "locator": "5.1 第6行",
+      "values": {
+        "2021": 305891.066,
+        "2022": 322622.059,
+        "2023": 291585.755,
+        "2024": 282512.481,
+        "2025": 289850.808
+      },
+      "note": "电量平衡表。终端用电不含能源行业自用及损耗。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "power38",
+      "name": "英国电力进口量",
+      "unit": "吉瓦时",
+      "locator": "5.1 第8行",
+      "values": {
+        "2021": 28818.709,
+        "2022": 15506.398,
+        "2023": 33319.221,
+        "2024": 43732.946,
+        "2025": 43929.488
+      },
+      "note": "电量平衡表。终端用电不含能源行业自用及损耗。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "power38",
+      "name": "英国电力出口量",
+      "unit": "吉瓦时",
+      "locator": "5.1 第9行",
+      "values": {
+        "2021": 4194.316,
+        "2022": 20815.955,
+        "2023": 9485.551,
+        "2024": 10325.126,
+        "2025": 14199.731
+      },
+      "note": "电量平衡表。出口在原表为负项，此处取正数表示流出量。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "power38",
+      "name": "英国用电总需求",
+      "unit": "吉瓦时",
+      "locator": "5.1 第15行",
+      "values": {
+        "2021": 331887.934,
+        "2022": 319135.311,
+        "2023": 317799.055,
+        "2024": 319196.7,
+        "2025": 323031.059
+      },
+      "note": "电量平衡表。终端用电不含能源行业自用及损耗。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "power38",
+      "name": "英国终端用电量",
+      "unit": "吉瓦时",
+      "locator": "5.1 第27行",
+      "values": {
+        "2021": 284711.39,
+        "2022": 270831.926,
+        "2023": 269948.212,
+        "2024": 270962.089,
+        "2025": 275527.526
+      },
+      "note": "电量平衡表。终端用电不含能源行业自用及损耗。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "power38",
+      "name": "英国工业用电量",
+      "unit": "吉瓦时",
+      "locator": "5.1 第28行",
+      "values": {
+        "2021": 84508.741,
+        "2022": 81709.905,
+        "2023": 80735.838,
+        "2024": 78272.76,
+        "2025": 76670.124
+      },
+      "note": "电量平衡表。终端用电不含能源行业自用及损耗。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "power38",
+      "name": "英国交通用电量",
+      "unit": "吉瓦时",
+      "locator": "5.1 第42行",
+      "values": {
+        "2021": 6557.678,
+        "2022": 8091.56,
+        "2023": 10671.108,
+        "2024": 12946.649,
+        "2025": 15626.6
+      },
+      "note": "电量平衡表。终端用电不含能源行业自用及损耗。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "power38",
+      "name": "英国居民用电量",
+      "unit": "吉瓦时",
+      "locator": "5.1 第49行",
+      "values": {
+        "2021": 106835.315,
+        "2022": 95764.794,
+        "2023": 92259.871,
+        "2024": 93721.512,
+        "2025": 96188.844
+      },
+      "note": "电量平衡表。终端用电不含能源行业自用及损耗。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "power38",
+      "name": "英国公共行政用电量",
+      "unit": "吉瓦时",
+      "locator": "5.1 第50行",
+      "values": {
+        "2021": 14588.095,
+        "2022": 14434.092,
+        "2023": 15389.799,
+        "2024": 15102.354,
+        "2025": 15174.081
+      },
+      "note": "电量平衡表。终端用电不含能源行业自用及损耗。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "power38",
+      "name": "英国商业用电量",
+      "unit": "吉瓦时",
+      "locator": "5.1 第51行",
+      "values": {
+        "2021": 68245.241,
+        "2022": 66936.497,
+        "2023": 66942.289,
+        "2024": 66918.681,
+        "2025": 67930.58
+      },
+      "note": "电量平衡表。终端用电不含能源行业自用及损耗。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "power38",
+      "name": "英国农业用电量",
+      "unit": "吉瓦时",
+      "locator": "5.1 第52行",
+      "values": {
+        "2021": 3976.32,
+        "2022": 3895.077,
+        "2023": 3949.306,
+        "2024": 4000.133,
+        "2025": 3937.298
+      },
+      "note": "电量平衡表。终端用电不含能源行业自用及损耗。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 8,
+      "source": "ukmfg56",
+      "name": "工业产出指数",
+      "unit": "2024=100",
+      "locator": "CDID K222 · 年度行",
+      "values": {
+        "2021": 103.6,
+        "2022": 100.3,
+        "2023": 99.9,
+        "2024": 100,
+        "2025": 100.4
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 8,
+      "source": "ukmfg56",
+      "name": "制造业产出指数",
+      "unit": "2024=100",
+      "locator": "CDID K22A · 年度行",
+      "values": {
+        "2021": 99.1,
+        "2022": 96.6,
+        "2023": 98.5,
+        "2024": 100,
+        "2025": 99.4
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 8,
+      "source": "ukmfg56",
+      "name": "食品制造业产出指数",
+      "unit": "2024=100",
+      "locator": "CDID K22C · 年度行",
+      "values": {
+        "2021": 108.3,
+        "2022": 98.4,
+        "2023": 106.3,
+        "2024": 100,
+        "2025": 97.1
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 8,
+      "source": "ukmfg56",
+      "name": "纺织服装皮革产出指数",
+      "unit": "2024=100",
+      "locator": "CDID K22P · 年度行",
+      "values": {
+        "2021": 89.4,
+        "2022": 93.4,
+        "2023": 98.3,
+        "2024": 100,
+        "2025": 97.6
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 8,
+      "source": "ukmfg56",
+      "name": "纸张及纸制品产出指数",
+      "unit": "2024=100",
+      "locator": "CDID K22V · 年度行",
+      "values": {
+        "2021": 99.8,
+        "2022": 93.5,
+        "2023": 89.3,
+        "2024": 100,
+        "2025": 100.5
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 8,
+      "source": "ukmfg56",
+      "name": "化工产品产出指数",
+      "unit": "2024=100",
+      "locator": "CDID K22Z · 年度行",
+      "values": {
+        "2021": 150.4,
+        "2022": 119.4,
+        "2023": 94.6,
+        "2024": 100,
+        "2025": 98.5
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 8,
+      "source": "ukmfg56",
+      "name": "制药业产出指数",
+      "unit": "2024=100",
+      "locator": "CDID K239 · 年度行",
+      "values": {
+        "2021": 92.8,
+        "2022": 90.1,
+        "2023": 93.2,
+        "2024": 100,
+        "2025": 104.7
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 8,
+      "source": "ukmfg56",
+      "name": "橡塑制品产出指数",
+      "unit": "2024=100",
+      "locator": "CDID K23C · 年度行",
+      "values": {
+        "2021": 104.1,
+        "2022": 106,
+        "2023": 99.5,
+        "2024": 100,
+        "2025": 100.2
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 8,
+      "source": "ukmfg56",
+      "name": "金属及金属制品产出指数",
+      "unit": "2024=100",
+      "locator": "CDID K23G · 年度行",
+      "values": {
+        "2021": 95.4,
+        "2022": 99,
+        "2023": 101.4,
+        "2024": 100,
+        "2025": 91.6
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 8,
+      "source": "ukmfg56",
+      "name": "计算机电子光学制品产出指数",
+      "unit": "2024=100",
+      "locator": "CDID K23N · 年度行",
+      "values": {
+        "2021": 98.2,
+        "2022": 90.2,
+        "2023": 96.3,
+        "2024": 100,
+        "2025": 103.2
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 8,
+      "source": "ukmfg56",
+      "name": "电气设备产出指数",
+      "unit": "2024=100",
+      "locator": "CDID K23P · 年度行",
+      "values": {
+        "2021": 118.4,
+        "2022": 104.7,
+        "2023": 102.8,
+        "2024": 100,
+        "2025": 104.9
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 8,
+      "source": "ukmfg56",
+      "name": "机械设备产出指数",
+      "unit": "2024=100",
+      "locator": "CDID K23R · 年度行",
+      "values": {
+        "2021": 105.8,
+        "2022": 100.3,
+        "2023": 103,
+        "2024": 100,
+        "2025": 105.8
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 8,
+      "source": "ukmfg56",
+      "name": "汽车及挂车产出指数",
+      "unit": "2024=100",
+      "locator": "CDID K23U · 年度行",
+      "values": {
+        "2021": 79.7,
+        "2022": 89.4,
+        "2023": 101.5,
+        "2024": 100,
+        "2025": 86.5
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 8,
+      "source": "ukmfg56",
+      "name": "英国制造业出口营业额",
+      "unit": "百万英镑",
+      "locator": "CDID CSYB · 年度行",
+      "values": {
+        "2021": 160191.6,
+        "2022": 179014.6,
+        "2023": 196376.1,
+        "2024": 197533.6,
+        "2025": 207809.1
+      },
+      "note": "按英国制造业企业营业额统计，现价，覆盖行业 10 至 33。与国际收支货物贸易口径不同。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 8,
+      "source": "ukmfg56",
+      "name": "英国制造业内销营业额",
+      "unit": "百万英镑",
+      "locator": "CDID CSYC · 年度行",
+      "values": {
+        "2021": 335265,
+        "2022": 387147.7,
+        "2023": 411184.6,
+        "2024": 420475.1,
+        "2025": 430347.9
+      },
+      "note": "按英国制造业企业营业额统计，现价，覆盖行业 10 至 33。与国际收支货物贸易口径不同。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 9,
+      "source": "agdata34",
+      "name": "英国已利用农业面积",
+      "unit": "千公顷",
+      "locator": "Table 2.1 第4行",
+      "values": {
+        "2021": 17226.646,
+        "2022": 17426.052,
+        "2023": 17021.511,
+        "2024": 16760.08,
+        "2025": 16821.238
+      },
+      "note": "全国农业结构统计。谷物与永久草地为已利用农业面积中的分项。",
+      "period": "农业年度调查",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 9,
+      "source": "agdata34",
+      "name": "英国谷物种植面积",
+      "unit": "千公顷",
+      "locator": "Table 2.1 第12行",
+      "values": {
+        "2021": 3210.544,
+        "2022": 3173.437,
+        "2023": 3087.742,
+        "2024": 2966.159,
+        "2025": 3012.876
+      },
+      "note": "全国农业结构统计。谷物与永久草地为已利用农业面积中的分项。",
+      "period": "农业年度调查",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 9,
+      "source": "agdata34",
+      "name": "英国永久草地面积",
+      "unit": "千公顷",
+      "locator": "Table 2.1 第19行",
+      "values": {
+        "2021": 9964.856,
+        "2022": 10136.046,
+        "2023": 9729.565,
+        "2024": 9379.643,
+        "2025": 9483.857
+      },
+      "note": "全国农业结构统计。谷物与永久草地为已利用农业面积中的分项。",
+      "period": "农业年度调查",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 9,
+      "source": "agdata39",
+      "name": "英国小麦面积",
+      "unit": "千公顷",
+      "locator": "Table 7.2a 第5行",
+      "values": {
+        "2021": 1790,
+        "2022": 1813,
+        "2023": 1720,
+        "2024": 1531,
+        "2025": 1670
+      },
+      "note": "按作物收获年份列示，2025 年为暂定值。原表面积和产量分别取整。",
+      "period": "收获年",
+      "kind": "含暂定值"
+    },
+    {
+      "domain": 9,
+      "source": "agdata39",
+      "name": "英国小麦单产",
+      "unit": "吨/公顷",
+      "locator": "Table 7.2a 第6行",
+      "values": {
+        "2021": 7.815,
+        "2022": 8.571,
+        "2023": 8.128,
+        "2024": 7.28,
+        "2025": 7.16
+      },
+      "note": "按作物收获年份列示，2025 年为暂定值。原表面积和产量分别取整。",
+      "period": "收获年",
+      "kind": "含暂定值"
+    },
+    {
+      "domain": 9,
+      "source": "agdata39",
+      "name": "英国小麦收获量",
+      "unit": "千吨",
+      "locator": "Table 7.2a 第7行",
+      "values": {
+        "2021": 13988,
+        "2022": 15540,
+        "2023": 13980,
+        "2024": 11146,
+        "2025": 11958
+      },
+      "note": "按作物收获年份列示，2025 年为暂定值。原表面积和产量分别取整。",
+      "period": "收获年",
+      "kind": "含暂定值"
+    },
+    {
+      "domain": 9,
+      "source": "agdata39",
+      "name": "英国大麦面积",
+      "unit": "千公顷",
+      "locator": "Table 7.3a 第5行",
+      "values": {
+        "2021": 1150,
+        "2022": 1116,
+        "2023": 1137,
+        "2024": 1194,
+        "2025": 1080
+      },
+      "note": "按作物收获年份列示，2025 年为暂定值。原表面积和产量分别取整。",
+      "period": "收获年",
+      "kind": "含暂定值"
+    },
+    {
+      "domain": 9,
+      "source": "agdata39",
+      "name": "英国大麦单产",
+      "unit": "吨/公顷",
+      "locator": "Table 7.3a 第6行",
+      "values": {
+        "2021": 6.053,
+        "2022": 6.617,
+        "2023": 6.124,
+        "2024": 5.939,
+        "2025": 5.9
+      },
+      "note": "按作物收获年份列示，2025 年为暂定值。原表面积和产量分别取整。",
+      "period": "收获年",
+      "kind": "含暂定值"
+    },
+    {
+      "domain": 9,
+      "source": "agdata39",
+      "name": "英国大麦收获量",
+      "unit": "千吨",
+      "locator": "Table 7.3a 第7行",
+      "values": {
+        "2021": 6961,
+        "2022": 7385,
+        "2023": 6963,
+        "2024": 7091,
+        "2025": 6367
+      },
+      "note": "按作物收获年份列示，2025 年为暂定值。原表面积和产量分别取整。",
+      "period": "收获年",
+      "kind": "含暂定值"
+    },
+    {
+      "domain": 9,
+      "source": "agdata39",
+      "name": "英国燕麦面积",
+      "unit": "千公顷",
+      "locator": "Table 7.4a 第5行",
+      "values": {
+        "2021": 200,
+        "2022": 176,
+        "2023": 167,
+        "2024": 182,
+        "2025": 198
+      },
+      "note": "按作物收获年份列示，2025 年为暂定值。原表面积和产量分别取整。",
+      "period": "收获年",
+      "kind": "含暂定值"
+    },
+    {
+      "domain": 9,
+      "source": "agdata39",
+      "name": "英国燕麦单产",
+      "unit": "吨/公顷",
+      "locator": "Table 7.4a 第6行",
+      "values": {
+        "2021": 5.6,
+        "2022": 5.7,
+        "2023": 5,
+        "2024": 5.4,
+        "2025": 4.9
+      },
+      "note": "按作物收获年份列示，2025 年为暂定值。原表面积和产量分别取整。",
+      "period": "收获年",
+      "kind": "含暂定值"
+    },
+    {
+      "domain": 9,
+      "source": "agdata39",
+      "name": "英国燕麦收获量",
+      "unit": "千吨",
+      "locator": "Table 7.4a 第7行",
+      "values": {
+        "2021": 1123,
+        "2022": 1007,
+        "2023": 830,
+        "2024": 986,
+        "2025": 963
+      },
+      "note": "按作物收获年份列示，2025 年为暂定值。原表面积和产量分别取整。",
+      "period": "收获年",
+      "kind": "含暂定值"
+    },
+    {
+      "domain": 9,
+      "source": "agdata39",
+      "name": "英国油菜籽面积",
+      "unit": "千公顷",
+      "locator": "Table 7.5a 第5行",
+      "values": {
+        "2021": 307.482,
+        "2022": 364.801,
+        "2023": 391.158,
+        "2024": 293.231,
+        "2025": 241.21
+      },
+      "note": "按作物收获年份列示，2025 年为暂定值。原表面积和产量分别取整。",
+      "period": "收获年",
+      "kind": "含暂定值"
+    },
+    {
+      "domain": 9,
+      "source": "agdata39",
+      "name": "英国油菜籽单产",
+      "unit": "吨/公顷",
+      "locator": "Table 7.5a 第6行",
+      "values": {
+        "2021": 3.19,
+        "2022": 3.732,
+        "2023": 3.109,
+        "2024": 2.846,
+        "2025": 3.703
+      },
+      "note": "按作物收获年份列示，2025 年为暂定值。原表面积和产量分别取整。",
+      "period": "收获年",
+      "kind": "含暂定值"
+    },
+    {
+      "domain": 9,
+      "source": "agdata39",
+      "name": "英国油菜籽收获量",
+      "unit": "千吨",
+      "locator": "Table 7.5a 第7行",
+      "values": {
+        "2021": 980.762,
+        "2022": 1361.375,
+        "2023": 1216.108,
+        "2024": 834.52,
+        "2025": 893.161
+      },
+      "note": "按作物收获年份列示，2025 年为暂定值。原表面积和产量分别取整。",
+      "period": "收获年",
+      "kind": "含暂定值"
+    },
+    {
+      "domain": 9,
+      "source": "agdata40",
+      "name": "英国本土饲养牛肉产量",
+      "unit": "千吨",
+      "locator": "Table 8.1a 第5行",
+      "values": {
+        "2021": 909.662,
+        "2022": 924.02,
+        "2023": 900.344,
+        "2024": 929.374,
+        "2025": 897.801
+      },
+      "note": "采用英国本土饲养产量（home-fed production），与国内肉类消费量不同。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 9,
+      "source": "agdata40",
+      "name": "英国本土饲养猪肉产量",
+      "unit": "千吨",
+      "locator": "Table 8.1a 第6行",
+      "values": {
+        "2021": 994.962,
+        "2022": 1000.394,
+        "2023": 884.815,
+        "2024": 912.538,
+        "2025": 936.68
+      },
+      "note": "采用英国本土饲养产量（home-fed production），与国内肉类消费量不同。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 9,
+      "source": "agdata40",
+      "name": "英国本土饲养羊肉产量",
+      "unit": "千吨",
+      "locator": "Table 8.1a 第7行",
+      "values": {
+        "2021": 293.282,
+        "2022": 301.117,
+        "2023": 295.989,
+        "2024": 276.346,
+        "2025": 281.732
+      },
+      "note": "采用英国本土饲养产量（home-fed production），与国内肉类消费量不同。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 9,
+      "source": "agdata40",
+      "name": "英国本土饲养禽肉产量",
+      "unit": "千吨",
+      "locator": "Table 8.1a 第8行",
+      "values": {
+        "2021": 1988.722,
+        "2022": 1983.083,
+        "2023": 1974.246,
+        "2024": 1994.264,
+        "2025": 1999.556
+      },
+      "note": "采用英国本土饲养产量（home-fed production），与国内肉类消费量不同。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 9,
+      "source": "agdata40",
+      "name": "英国本土饲养肉类合计产量",
+      "unit": "千吨",
+      "locator": "Table 8.1a 第9行",
+      "values": {
+        "2021": 4186.629,
+        "2022": 4208.614,
+        "2023": 4055.393,
+        "2024": 4112.522,
+        "2025": 4115.77
+      },
+      "note": "采用英国本土饲养产量（home-fed production），与国内肉类消费量不同。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 9,
+      "source": "pesa51",
+      "name": "英国公共部门供水支出",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第70行",
+      "values": {
+        "2022": 968,
+        "2023": 1126,
+        "2024": 1042,
+        "2025": 1105,
+        "2026": 534
+      },
+      "note": "全英国公共部门财年实支，现价。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 9,
+      "source": "water",
+      "name": "英格兰供水需求",
+      "unit": "百万升/日",
+      "locator": "摘要 · national demand for water",
+      "values": {
+        "2025": 13946,
+        "2026": 14110
+      },
+      "note": "环境署的英格兰供水企业报告范围。需求量采用实际报告值，未用规划预测。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 9,
+      "source": "water",
+      "name": "英格兰家庭人均日用水量",
+      "unit": "升/人/日",
+      "locator": "摘要 · household consumption",
+      "values": {
+        "2025": 136.5,
+        "2026": 136.9
+      },
+      "note": "英格兰供水企业的家庭用水估计，不含非家庭用水。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "官方估计"
+    },
+    {
+      "domain": 10,
+      "source": "uksvc56",
+      "name": "运输仓储业产出指数",
+      "unit": "2024=100",
+      "locator": "CDID S2KZ · 年度行",
+      "values": {
+        "2021": 66.9,
+        "2022": 91.2,
+        "2023": 96,
+        "2024": 100,
+        "2025": 102.8
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 10,
+      "source": "uksvc56",
+      "name": "仓储及运输辅助活动产出指数",
+      "unit": "2024=100",
+      "locator": "CDID S2L6 · 年度行",
+      "values": {
+        "2021": 83.9,
+        "2022": 92.7,
+        "2023": 93.7,
+        "2024": 100,
+        "2025": 105.9
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 10,
+      "source": "uksvc56",
+      "name": "邮政快递业产出指数",
+      "unit": "2024=100",
+      "locator": "CDID S2L7 · 年度行",
+      "values": {
+        "2021": 111.5,
+        "2022": 104.2,
+        "2023": 108.1,
+        "2024": 100,
+        "2025": 97.2
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 10,
+      "source": "uknat55",
+      "name": "英国货物出口",
+      "unit": "百万英镑",
+      "locator": "CDID BOKG · 年度行",
+      "values": {
+        "2021": 341914,
+        "2022": 447784,
+        "2023": 418094,
+        "2024": 395108,
+        "2025": 390393
+      },
+      "note": "国际收支口径，全球现价、季调，货物含贵金属。差额按出口减进口。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 10,
+      "source": "uknat55",
+      "name": "英国货物进口",
+      "unit": "百万英镑",
+      "locator": "CDID BOKH · 年度行",
+      "values": {
+        "2021": 493957,
+        "2022": 641605,
+        "2023": 603175,
+        "2024": 593116,
+        "2025": 624659
+      },
+      "note": "国际收支口径，全球现价、季调，货物含贵金属。差额按出口减进口。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 10,
+      "source": "uknat55",
+      "name": "英国货物贸易差额",
+      "unit": "百万英镑",
+      "locator": "CDID BOKI · 年度行",
+      "values": {
+        "2021": -152043,
+        "2022": -193821,
+        "2023": -185081,
+        "2024": -198008,
+        "2025": -234266
+      },
+      "note": "国际收支口径，全球现价、季调，货物含贵金属。差额按出口减进口。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 10,
+      "source": "uknat55",
+      "name": "英国服务出口",
+      "unit": "百万英镑",
+      "locator": "CDID IKBB · 年度行",
+      "values": {
+        "2021": 335126,
+        "2022": 427513,
+        "2023": 465068,
+        "2024": 487245,
+        "2025": 522814
+      },
+      "note": "国际收支口径，全球现价、季调，货物含贵金属。差额按出口减进口。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 10,
+      "source": "uknat55",
+      "name": "英国服务进口",
+      "unit": "百万英镑",
+      "locator": "CDID IKBC · 年度行",
+      "values": {
+        "2021": 184125,
+        "2022": 264125,
+        "2023": 300653,
+        "2024": 310334,
+        "2025": 327995
+      },
+      "note": "国际收支口径，全球现价、季调，货物含贵金属。差额按出口减进口。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 10,
+      "source": "uknat55",
+      "name": "英国服务贸易差额",
+      "unit": "百万英镑",
+      "locator": "CDID IKBD · 年度行",
+      "values": {
+        "2021": 151001,
+        "2022": 163388,
+        "2023": 164415,
+        "2024": 176911,
+        "2025": 194819
+      },
+      "note": "国际收支口径，全球现价、季调，货物含贵金属。差额按出口减进口。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 10,
+      "source": "uknat55",
+      "name": "英国商品及服务出口",
+      "unit": "百万英镑",
+      "locator": "CDID IKBH · 年度行",
+      "values": {
+        "2021": 677040,
+        "2022": 875297,
+        "2023": 883162,
+        "2024": 882353,
+        "2025": 913207
+      },
+      "note": "国际收支口径，全球现价、季调，货物含贵金属。差额按出口减进口。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 10,
+      "source": "uknat55",
+      "name": "英国商品及服务进口",
+      "unit": "百万英镑",
+      "locator": "CDID IKBI · 年度行",
+      "values": {
+        "2021": 678082,
+        "2022": 905730,
+        "2023": 903828,
+        "2024": 903450,
+        "2025": 952654
+      },
+      "note": "国际收支口径，全球现价、季调，货物含贵金属。差额按出口减进口。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 10,
+      "source": "uknat55",
+      "name": "英国商品及服务贸易差额",
+      "unit": "百万英镑",
+      "locator": "CDID IKBJ · 年度行",
+      "values": {
+        "2021": -1042,
+        "2022": -30433,
+        "2023": -20666,
+        "2024": -21097,
+        "2025": -39447
+      },
+      "note": "国际收支口径，全球现价、季调，货物含贵金属。差额按出口减进口。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 11,
+      "source": "uknat55",
+      "name": "英国现价国内生产总值",
+      "unit": "百万英镑",
+      "locator": "CDID YBHA · 年度行",
+      "values": {
+        "2021": 2332847,
+        "2022": 2590757,
+        "2023": 2766446,
+        "2024": 2904950,
+        "2025": 3044594
+      },
+      "note": "ONS 季度国民账户提供的年度值，季调。实际量以 2024 年为参照年，采用链式物量法。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 11,
+      "source": "uknat55",
+      "name": "英国实际国内生产总值",
+      "unit": "百万英镑",
+      "locator": "CDID ABMI · 年度行",
+      "values": {
+        "2021": 2723513,
+        "2022": 2860259,
+        "2023": 2872948,
+        "2024": 2904950,
+        "2025": 2940195
+      },
+      "note": "ONS 季度国民账户提供的年度值，季调。实际量以 2024 年为参照年，采用链式物量法。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 11,
+      "source": "uknat55",
+      "name": "英国实际固定资本形成总额",
+      "unit": "百万英镑",
+      "locator": "CDID NPQT · 年度行",
+      "values": {
+        "2021": 508510,
+        "2022": 543065,
+        "2023": 539861,
+        "2024": 542863,
+        "2025": 561529
+      },
+      "note": "ONS 季度国民账户提供的年度值，季调。实际量以 2024 年为参照年，采用链式物量法。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 11,
+      "source": "uknat55",
+      "name": "英国实际企业投资",
+      "unit": "百万英镑",
+      "locator": "CDID NPEL · 年度行",
+      "values": {
+        "2021": 286408,
+        "2022": 304574,
+        "2023": 305487,
+        "2024": 309065,
+        "2025": 321196
+      },
+      "note": "ONS 季度国民账户提供的年度值，季调。实际量以 2024 年为参照年，采用链式物量法。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 11,
+      "source": "uknat55",
+      "name": "英国现价人均国内生产总值",
+      "unit": "英镑/人",
+      "locator": "CDID IHXT · 年度行",
+      "values": {
+        "2021": 34830,
+        "2022": 38280,
+        "2023": 40334,
+        "2024": 41945,
+        "2025": 43815
+      },
+      "note": "ONS 季度国民账户提供的年度值，季调。实际量以 2024 年为参照年，采用链式物量法。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 11,
+      "source": "uknat55",
+      "name": "英国实际人均国内生产总值",
+      "unit": "英镑/人",
+      "locator": "CDID IHXW · 年度行",
+      "values": {
+        "2021": 40663,
+        "2022": 42262,
+        "2023": 41887,
+        "2024": 41945,
+        "2025": 42313
+      },
+      "note": "ONS 季度国民账户提供的年度值，季调。实际量以 2024 年为参照年，采用链式物量法。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 11,
+      "source": "pesa51",
+      "name": "英国公共部门债务交易支出",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第14行",
+      "values": {
+        "2022": 72703,
+        "2023": 130374,
+        "2024": 127255,
+        "2025": 126492,
+        "2026": 130305
+      },
+      "note": "全英国公共部门财年实支，现价。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 11,
+      "source": "pesa51",
+      "name": "英国公共部门交通支出",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第46行",
+      "values": {
+        "2022": 44628,
+        "2023": 45185,
+        "2024": 48277,
+        "2025": 47373,
+        "2026": 48923
+      },
+      "note": "全英国公共部门财年实支，现价。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 11,
+      "source": "pesa51",
+      "name": "英国公共部门卫生支出",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第79行",
+      "values": {
+        "2022": 216237,
+        "2023": 212676,
+        "2024": 221973,
+        "2025": 242429,
+        "2026": 257542
+      },
+      "note": "全英国公共部门财年实支，现价。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 11,
+      "source": "pesa51",
+      "name": "英国公共部门教育支出",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第99行",
+      "values": {
+        "2022": 100148,
+        "2023": 107346,
+        "2024": 114208,
+        "2025": 122968,
+        "2026": 125721
+      },
+      "note": "全英国公共部门财年实支，现价。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 11,
+      "source": "pesa51",
+      "name": "英国公共部门社会保护支出",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第121行",
+      "values": {
+        "2022": 300292,
+        "2023": 322235,
+        "2024": 365211,
+        "2025": 386267,
+        "2026": 407270
+      },
+      "note": "全英国公共部门财年实支，现价。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 11,
+      "source": "pesa51",
+      "name": "英国公共部门服务支出合计",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第131行",
+      "values": {
+        "2022": 951945,
+        "2023": 1077002,
+        "2024": 1114977,
+        "2025": 1166452,
+        "2026": 1227648
+      },
+      "note": "全英国公共部门财年实支，现价。总管理支出包含服务支出与会计调整。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 11,
+      "source": "pesa51",
+      "name": "英国公共部门总管理支出",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第133行",
+      "values": {
+        "2022": 1040888,
+        "2023": 1160692,
+        "2024": 1230807,
+        "2025": 1290012,
+        "2026": 1360122
+      },
+      "note": "全英国公共部门财年实支，现价。总管理支出包含服务支出与会计调整。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 12,
+      "source": "uksvc56",
+      "name": "信息通信业产出指数",
+      "unit": "2024=100",
+      "locator": "CDID S2LB · 年度行",
+      "values": {
+        "2021": 88.2,
+        "2022": 92.8,
+        "2023": 97.2,
+        "2024": 100,
+        "2025": 104.1
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 12,
+      "source": "uksvc56",
+      "name": "电信业产出指数",
+      "unit": "2024=100",
+      "locator": "CDID S2LE · 年度行",
+      "values": {
+        "2021": 87.8,
+        "2022": 91.7,
+        "2023": 103.5,
+        "2024": 100,
+        "2025": 113.5
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 12,
+      "source": "uksvc56",
+      "name": "软件编程及咨询产出指数",
+      "unit": "2024=100",
+      "locator": "CDID S2LF · 年度行",
+      "values": {
+        "2021": 86.2,
+        "2022": 90.4,
+        "2023": 95.7,
+        "2024": 100,
+        "2025": 102.2
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 12,
+      "source": "uksvc56",
+      "name": "信息服务产出指数",
+      "unit": "2024=100",
+      "locator": "CDID S2LG · 年度行",
+      "values": {
+        "2021": 77.9,
+        "2022": 86.9,
+        "2023": 93,
+        "2024": 100,
+        "2025": 115.9
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 12,
+      "source": "uksvc56",
+      "name": "科研开发服务产出指数",
+      "unit": "2024=100",
+      "locator": "CDID S2LV · 年度行",
+      "values": {
+        "2021": 91.7,
+        "2022": 97.5,
+        "2023": 98.6,
+        "2024": 100,
+        "2025": 94.7
+      },
+      "note": "英国经季节调整的产出数量指数，2024 年为基期。行业分项有交叉，不能相加。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 12,
+      "source": "uksvc56",
+      "name": "大不列颠电信服务营业额",
+      "unit": "百万英镑",
+      "locator": "CDID JQ3E · 年度行",
+      "values": {
+        "2021": 60604.9,
+        "2022": 61954.9,
+        "2023": 65710.9,
+        "2024": 65837.1,
+        "2025": 73642.8
+      },
+      "note": "GBServTO 现价营业额，地域不含北爱尔兰。与全英国服务产出指数范围有别。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 12,
+      "source": "uksvc56",
+      "name": "大不列颠编程咨询及相关服务营业额",
+      "unit": "百万英镑",
+      "locator": "CDID JQ3I · 年度行",
+      "values": {
+        "2021": 133448.3,
+        "2022": 157860.6,
+        "2023": 172412.8,
+        "2024": 184330.3,
+        "2025": 199076.7
+      },
+      "note": "GBServTO 现价营业额，地域不含北爱尔兰。与全英国服务产出指数范围有别。",
+      "period": "自然年",
+      "kind": "官方年度统计"
+    },
+    {
+      "domain": 13,
+      "source": "pesa51",
+      "name": "英国公共部门国防职能总支出",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第27行",
+      "values": {
+        "2022": 48681,
+        "2023": 55550,
+        "2024": 56780,
+        "2025": 63701,
+        "2026": 65418
+      },
+      "note": "全英国公共部门财年实支，现价。按联合国政府职能分类（COFOG），与其他国际组织国防支出定义有别，见表注 4。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 14,
+      "source": "pesa51",
+      "name": "英国公共部门消防服务支出",
+      "unit": "百万英镑",
+      "locator": "Table 5.2 第32行",
+      "values": {
+        "2022": 3110,
+        "2023": 3418,
+        "2024": 3681,
+        "2025": 3956,
+        "2026": 4166
+      },
+      "note": "全英国公共部门财年实支，现价。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "财政实支"
+    },
+    {
+      "domain": 14,
+      "source": "ea",
+      "name": "英格兰防洪保护改善的物业数量",
+      "unit": "处",
+      "locator": "第15页 · Number of properties better protected from flooding",
+      "values": {
+        "2025": 27543,
+        "2026": 34355
+      },
+      "note": "环境署报告期内获得更好防洪保护的物业，含住宅和其他物业。与受灾户数、修复房屋数量分开。",
+      "period": "财年（上年4月至当年3月，按结束年）",
+      "kind": "项目实绩"
+    },
+    {
+      "domain": 15,
+      "source": "aid42",
+      "name": "英国官方发展援助总额",
+      "unit": "百万英镑",
+      "locator": "C1 · B 列",
+      "values": {
+        "2021": 11422.629,
+        "2022": 12785.685,
+        "2023": 15343.973,
+        "2024": 14082.178,
+        "2025": 13095.053
+      },
+      "note": "当年金额和统计方法。符合条件的境内难民费用包括在官方发展援助总额中。",
+      "period": "自然年",
+      "kind": "修订终值"
+    },
+    {
+      "domain": 15,
+      "source": "aid42",
+      "name": "英国官方发展援助占国民总收入比重",
+      "unit": "%",
+      "locator": "C1 · C 列",
+      "values": {
+        "2021": 0.504,
+        "2022": 0.51,
+        "2023": 0.579,
+        "2024": 0.498,
+        "2025": 0.437
+      },
+      "note": "当年金额和统计方法。符合条件的境内难民费用包括在官方发展援助总额中。",
+      "period": "自然年",
+      "kind": "修订终值"
+    },
+    {
+      "domain": 15,
+      "source": "aid42",
+      "name": "英国境内难民费用计入援助金额",
+      "unit": "百万英镑",
+      "locator": "C11 · B 列",
+      "values": {
+        "2021": 1052.24,
+        "2022": 3690.427,
+        "2023": 4273.34,
+        "2024": 2827.15,
+        "2025": 2403.226
+      },
+      "note": "当年金额和统计方法。符合条件的境内难民费用包括在官方发展援助总额中。",
+      "period": "自然年",
+      "kind": "修订终值"
+    },
+    {
+      "domain": 15,
+      "source": "aid42",
+      "name": "英国境内难民费用占援助比重",
+      "unit": "%",
+      "locator": "C11 · C 列",
+      "values": {
+        "2021": 9.212,
+        "2022": 28.864,
+        "2023": 27.85,
+        "2024": 20.076,
+        "2025": 18.352
+      },
+      "note": "当年金额和统计方法。符合条件的境内难民费用包括在官方发展援助总额中。",
+      "period": "自然年",
+      "kind": "修订终值"
+    },
+    {
+      "domain": 15,
+      "source": "aid42",
+      "name": "英国双边官方发展援助",
+      "unit": "百万英镑",
+      "locator": "C3 第4行",
+      "values": {
+        "2021": 7233.908,
+        "2022": 9639.677,
+        "2023": 10003.931,
+        "2024": 11273.287,
+        "2025": 10501.445
+      },
+      "note": "按援助渠道归类。通过多边机构实施的指定用途双边援助仍计入双边，采用 10 月更正版。",
+      "period": "自然年",
+      "kind": "修订终值"
+    },
+    {
+      "domain": 15,
+      "source": "aid42",
+      "name": "英国多边官方发展援助",
+      "unit": "百万英镑",
+      "locator": "C3 第5行",
+      "values": {
+        "2021": 4188.72,
+        "2022": 3146.008,
+        "2023": 5340.042,
+        "2024": 2808.891,
+        "2025": 2593.608
+      },
+      "note": "按援助渠道归类。通过多边机构实施的指定用途双边援助仍计入双边，采用 10 月更正版。",
+      "period": "自然年",
+      "kind": "修订终值"
+    }
+  ],
+  "cases": [
+    {
+      "date": "2021 年 11 月至 2023 年 7 月",
+      "name": "阿文风暴后，复电进度和长期受影响家庭",
+      "text": "2021 年 11 月的阿文风暴使大不列颠近百万户家庭停电。Ofgem 中期报告第 23 页称，85.3% 的受影响用户在 24 小时内恢复供电。后续年报第 32 页记录，仍有接近 4,000 户停电超过一周。监管复盘提出 20 项改进措施，配电企业就此次风暴支付的款项合计超过 4,400 万英镑。",
+      "limit": "初报概述的是约 3,000 名用户断电一周或以上，后续年报改用接近 4,000 户家庭超过一周。两者的时点、单位及门槛不同，各自独立引用。",
+      "sources": [
+        "arwen",
+        "arwenfin"
+      ]
+    },
+    {
+      "date": "2023 年 10 月至 2025 年 3 月",
+      "name": "洪水退去后的农田修复补助",
+      "text": "在持续强降水和风暴引发的农地积水后，英国农村支付局于 2024 年 4 月启动农田恢复基金，支持清理杂物、修复土壤和复耕。11 月 28 日政府通报已支付 5,750 万英镑，约 95% 的合资格农业经营者收到款项。支付局 2024/25 年报最终列支 5,890 万英镑。",
+      "limit": "两份材料记录同一项计划的不同阶段，金额不可相加。到账比例仅限符合条件的经营者。",
+      "sources": [
+        "agfund",
+        "agrev"
+      ]
+    },
+    {
+      "date": "2019/20 至 2025/26 财年",
+      "name": "铁路客流回升后，出行距离恢复了多少",
+      "text": "大不列颠铁路在 2019/20 财年约有 17.39 亿人次和 667.65 亿人公里，次年降至约 3.88 亿人次和 125.02 亿人公里。2025/26 年度分别达到 18.29 亿人次与 677.15 亿人公里。相较 2019/20 财年，总人次约高 5.2%，总人公里仅高约 1.4%，说明两个指标所反映的恢复程度不同。",
+      "limit": "表 1220 和 1230 在疫情期间标有序列断点，近年又含暂定数。跨断点比较只描述公布总量，无法分离票制、网络变化和复工等因素。",
+      "sources": [
+        "rail122072",
+        "rail123072"
+      ]
+    }
+  ]
+}

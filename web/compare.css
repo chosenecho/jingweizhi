@@ -1,0 +1,35 @@
+.compact-hero .container{padding-top:30px;padding-bottom:28px}.compact-hero h1{font-size:clamp(28px,3vw,45px)}
+#chosen{gap:6px;margin-top:18px}
+#chosen button{background:white;border-radius:20px;padding:8px 14px;font-weight:600;min-height:39px}
+#chosen button:disabled{opacity:1}
+#chosen button i,#legend i{display:inline-block;width:10px;height:10px;vertical-align:middle;border-radius:50%;flex:none}
+#chosen button span{color:#526669;margin-left:3px;font-size:16px}
+.compare-chart,.score-grid{margin:18px 0}
+#compareMetric{width:100%;min-width:min(220px,100%);max-width:630px;text-overflow:ellipsis}
+.compare-chart .card,.score-grid .card{display:flex;flex-direction:column}
+#lines,#bars,#scoreBars{flex:1;display:flex;flex-direction:column;justify-content:center;gap:8px;padding:17px 0}
+#lines svg{width:100%;height:auto;display:block}
+#lines text{font-size:13px;fill:#445e61;font-family:inherit}
+#legend{display:flex;gap:6px 17px;flex-wrap:wrap}
+#legend i{margin-right:5px}
+.compare-bar{display:grid;gap:10px;grid-template-columns:minmax(62px,17%) 1fr minmax(70px,auto);font-size:14px;align-items:center;min-height:30px}
+.compare-bar>div{position:relative;background:#edf1ef;height:17px;min-width:0;overflow:hidden;border-radius:3px}
+.compare-bar i{position:absolute;bottom:0;top:0;min-width:0}
+.compare-bar b{font-size:13px;font-weight:570;max-width:145px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;text-align:right}
+.compare-bar .gap{background:repeating-linear-gradient(135deg,#cddbd6,#cddbd6 3px,#e6ece7 3px,#e6ece7 7px);border-left:1px solid #647d78;border-right:1px solid #647d78}
+#comparison tbody td.here{background:#e3f1eb;font-weight:600}
+#comparison th small,#scores th small,#historicalScores th small{display:block;color:#576d70;font-weight:400}
+#evaluation,#indicators{scroll-margin-top:12px;border-top:1px solid #c6d4ce;padding-top:24px}
+.score-grid{display:grid;grid-template-columns:minmax(340px,4fr) minmax(360px,6fr);gap:22px}
+.score-title{margin:23px 0 13px}
+#scoreSummary{max-width:940px}
+#weights{margin:14px 0;display:grid;gap:8px;flex:1}
+#weights label{display:grid;align-items:center;gap:11px;grid-template-columns:7em 1fr 46px;font-size:14px}
+#weights input{width:100%;min-width:0;margin:0;height:25px}
+#weights output{font-variant-numeric:tabular-nums;font-size:13px;text-align:right}
+#assumptions p{max-width:1030px;margin-top:11px}
+#details td:nth-child(2){text-align:left}
+#quickMetrics .btn{font-size:13px}
+@media(max-width:900px){.score-grid{grid-template-columns:1fr}.compare-chart{grid-template-columns:1fr}#compareMetric{border-radius:5px;flex-basis:100%;order:-1}.score-grid{gap:14px}}
+@media(max-width:520px){#chosen button{font-size:13px;min-height:38px;padding:6px 11px}.compare-bar{font-size:13px;gap:7px;grid-template-columns:60px minmax(45px,1fr) minmax(65px,auto)}#weights label{grid-template-columns:6em 1fr 43px}#compareSearch{width:100%}#lines text{font-size:14px}#scoreYear{min-width:85px}}
+

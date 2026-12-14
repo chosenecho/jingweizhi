@@ -1,0 +1,3349 @@
+{
+  "id": "MYS",
+  "title": "马来西亚",
+  "local": "Malaysia",
+  "lead": "2025 年，马来西亚约三分之二的港口集装箱吞吐量来自转运，再出口占商品出口净增量的 73.5%。国内制造业增长主要来自电气、电子与光学产品。半岛、沙巴和砂拉越的油棕面积变化则各有差异。",
+  "sources": [
+    {
+      "id": "air_pollution",
+      "org": "马来西亚 JAS、DOSM · data.gov.my",
+      "title": "Monthly Air Pollution",
+      "released": "2026-09-30 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/air_pollution",
+      "sha256": "d0d094a4c95f33d1f94fb4764038e09b3cfe5b1106d8f5a1f1e14a725d20add7",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "forest_reserve",
+      "org": "马来西亚 Perhutanan、DOSM · data.gov.my",
+      "title": "Area of Permanent Forest Reserves",
+      "released": "2026-10-11 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/forest_reserve",
+      "sha256": "c10e9767e408cd4e2788bd36a3450bd4f00254d6653308218cbb13f1705866c2",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "water_pollution_basin",
+      "org": "马来西亚 JAS · data.gov.my",
+      "title": "River Basin Pollution Monitoring",
+      "released": "2026-09-30 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/water_pollution_basin",
+      "sha256": "f8def49adb88dfbec8fea41f4f46fbda60691da33f33ae4dddf7c1da83b8677c",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "population_malaysia",
+      "org": "马来西亚 DOSM · data.gov.my",
+      "title": "Population Table: Malaysia",
+      "released": "2026-07-31 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/population_malaysia",
+      "sha256": "7f304d55d176da844bb5db2191f2cfb91542b1129246f24d3edf54223a298c72",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "lfs_year",
+      "org": "马来西亚 DOSM · data.gov.my",
+      "title": "Annual Principal Labour Force Statistics",
+      "released": "2026-10-11 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/lfs_year",
+      "sha256": "66eed404b9f9461e4bc76681c542ad7fd11faf606b22c82e40a4b33986d82c0b",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "registrations_type_fuel",
+      "org": "马来西亚 JPJ、MOT · data.gov.my",
+      "title": "Monthly Vehicle Registrations by Vehicle and Fuel Type",
+      "released": "2026-12-10 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/registrations_type_fuel",
+      "sha256": "40c2312aa4166694981c2f4d61ec49eeb949a910943a84c8f6b600dcb92dde2f",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "electricity_supply",
+      "org": "马来西亚 TNB、SESB、SWK-ENERGY、ST、DOSM · data.gov.my",
+      "title": "Monthly Electricity Supply",
+      "released": "2026-10-08 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/electricity_supply",
+      "sha256": "620db5fc2a6c27a76f22c11bf5db15f0fdb3c01380c66014e17f3577d33713ba",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "electricity_consumption",
+      "org": "马来西亚 TNB、SESB、SWK-ENERGY、ST、DOSM · data.gov.my",
+      "title": "Monthly Electricity Consumption",
+      "released": "2026-10-08 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/electricity_consumption",
+      "sha256": "bff2695b0910f1269b0c93c01984f66298baa0a771f2a66ad7abb0a5cf7a6123",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gdp_annual_real_supply_granular",
+      "org": "马来西亚 DOSM · data.gov.my",
+      "title": "Annual Real GDP by Economic Subsector",
+      "released": "2026-05-15 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/gdp_annual_real_supply_granular",
+      "sha256": "989bd262f285296f0d2298bcec9743699356a93e66a93b69a2d63f02c3c982d7",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gdp_annual_real_supply",
+      "org": "马来西亚 DOSM · data.gov.my",
+      "title": "Annual Real GDP by Economic Sector",
+      "released": "2026-05-15 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/gdp_annual_real_supply",
+      "sha256": "00facbaa384caf451da8c2d01ea8cf6233887351e3dee5892f4a2783da5d5475",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gdp_annual_nominal_supply",
+      "org": "马来西亚 DOSM · data.gov.my",
+      "title": "Annual Nominal GDP by Economic Sector",
+      "released": "2026-05-15 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/gdp_annual_nominal_supply",
+      "sha256": "b653bb136285adc10dc08c202f4eff048f1bdc70db8793913a425f84eddf19fc",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gdp_qtr_real",
+      "org": "马来西亚 DOSM · data.gov.my",
+      "title": "Quarterly Real GDP",
+      "released": "2026-11-18 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/gdp_qtr_real",
+      "sha256": "41671b721cad72bab22ba1fe7f67aab4c834396794480eb74ad24954029a1d76",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gdp_lookup",
+      "org": "马来西亚 DOSM · data.gov.my",
+      "title": "Lookup Table: GDP",
+      "released": "2024-05-17 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/gdp_lookup",
+      "sha256": "4a0c692523731c1a432b7486b924d2b7bf3a733eb863ba937cfb487a308f1fc0",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "aquaculture_production_species",
+      "org": "马来西亚 Perikanan · data.gov.my",
+      "title": "Annual Aquaculture Production by Species",
+      "released": "2026-10-10 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/aquaculture_production_species",
+      "sha256": "fcc38b2c08ba9ba32073d306201a579b92113e3d7bc751d885c5f34300871f9b",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "water_consumption",
+      "org": "马来西亚 SPAN、NRES、DOSM · data.gov.my",
+      "title": "Water Consumption by State and Sector",
+      "released": "2026-09-30 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/water_consumption",
+      "sha256": "8ab5ca495b9f2969de8cd5589de119117b7cabb0701b2e3488dc36cd9e7c4c51",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "trade_headline",
+      "org": "马来西亚 DOSM · data.gov.my",
+      "title": "Headline Monthly Trade in Goods",
+      "released": "2026-11-27 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/trade_headline",
+      "sha256": "3c343034a965ce4c0965b6750f682f1e827c764b8360c71efec603c3429a445e",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "trade_sitc_1d",
+      "org": "马来西亚 DOSM · data.gov.my",
+      "title": "Monthly Trade by SITC Section (1 digit)",
+      "released": "2026-11-27 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/trade_sitc_1d",
+      "sha256": "d36c80fd214b9b8c2a7d02c9e26494d03c8dc7e80c4028f344d8d5e7aca287ce",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "federal_finance_year",
+      "org": "马来西亚 JANM · data.gov.my",
+      "title": "Annual Federal Government Finance",
+      "released": "2026-10-11 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/federal_finance_year",
+      "sha256": "1d6e1872fb500a115fcb1b89bf73508572d15cb13e390817888ca19ae09799b5",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "federal_finance_year_de",
+      "org": "马来西亚 JANM · data.gov.my",
+      "title": "Annual Federal Government Development Expenditure by Function",
+      "released": "2026-10-11 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/federal_finance_year_de",
+      "sha256": "8c668f7f2e3b1441132421e9976e48ffeb0007d941c272a1408ed4f836d82e53",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "federal_finance_year_revenue",
+      "org": "马来西亚 JANM · data.gov.my",
+      "title": "Annual Federal Government Revenue",
+      "released": "2026-10-11 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/federal_finance_year_revenue",
+      "sha256": "f914f5407e34af7fbe0e07c9fe9b85611cf3afb3bffa0363bf40d246a513df63",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "cpi_annual_inflation",
+      "org": "马来西亚 DOSM · data.gov.my",
+      "title": "Annual CPI Inflation by Division (2-digit)",
+      "released": "2026-01-22 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/cpi_annual_inflation",
+      "sha256": "e5ede11f4405f65fad12ffa2f426783800b07593badbb3ad59d907d7ea28aea6",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hh_access_internet",
+      "org": "马来西亚 DOSM · data.gov.my",
+      "title": "Household Access to Internet by State & Strata",
+      "released": "2026-09-30 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/hh_access_internet",
+      "sha256": "28cd0b1d3360453c291be6a8410616799ada2d7bb8feb5cee692ec1010edd38e",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "icths_internet_strata",
+      "org": "马来西亚 DOSM · data.gov.my",
+      "title": "Internet Use by State & Strata",
+      "released": "2026-09-30 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/icths_internet_strata",
+      "sha256": "bf8846b93a91e037d2280a609dd66637252cc99c7830d29ad6971d3995c322ef",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "services_ecommerce",
+      "org": "马来西亚 DOSM · data.gov.my",
+      "title": "Quarterly E-commerce Income",
+      "released": "2026-11-13 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/services_ecommerce",
+      "sha256": "2d83ce09a3e893b152e0b6a95d1617b60091554d65176d744cfe725e4fd270e2",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "fdi_flows",
+      "org": "马来西亚 DOSM · data.gov.my",
+      "title": "Foreign Direct Investment (FDI) Flows",
+      "released": "2026-11-18 数据集更新",
+      "url": "https://data.gov.my/data-catalogue/fdi_flows",
+      "sha256": "dee59c43992b6acefdbddf7d3bb93b4f5188629fcbb3a155a48972135b31679f",
+      "terms": "依据 data.gov.my 原表选取及计算，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "mot",
+      "org": "马来西亚交通部 MOT",
+      "title": "Statistik Pengangkutan Malaysia 2025 / Malaysia Transportation Statistics 2025",
+      "released": "2025 年版，文件时间 2026-08-19",
+      "terms": "据马来西亚交通部 2025 年年鉴摘编。依扉页声明准确记录来源并向该部致谢。",
+      "sha256": "7d6548cb69ee7729a2681570ea588612ec00988fc4dd8f428807018107eaf91f",
+      "url": "https://www.mot.gov.my/en/Statistik%20Tahunan%20Pengangkutan/STATISTIK%20PENGANGKUTAN%20MALAYSIA%202025.pdf"
+    },
+    {
+      "id": "palm2021",
+      "org": "马来西亚棕榈油局 MPOB · Journal of Oil Palm Research",
+      "title": "Oil Palm Economic Performance in Malaysia and R&D Progress in 2021",
+      "released": "2022-06",
+      "terms": "仅摘录公开事实，原文版权归原发布方。",
+      "sha256": "4bdcfbf45626d4484416b70017a2af97a990b38f57e17cd34c4b9e1a468c7874",
+      "url": "https://jopr.mpob.gov.my/files/2022/06/jopr2022v34june-parveez.pdf"
+    },
+    {
+      "id": "palm2023",
+      "org": "马来西亚棕榈油局 MPOB · Journal of Oil Palm Research",
+      "title": "Oil Palm Economic Performance in Malaysia and R&D Progress in 2023",
+      "released": "2024-06",
+      "terms": "仅摘录公开事实，原文版权归原发布方。",
+      "sha256": "e3b4c75442bd16d7f47267f2f602e635bd2994842beb2a0e3777707fd672542c",
+      "url": "https://jopr.mpob.gov.my/files/2024/06/joprv36june-parveez.pdf"
+    },
+    {
+      "id": "palm2025",
+      "org": "马来西亚棕榈油局 MPOB · Journal of Oil Palm Research",
+      "title": "Oil Palm Economic Performance in Malaysia and R&D Progress in 2025",
+      "released": "2026-06",
+      "terms": "仅摘录公开事实，原文版权归原发布方。",
+      "sha256": "130192260d383700d3a527bea00f709cd5831657a0ee0f9241dd852256237d15",
+      "url": "https://jopr.mpob.gov.my/files/2026/06/joprv38june2026-parveez.pdf"
+    },
+    {
+      "id": "fy25",
+      "org": "马来西亚财政部 MOF",
+      "title": "Tinjauan Fiskal 2025 · Statistik Kewangan Awam",
+      "released": "2025 年版，2024-10",
+      "terms": "仅摘录公开事实，原文版权归原发布方。",
+      "sha256": "a8c81d006b21657dfa0565012de125af9baa3774211fb036ab5057661ee365e3",
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2025/hasil/st_kewangan.pdf"
+    },
+    {
+      "id": "fy27",
+      "org": "马来西亚财政部 MOF",
+      "title": "Fiscal Outlook and Federal Government Revenue Estimates 2027",
+      "released": "2027 年版，2026-10",
+      "terms": "仅摘录公开事实，原文版权归原发布方。",
+      "sha256": "a4da5fb9ce75a376c57309bd691a16cbcada10cb67b4b7dde61cd703f1f6a3f9",
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/revenue/fiscal_outlook_2027.pdf"
+    },
+    {
+      "id": "f21",
+      "org": "马来西亚统计局 DOSM",
+      "title": "Special Report on Impact of Floods in Malaysia 2021",
+      "released": "2022-01-28",
+      "terms": "仅摘录公开事实，原文版权归原发布方。",
+      "sha256": "ec092139e44fc5b69f77d3af97d2ee2224a1229df9481637183c927989ba0da4",
+      "url": "https://www.dosm.gov.my/site/downloadrelease?id=special-report-on-impact-of-floods-in-malaysia-2021&lang=English&admin_view="
+    },
+    {
+      "id": "f23",
+      "org": "马来西亚统计局 DOSM",
+      "title": "Special Report on Impact of Floods in Malaysia, 2023",
+      "released": "2024-03-11",
+      "terms": "仅摘录公开事实，原文版权归原发布方。",
+      "sha256": "c23b3d283d92da869495e3d3f54ace521a3abff0d44e317f23f50c5c6fe190bb",
+      "url": "https://www.dosm.gov.my/portal-main/release-content/special-report-on-impact-of-floods-in-malaysia-"
+    },
+    {
+      "id": "f25",
+      "org": "马来西亚统计局 DOSM",
+      "title": "Special Report on Impact of Floods in Malaysia, 2025 · Media Statement",
+      "released": "2026-04-15",
+      "terms": "仅摘录公开事实，原文版权归原发布方。",
+      "sha256": "857a1657cf5251e64b69b9c1a7bc73a1492725fbfa1b4f78689a9fa90a0042bd",
+      "url": "https://www.dosm.gov.my/uploads/content-downloads/file_20260415121023.pdf"
+    },
+    {
+      "id": "ifrc",
+      "org": "红十字会与红新月会国际联合会 IFRC",
+      "title": "Final Report · Malaysia: Floods, MDRMY008",
+      "released": "2022-09-30",
+      "terms": "仅摘录公开事实，原文版权归原发布方。",
+      "sha256": "0fa96c1348328f71d6c9fa7988d675f68448b54e0fa6ddbaf7f8cfec59830379",
+      "url": "https://adore.ifrc.org/Download.aspx?FileId=579767"
+    },
+    {
+      "id": "mtcp",
+      "org": "马来西亚外交部",
+      "title": "Malaysian Technical Cooperation Programme",
+      "released": "官网统计，2026-12-14 查阅",
+      "terms": "仅摘录公开事实，原文版权归原发布方。",
+      "sha256": "777442b324c1641c2e8218c3539fbcbc49196d1e56467c5d833d02c0554edaf1",
+      "url": "https://mtcp.kln.gov.my/"
+    }
+  ],
+  "series": [
+    {
+      "domain": 1,
+      "source": "forest_reserve",
+      "name": "永久森林保留区面积",
+      "unit": "公顷",
+      "locator": "area",
+      "period": "年末",
+      "note": "只含已刊宪的永久森林保留区，未覆盖所有森林。",
+      "kind": "公布值",
+      "values": {
+        "2021": 12387813,
+        "2022": 12365600,
+        "2023": 12376950,
+        "2024": 12389345
+      }
+    },
+    {
+      "domain": 1,
+      "source": "air_pollution",
+      "name": "PM2.5月均浓度年平均",
+      "unit": "微克/立方米",
+      "locator": "pollutant=PM 2.5、concentration · 每年 12 期均值",
+      "period": "自然年",
+      "note": "取环境局发布的 12 个全国月均浓度作等权平均，未按天数或人口加权。",
+      "kind": "月均值的算术平均",
+      "values": {
+        "2021": 12.939,
+        "2022": 12.261,
+        "2023": 15.146,
+        "2024": 14.101
+      }
+    },
+    {
+      "domain": 1,
+      "source": "air_pollution",
+      "name": "PM10月均浓度年平均",
+      "unit": "微克/立方米",
+      "locator": "pollutant=PM 10、concentration · 每年 12 期均值",
+      "period": "自然年",
+      "note": "取环境局发布的 12 个全国月均浓度作等权平均，未按天数或人口加权。",
+      "kind": "月均值的算术平均",
+      "values": {
+        "2021": 20.513,
+        "2022": 19.753,
+        "2023": 23.612,
+        "2024": 22.136
+      }
+    },
+    {
+      "domain": 1,
+      "source": "water_pollution_basin",
+      "name": "按五日生化需氧量判为污染的流域占比",
+      "unit": "%",
+      "locator": "measure=bod5、status=polluted、proportion",
+      "period": "自然年",
+      "note": "分母为当年受监测的流域，不包括轻度污染组。",
+      "kind": "公布值",
+      "values": {
+        "2021": 6.25,
+        "2022": 9.722,
+        "2023": 7.639,
+        "2024": 8.333
+      }
+    },
+    {
+      "domain": 1,
+      "source": "water_pollution_basin",
+      "name": "按氨氮判为污染的流域占比",
+      "unit": "%",
+      "locator": "measure=nh3n、status=polluted、proportion",
+      "period": "自然年",
+      "note": "分母为当年受监测的流域，不包括轻度污染组。",
+      "kind": "公布值",
+      "values": {
+        "2021": 34.028,
+        "2022": 28.472,
+        "2023": 28.472,
+        "2024": 26.389
+      }
+    },
+    {
+      "domain": 1,
+      "source": "water_pollution_basin",
+      "name": "按悬浮物判为污染的流域占比",
+      "unit": "%",
+      "locator": "measure=ss、status=polluted、proportion",
+      "period": "自然年",
+      "note": "分母为当年受监测的流域，不包括轻度污染组。",
+      "kind": "公布值",
+      "values": {
+        "2021": 6.944,
+        "2022": 9.722,
+        "2023": 11.806,
+        "2024": 8.333
+      }
+    },
+    {
+      "domain": 1,
+      "name": "全国油棕种植面积",
+      "unit": "公顷",
+      "period": "年末",
+      "source": "palm2025",
+      "locator": "表 1 · Planted area · Malaysia / Total",
+      "values": {
+        "2021": 5737731,
+        "2022": 5674742,
+        "2023": 5652569,
+        "2024": 5612852,
+        "2025": 5700050
+      },
+      "note": "棕榈油局审定的种植与成熟面积分别统计，分区与全国总数可能相差 1 公顷。",
+      "kind": "公布值",
+      "refs": {
+        "2021": {
+          "source": "palm2021"
+        },
+        "2022": {
+          "source": "palm2023"
+        },
+        "2023": {
+          "source": "palm2023"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "马来半岛油棕种植面积",
+      "unit": "公顷",
+      "period": "年末",
+      "source": "palm2025",
+      "locator": "表 1 · Planted area · Peninsular Malaysia",
+      "values": {
+        "2021": 2607847,
+        "2022": 2544307,
+        "2023": 2518883,
+        "2024": 2504786,
+        "2025": 2543636
+      },
+      "note": "棕榈油局审定的种植与成熟面积分别统计，分区与全国总数可能相差 1 公顷。",
+      "kind": "公布值",
+      "refs": {
+        "2021": {
+          "source": "palm2021"
+        },
+        "2022": {
+          "source": "palm2023"
+        },
+        "2023": {
+          "source": "palm2023"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "沙巴油棕种植面积",
+      "unit": "公顷",
+      "period": "年末",
+      "source": "palm2025",
+      "locator": "表 1 · Planted area · Sabah",
+      "values": {
+        "2021": 1523624,
+        "2022": 1508060,
+        "2023": 1510025,
+        "2024": 1483699,
+        "2025": 1496558
+      },
+      "note": "棕榈油局审定的种植与成熟面积分别统计，分区与全国总数可能相差 1 公顷。",
+      "kind": "公布值",
+      "refs": {
+        "2021": {
+          "source": "palm2021"
+        },
+        "2022": {
+          "source": "palm2023"
+        },
+        "2023": {
+          "source": "palm2023"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "砂拉越油棕种植面积",
+      "unit": "公顷",
+      "period": "年末",
+      "source": "palm2025",
+      "locator": "表 1 · Planted area · Sarawak",
+      "values": {
+        "2021": 1606261,
+        "2022": 1622374,
+        "2023": 1623661,
+        "2024": 1624366,
+        "2025": 1659857
+      },
+      "note": "棕榈油局审定的种植与成熟面积分别统计，分区与全国总数可能相差 1 公顷。",
+      "kind": "公布值",
+      "refs": {
+        "2021": {
+          "source": "palm2021"
+        },
+        "2022": {
+          "source": "palm2023"
+        },
+        "2023": {
+          "source": "palm2023"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "全国成熟油棕面积",
+      "unit": "公顷",
+      "period": "年末",
+      "source": "palm2025",
+      "locator": "表 1 · Matured area · Malaysia / Total",
+      "values": {
+        "2021": 5144180,
+        "2022": 5127290,
+        "2023": 5130172,
+        "2024": 5066524,
+        "2025": 5043478
+      },
+      "note": "棕榈油局审定的种植与成熟面积分别统计，分区与全国总数可能相差 1 公顷。",
+      "kind": "公布值",
+      "refs": {
+        "2021": {
+          "source": "palm2021"
+        },
+        "2022": {
+          "source": "palm2023"
+        },
+        "2023": {
+          "source": "palm2023"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "source": "population_malaysia",
+      "name": "全国人口",
+      "unit": "千人",
+      "locator": "sex=both、age=overall、ethnicity=overall、population",
+      "period": "年中",
+      "note": "全国年中估计，原表记录日期 1 月 1 日代表统计年份。",
+      "kind": "年中估计",
+      "values": {
+        "2021": 32576.3,
+        "2022": 32698.1,
+        "2023": 33401.8,
+        "2024": 34052.1,
+        "2025": 34220.5,
+        "2026": 34389.4
+      }
+    },
+    {
+      "domain": 2,
+      "source": "population_malaysia",
+      "name": "男性人口",
+      "unit": "千人",
+      "locator": "sex=male、age=overall、ethnicity=overall、population",
+      "period": "年中",
+      "note": "全国年中估计，原表记录日期 1 月 1 日代表统计年份。",
+      "kind": "年中估计",
+      "values": {
+        "2021": 17000.5,
+        "2022": 17039.8,
+        "2023": 17472.3,
+        "2024": 17879,
+        "2025": 17949.9,
+        "2026": 18025.2
+      }
+    },
+    {
+      "domain": 2,
+      "source": "population_malaysia",
+      "name": "女性人口",
+      "unit": "千人",
+      "locator": "sex=female、age=overall、ethnicity=overall、population",
+      "period": "年中",
+      "note": "全国年中估计，原表记录日期 1 月 1 日代表统计年份。",
+      "kind": "年中估计",
+      "values": {
+        "2021": 15575.8,
+        "2022": 15658.3,
+        "2023": 15929.5,
+        "2024": 16173.1,
+        "2025": 16270.6,
+        "2026": 16364.2
+      }
+    },
+    {
+      "domain": 2,
+      "source": "population_malaysia",
+      "name": "非公民人口",
+      "unit": "千人",
+      "locator": "sex=both、age=overall、ethnicity=other_noncitizen、population",
+      "period": "年中",
+      "note": "全国年中估计，原表记录日期 1 月 1 日代表统计年份。",
+      "kind": "年中估计",
+      "values": {
+        "2021": 2559.5,
+        "2022": 2500,
+        "2023": 2964.8,
+        "2024": 3396.9,
+        "2025": 3379.8,
+        "2026": 3373.6
+      }
+    },
+    {
+      "domain": 2,
+      "source": "lfs_year",
+      "name": "劳动力人数",
+      "unit": "千人",
+      "locator": "lf",
+      "period": "自然年",
+      "note": "统计局劳动力调查，劳动年龄为 15 至 64 岁。失业率以劳动力为分母。",
+      "kind": "公布值",
+      "values": {
+        "2021": 15532.8,
+        "2022": 15769.7,
+        "2023": 16366.8,
+        "2024": 16903.5,
+        "2025": 17088
+      }
+    },
+    {
+      "domain": 2,
+      "source": "lfs_year",
+      "name": "就业人数",
+      "unit": "千人",
+      "locator": "lf_employed",
+      "period": "自然年",
+      "note": "统计局劳动力调查，劳动年龄为 15 至 64 岁。失业率以劳动力为分母。",
+      "kind": "公布值",
+      "values": {
+        "2021": 14825.2,
+        "2022": 15155.2,
+        "2023": 15813.4,
+        "2024": 16369.4,
+        "2025": 16580.9
+      }
+    },
+    {
+      "domain": 2,
+      "source": "lfs_year",
+      "name": "失业人数",
+      "unit": "千人",
+      "locator": "lf_unemployed",
+      "period": "自然年",
+      "note": "统计局劳动力调查，劳动年龄为 15 至 64 岁。失业率以劳动力为分母。",
+      "kind": "公布值",
+      "values": {
+        "2021": 707.6,
+        "2022": 614.5,
+        "2023": 553.4,
+        "2024": 534.1,
+        "2025": 507.2
+      }
+    },
+    {
+      "domain": 2,
+      "source": "lfs_year",
+      "name": "非劳动力人数",
+      "unit": "千人",
+      "locator": "lf_outside",
+      "period": "自然年",
+      "note": "统计局劳动力调查，劳动年龄为 15 至 64 岁。失业率以劳动力为分母。",
+      "kind": "公布值",
+      "values": {
+        "2021": 7102.3,
+        "2022": 7000.7,
+        "2023": 6997.8,
+        "2024": 7022.4,
+        "2025": 7033.5
+      }
+    },
+    {
+      "domain": 2,
+      "source": "lfs_year",
+      "name": "劳动参与率",
+      "unit": "%",
+      "locator": "p_rate",
+      "period": "自然年",
+      "note": "统计局劳动力调查，劳动年龄为 15 至 64 岁。失业率以劳动力为分母。",
+      "kind": "公布值",
+      "values": {
+        "2021": 68.6,
+        "2022": 69.3,
+        "2023": 70,
+        "2024": 70.6,
+        "2025": 70.8
+      }
+    },
+    {
+      "domain": 2,
+      "source": "lfs_year",
+      "name": "就业人口比",
+      "unit": "%",
+      "locator": "ep_ratio",
+      "period": "自然年",
+      "note": "统计局劳动力调查，劳动年龄为 15 至 64 岁。失业率以劳动力为分母。",
+      "kind": "公布值",
+      "values": {
+        "2021": 65.5,
+        "2022": 66.6,
+        "2023": 67.7,
+        "2024": 68.4,
+        "2025": 68.7
+      }
+    },
+    {
+      "domain": 2,
+      "source": "lfs_year",
+      "name": "失业率",
+      "unit": "%",
+      "locator": "u_rate",
+      "period": "自然年",
+      "note": "统计局劳动力调查，劳动年龄为 15 至 64 岁。失业率以劳动力为分母。",
+      "kind": "公布值",
+      "values": {
+        "2021": 4.6,
+        "2022": 3.9,
+        "2023": 3.4,
+        "2024": 3.2,
+        "2025": 3
+      }
+    },
+    {
+      "domain": 3,
+      "name": "年鉴所列轨道服务客运总量",
+      "unit": "人次",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 2.5 · Grand Total",
+      "values": {
+        "2021": 78476659,
+        "2022": 183801801,
+        "2023": 272050118,
+        "2024": 336699435,
+        "2025": 364778311
+      },
+      "note": "总数覆盖表列轻轨、捷运、单轨、机场铁路和马来亚铁道等服务。按服务统计的乘车人次可能重复计人。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "马来亚铁道城际列车客运量",
+      "unit": "人次",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 2.5 · KTM Intercity",
+      "values": {
+        "2021": 304012,
+        "2022": 2677916,
+        "2023": 4700857,
+        "2024": 4613213,
+        "2025": 4490815
+      },
+      "note": "总数覆盖表列轻轨、捷运、单轨、机场铁路和马来亚铁道等服务。按服务统计的乘车人次可能重复计人。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "马来亚铁道电动列车客运量",
+      "unit": "人次",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 2.5 · KTM ETS",
+      "values": {
+        "2021": 633406,
+        "2022": 3337781,
+        "2023": 4115242,
+        "2024": 4144362,
+        "2025": 4165063
+      },
+      "note": "总数覆盖表列轻轨、捷运、单轨、机场铁路和马来亚铁道等服务。按服务统计的乘车人次可能重复计人。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "马来亚铁道通勤列车客运量",
+      "unit": "人次",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 2.5 · KTM Komuter",
+      "values": {
+        "2021": 5898884,
+        "2022": 14516366,
+        "2023": 18130770,
+        "2024": 18473715,
+        "2025": 16647676
+      },
+      "note": "总数覆盖表列轻轨、捷运、单轨、机场铁路和马来亚铁道等服务。按服务统计的乘车人次可能重复计人。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "马来亚铁道城际客运周转量",
+      "unit": "百万人公里",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 2.1 · KTM Intercity · Passenger KM",
+      "values": {
+        "2021": 47,
+        "2022": 219,
+        "2023": 267,
+        "2024": 262,
+        "2025": 251
+      },
+      "note": "限 KTMB 运营的铁路业务，未外推至其他运营商。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "马来亚铁道电动列车客运周转量",
+      "unit": "百万人公里",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 2.1 · ETS · Passenger KM",
+      "values": {
+        "2021": 177,
+        "2022": 946,
+        "2023": 1204,
+        "2024": 1237,
+        "2025": 1238
+      },
+      "note": "限 KTMB 运营的铁路业务，未外推至其他运营商。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "马来亚铁道通勤客运周转量",
+      "unit": "百万人公里",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 2.1 · KTM Komuter · Passenger KM",
+      "values": {
+        "2021": 188,
+        "2022": 488,
+        "2023": 664,
+        "2024": 744,
+        "2025": 773
+      },
+      "note": "限 KTMB 运营的铁路业务，未外推至其他运营商。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "马来亚铁道货运量",
+      "unit": "千吨",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 2.1 · Freight · Tonnes",
+      "values": {
+        "2021": 4793,
+        "2022": 6014,
+        "2023": 5207,
+        "2024": 6001,
+        "2025": 5767
+      },
+      "note": "限 KTMB 运营的铁路业务，未外推至其他运营商。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "马来亚铁道集装箱运输量",
+      "unit": "标准箱",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 2.1 · Container · TEU",
+      "values": {
+        "2021": 224444,
+        "2022": 324764,
+        "2023": 517426,
+        "2024": 540446,
+        "2025": 432227
+      },
+      "note": "限 KTMB 运营的铁路业务，未外推至其他运营商。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "source": "registrations_type_fuel",
+      "name": "全部机动车登记量",
+      "unit": "辆",
+      "locator": "type=all_types、fuel=all_fuels、registrations · 每年 12 期合计",
+      "period": "自然年",
+      "note": "陆路交通局新登记记录。交易和保有量与登记量的定义不同。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 1192859,
+        "2022": 1522725,
+        "2023": 1533304,
+        "2024": 1570670,
+        "2025": 1629552
+      }
+    },
+    {
+      "domain": 4,
+      "source": "registrations_type_fuel",
+      "name": "前十一月全部机动车登记量",
+      "unit": "辆",
+      "locator": "type=all_types、fuel=all_fuels、registrations · 每年 11 期合计",
+      "period": "1—11 月",
+      "note": "陆路交通局新登记记录。交易和保有量与登记量的定义不同。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 1040692,
+        "2022": 1384613,
+        "2023": 1402476,
+        "2024": 1425739,
+        "2025": 1467462,
+        "2026": 1580986
+      }
+    },
+    {
+      "domain": 4,
+      "source": "registrations_type_fuel",
+      "name": "摩托车登记量",
+      "unit": "辆",
+      "locator": "type=motorcycle、fuel=all_fuels、registrations · 每年 12 期合计",
+      "period": "自然年",
+      "note": "陆路交通局新登记记录。交易和保有量与登记量的定义不同。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 615586,
+        "2022": 719042,
+        "2023": 642864,
+        "2024": 656511,
+        "2025": 704715
+      }
+    },
+    {
+      "domain": 4,
+      "source": "registrations_type_fuel",
+      "name": "汽车登记量",
+      "unit": "辆",
+      "locator": "type=car、fuel=all_fuels、registrations · 每年 12 期合计",
+      "period": "自然年",
+      "note": "陆路交通局新登记记录。交易和保有量与登记量的定义不同。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 530057,
+        "2022": 744762,
+        "2023": 832347,
+        "2024": 856292,
+        "2025": 870327
+      }
+    },
+    {
+      "domain": 4,
+      "source": "registrations_type_fuel",
+      "name": "厢型车登记量",
+      "unit": "辆",
+      "locator": "type=van、fuel=all_fuels、registrations · 每年 12 期合计",
+      "period": "自然年",
+      "note": "陆路交通局新登记记录。交易和保有量与登记量的定义不同。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 3393,
+        "2022": 4639,
+        "2023": 4274,
+        "2024": 3854,
+        "2025": 3443
+      }
+    },
+    {
+      "domain": 4,
+      "source": "registrations_type_fuel",
+      "name": "货车登记量",
+      "unit": "辆",
+      "locator": "type=lorry、fuel=all_fuels、registrations · 每年 12 期合计",
+      "period": "自然年",
+      "note": "陆路交通局新登记记录。交易和保有量与登记量的定义不同。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 21004,
+        "2022": 25197,
+        "2023": 24616,
+        "2024": 24364,
+        "2025": 21699
+      }
+    },
+    {
+      "domain": 4,
+      "source": "registrations_type_fuel",
+      "name": "巴士登记量",
+      "unit": "辆",
+      "locator": "type=bus、fuel=all_fuels、registrations · 每年 12 期合计",
+      "period": "自然年",
+      "note": "陆路交通局新登记记录。交易和保有量与登记量的定义不同。",
+      "kind": "逐月合计",
+      "refs": {
+        "2021": {
+          "kind": "含差额推算",
+          "locator": "2021 年 6 月无巴士行，全部 11,219 辆减其余五类之和得 0，其余月份直接合计。"
+        }
+      },
+      "values": {
+        "2021": 276,
+        "2022": 301,
+        "2023": 529,
+        "2024": 1038,
+        "2025": 1355
+      }
+    },
+    {
+      "domain": 4,
+      "source": "registrations_type_fuel",
+      "name": "其他车辆登记量",
+      "unit": "辆",
+      "locator": "type=other、fuel=all_fuels、registrations · 每年 12 期合计",
+      "period": "自然年",
+      "note": "陆路交通局新登记记录。交易和保有量与登记量的定义不同。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 22543,
+        "2022": 28784,
+        "2023": 28674,
+        "2024": 28611,
+        "2025": 28013
+      }
+    },
+    {
+      "domain": 4,
+      "source": "registrations_type_fuel",
+      "name": "纯电动车登记量",
+      "unit": "辆",
+      "locator": "type=all_types、fuel=electric、registrations · 每年 12 期合计",
+      "period": "自然年",
+      "note": "陆路交通局新登记记录。交易和保有量与登记量的定义不同。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 1058,
+        "2022": 4308,
+        "2023": 15669,
+        "2024": 28048,
+        "2025": 57236
+      }
+    },
+    {
+      "domain": 4,
+      "source": "registrations_type_fuel",
+      "name": "前十一月纯电动车登记量",
+      "unit": "辆",
+      "locator": "type=all_types、fuel=electric、registrations · 每年 11 期合计",
+      "period": "1—11 月",
+      "note": "陆路交通局新登记记录。交易和保有量与登记量的定义不同。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 966,
+        "2022": 3343,
+        "2023": 12452,
+        "2024": 24489,
+        "2025": 47584,
+        "2026": 80218
+      }
+    },
+    {
+      "domain": 4,
+      "source": "registrations_type_fuel",
+      "name": "混合动力车登记量",
+      "unit": "辆",
+      "locator": "type=all_types、fuel=hybrid、registrations · 每年 12 期合计",
+      "period": "自然年",
+      "note": "陆路交通局新登记记录。交易和保有量与登记量的定义不同。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 2776,
+        "2022": 15381,
+        "2023": 22215,
+        "2024": 24526,
+        "2025": 31192
+      }
+    },
+    {
+      "domain": 5,
+      "name": "港口货物总吞吐量",
+      "unit": "千货重吨",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 3.1 · Grand Total · Total",
+      "values": {
+        "2021": 591489,
+        "2022": 567644,
+        "2023": 586565,
+        "2024": 583668,
+        "2025": 608742
+      },
+      "note": "海事局和港口报表按货重吨（FWT）计量。2024 年起表内另列船舶加油项，原总数照录。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "港口出口货物吞吐量",
+      "unit": "千货重吨",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 3.1 · Grand Total · Export",
+      "values": {
+        "2021": 218419,
+        "2022": 215430,
+        "2023": 217797,
+        "2024": 161251,
+        "2025": 159055
+      },
+      "note": "海事局和港口报表按货重吨（FWT）计量。2024 年起表内另列船舶加油项，原总数照录。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "港口进口货物吞吐量",
+      "unit": "千货重吨",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 3.1 · Grand Total · Import",
+      "values": {
+        "2021": 207882,
+        "2022": 205921,
+        "2023": 226469,
+        "2024": 170392,
+        "2025": 175098
+      },
+      "note": "海事局和港口报表按货重吨（FWT）计量。2024 年起表内另列船舶加油项，原总数照录。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "港口转运货物吞吐量",
+      "unit": "千货重吨",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 3.1 · Grand Total · Transshipment",
+      "values": {
+        "2021": 165188,
+        "2022": 146292,
+        "2023": 142298,
+        "2024": 251941,
+        "2025": 271258
+      },
+      "note": "海事局和港口报表按货重吨（FWT）计量。2024 年起表内另列船舶加油项，原总数照录。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "港口集装箱总吞吐量",
+      "unit": "标准箱",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 3.5 · Grand Total · Total",
+      "values": {
+        "2021": 28418874,
+        "2022": 27318733,
+        "2023": 28243627,
+        "2024": 30798477,
+        "2025": 33071584
+      },
+      "note": "按二十英尺标准箱当量计，分项与合计最多相差 1 箱。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "港口出口集装箱吞吐量",
+      "unit": "标准箱",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 3.5 · Grand Total · Export",
+      "values": {
+        "2021": 4597849,
+        "2022": 4798068,
+        "2023": 5157774,
+        "2024": 5652933,
+        "2025": 5583379
+      },
+      "note": "按二十英尺标准箱当量计，分项与合计最多相差 1 箱。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "港口进口集装箱吞吐量",
+      "unit": "标准箱",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 3.5 · Grand Total · Import",
+      "values": {
+        "2021": 4555286,
+        "2022": 4797030,
+        "2023": 5060985,
+        "2024": 5444840,
+        "2025": 5590896
+      },
+      "note": "按二十英尺标准箱当量计，分项与合计最多相差 1 箱。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "港口转运集装箱吞吐量",
+      "unit": "标准箱",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 3.5 · Grand Total · Transshipment",
+      "values": {
+        "2021": 19265740,
+        "2022": 17723636,
+        "2023": 18024868,
+        "2024": 19700704,
+        "2025": 21897310
+      },
+      "note": "按二十英尺标准箱当量计，分项与合计最多相差 1 箱。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "年度到港船舶艘次",
+      "unit": "艘次",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 3.6 · Total · No",
+      "values": {
+        "2021": 47512,
+        "2022": 50641,
+        "2023": 56897,
+        "2024": 60173,
+        "2025": 59438
+      },
+      "note": "按到港次数计，同一船舶可以多次到港。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "全国机场旅客吞吐量",
+      "unit": "人次",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 4.4 · Total",
+      "values": {
+        "2021": 11018808,
+        "2022": 54736086,
+        "2023": 84882826,
+        "2024": 97124674,
+        "2025": 107982367
+      },
+      "note": "不含过境。按交通部原表三个机场分组统计，分组范围不能直接视为州行政边界。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "马来半岛机场旅客吞吐量",
+      "unit": "人次",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 4.4 · Peninsular",
+      "values": {
+        "2021": 7087480,
+        "2022": 38503358,
+        "2023": 64349152,
+        "2024": 75465997,
+        "2025": 83829711
+      },
+      "note": "不含过境。按交通部原表三个机场分组统计，分组范围不能直接视为州行政边界。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "沙巴组机场旅客吞吐量",
+      "unit": "人次",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 4.4 · Sabah",
+      "values": {
+        "2021": 1970499,
+        "2022": 7769222,
+        "2023": 10263396,
+        "2024": 11562640,
+        "2025": 13144865
+      },
+      "note": "不含过境。按交通部原表三个机场分组统计，分组范围不能直接视为州行政边界。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "砂拉越组机场旅客吞吐量",
+      "unit": "人次",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 4.4 · Sarawak",
+      "values": {
+        "2021": 1960829,
+        "2022": 8463506,
+        "2023": 10270278,
+        "2024": 10096037,
+        "2025": 11007791
+      },
+      "note": "不含过境。按交通部原表三个机场分组统计，分组范围不能直接视为州行政边界。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "全国机场航空货运量",
+      "unit": "吨",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 4.6 · Total",
+      "values": {
+        "2021": 1008074,
+        "2022": 1060527,
+        "2023": 928933,
+        "2024": 1073082,
+        "2025": 1130375
+      },
+      "note": "不含过境。按交通部原表三个机场分组统计，分组范围不能直接视为州行政边界。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "马来半岛机场航空货运量",
+      "unit": "吨",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 4.6 · Peninsular",
+      "values": {
+        "2021": 864297,
+        "2022": 903966,
+        "2023": 795806,
+        "2024": 936906,
+        "2025": 1000411
+      },
+      "note": "不含过境。按交通部原表三个机场分组统计，分组范围不能直接视为州行政边界。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "沙巴组机场航空货运量",
+      "unit": "吨",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 4.6 · Sabah",
+      "values": {
+        "2021": 79331,
+        "2022": 93355,
+        "2023": 78455,
+        "2024": 73506,
+        "2025": 73977
+      },
+      "note": "不含过境。按交通部原表三个机场分组统计，分组范围不能直接视为州行政边界。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "砂拉越组机场航空货运量",
+      "unit": "吨",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 4.6 · Sarawak",
+      "values": {
+        "2021": 64446,
+        "2022": 63206,
+        "2023": 54671,
+        "2024": 62669,
+        "2025": 55987
+      },
+      "note": "不含过境。按交通部原表三个机场分组统计，分组范围不能直接视为州行政边界。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "全国机场飞机起降架次",
+      "unit": "架次",
+      "period": "自然年",
+      "source": "mot",
+      "locator": "表 4.10 · Total",
+      "values": {
+        "2021": 244339,
+        "2022": 569014,
+        "2023": 728077,
+        "2024": 789407,
+        "2025": 846956
+      },
+      "note": "按机场记录的飞机起降次数统计。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "source": "electricity_supply",
+      "name": "电力总供应量",
+      "unit": "吉瓦时",
+      "locator": "sector=total、supply · 每年 12 期合计",
+      "period": "自然年",
+      "note": "按月汇总，含马来半岛、沙巴和砂拉越数据。百万千瓦时与吉瓦时等值。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 166850.892,
+        "2022": 176613.007,
+        "2023": 181640.161,
+        "2024": 193738.139,
+        "2025": 193006.676
+      }
+    },
+    {
+      "domain": 7,
+      "source": "electricity_supply",
+      "name": "上半年电力总供应量",
+      "unit": "吉瓦时",
+      "locator": "sector=total、supply · 每年 6 期合计",
+      "period": "上半年",
+      "note": "按月汇总，含马来半岛、沙巴和砂拉越数据。百万千瓦时与吉瓦时等值。",
+      "kind": "逐月合计",
+      "refs": {
+        "2026": {
+          "kind": "初步月值合计"
+        }
+      },
+      "values": {
+        "2021": 82700.219,
+        "2022": 87567.454,
+        "2023": 89143.614,
+        "2024": 96960.954,
+        "2025": 94587.125,
+        "2026": 100381.404
+      }
+    },
+    {
+      "domain": 7,
+      "source": "electricity_supply",
+      "name": "本地电力供应量",
+      "unit": "吉瓦时",
+      "locator": "sector=local、supply · 每年 12 期合计",
+      "period": "自然年",
+      "note": "按月汇总，含马来半岛、沙巴和砂拉越数据。百万千瓦时与吉瓦时等值。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 166817.078,
+        "2022": 176610.083,
+        "2023": 181607.312,
+        "2024": 193681.942,
+        "2025": 192764.308
+      }
+    },
+    {
+      "domain": 7,
+      "source": "electricity_supply",
+      "name": "公共设施供电量",
+      "unit": "吉瓦时",
+      "locator": "sector=local_public、supply · 每年 12 期合计",
+      "period": "自然年",
+      "note": "按月汇总，含马来半岛、沙巴和砂拉越数据。百万千瓦时与吉瓦时等值。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 164604.334,
+        "2022": 174351.145,
+        "2023": 175451.917,
+        "2024": 187397.285,
+        "2025": 186341.388
+      }
+    },
+    {
+      "domain": 7,
+      "source": "electricity_supply",
+      "name": "私人设施供电量",
+      "unit": "吉瓦时",
+      "locator": "sector=local_private、supply · 每年 12 期合计",
+      "period": "自然年",
+      "note": "按月汇总，含马来半岛、沙巴和砂拉越数据。百万千瓦时与吉瓦时等值。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 2212.744,
+        "2022": 2258.938,
+        "2023": 6155.394,
+        "2024": 6284.658,
+        "2025": 6422.92
+      }
+    },
+    {
+      "domain": 7,
+      "source": "electricity_supply",
+      "name": "电力进口量",
+      "unit": "吉瓦时",
+      "locator": "sector=imports、supply · 每年 12 期合计",
+      "period": "自然年",
+      "note": "按月汇总，含马来半岛、沙巴和砂拉越数据。百万千瓦时与吉瓦时等值。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 33.813,
+        "2022": 2.923,
+        "2023": 32.849,
+        "2024": 56.196,
+        "2025": 242.368
+      }
+    },
+    {
+      "domain": 7,
+      "source": "electricity_consumption",
+      "name": "境内用电量",
+      "unit": "吉瓦时",
+      "locator": "sector=local、consumption · 每年 12 期合计",
+      "period": "自然年",
+      "note": "按月汇总，含马来半岛、沙巴和砂拉越数据。百万千瓦时与吉瓦时等值。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 148007.207,
+        "2022": 156039.43,
+        "2023": 166977.79,
+        "2024": 175749.633,
+        "2025": 179379.487
+      }
+    },
+    {
+      "domain": 7,
+      "source": "electricity_consumption",
+      "name": "上半年境内用电量",
+      "unit": "吉瓦时",
+      "locator": "sector=local、consumption · 每年 6 期合计",
+      "period": "上半年",
+      "note": "按月汇总，含马来半岛、沙巴和砂拉越数据。百万千瓦时与吉瓦时等值。",
+      "kind": "逐月合计",
+      "refs": {
+        "2026": {
+          "kind": "初步月值合计"
+        }
+      },
+      "values": {
+        "2021": 73207.59,
+        "2022": 77386.488,
+        "2023": 81767.145,
+        "2024": 88105.263,
+        "2025": 87988.459,
+        "2026": 94090.159
+      }
+    },
+    {
+      "domain": 7,
+      "source": "electricity_consumption",
+      "name": "工商业等用电量",
+      "unit": "吉瓦时",
+      "locator": "sector=local_commercial、consumption · 每年 12 期合计",
+      "period": "自然年",
+      "note": "按月汇总，含马来半岛、沙巴和砂拉越数据。百万千瓦时与吉瓦时等值。工商业口径包括采矿与工业。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 109794.221,
+        "2022": 117794.464,
+        "2023": 126307.101,
+        "2024": 131865.659,
+        "2025": 134970.463
+      }
+    },
+    {
+      "domain": 7,
+      "source": "electricity_consumption",
+      "name": "家庭用电量",
+      "unit": "吉瓦时",
+      "locator": "sector=local_domestic、consumption · 每年 12 期合计",
+      "period": "自然年",
+      "note": "按月汇总，含马来半岛、沙巴和砂拉越数据。百万千瓦时与吉瓦时等值。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 38212.986,
+        "2022": 38244.966,
+        "2023": 40670.689,
+        "2024": 43883.974,
+        "2025": 44409.025
+      }
+    },
+    {
+      "domain": 7,
+      "source": "electricity_consumption",
+      "name": "电力出口量",
+      "unit": "吉瓦时",
+      "locator": "sector=exports、consumption · 每年 12 期合计",
+      "period": "自然年",
+      "note": "按月汇总，含马来半岛、沙巴和砂拉越数据。百万千瓦时与吉瓦时等值。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 974.46,
+        "2022": 815.736,
+        "2023": 893.051,
+        "2024": 917.541,
+        "2025": 914.045
+      }
+    },
+    {
+      "domain": 7,
+      "source": "electricity_consumption",
+      "name": "电力损耗量",
+      "unit": "吉瓦时",
+      "locator": "sector=losses、consumption · 每年 12 期合计",
+      "period": "自然年",
+      "note": "按月汇总，含马来半岛、沙巴和砂拉越数据。百万千瓦时与吉瓦时等值。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 17869.225,
+        "2022": 19757.841,
+        "2023": 13769.32,
+        "2024": 17070.965,
+        "2025": 12713.144
+      }
+    },
+    {
+      "domain": 8,
+      "source": "gdp_annual_real_supply_granular",
+      "name": "油脂食品饮料烟草实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "series=abs、sector=p3.1、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。细分项可包含在上一级行业中。",
+      "kind": "公布值",
+      "values": {
+        "2021": 39271.802,
+        "2022": 41969.228,
+        "2023": 44225.425,
+        "2024": 46706.23,
+        "2025": 50749.981
+      }
+    },
+    {
+      "domain": 8,
+      "source": "gdp_annual_real_supply_granular",
+      "name": "纺织服装皮革实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "series=abs、sector=p3.2、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。细分项可包含在上一级行业中。",
+      "kind": "公布值",
+      "values": {
+        "2021": 5837.443,
+        "2022": 6170.6,
+        "2023": 6244.041,
+        "2024": 6403.625,
+        "2025": 6442.47
+      }
+    },
+    {
+      "domain": 8,
+      "source": "gdp_annual_real_supply_granular",
+      "name": "木材家具纸制品与印刷实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "series=abs、sector=p3.3、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。细分项可包含在上一级行业中。",
+      "kind": "公布值",
+      "values": {
+        "2021": 16728.078,
+        "2022": 17889.119,
+        "2023": 18034.851,
+        "2024": 18857.054,
+        "2025": 19352.421
+      }
+    },
+    {
+      "domain": 8,
+      "source": "gdp_annual_real_supply_granular",
+      "name": "石化橡胶与塑料实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "series=abs、sector=p3.4、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。细分项可包含在上一级行业中。",
+      "kind": "公布值",
+      "values": {
+        "2021": 101787.149,
+        "2022": 102932.234,
+        "2023": 102105.675,
+        "2024": 105416.896,
+        "2025": 105605.742
+      }
+    },
+    {
+      "domain": 8,
+      "source": "gdp_annual_real_supply_granular",
+      "name": "非金属矿物与金属制品实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "series=abs、sector=p3.5、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。细分项可包含在上一级行业中。",
+      "kind": "公布值",
+      "values": {
+        "2021": 34101.752,
+        "2022": 36689.364,
+        "2023": 38583.612,
+        "2024": 41469.891,
+        "2025": 43123.828
+      }
+    },
+    {
+      "domain": 8,
+      "source": "gdp_annual_real_supply_granular",
+      "name": "电气电子与光学产品实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "series=abs、sector=p3.6、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。细分项可包含在上一级行业中。",
+      "kind": "公布值",
+      "values": {
+        "2021": 104744.781,
+        "2022": 119624.67,
+        "2023": 117718.473,
+        "2024": 122567.161,
+        "2025": 133697.917
+      }
+    },
+    {
+      "domain": 8,
+      "source": "gdp_annual_real_supply_granular",
+      "name": "计算机与外围设备实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "series=abs、sector=p3.6.2、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。细分项可包含在上一级行业中。",
+      "kind": "公布值",
+      "values": {
+        "2021": 6406.936,
+        "2022": 6740.427,
+        "2023": 7055.228,
+        "2024": 8043.649,
+        "2025": 8459.832
+      }
+    },
+    {
+      "domain": 8,
+      "source": "gdp_annual_real_supply_granular",
+      "name": "电子元件通信设备与消费电子实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "series=abs、sector=p3.6.4、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。细分项可包含在上一级行业中。",
+      "kind": "公布值",
+      "values": {
+        "2021": 74091.584,
+        "2022": 86501.176,
+        "2023": 83917.577,
+        "2024": 87241.903,
+        "2025": 95857.704
+      }
+    },
+    {
+      "domain": 8,
+      "source": "gdp_annual_real_supply_granular",
+      "name": "运输设备等制造与维修实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "series=abs、sector=p3.7、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。细分项可包含在上一级行业中。",
+      "kind": "公布值",
+      "values": {
+        "2021": 34253.355,
+        "2022": 38950.374,
+        "2023": 39905.038,
+        "2024": 40638.773,
+        "2025": 40390.276
+      }
+    },
+    {
+      "domain": 8,
+      "source": "gdp_annual_real_supply",
+      "name": "制造业实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "sector=p3、series=abs、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。",
+      "kind": "公布值",
+      "values": {
+        "2021": 336724.36,
+        "2022": 364225.592,
+        "2023": 366817.115,
+        "2024": 382059.631,
+        "2025": 399362.634
+      }
+    },
+    {
+      "domain": 9,
+      "source": "gdp_annual_real_supply_granular",
+      "name": "油棕种植实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "series=abs、sector=p1.1.2、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。细分项可包含在上一级行业中。",
+      "kind": "公布值",
+      "values": {
+        "2021": 34788.863,
+        "2022": 36119.774,
+        "2023": 36203.002,
+        "2024": 38062.933,
+        "2025": 39841.885
+      }
+    },
+    {
+      "domain": 9,
+      "source": "gdp_annual_real_supply_granular",
+      "name": "稻谷种植实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "series=abs、sector=p1.1.3、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。细分项可包含在上一级行业中。",
+      "kind": "公布值",
+      "values": {
+        "2021": 2432.606,
+        "2022": 2223.955,
+        "2023": 2164.007,
+        "2024": 2047.046,
+        "2025": 2130.081
+      }
+    },
+    {
+      "domain": 9,
+      "source": "aquaculture_production_species",
+      "name": "淡水养殖产量",
+      "unit": "吨",
+      "locator": "environment=freshwater、species=total、production",
+      "period": "自然年",
+      "note": "渔业局按养殖水体分类，直接使用全品种合计。海藻按湿重统计。",
+      "kind": "公布值",
+      "values": {
+        "2021": 105904.01,
+        "2022": 115868.08,
+        "2023": 113070.59,
+        "2024": 119493.13,
+        "2025": 115107.42
+      }
+    },
+    {
+      "domain": 9,
+      "source": "aquaculture_production_species",
+      "name": "淡水养殖批发产值",
+      "unit": "百万林吉特",
+      "locator": "environment=freshwater、species=total、wholesale_value",
+      "period": "自然年",
+      "note": "渔业局按养殖水体分类，直接使用全品种合计。海藻按湿重统计。",
+      "kind": "公布值",
+      "values": {
+        "2021": 856.355,
+        "2022": 982.03,
+        "2023": 1055.924,
+        "2024": 1101.845,
+        "2025": 1042.03
+      }
+    },
+    {
+      "domain": 9,
+      "source": "aquaculture_production_species",
+      "name": "半咸水与海水养殖产量",
+      "unit": "吨",
+      "locator": "environment=brackishwater、species=total、production",
+      "period": "自然年",
+      "note": "渔业局按养殖水体分类，直接使用全品种合计。海藻按湿重统计。",
+      "kind": "公布值",
+      "values": {
+        "2021": 311283.67,
+        "2022": 457814.19,
+        "2023": 393796.89,
+        "2024": 392367.15,
+        "2025": 385048.12
+      }
+    },
+    {
+      "domain": 9,
+      "source": "aquaculture_production_species",
+      "name": "半咸水与海水养殖批发产值",
+      "unit": "百万林吉特",
+      "locator": "environment=brackishwater、species=total、wholesale_value",
+      "period": "自然年",
+      "note": "渔业局按养殖水体分类，直接使用全品种合计。海藻按湿重统计。",
+      "kind": "公布值",
+      "values": {
+        "2021": 2573.986,
+        "2022": 3035.7,
+        "2023": 3411.618,
+        "2024": 3429.905,
+        "2025": 3371.992
+      }
+    },
+    {
+      "domain": 9,
+      "source": "water_consumption",
+      "name": "家庭日均用水量",
+      "unit": "百万升/日",
+      "locator": "state=Malaysia、sector=domestic、value",
+      "period": "自然年",
+      "note": "全国日均消费量，最后一年为初步统计。",
+      "kind": "公布值",
+      "refs": {
+        "2024": {
+          "kind": "初步统计"
+        }
+      },
+      "values": {
+        "2021": 7540,
+        "2022": 7353,
+        "2023": 7244,
+        "2024": 7534
+      }
+    },
+    {
+      "domain": 9,
+      "source": "water_consumption",
+      "name": "非家庭日均用水量",
+      "unit": "百万升/日",
+      "locator": "state=Malaysia、sector=nondomestic、value",
+      "period": "自然年",
+      "note": "全国日均消费量，最后一年为初步统计。",
+      "kind": "公布值",
+      "refs": {
+        "2024": {
+          "kind": "初步统计"
+        }
+      },
+      "values": {
+        "2021": 4180,
+        "2022": 4553,
+        "2023": 4985,
+        "2024": 5077
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_headline",
+      "name": "商品出口额",
+      "unit": "百万林吉特",
+      "locator": "series=abs、exports · 每年 12 期合计",
+      "period": "自然年",
+      "note": "只含商品贸易。金额按月累加后换算为百万林吉特。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 1241022.093,
+        "2022": 1550009.275,
+        "2023": 1426198.704,
+        "2024": 1509290.554,
+        "2025": 1609391.172
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_headline",
+      "name": "前十月商品出口额",
+      "unit": "百万林吉特",
+      "locator": "series=abs、exports · 每年 10 期合计",
+      "period": "1—10 月",
+      "note": "只含商品贸易。金额按月累加后换算为百万林吉特。",
+      "kind": "逐月合计",
+      "refs": {
+        "2026": {
+          "kind": "含初步月值"
+        }
+      },
+      "values": {
+        "2021": 1003918.875,
+        "2022": 1288709.1,
+        "2023": 1186147.811,
+        "2024": 1244582.554,
+        "2025": 1321066.255,
+        "2026": 1811160.118
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_headline",
+      "name": "本地产品出口额",
+      "unit": "百万林吉特",
+      "locator": "series=abs、exports_domestic · 每年 12 期合计",
+      "period": "自然年",
+      "note": "只含商品贸易。金额按月累加后换算为百万林吉特。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 1012000.923,
+        "2022": 1222034.026,
+        "2023": 1111064.725,
+        "2024": 1216059.572,
+        "2025": 1242585.517
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_headline",
+      "name": "再出口额",
+      "unit": "百万林吉特",
+      "locator": "series=abs、re_exports · 每年 12 期合计",
+      "period": "自然年",
+      "note": "只含商品贸易。金额按月累加后换算为百万林吉特。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 229021.17,
+        "2022": 327975.248,
+        "2023": 315133.98,
+        "2024": 293230.982,
+        "2025": 366805.655
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_headline",
+      "name": "商品进口额",
+      "unit": "百万林吉特",
+      "locator": "series=abs、imports · 每年 12 期合计",
+      "period": "自然年",
+      "note": "只含商品贸易。金额按月累加后换算为百万林吉特。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 987343.974,
+        "2022": 1293811.392,
+        "2023": 1211044.041,
+        "2024": 1370237.48,
+        "2025": 1452558.379
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_headline",
+      "name": "前十月商品进口额",
+      "unit": "百万林吉特",
+      "locator": "series=abs、imports · 每年 10 期合计",
+      "period": "1—10 月",
+      "note": "只含商品贸易。金额按月累加后换算为百万林吉特。",
+      "kind": "逐月合计",
+      "refs": {
+        "2026": {
+          "kind": "含初步月值"
+        }
+      },
+      "values": {
+        "2021": 801011.828,
+        "2022": 1082294.748,
+        "2023": 994912.45,
+        "2024": 1139624.87,
+        "2025": 1192776.853,
+        "2026": 1536350.67
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_headline",
+      "name": "留用进口额",
+      "unit": "百万林吉特",
+      "locator": "series=abs、imports_retained · 每年 12 期合计",
+      "period": "自然年",
+      "note": "只含商品贸易。金额按月累加后换算为百万林吉特。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 758322.804,
+        "2022": 965836.144,
+        "2023": 895910.061,
+        "2024": 1077006.498,
+        "2025": 1085752.724
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_headline",
+      "name": "商品贸易总额",
+      "unit": "百万林吉特",
+      "locator": "series=abs、total · 每年 12 期合计",
+      "period": "自然年",
+      "note": "只含商品贸易。金额按月累加后换算为百万林吉特。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 2228366.067,
+        "2022": 2843820.667,
+        "2023": 2637242.745,
+        "2024": 2879528.034,
+        "2025": 3061949.55
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_headline",
+      "name": "商品贸易余额",
+      "unit": "百万林吉特",
+      "locator": "series=abs、balance · 每年 12 期合计",
+      "period": "自然年",
+      "note": "只含商品贸易。金额按月累加后换算为百万林吉特。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 253678.119,
+        "2022": 256197.882,
+        "2023": 215154.664,
+        "2024": 139053.074,
+        "2025": 156832.793
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_headline",
+      "name": "前十月商品贸易余额",
+      "unit": "百万林吉特",
+      "locator": "series=abs、balance · 每年 10 期合计",
+      "period": "1—10 月",
+      "note": "只含商品贸易。金额按月累加后换算为百万林吉特。",
+      "kind": "逐月合计",
+      "refs": {
+        "2026": {
+          "kind": "含初步月值"
+        }
+      },
+      "values": {
+        "2021": 202907.046,
+        "2022": 206414.352,
+        "2023": 191235.361,
+        "2024": 104957.684,
+        "2025": 128289.402,
+        "2026": 274809.447
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_sitc_1d",
+      "name": "食品与活畜出口额",
+      "unit": "百万林吉特",
+      "locator": "section=0、exports · 每年 12 期合计",
+      "period": "自然年",
+      "note": "SITC 第 0 类。原表字段说明与数值量级不同，已逐月与贸易总表核对后按林吉特换算。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 38694.558,
+        "2022": 44610.211,
+        "2023": 46461.746,
+        "2024": 54456.872,
+        "2025": 58863.552
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_sitc_1d",
+      "name": "食品与活畜进口额",
+      "unit": "百万林吉特",
+      "locator": "section=0、imports · 每年 12 期合计",
+      "period": "自然年",
+      "note": "SITC 第 0 类。原表字段说明与数值量级不同，已逐月与贸易总表核对后按林吉特换算。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 63650.627,
+        "2022": 75621.407,
+        "2023": 78786.622,
+        "2024": 93798.5,
+        "2025": 92770.485
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_sitc_1d",
+      "name": "矿物燃料与润滑油等出口额",
+      "unit": "百万林吉特",
+      "locator": "section=3、exports · 每年 12 期合计",
+      "period": "自然年",
+      "note": "SITC 第 3 类。原表字段说明与数值量级不同，已逐月与贸易总表核对后按林吉特换算。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 154806.106,
+        "2022": 264757.937,
+        "2023": 236033.989,
+        "2024": 218202.561,
+        "2025": 180266.732
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_sitc_1d",
+      "name": "矿物燃料与润滑油等进口额",
+      "unit": "百万林吉特",
+      "locator": "section=3、imports · 每年 12 期合计",
+      "period": "自然年",
+      "note": "SITC 第 3 类。原表字段说明与数值量级不同，已逐月与贸易总表核对后按林吉特换算。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 123644.775,
+        "2022": 241667.518,
+        "2023": 231552.049,
+        "2024": 224004.694,
+        "2025": 174808.491
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_sitc_1d",
+      "name": "机械与运输设备出口额",
+      "unit": "百万林吉特",
+      "locator": "section=7、exports · 每年 12 期合计",
+      "period": "自然年",
+      "note": "SITC 第 7 类。原表字段说明与数值量级不同，已逐月与贸易总表核对后按林吉特换算。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 521788.685,
+        "2022": 672352.328,
+        "2023": 650205.651,
+        "2024": 689196.055,
+        "2025": 808979.84
+      }
+    },
+    {
+      "domain": 10,
+      "source": "trade_sitc_1d",
+      "name": "机械与运输设备进口额",
+      "unit": "百万林吉特",
+      "locator": "section=7、imports · 每年 12 期合计",
+      "period": "自然年",
+      "note": "SITC 第 7 类。原表字段说明与数值量级不同，已逐月与贸易总表核对后按林吉特换算。",
+      "kind": "逐月合计",
+      "values": {
+        "2021": 416772.378,
+        "2022": 533777.516,
+        "2023": 500554.995,
+        "2024": 621751.686,
+        "2025": 747547.738
+      }
+    },
+    {
+      "domain": 11,
+      "source": "gdp_annual_real_supply",
+      "name": "实际国内生产总值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "sector=p0、series=abs、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。",
+      "kind": "公布值",
+      "values": {
+        "2021": 1390881.951,
+        "2022": 1516502.754,
+        "2023": 1570774.181,
+        "2024": 1651872.788,
+        "2025": 1736953.27
+      }
+    },
+    {
+      "domain": 11,
+      "source": "gdp_annual_real_supply",
+      "name": "农业实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "sector=p1、series=abs、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。",
+      "kind": "公布值",
+      "values": {
+        "2021": 98843.235,
+        "2022": 100164.026,
+        "2023": 100573.291,
+        "2024": 104031.29,
+        "2025": 106353.569
+      }
+    },
+    {
+      "domain": 11,
+      "source": "gdp_annual_real_supply",
+      "name": "采矿采石业实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "sector=p2、series=abs、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。",
+      "kind": "公布值",
+      "values": {
+        "2021": 93717.128,
+        "2022": 97003.933,
+        "2023": 97537.292,
+        "2024": 98684.638,
+        "2025": 99258.453
+      }
+    },
+    {
+      "domain": 11,
+      "source": "gdp_annual_real_supply",
+      "name": "建筑业实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "sector=p4、series=abs、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。",
+      "kind": "公布值",
+      "values": {
+        "2021": 50838.937,
+        "2022": 53455.043,
+        "2023": 56616.414,
+        "2024": 66593.712,
+        "2025": 74709.048
+      }
+    },
+    {
+      "domain": 11,
+      "source": "gdp_annual_real_supply",
+      "name": "服务业实际增加值",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "sector=p5、series=abs、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。",
+      "kind": "公布值",
+      "values": {
+        "2021": 795116.297,
+        "2022": 884870.339,
+        "2023": 930840.209,
+        "2024": 980691.211,
+        "2025": 1033979.792
+      }
+    },
+    {
+      "domain": 11,
+      "source": "gdp_annual_real_supply",
+      "name": "实际进口税",
+      "unit": "百万林吉特（2015 年价）",
+      "locator": "sector=p6、series=abs、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。",
+      "kind": "公布值",
+      "values": {
+        "2021": 15641.993,
+        "2022": 16783.821,
+        "2023": 18389.861,
+        "2024": 19812.307,
+        "2025": 23289.773
+      }
+    },
+    {
+      "domain": 11,
+      "source": "gdp_annual_real_supply",
+      "name": "实际GDP同比增速",
+      "unit": "%",
+      "locator": "sector=p0、series=growth_yoy、value",
+      "period": "自然年",
+      "note": "按生产法、2015 年不变价计。行业编号依据统计局 gdp_lookup，2024 和 2025 年可能修订。",
+      "kind": "公布值",
+      "values": {
+        "2021": 3.3,
+        "2022": 9,
+        "2023": 3.6,
+        "2024": 5.2,
+        "2025": 5.2
+      }
+    },
+    {
+      "domain": 11,
+      "source": "gdp_annual_nominal_supply",
+      "name": "名义国内生产总值",
+      "unit": "百万林吉特",
+      "locator": "sector=p0、series=abs、value",
+      "period": "自然年",
+      "note": "统计局生产法现价国内生产总值，2024 和 2025 年可能修订。",
+      "kind": "公布值",
+      "values": {
+        "2021": 1548700.791,
+        "2022": 1794893.14,
+        "2023": 1825325.444,
+        "2024": 1933209.415,
+        "2025": 2025379.14
+      }
+    },
+    {
+      "domain": 11,
+      "source": "gdp_qtr_real",
+      "name": "第三季度实际GDP同比增速",
+      "unit": "%",
+      "locator": "series=growth_yoy、value",
+      "period": "第三季度同比",
+      "note": "原表 7 月 1 日表示该年第三季度，取同比列。",
+      "kind": "公布值",
+      "values": {
+        "2021": -4.2,
+        "2022": 14.6,
+        "2023": 3.1,
+        "2024": 5.5,
+        "2025": 5.3,
+        "2026": 5.5
+      }
+    },
+    {
+      "domain": 11,
+      "source": "cpi_annual_inflation",
+      "name": "全年居民消费价格涨幅",
+      "unit": "%",
+      "locator": "division=overall、inflation",
+      "period": "自然年",
+      "note": "全国消费价格总指数年度涨幅。",
+      "kind": "公布值",
+      "values": {
+        "2021": 2.5,
+        "2022": 3.3,
+        "2023": 2.5,
+        "2024": 1.8,
+        "2025": 1.4
+      }
+    },
+    {
+      "domain": 11,
+      "source": "federal_finance_year",
+      "name": "联邦财政余额",
+      "unit": "百万林吉特",
+      "locator": "category=budget、variable=balance、value",
+      "period": "自然年",
+      "note": "联邦政府财政年度数据。复算余额时扣除经常支出、发展净支出和新冠基金支出。",
+      "kind": "公布值",
+      "values": {
+        "2021": -98740,
+        "2022": -99482,
+        "2023": -91392,
+        "2024": -79166,
+        "2025": -75288
+      }
+    },
+    {
+      "domain": 11,
+      "source": "federal_finance_year",
+      "name": "联邦财政收入",
+      "unit": "百万林吉特",
+      "locator": "category=budget、variable=revenue、value",
+      "period": "自然年",
+      "note": "联邦政府财政年度数据。复算余额时扣除经常支出、发展净支出和新冠基金支出。",
+      "kind": "公布值",
+      "values": {
+        "2021": 233752,
+        "2022": 294357,
+        "2023": 314959,
+        "2024": 324618,
+        "2025": 336069
+      }
+    },
+    {
+      "domain": 11,
+      "source": "federal_finance_year",
+      "name": "联邦经常支出",
+      "unit": "百万林吉特",
+      "locator": "category=budget、variable=spending_oe、value",
+      "period": "自然年",
+      "note": "联邦政府财政年度数据。复算余额时扣除经常支出、发展净支出和新冠基金支出。",
+      "kind": "公布值",
+      "values": {
+        "2021": 231516,
+        "2022": 292693,
+        "2023": 311267,
+        "2024": 321509,
+        "2025": 330776
+      }
+    },
+    {
+      "domain": 11,
+      "source": "federal_finance_year",
+      "name": "联邦发展支出总额",
+      "unit": "百万林吉特",
+      "locator": "category=budget、variable=spending_de_gross、value",
+      "period": "自然年",
+      "note": "联邦政府财政年度数据。复算余额时扣除经常支出、发展净支出和新冠基金支出。",
+      "kind": "公布值",
+      "values": {
+        "2021": 64257,
+        "2022": 71574,
+        "2023": 96091,
+        "2024": 84012,
+        "2025": 81921
+      }
+    },
+    {
+      "domain": 11,
+      "source": "federal_finance_year",
+      "name": "联邦发展支出净额",
+      "unit": "百万林吉特",
+      "locator": "category=budget、variable=spending_de_net、value",
+      "period": "自然年",
+      "note": "联邦政府财政年度数据。复算余额时扣除经常支出、发展净支出和新冠基金支出。",
+      "kind": "公布值",
+      "values": {
+        "2021": 63265,
+        "2022": 70167,
+        "2023": 95084,
+        "2024": 82275,
+        "2025": 80582
+      }
+    },
+    {
+      "domain": 11,
+      "source": "federal_finance_year",
+      "name": "联邦新冠基金支出",
+      "unit": "百万林吉特",
+      "locator": "category=budget、variable=spending_covid19、value",
+      "period": "自然年",
+      "note": "联邦政府财政年度数据。复算余额时扣除经常支出、发展净支出和新冠基金支出。",
+      "kind": "公布值",
+      "values": {
+        "2021": 37711,
+        "2022": 30979,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0
+      }
+    },
+    {
+      "domain": 11,
+      "source": "federal_finance_year_revenue",
+      "name": "联邦直接税",
+      "unit": "百万林吉特",
+      "locator": "category=tax_direct、variable=total、value",
+      "period": "自然年",
+      "note": "联邦政府年度收入分项。",
+      "kind": "公布值",
+      "values": {
+        "2021": 130116,
+        "2022": 153476,
+        "2023": 171336,
+        "2024": 171693,
+        "2025": 180559
+      }
+    },
+    {
+      "domain": 11,
+      "source": "federal_finance_year_revenue",
+      "name": "联邦间接税",
+      "unit": "百万林吉特",
+      "locator": "category=tax_indirect、variable=total、value",
+      "period": "自然年",
+      "note": "联邦政府年度收入分项。",
+      "kind": "公布值",
+      "values": {
+        "2021": 43588,
+        "2022": 55289,
+        "2023": 57849,
+        "2024": 68499,
+        "2025": 79268
+      }
+    },
+    {
+      "domain": 11,
+      "source": "federal_finance_year_revenue",
+      "name": "联邦非税收入",
+      "unit": "百万林吉特",
+      "locator": "category=non_tax、variable=total、value",
+      "period": "自然年",
+      "note": "联邦政府年度收入分项。",
+      "kind": "公布值",
+      "values": {
+        "2021": 51122,
+        "2022": 79609,
+        "2023": 79032,
+        "2024": 70098,
+        "2025": 66898
+      }
+    },
+    {
+      "domain": 11,
+      "source": "federal_finance_year_revenue",
+      "name": "联邦非收入性收款",
+      "unit": "百万林吉特",
+      "locator": "category=non_revenue、variable=total、value",
+      "period": "自然年",
+      "note": "联邦政府年度收入分项。",
+      "kind": "公布值",
+      "values": {
+        "2021": 8927,
+        "2022": 5983,
+        "2023": 6742,
+        "2024": 14328,
+        "2025": 9344
+      }
+    },
+    {
+      "domain": 11,
+      "source": "federal_finance_year_de",
+      "name": "联邦卫生发展支出",
+      "unit": "百万林吉特",
+      "locator": "category=social、function=health、value",
+      "period": "自然年",
+      "note": "联邦发展支出分项，安全类合计含国防与国内安全两项。",
+      "kind": "公布值",
+      "values": {
+        "2021": 8719,
+        "2022": 4412,
+        "2023": 4796,
+        "2024": 5867,
+        "2025": 6068
+      }
+    },
+    {
+      "domain": 11,
+      "source": "federal_finance_year_de",
+      "name": "联邦教育发展支出",
+      "unit": "百万林吉特",
+      "locator": "category=social、function=education、value",
+      "period": "自然年",
+      "note": "联邦发展支出分项，安全类合计含国防与国内安全两项。",
+      "kind": "公布值",
+      "values": {
+        "2021": 8230,
+        "2022": 10029,
+        "2023": 12185,
+        "2024": 12590,
+        "2025": 14115
+      }
+    },
+    {
+      "domain": 11,
+      "source": "federal_finance_year_de",
+      "name": "联邦交通发展支出",
+      "unit": "百万林吉特",
+      "locator": "category=economy、function=transport、value",
+      "period": "自然年",
+      "note": "联邦发展支出分项，安全类合计含国防与国内安全两项。",
+      "kind": "公布值",
+      "values": {
+        "2021": 12988,
+        "2022": 16560,
+        "2023": 17761,
+        "2024": 20466,
+        "2025": 17706
+      }
+    },
+    {
+      "domain": 11,
+      "source": "federal_finance_year_de",
+      "name": "联邦农业发展支出",
+      "unit": "百万林吉特",
+      "locator": "category=economy、function=agriculture、value",
+      "period": "自然年",
+      "note": "联邦发展支出分项，安全类合计含国防与国内安全两项。",
+      "kind": "公布值",
+      "values": {
+        "2021": 2463,
+        "2022": 2548,
+        "2023": 3020,
+        "2024": 2810,
+        "2025": 2804
+      }
+    },
+    {
+      "domain": 11,
+      "source": "federal_finance_year_de",
+      "name": "联邦安全类发展支出",
+      "unit": "百万林吉特",
+      "locator": "category=defence、function=total、value",
+      "period": "自然年",
+      "note": "联邦发展支出分项，安全类合计含国防与国内安全两项。",
+      "kind": "公布值",
+      "values": {
+        "2021": 7498,
+        "2022": 8210,
+        "2023": 11381,
+        "2024": 11576,
+        "2025": 11918
+      }
+    },
+    {
+      "domain": 12,
+      "source": "hh_access_internet",
+      "name": "全国家庭互联网接入率",
+      "unit": "%",
+      "locator": "state=Malaysia、strata=overall、proportion",
+      "period": "自然年",
+      "note": "按全国城乡分组，家庭接入与个人使用有不同分母。",
+      "kind": "公布值",
+      "values": {
+        "2021": 94.9,
+        "2022": 96,
+        "2023": 96.4,
+        "2024": 96.8,
+        "2025": 97.1
+      }
+    },
+    {
+      "domain": 12,
+      "source": "hh_access_internet",
+      "name": "城市家庭互联网接入率",
+      "unit": "%",
+      "locator": "state=Malaysia、strata=urban、proportion",
+      "period": "自然年",
+      "note": "按全国城乡分组，家庭接入与个人使用有不同分母。",
+      "kind": "公布值",
+      "values": {
+        "2021": 96.8,
+        "2022": 98.1,
+        "2023": 98.4,
+        "2024": 98.8,
+        "2025": 99
+      }
+    },
+    {
+      "domain": 12,
+      "source": "hh_access_internet",
+      "name": "农村家庭互联网接入率",
+      "unit": "%",
+      "locator": "state=Malaysia、strata=rural、proportion",
+      "period": "自然年",
+      "note": "按全国城乡分组，家庭接入与个人使用有不同分母。",
+      "kind": "公布值",
+      "values": {
+        "2021": 86.7,
+        "2022": 89.1,
+        "2023": 89.8,
+        "2024": 90.3,
+        "2025": 90.7
+      }
+    },
+    {
+      "domain": 12,
+      "source": "icths_internet_strata",
+      "name": "全国个人互联网使用率",
+      "unit": "%",
+      "locator": "state=Malaysia、strata=overall、proportion",
+      "period": "自然年",
+      "note": "按全国城乡分组，家庭接入与个人使用有不同分母。",
+      "kind": "公布值",
+      "values": {
+        "2021": 96.8,
+        "2022": 97.4,
+        "2023": 97.7,
+        "2024": 98,
+        "2025": 98.3
+      }
+    },
+    {
+      "domain": 12,
+      "source": "icths_internet_strata",
+      "name": "城市个人互联网使用率",
+      "unit": "%",
+      "locator": "state=Malaysia、strata=urban、proportion",
+      "period": "自然年",
+      "note": "按全国城乡分组，家庭接入与个人使用有不同分母。",
+      "kind": "公布值",
+      "values": {
+        "2021": 97.7,
+        "2022": 98.3,
+        "2023": 98.6,
+        "2024": 99,
+        "2025": 99.2
+      }
+    },
+    {
+      "domain": 12,
+      "source": "icths_internet_strata",
+      "name": "农村个人互联网使用率",
+      "unit": "%",
+      "locator": "state=Malaysia、strata=rural、proportion",
+      "period": "自然年",
+      "note": "按全国城乡分组，家庭接入与个人使用有不同分母。",
+      "kind": "公布值",
+      "values": {
+        "2021": 93.5,
+        "2022": 94.5,
+        "2023": 95,
+        "2024": 95.3,
+        "2025": 95.7
+      }
+    },
+    {
+      "domain": 12,
+      "source": "services_ecommerce",
+      "name": "全年电子商务收入",
+      "unit": "百万林吉特",
+      "locator": "income · 每年 4 期合计",
+      "period": "自然年",
+      "note": "统计局机构调查口径，覆盖企业交易，不能直接用作居民网络零售额。",
+      "kind": "四季合计",
+      "values": {
+        "2021": 1114438.31,
+        "2022": 1181587.694,
+        "2023": 1239413.338,
+        "2024": 1288107.569,
+        "2025": 1312296.713
+      }
+    },
+    {
+      "domain": 12,
+      "source": "services_ecommerce",
+      "name": "第三季度电子商务收入",
+      "unit": "百万林吉特",
+      "locator": "income",
+      "period": "第三季度",
+      "note": "统计局机构调查口径，覆盖企业交易，不能直接用作居民网络零售额。",
+      "kind": "公布值",
+      "values": {
+        "2021": 284864.555,
+        "2022": 295046.734,
+        "2023": 311006.081,
+        "2024": 322859.354,
+        "2025": 327173.037,
+        "2026": 335834.249
+      }
+    },
+    {
+      "domain": 13,
+      "name": "联邦国防经常支出",
+      "unit": "百万林吉特",
+      "period": "财政年度",
+      "source": "fy27",
+      "locator": "公共财政统计 表 3.2 · Security › Defence",
+      "values": {
+        "2021": 11054,
+        "2022": 11464,
+        "2023": 12425,
+        "2024": 13055,
+        "2025": 12924,
+        "2026": 13748
+      },
+      "note": "全国联邦财政功能分类，单取国防项，不含国内安全。2026 年为修订估计。",
+      "kind": "实绩",
+      "refs": {
+        "2021": {
+          "source": "fy25"
+        },
+        "2022": {
+          "source": "fy25"
+        },
+        "2026": {
+          "kind": "修订估计"
+        }
+      }
+    },
+    {
+      "domain": 13,
+      "name": "联邦国防发展支出",
+      "unit": "百万林吉特",
+      "period": "财政年度",
+      "source": "fy27",
+      "locator": "公共财政统计 表 3.3 · Security › Defence",
+      "values": {
+        "2021": 4498,
+        "2022": 5063,
+        "2023": 7050,
+        "2024": 7603,
+        "2025": 8448,
+        "2026": 8070
+      },
+      "note": "全国联邦财政功能分类，单取国防项，不含国内安全。2026 年为修订估计。",
+      "kind": "实绩",
+      "refs": {
+        "2021": {
+          "source": "fy25"
+        },
+        "2022": {
+          "source": "fy25"
+        },
+        "2026": {
+          "kind": "修订估计"
+        }
+      }
+    },
+    {
+      "domain": 14,
+      "name": "洪灾直接损失总额",
+      "unit": "百万林吉特",
+      "period": "报告年",
+      "source": "f25",
+      "locator": "第 10 页图 1，2021—2025 年",
+      "values": {
+        "2021": 6112.5,
+        "2022": 1026.5,
+        "2023": 755.4,
+        "2024": 933.4,
+        "2025": 636.9
+      },
+      "note": "统计局调查与部门评估。按其年表归类，2021 年报告覆盖年末及次年初的灾情。",
+      "kind": "公布值"
+    },
+    {
+      "domain": 14,
+      "name": "住宅洪灾损失",
+      "unit": "百万林吉特",
+      "period": "报告年",
+      "source": "f25",
+      "locator": "英文新闻稿首段两年比较 · 住宅",
+      "values": {
+        "2021": 1600,
+        "2022": 157.4,
+        "2023": 168.3,
+        "2024": 372.2,
+        "2025": 183.8
+      },
+      "note": "按报告年归类。2021 年除农业外均由以十亿为单位的约数换算，各项之和可能与总额不符。",
+      "kind": "公布值",
+      "refs": {
+        "2021": {
+          "source": "f21",
+          "locator": "第 2 页 Exhibit 1 · 住宅",
+          "kind": "约数换算"
+        },
+        "2022": {
+          "source": "f23",
+          "locator": "分类损失概述 · 住宅"
+        },
+        "2023": {
+          "source": "f23",
+          "locator": "分类损失概述 · 住宅"
+        }
+      }
+    },
+    {
+      "domain": 14,
+      "name": "车辆洪灾损失",
+      "unit": "百万林吉特",
+      "period": "报告年",
+      "source": "f25",
+      "locator": "英文新闻稿首段两年比较 · 车辆",
+      "values": {
+        "2021": 1000,
+        "2022": 18.8,
+        "2023": 22.3,
+        "2024": 17.3,
+        "2025": 6.8
+      },
+      "note": "按报告年归类。2021 年除农业外均由以十亿为单位的约数换算，各项之和可能与总额不符。",
+      "kind": "公布值",
+      "refs": {
+        "2021": {
+          "source": "f21",
+          "locator": "第 2 页 Exhibit 1 · 车辆",
+          "kind": "约数换算"
+        },
+        "2022": {
+          "source": "f23",
+          "locator": "分类损失概述 · 车辆"
+        },
+        "2023": {
+          "source": "f23",
+          "locator": "分类损失概述 · 车辆"
+        }
+      }
+    },
+    {
+      "domain": 14,
+      "name": "商业场所洪灾损失",
+      "unit": "百万林吉特",
+      "period": "报告年",
+      "source": "f25",
+      "locator": "英文新闻稿首段两年比较 · 商业场所",
+      "values": {
+        "2021": 500,
+        "2022": 50.3,
+        "2023": 53.2,
+        "2024": 54.1,
+        "2025": 13.4
+      },
+      "note": "按报告年归类。2021 年除农业外均由以十亿为单位的约数换算，各项之和可能与总额不符。",
+      "kind": "公布值",
+      "refs": {
+        "2021": {
+          "source": "f21",
+          "locator": "第 2 页 Exhibit 1 · 商业场所",
+          "kind": "约数换算"
+        },
+        "2022": {
+          "source": "f23",
+          "locator": "分类损失概述 · 商业场所"
+        },
+        "2023": {
+          "source": "f23",
+          "locator": "分类损失概述 · 商业场所"
+        }
+      }
+    },
+    {
+      "domain": 14,
+      "name": "制造业洪灾损失",
+      "unit": "百万林吉特",
+      "period": "报告年",
+      "source": "f25",
+      "locator": "英文新闻稿首段两年比较 · 制造业",
+      "values": {
+        "2021": 900,
+        "2022": 8.7,
+        "2023": 10.3,
+        "2024": 1.2,
+        "2025": 0.1
+      },
+      "note": "按报告年归类。2021 年除农业外均由以十亿为单位的约数换算，各项之和可能与总额不符。",
+      "kind": "公布值",
+      "refs": {
+        "2021": {
+          "source": "f21",
+          "locator": "第 2 页 Exhibit 1 · 制造业",
+          "kind": "约数换算"
+        },
+        "2022": {
+          "source": "f23",
+          "locator": "分类损失概述 · 制造业"
+        },
+        "2023": {
+          "source": "f23",
+          "locator": "分类损失概述 · 制造业"
+        }
+      }
+    },
+    {
+      "domain": 14,
+      "name": "农业洪灾损失",
+      "unit": "百万林吉特",
+      "period": "报告年",
+      "source": "f25",
+      "locator": "英文新闻稿首段两年比较 · 农业",
+      "values": {
+        "2021": 90.6,
+        "2022": 154.5,
+        "2023": 120.6,
+        "2024": 185.2,
+        "2025": 52.6
+      },
+      "note": "按报告年归类。2021 年除农业外均由以十亿为单位的约数换算，各项之和可能与总额不符。",
+      "kind": "公布值",
+      "refs": {
+        "2021": {
+          "source": "f21",
+          "locator": "第 2 页 Exhibit 1 · 农业",
+          "kind": "公布值"
+        },
+        "2022": {
+          "source": "f23",
+          "locator": "分类损失概述 · 农业"
+        },
+        "2023": {
+          "source": "f23",
+          "locator": "分类损失概述 · 农业"
+        }
+      }
+    },
+    {
+      "domain": 14,
+      "name": "公共资产及基础设施洪灾损失",
+      "unit": "百万林吉特",
+      "period": "报告年",
+      "source": "f25",
+      "locator": "英文新闻稿首段两年比较 · 公共资产及基础设施",
+      "values": {
+        "2021": 2000,
+        "2022": 636.8,
+        "2023": 380.7,
+        "2024": 303.4,
+        "2025": 380.2
+      },
+      "note": "按报告年归类。2021 年除农业外均由以十亿为单位的约数换算，各项之和可能与总额不符。",
+      "kind": "公布值",
+      "refs": {
+        "2021": {
+          "source": "f21",
+          "locator": "第 2 页 Exhibit 1 · 公共资产及基础设施",
+          "kind": "约数换算"
+        },
+        "2022": {
+          "source": "f23",
+          "locator": "分类损失概述 · 公共资产及基础设施"
+        },
+        "2023": {
+          "source": "f23",
+          "locator": "分类损失概述 · 公共资产及基础设施"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "source": "fdi_flows",
+      "name": "全年外来直接投资流入额",
+      "unit": "十亿林吉特",
+      "locator": "inflow · 每年 4 期合计",
+      "period": "自然年",
+      "note": "按对马直接投资统计，流出指外来直接投资项下反向流量。最近八个季度可修订，与援助分列。",
+      "kind": "四季合计",
+      "values": {
+        "2021": 234.904,
+        "2022": 295.632,
+        "2023": 261.232,
+        "2024": 339.54,
+        "2025": 361.741
+      }
+    },
+    {
+      "domain": 15,
+      "source": "fdi_flows",
+      "name": "上半年外来直接投资流入额",
+      "unit": "十亿林吉特",
+      "locator": "inflow · 每年 2 期合计",
+      "period": "上半年",
+      "note": "按对马直接投资统计，流出指外来直接投资项下反向流量。最近八个季度可修订，与援助分列。",
+      "kind": "前两季合计",
+      "values": {
+        "2021": 85.722,
+        "2022": 156.187,
+        "2023": 114.626,
+        "2024": 144.902,
+        "2025": 166.465,
+        "2026": 220.449
+      }
+    },
+    {
+      "domain": 15,
+      "source": "fdi_flows",
+      "name": "全年外来直接投资流出额",
+      "unit": "十亿林吉特",
+      "locator": "outflow · 每年 4 期合计",
+      "period": "自然年",
+      "note": "按对马直接投资统计，流出指外来直接投资项下反向流量。最近八个季度可修订，与援助分列。",
+      "kind": "四季合计",
+      "values": {
+        "2021": 184.466,
+        "2022": 220.215,
+        "2023": 222.612,
+        "2024": 292.851,
+        "2025": 295.805
+      }
+    },
+    {
+      "domain": 15,
+      "source": "fdi_flows",
+      "name": "上半年外来直接投资流出额",
+      "unit": "十亿林吉特",
+      "locator": "outflow · 每年 2 期合计",
+      "period": "上半年",
+      "note": "按对马直接投资统计，流出指外来直接投资项下反向流量。最近八个季度可修订，与援助分列。",
+      "kind": "前两季合计",
+      "values": {
+        "2021": 65.149,
+        "2022": 110.604,
+        "2023": 103.135,
+        "2024": 132.668,
+        "2025": 138.165,
+        "2026": 190.232
+      }
+    },
+    {
+      "domain": 15,
+      "source": "fdi_flows",
+      "name": "全年外来直接投资净流入额",
+      "unit": "十亿林吉特",
+      "locator": "net · 每年 4 期合计",
+      "period": "自然年",
+      "note": "按对马直接投资统计，流出指外来直接投资项下反向流量。最近八个季度可修订，与援助分列。",
+      "kind": "四季合计",
+      "values": {
+        "2021": 50.438,
+        "2022": 75.417,
+        "2023": 38.619,
+        "2024": 46.689,
+        "2025": 65.936
+      }
+    },
+    {
+      "domain": 15,
+      "source": "fdi_flows",
+      "name": "上半年外来直接投资净流入额",
+      "unit": "十亿林吉特",
+      "locator": "net · 每年 2 期合计",
+      "period": "上半年",
+      "note": "按对马直接投资统计，流出指外来直接投资项下反向流量。最近八个季度可修订，与援助分列。",
+      "kind": "前两季合计",
+      "values": {
+        "2021": 20.573,
+        "2022": 45.583,
+        "2023": 11.491,
+        "2024": 12.234,
+        "2025": 28.3,
+        "2026": 30.217
+      }
+    }
+  ],
+  "sections": [
+    {
+      "domain": 1,
+      "sources": [
+        "palm2021",
+        "palm2023",
+        "palm2025",
+        "forest_reserve",
+        "air_pollution",
+        "water_pollution_basin"
+      ],
+      "text": "2021 至 2025 年，全国油棕种植面积减少 37,681 公顷。马来半岛和沙巴的降幅合计超过 9 万公顷，砂拉越却增加 53,596 公顷。单看 2025 年，种植总面积比上年增加约 1.6%，成熟面积反而少了约 2.3 万公顷。",
+      "limit": "种植面积和永久森林保留区来自不同统计体系，没有地块变化数据可用于判断土地用途转换。全国空气、流域和森林保留区年表仅列至 2024 年。"
+    },
+    {
+      "domain": 2,
+      "sources": [
+        "population_malaysia",
+        "lfs_year"
+      ],
+      "text": "2026 年中总人口估计为 3,438.94 万人，比上年增加 16.89 万人。其中非公民人口减少 0.62 万人。较早的劳动力调查显示，2021 至 2025 年就业人数增加 175.57 万人，劳动参与率从 68.6% 升至 70.8%，失业率从 4.6% 降至 3.0%。",
+      "limit": "人口为年中估计，劳动调查有年龄范围和调查时点限制，两套数据的增减量不能直接互相解释。"
+    },
+    {
+      "domain": 3,
+      "sources": [
+        "mot"
+      ],
+      "text": "交通部所列轨道服务 2025 年运送旅客约 3.65 亿人次，同比增长 8.3%。马来亚铁道通勤列车客运量却由 1,847 万降至 1,665 万人次，客运周转量由 7.44 亿升至 7.73 亿人公里。由两项相除得到的每人次平均距离约从 40 公里增至 46 公里。",
+      "limit": "轨道服务合计含多家运营商。通勤列车周转量经取整，平均距离仅作数量级比较。"
+    },
+    {
+      "domain": 4,
+      "sources": [
+        "registrations_type_fuel"
+      ],
+      "text": "2025 年登记机动车 1,629,552 辆，其中摩托车 704,715 辆、汽车 870,327 辆。2026 年前十一月登记总数较上年同期增加 7.7%，同期纯电动车由 47,584 辆增至 80,218 辆，增幅约 68.6%。",
+      "limit": "车辆类型与燃料类型是交叉分类。纯电动车包括多种车辆，登记量无法代表道路上车辆的存量。2021 年 6 月巴士项按差额推算。"
+    },
+    {
+      "domain": 5,
+      "sources": [
+        "mot"
+      ],
+      "text": "2025 年集装箱吞吐量达到 3,307.16 万标准箱，比上年增长 7.4%。其中转运量为 2,189.73 万标准箱，占 66.2%。出口箱量减少约 7 万标准箱，进口箱量增长约 14.6 万标准箱，新增箱量主要出现在转运业务。",
+      "limit": "港口年度汇总覆盖范围有变，纳闽在 2025 年始单列到港艘次。箱量与货重吨的统计单位不同，转运业务也不能计作本国产品出口。"
+    },
+    {
+      "domain": 6,
+      "sources": [
+        "mot"
+      ],
+      "text": "2025 年全国机场处理旅客 107,982,367 人次，其中半岛机场约 8,383 万、沙巴组约 1,314 万、砂拉越组约 1,101 万。航空货运方面，半岛组突破 100 万吨，砂拉越组由 62,669 吨减至 55,987 吨。",
+      "limit": "保留交通部机场分组。旅客和货物均剔除过境，不能与年鉴中含过境的单年明细表混用。"
+    },
+    {
+      "domain": 7,
+      "sources": [
+        "electricity_supply",
+        "electricity_consumption"
+      ],
+      "text": "2025 年境内用电量增长约 2.1%，其中工商业等用电增加 3,104.8 吉瓦时，占全国境内用电净增量的 85.5%。同年电力总供应量略降，电力损耗由约 17,071 降至 12,713 吉瓦时。初步月值显示，2026 年上半年境内用电同比增长约 6.9%。",
+      "limit": "损耗取原表列值，无法仅凭总表识别计量或技术因素。上半年数据与整年数据分列，2026 年仍可能修订。"
+    },
+    {
+      "domain": 8,
+      "sources": [
+        "gdp_annual_real_supply_granular",
+        "gdp_annual_real_supply",
+        "gdp_lookup"
+      ],
+      "text": "2025 年制造业实际增加值约 3,993.63 亿林吉特，电气、电子与光学产品占 33.5%。这一组的增加值较 2024 年增加约 111.31 亿林吉特，相当于制造业全部净增量的 64.3%。运输设备等制造与维修则略低于上年。",
+      "limit": "按 2015 年价格衡量生产增加值，不能与现价产品销售额混用。部分行业行名的英马语列顺序不同，按生产法代码核对。"
+    },
+    {
+      "domain": 9,
+      "sources": [
+        "aquaculture_production_species",
+        "water_consumption",
+        "gdp_annual_real_supply_granular"
+      ],
+      "text": "2025 年淡水、半咸水与海水养殖产量合计约 50.02 万吨，比上年减少约 2.3%。其中半咸水与海水约占 77%。用水年表显示，2024 年全国家庭与非家庭用水合计日均 126.11 亿升，比上年增加 3.82 亿升。",
+      "limit": "海藻按湿重计算，养殖产量不含捕捞。非家庭用水包含多种行业，不能视作农业灌溉量。用水序列末年为初值。"
+    },
+    {
+      "domain": 10,
+      "sources": [
+        "trade_headline",
+        "trade_sitc_1d"
+      ],
+      "text": "2025 年商品贸易总额超过 3 万亿林吉特，顺差约 1,568.33 亿林吉特。再出口较 2024 年增加约 735.75 亿林吉特，占商品出口净增量的 73.5%。按商品分类，机械与运输设备占当年出口总额的 50.3%。",
+      "limit": "仅含货物贸易。商品分组明细的字段说明与数值量级不符，已核对 2021 年起各月总额。2026 年前十月数据含两个月初值。"
+    },
+    {
+      "domain": 11,
+      "sources": [
+        "gdp_annual_real_supply",
+        "gdp_annual_nominal_supply",
+        "gdp_qtr_real",
+        "cpi_annual_inflation",
+        "federal_finance_year",
+        "federal_finance_year_revenue",
+        "federal_finance_year_de"
+      ],
+      "text": "2025 年实际 GDP 增长 5.2%，全国消费价格涨幅从上年 1.8% 降至 1.4%。联邦财政收入达 3,360.69 亿林吉特，财政赤字由 791.66 亿收窄至 752.88 亿林吉特。2026 年第三季度实际 GDP 同比增长 5.5%。",
+      "limit": "联邦账户未合并州与地方政府。计算财政余额使用发展净支出，行业资金分配则按发展支出总额。季度同比未年化。"
+    },
+    {
+      "domain": 12,
+      "sources": [
+        "hh_access_internet",
+        "icths_internet_strata",
+        "services_ecommerce"
+      ],
+      "text": "2025 年城市家庭互联网接入率为 99%，农村为 90.7%，相差 8.3 个百分点，低于 2021 年的 10.1 个百分点。同年个人使用率的城乡差距仅为 3.5 个百分点。2026 年第三季度电子商务收入约 3,358.34 亿林吉特。",
+      "limit": "家庭接入率与个人使用率分母不同，无法推算使用场所。电子商务收入包含机构交易。"
+    },
+    {
+      "domain": 13,
+      "sources": [
+        "fy25",
+        "fy27",
+        "federal_finance_year_de"
+      ],
+      "text": "财政部按功能列示，2025 年联邦国防经常支出为 129.24 亿林吉特，发展支出为 84.48 亿林吉特，两项合计 213.72 亿林吉特。2026 年合计修订估计为 218.18 亿林吉特，较上年高约 2.1%。",
+      "limit": "安全类发展支出还包括国内安全。2025 年该类合计为 119.18 亿林吉特，不能直接替代国防分项。仅比较全国年度财政统计。"
+    },
+    {
+      "domain": 14,
+      "sources": [
+        "f21",
+        "f23",
+        "f25",
+        "ifrc"
+      ],
+      "text": "2025 年洪灾损失 6.369 亿林吉特，较上年减少 31.8%。分项中，住宅损失下降约 1.88 亿林吉特，公共资产及基础设施损失却上升 0.768 亿林吉特，占全年损失近六成。早期红新月会的灾后调查还能观察受助家庭如何评价现金援助。",
+      "limit": "金额按当期价格统计。2021 年报告包含 2022 年初灾情，分类数经取整。损失金额不足以单独估算恢复年限。"
+    },
+    {
+      "domain": 15,
+      "sources": [
+        "mtcp",
+        "fdi_flows"
+      ],
+      "text": "马来西亚自 1980 年起通过技术合作计划参与南南合作。外交部网站列出 144 个受援国、88 个合作伙伴及约 4 万名校友。另看跨境投资，2025 年外来直接投资净流入约 659.36 亿林吉特，较 2024 年增加约 192.47 亿林吉特。",
+      "limit": "外交部数据为官网累计展示，未给出年度受训人数和援助支出。外来直接投资属于跨境资本流动，不能折为援助金额。"
+    }
+  ],
+  "cases": [
+    {
+      "name": "洪灾后现金援助与家庭回访",
+      "date": "2021 年 12 月至 2022 年 6 月",
+      "text": "马来西亚红新月会在该轮洪灾救助中向 3,088 户家庭提供多用途现金援助，另有 1,750 户收到卫生用品。发放后的问卷显示，约 69% 的受访者提到以援助满足食物需求，只有 46.2% 的受访者认为援助足以覆盖基本需求。",
+      "limit": "各类援助对象可能重合，不能将户数相加。回答来自项目回访，不能代表全国受灾家庭。",
+      "sources": [
+        "f21",
+        "ifrc"
+      ]
+    },
+    {
+      "name": "民航客运与货运恢复节奏",
+      "date": "2019—2025 年",
+      "text": "按交通部年鉴表 4.4，2019 年全国机场处理非过境旅客 109,428,322 人次，2021 年降至 11,018,808 人次，2025 年回到 2019 年的 98.7%。表 4.6 显示，非过境货运量在 2021 年就已超过 2019 年的 942,626 吨，2025 年较基期高约 19.9%。",
+      "limit": "机场人次和货量反映运输活动，无法据此判断航司收入或旅游业就业是否恢复。",
+      "sources": [
+        "mot"
+      ]
+    },
+    {
+      "name": "洪灾损失的构成变化",
+      "date": "2022—2025 年",
+      "text": "2022 年公共资产及基础设施损失 6.368 亿林吉特，2024 年降至 3.034 亿，2025 年回升至 3.802 亿。住宅损失在这三年分别为 1.574 亿、3.722 亿和 1.838 亿林吉特。不同年份，家庭救助和公共设施修复面对的损害规模有所不同。",
+      "limit": "比较的是各年发生的灾损，并非跟踪同一批设施或家庭，不能据此评定重建项目成效。",
+      "sources": [
+        "f23",
+        "f25"
+      ]
+    }
+  ]
+}

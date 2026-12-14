@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地区地图 · 经纬志</title>
+<link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="districts.css">
+</head><body><main id="main" class="district-main">
+<div class="regional-head"><div><div class="eyebrow" id="admCode">地方统计</div><h1 id="admName">地区地图</h1></div>
+<div id="admSearch"></div></div>
+<div class="regional-picks">
+<label>资料类型<select id="var"></select></label>
+<label>年份<select id="stamp"></select></label>
+<label class="wide">选中地区<select id="place" dir="auto"></select></label>
+<button id="exportAdm">导出当前表 ↓</button>
+</div>
+<div class="regional-spread">
+<div class="plot-map"><div class="plot-title"><h2 id="admTitle">正在读取图形…</h2><span id="unit"></span></div>
+<div id="admFrame"><canvas tabindex="0" aria-label="地区分布图。滚动缩放，拖动平移。方向键移动，加减号缩放，Home 复位。亦可使用上方地区菜单。" role="img" id="admCanvas"></canvas>
+<div id="admTip" hidden></div>
+<div class="map-tool"><button id="more" aria-label="放大">＋</button><button id="less" aria-label="缩小">−</button><button id="home" title="重置视角" aria-label="重置视角">↺</button></div>
+<div id="blankMap" class="empty" hidden></div></div>
+<div id="admScale"></div>
+<div class="plot-caption"><span>滚轮或双指缩放 · 拖动平移 · 点击选区</span><div class="area-tools"><button id="coreZoom">主要陆地</button><button id="zoomRegion">定位选区</button><button id="fitAll">全域</button></div></div>
+</div>
+<aside class="card" id="admFacts" aria-label="选中地区资料"></aside></div>
+<section class="region-meta"><div><div class="eyebrow" id="origin"></div><p id="explain"></p><div class="controls" id="districtLinks"></div></div><div class="meta-right" id="match"></div></section>
+<section id="allRegions"><div class="caption"><h2 id="listHeading">地区明细</h2><span class="note" id="results" role="status"></span></div>
+<div class="controls"><input id="seekRegion" type="search" class="grow" placeholder="检索地名、当地写法或代码" aria-label="筛选地区明细">
+<select id="order" aria-label="地区排序"><option value="name">名称排序</option><option value="desc">数值从高到低</option><option value="asc">数值从低到高</option></select></div>
+<div id="regionalTable" class="table" tabindex="0" role="region" aria-label="按地区查阅数值"></div>
+<p class="note" id="tableNote"></p>
+</section>
+<section id="regionalHelp" class="card"><h2>怎样理解这张地图</h2>
+<div class="duo"><div><h3>优先看官方统计的期别</h3><p>同一地区的普查、登记、估计和格网模型可能不同。官方人口沿用各国期别和人口范围，地图按地名、统计代码或组合关系示意。点选一个地区，可读到来源、原表定位和适用范围。</p><p>制图单元来自 Natural Earth，各国行政层级不同，边界采用固定底图，未逐年重绘。面积为 WGS 84 椭球面上的图形面积，可能含内陆水域。</p></div>
+<div><h3>留意灰色和未分配量</h3><p>人口模型用正值格网中心归入多边形，沿海、小岛和边界分歧会造成漏计。图面密度的分母是底图多边形面积。跨期变化仅使用同一版格网和同一边界，不对缺年做插值。</p>
+<p>交通统计为 Natural Earth 公路、铁路概略图线与制图单元相交后的测地长度。灰色表示本层没有可用记录。空白不代表零，线长不表示通行能力。</p></div></div>
+<p><a href="guide.html#gis">图层与数据口径 →</a>　<a href="guide.html#terms">署名和许可 →</a>　<a href="districts.geojson" download>地区 GeoJSON ↓</a>　<a href="resilience.gpkg" download>GeoPackage ↓</a></p>
+</section></main><script src="d3.js"></script><script src="common.js"></script><script src="profiles.js"></script><script src="nations.js"></script><script src="aliases.js"></script><script src="catalog.js"></script><script src="district-data.js"></script><script src="district-shapes.js"></script><script src="districts-ui.js"></script></body></html>

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "year",
+    "org": "哈萨克斯坦国家统计局 Бюро национальной статистики",
+    "title": "Казахстан в 2025 году · Статистический ежегодник Казахстана 2021–2025",
+    "released": "2021–2025 年统计年鉴版本；PDF 未独立确认发布日期",
+    "url": "https://stat.gov.kz/api/iblock/element/348771/file/ru/",
+    "sha256": "bc97d75da1eb2566ba8b57b10e98cdd0b613bce1c25a1a0dc3297254c6d8d188",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "env",
+    "org": "哈萨克斯坦国家统计局 Бюро национальной статистики",
+    "title": "Охрана окружающей среды в Республике Казахстан 2021–2025",
+    "released": "2021–2025 年环境统计版本；PDF 未独立确认发布日期",
+    "url": "https://stat.gov.kz/upload/iblock/550/a2ymijzzymcwo0pxwkudo6trawiowutb/%D0%A1-05-%D0%93%20%28%D1%80%D1%83%D1%81%29%20.pdf",
+    "sha256": "5629c7fb26459ccd7434244a8baf9e80c4873f3c05e4a44166f4bde322f03d5d",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "oct",
+    "org": "哈萨克斯坦国家统计局 Бюро национальной статистики",
+    "title": "Транспорт в Республике Казахстан (январь-октябрь 2026г.)",
+    "released": "2026-11-12",
+    "url": "https://stat.gov.kz/ru/industries/businessstatistics/stat-transport/publications/355050/",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "dec",
+    "org": "哈萨克斯坦国家统计局 Бюро национальной статистики",
+    "title": "Transport in the Republic of Kazakhstan (January-December 2025)",
+    "released": "2026-01-12",
+    "url": "https://stat.gov.kz/en/industries/business-statistics/stat-transport/publications/472263/",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "home",
+    "org": "哈萨克斯坦总理府",
+    "title": "7 393 пострадавших от паводков семей получили новое жилье",
+    "released": "2024-09-06",
+    "url": "https://primeminister.kz/ru/news/7-393-postradavshikh-ot-pavodkov-semey-poluchili-novoe-zhile-29047",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  }
+]

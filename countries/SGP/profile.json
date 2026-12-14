@@ -1,0 +1,3569 @@
+{
+  "id": "SGP",
+  "title": "新加坡",
+  "local": "Republic of Singapore · Republik Singapura",
+  "lead": "2025 年，新加坡集装箱吞吐量增长 8.6%，港口货物总重量却下降 1.1%。信息通信业新增用电相当于全国用电净增量的四分之三，海运服务出口额则在箱量增长的同时回落。",
+  "sources": [
+    {
+      "id": "air",
+      "org": "新加坡民航局 CAAS · SingStat",
+      "title": "Civil Aircraft Arrivals And Departures, Passengers, Air Cargo Tonnage And Mail - Changi Airport, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "cf8a4522da24f79db898d42d2e512c5a4529454138aeca073d6b74445e46332c"
+    },
+    {
+      "id": "water",
+      "org": "新加坡永续发展与环境部、公用事业局 PUB · SingStat",
+      "title": "Water Sales, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_9db4902c7a47357441dac7d2806032a5/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "9fd23db7db41a16ae5d2891afa2c39c38cd8ced2d217fa47a2882c2462418372"
+    },
+    {
+      "id": "gdp",
+      "org": "新加坡统计局 · SingStat",
+      "title": "Gross Domestic Product In Chained (2015) Dollars, By Industry (SSIC 2020), Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_9d1105cafc80c03d6273dcdeb5ad415a/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "77badef55a6cf5334388fee521d453490498b10568c33663cb07d353530da3dd"
+    },
+    {
+      "id": "pop",
+      "org": "新加坡统计局 · SingStat",
+      "title": "Indicators On Population, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_3d227e5d9fdec73f3bcadce671c333a6/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "e0fabe9533d9a1cd0d30a93199d58b1b07135c6577efbfc6f313cd98b34e1d0c"
+    },
+    {
+      "id": "factory",
+      "org": "新加坡经济发展局 EDB · SingStat",
+      "title": "Principal Statistics Of Manufacturing, (Excluding Rubber Processing And Granite Quarrying), Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_65ba1e8e2d67cabd64a49ef8a0c84408/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "2d9cfc7d5585d3be8c67907fdc24e3116928854e813b2d64391871539bee3468"
+    },
+    {
+      "id": "cluster",
+      "org": "新加坡经济发展局 EDB · SingStat",
+      "title": "Principal Statistics Of Manufacturing By Industry Cluster - Value Added, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_5300314b2a47151f85b1786e449e860c/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "bff12e66ec30c282252187f12dc197a9eb605370fdc351f0757b53dc1db72524"
+    },
+    {
+      "id": "climate",
+      "org": "新加坡国家环境局 NEA · SingStat",
+      "title": "Air Temperature And Sunshine, Relative Humidity And Rainfall, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_19c6ce4509e0bddde2062298aa8ce9ab/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "02569d539fdc7288f1198feadab20ff93f1bcb587e94d5d55238d13ac14dc6cf"
+    },
+    {
+      "id": "transit",
+      "org": "新加坡陆路交通管理局 LTA · SingStat",
+      "title": "Public Transport Operation And Ridership, Annual",
+      "released": "2026-12-07 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_ba615ec4cc5d9f5b7800ad82057f36f1/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "8f21723fe7cf547338c15e87ffa4fc91dbc888cc3b441f156624ae9e5df883f1"
+    },
+    {
+      "id": "roads",
+      "org": "新加坡陆路交通管理局 LTA · SingStat",
+      "title": "Public Roads (End Of Period), Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_f73d13943f7a3cc1aca76b18fea75013/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "bfa33b20e7651da9dc7bea4770a2b62e02436a3ac6c650d8ff80342d42809d0c"
+    },
+    {
+      "id": "motor",
+      "org": "新加坡陆路交通管理局 LTA · SingStat",
+      "title": "Motor Vehicle Population By Type Of Vehicle (End Of Period), Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_aa457c0abaacccefd238c31cfed211d9/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "e86ff196b33bbb2043045cc9207cae4cdbd5f9cab7cd966b2fbdaf0e282b7249"
+    },
+    {
+      "id": "port",
+      "org": "新加坡海事及港务管理局 MPA · SingStat",
+      "title": "Sea Cargo And Shipping Statistics, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_6e7db201519a230fed9fcc2e3f6516d8/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "322fa926fe9f4127c633724e0cabebe1b2c188bc6157ecb3c129d5075bb06ba1"
+    },
+    {
+      "id": "power",
+      "org": "新加坡能源市场管理局 EMA · SingStat",
+      "title": "Electricity Generation And Consumption, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_3745e3aa98ff3c4bcfcb8e1f6dffef42/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "66ee69b4e6868931eb6dae45d26d234eccc29e7ff0f2684625b7ebb054279c80"
+    },
+    {
+      "id": "bop",
+      "org": "新加坡统计局 · SingStat",
+      "title": "Singapore's Balance Of Payments, Additional Details Of The Current Account, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_9d1fd10a39a8ac83ea6f05bb5e9d58cb/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "4cfcf64f1292f83c53b8219c77dcc81d6f4af1cf4916e631b6ed93c961ff36cc"
+    },
+    {
+      "id": "opex",
+      "org": "新加坡政府会计署 AGD · SingStat",
+      "title": "Government Operating Expenditure By Sector, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_11f25a62a23dd91abf01ef74f558b0d3/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "5050164c3ae792cb8dcea590ac17ee42b3fdf6e429e30e52c3fbf38fd0c689e6"
+    },
+    {
+      "id": "farms",
+      "org": "新加坡食品局 SFA · SingStat",
+      "title": "Licensed Local Food Farms, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_ba0b5bd3c9de5570bcdc470a883a86c7/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "050f1ca3db6f00878b57ac2b63607f3e3326821210b06201420813a44cdbda34"
+    },
+    {
+      "id": "fire",
+      "org": "新加坡民防部队 SCDF · SingStat",
+      "title": "Fire Occurrences, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_808473a208220960f07a0b064ef16bde/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "267d29a941be6b26b3857116e111f374af4091c1ec86212ea083bd53254f3c11"
+    },
+    {
+      "id": "ems",
+      "org": "新加坡民防部队 SCDF · SingStat",
+      "title": "Emergency Medical Services, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_d0b4ca9fad1c5fee38d7ddfd7303845f/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "a2ce7f9a01c14ce17b9d65b2e353176fa9a813aa81f7717f55feff6b0d02c3a8"
+    },
+    {
+      "id": "tel",
+      "org": "新加坡资讯通信媒体发展局 IMDA · SingStat",
+      "title": "Telecommunications, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_0a5834b2eb7df2d8b75234b0ec566911/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "233df631d3668750bdaf16a3d08d9ebbbd5a743c03aab5355395486f15d3f3f0"
+    },
+    {
+      "id": "dev",
+      "org": "新加坡政府会计署 AGD · SingStat",
+      "title": "Government Development Expenditure By Sector, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_e75f4b407a1ad63011d7d2df2fd4358a/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "3b49f21b1bd55f05d4ba6afe41cd87efebbd6e798e02ea36b2451b42d12eb0c0"
+    },
+    {
+      "id": "food",
+      "org": "新加坡食品局 SFA、国家公园局及原农粮兽医局 · SingStat",
+      "title": "Local Production, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_c02f75e7dd48f2e24f61e007033c28ca/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "cd0f40a3771256875ead5168a9bfa3527581837082ab5b3bd4fc932d90580854"
+    },
+    {
+      "id": "landend",
+      "org": "新加坡土地管理局 SLA · SingStat",
+      "title": "Land Area (As At December), Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_0b2c034da121ef8efc71949af1694b4d/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "2f2518a4649a805e78229ede6b98bf36f728614e4d4305d96fe764f07ac75af7"
+    },
+    {
+      "id": "land",
+      "org": "新加坡土地管理局 SLA · SingStat",
+      "title": "Land Area (As At June), Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_d5472d7368d6547892138f779872bbff/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "3ddabb946d0b8650e14b4757daf9843e607e6e5ad5029f61f3c25152ba07e898"
+    },
+    {
+      "id": "revenue",
+      "org": "新加坡政府会计署 AGD · SingStat",
+      "title": "Government Operating Revenue, Annual",
+      "released": "2026-11-19 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_ded25bc32d6ae32d99e7de7830a7a6fc/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "49e7e529aadb48f99161b9d5e25828b9b0e1972785de7e3d8f9ba9805945f362"
+    },
+    {
+      "id": "q3",
+      "org": "新加坡统计局 · SingStat",
+      "title": "Key Data Of Gross Domestic Product In Chained (2015) Dollars, By Industry (SSIC 2020), Year On Year Growth Rate, Quarterly",
+      "released": "2026-11-24 数据集更新",
+      "url": "https://data.gov.sg/datasets/d_1506368f0e7928ac18e42f84d1c450a3/view",
+      "terms": "据 data.gov.sg 资料摘编，2026-12-14 查阅，适用 Singapore Open Data Licence v1.0 https://data.gov.sg/open-data-licence",
+      "sha256": "70adf7a91fbab69b8c53f8cf67944d32ecd35b3bf4d37427afee90bb078a0f1d"
+    },
+    {
+      "id": "mpa",
+      "org": "新加坡海事及港务管理局 MPA",
+      "title": "Singapore Posts Record Port Performance in 2025 and Develops Future Readiness through Industry Collaborations for 2026",
+      "released": "2026-01-13",
+      "url": "https://www.mpa.gov.sg/media-centre/details/singapore-posts-record-port-performance-in-2025-and-develops-future-readiness-through-industry-collaborations-for-2026",
+      "terms": "仅摘录公开事实，原文版权归发布方。",
+      "sha256": null
+    },
+    {
+      "id": "flood",
+      "org": "新加坡公用事业局 PUB",
+      "title": "About Floods",
+      "released": "2026-09-22 更新",
+      "url": "https://www.pub.gov.sg/Public/KeyInitiatives/Flood-Resilience/About-Floods",
+      "terms": "仅摘录公开事实，原文版权归发布方。",
+      "sha256": null
+    },
+    {
+      "id": "coop",
+      "org": "新加坡外交部",
+      "title": "S Rajaratnam Lecture 2025 by Prime Minister and Minister for Finance Lawrence Wong: “A Safe Harbour in a Turbulent World”",
+      "released": "2025-04-16",
+      "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/s-rajaratnam-lecture-pm-wong-2025-16-apr-2025/",
+      "terms": "仅摘录公开事实，原文版权归发布方。",
+      "sha256": null
+    },
+    {
+      "id": "quake",
+      "org": "新加坡外交部",
+      "title": "Minister for Foreign Affairs Dr Vivian Balakrishnan's participation in the Special Emergency Meeting of ASEAN Foreign Ministers in the Aftermath of the Earthquake in Myanmar and Thailand",
+      "released": "2025-03-30",
+      "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/asean-special-meeting-for-earthquake-in-myanmar-and-thailand-30-mar-2025/",
+      "terms": "仅摘录公开事实，原文版权归发布方。",
+      "sha256": null
+    },
+    {
+      "id": "recover",
+      "org": "新加坡红十字会",
+      "title": "One Year On: Myanmar Earthquake",
+      "released": "2026-04-13",
+      "url": "https://www.redcross.sg/news-and-stories/12-stories/1705-one-year-on-myanmar-earthquake.html",
+      "terms": "仅摘录公开事实，原文版权归发布方。",
+      "sha256": null
+    }
+  ],
+  "sections": [
+    {
+      "domain": 1,
+      "text": "2025 年樟宜站记录到 174 个雨日，比上年少 28 天，全年降水量却从 2,432 毫米增至 2,833.5 毫米。最大单日雨量从 85.4 毫米升至 210.5 毫米。降雨总量和雨日频率呈现了不同的变化。",
+      "limit": "单站记录无法反映全岛雨量分布。土地面积另按六月与十二月分列，2025 年两个时点分别为 736.3 和 744.3 平方公里。",
+      "sources": [
+        "land",
+        "landend",
+        "climate"
+      ]
+    },
+    {
+      "domain": 2,
+      "text": "2026 年 6 月总人口达 6,208,523 人，比上年同期增加 97,348 人，其中非居民增加 70,339 人，占净增量的 72.3%。同期居民年龄中位数升至 43.6 岁，每名 65 岁及以上居民对应的 15 至 64 岁居民由 2021 年的 4.3 人降至 3.4 人。",
+      "limit": "非居民是存量分类，年度差值受身份变更等因素影响。年龄支持比按年龄分组，不能直接表示实际纳税或就业人口。",
+      "sources": [
+        "pop",
+        "land"
+      ]
+    },
+    {
+      "domain": 3,
+      "text": "2024 至 2025 年，城市轨道总长保持在 271.3 公里，其中地铁 242.5 公里、轻轨 28.8 公里。地铁日均客运量从 341.2 万增至 349 万人次，轻轨则由 21 万微降至 20.9 万人次。两种轨道交通合计日均增加 7.7 万人次。",
+      "limit": "年度长度不反映同年各月的运营时间。两类客运量相加后，换乘者可能重复计数。",
+      "sources": [
+        "transit"
+      ]
+    },
+    {
+      "domain": 4,
+      "text": "2021 至 2025 年，私召车由 67,990 辆增至 95,857 辆，出租车从 14,887 辆减至 12,161 辆。两者合计日均行程从 55.3 万增至 62.6 万次。同期公共巴士日均客运量从 300.8 万增至 384.1 万人次。",
+      "limit": "行程数、乘车人次与登记车辆数的统计对象不同。道路按车道公里计，2024 年高速公路分项跳升，原表未给出可区分新增及分类变化的说明。",
+      "sources": [
+        "roads",
+        "motor",
+        "transit"
+      ]
+    },
+    {
+      "domain": 5,
+      "text": "2025 年集装箱吞吐量达 4,466.37 万标准箱，同比增长 8.6%。货物总重量却下降约 1.1%。其中散货减少 914.49 万吨，一般货物增加 212.09 万吨，抵消了部分降幅。",
+      "limit": "箱量受箱型和空重箱构成影响，不能直接换算成吨位。船用燃料销量采用 11 月年表的 5,678.95 万吨，1 月新闻稿曾报 5,677 万吨。",
+      "sources": [
+        "port",
+        "mpa"
+      ]
+    },
+    {
+      "domain": 6,
+      "text": "樟宜机场 2025 年旅客吞吐量为 69,981,737 人次，其中抵达 34,969,230 人次、离港 34,432,145 人次、过境 580,362 人次。与 2024 年相比，航空货运量由 199.49 万吨增至 208.38 万吨，进出口货量均有增加。",
+      "limit": "限樟宜民航业务。抵离、过境人次包含不同出行目的，不能直接当作入境游客数。",
+      "sources": [
+        "air"
+      ]
+    },
+    {
+      "domain": 7,
+      "text": "2025 年全国用电比上年增加 855.9 吉瓦时，信息通信业增加 644.6 吉瓦时，相当于全国净增量的 75.3%。该行业用电占比达到 11.4%，制造业用电只增约 0.08%，家庭用电则减少 111.6 吉瓦时。",
+      "limit": "行业净增加额与全国净增量的比值会受其他行业下降影响。公开表没有拆出数据中心等单独用途。",
+      "sources": [
+        "power"
+      ]
+    },
+    {
+      "domain": 8,
+      "text": "按经济发展局初步估计，2025 年制造业调查增加值约 1,328.14 亿新元，仍低于 2022 年的 1,359.52 亿新元。电子产业贡献当年增加值的 43.2%，其中约八成来自半导体。同期制造业从业人数较 2024 年减少 1,597 人。",
+      "limit": "调查金额按现价计，金额单位在总表与分行业表分别为千新元和百万新元。国民账户的实际增加值另按 2015 年链量列示。",
+      "sources": [
+        "factory",
+        "cluster",
+        "gdp"
+      ]
+    },
+    {
+      "domain": 9,
+      "text": "2024 至 2025 年，持牌蔬菜农场由 113 家减至 102 家，蔬菜产量反而由 16,391 吨回升到 16,591 吨。同期本地海产品增加 312 吨，带壳鸡蛋减少约 3,700 万枚。饮用水销售略降，新生水销量则由 1.483 亿增至 1.538 亿立方米。",
+      "limit": "农场数没有反映经营面积和营业月数。售水量覆盖不同用途，无法据此推算农场用水效率。",
+      "sources": [
+        "farms",
+        "food",
+        "water"
+      ]
+    },
+    {
+      "domain": 10,
+      "text": "2025 年服务出口额较上年增加 184.649 亿新元，其中其他商业服务增加 134.572 亿新元。海运服务出口却减少 81.952 亿新元，与港口集装箱吞吐量增加同时出现。货物和服务贸易均为顺差，经常账户盈余为 1,319.559 亿新元。",
+      "limit": "国际收支以居民与非居民交易为基础，金额受价格等因素影响。港口实物吞吐量包含中转，两套数据不能互推运价。",
+      "sources": [
+        "bop",
+        "port"
+      ]
+    },
+    {
+      "domain": 11,
+      "text": "按年度链量计算，2025 年实际 GDP 较 2024 年增长约 5.0%。2026 年第三季度同比增速为 6.1%，其中制造业增长 8.5%。财政方面，2025 财年经常收入修订估计为 1,308.606 亿新元，税收占 88.5%，交通支出占发展支出的 48.2%。",
+      "limit": "季度增速只与上年同季比较。财年从当年 4 月开始，2025 财年采用修订估计，2026 财年仅为预算。所列科目不足以复算完整财政余额。",
+      "sources": [
+        "gdp",
+        "q3",
+        "revenue",
+        "opex",
+        "dev"
+      ]
+    },
+    {
+      "domain": 12,
+      "text": "2025 年末移动订阅总量比上年减少 18.42 万户，5G 订阅却增加 83.73 万户，达到 316.45 万户，占移动订阅的 32.2%。同期 4G 订阅减少 102.15 万户。住宅有线宽带订阅由 144.65 万户增至 147.06 万户。",
+      "limit": "订阅账户可能一人多号，净增净减无法识别同一用户是否换网。2021 年原表未列 5G 数量，未按零处理。",
+      "sources": [
+        "tel"
+      ]
+    },
+    {
+      "domain": 13,
+      "text": "全国国防经常支出和发展支出合计，2024 财年审计数为 208.102 亿新元，2025 财年修订估计为 234.403 亿新元，2026 财年预算为 249.339 亿新元。后两期相差 14.936 亿新元，按公布金额计算约为 6.4%。",
+      "limit": "只比较国家层级年度财政科目。修订估计和预算仍待决算，金额按当期价格列示。",
+      "sources": [
+        "opex",
+        "dev"
+      ]
+    },
+    {
+      "domain": 14,
+      "text": "2025 年火灾共 2,050 起，比上年多 60 起。其中建筑物火灾增加 139 起，非建筑结构火灾减少 79 起。紧急医疗服务来电共 257,158 次，其中 93.3% 被列为紧急来电。城市防洪另有跨年代的易涝面积指标。",
+      "limit": "来电和事件计数不能直接衡量救助时效或恢复效果。火灾统计自 2019 年起剔除部分轻微事件。",
+      "sources": [
+        "fire",
+        "ems",
+        "flood"
+      ]
+    },
+    {
+      "domain": 15,
+      "text": "新加坡外交部 2025 年 4 月公布，自 1992 年启动的新加坡合作计划已惠及逾 15.5 万名官员，涉及超过 180 个国家、地区及政府间组织。培训之外，政府也曾为缅甸地震民间募捐提供启动资金，后续交付由红十字会另报。",
+      "limit": "合作计划数字为多年累计覆盖面。年度外交事务支出包含多项职能，不能用作发展援助总额。",
+      "sources": [
+        "opex",
+        "dev",
+        "coop",
+        "quake",
+        "recover"
+      ]
+    }
+  ],
+  "series": [
+    {
+      "domain": 1,
+      "name": "六月土地面积",
+      "unit": "平方公里",
+      "period": "6 月末",
+      "kind": "公布值",
+      "source": "land",
+      "locator": "SingStat M890621 · 数据行 1 · Total Land Area",
+      "values": {
+        "2021": 728.6,
+        "2022": 733.2,
+        "2023": 734.4,
+        "2024": 735.6,
+        "2025": 736.3,
+        "2026": 745.1
+      },
+      "note": "据土地管理局地块数据，与人口统计时点相配。"
+    },
+    {
+      "domain": 1,
+      "name": "十二月土地面积",
+      "unit": "平方公里",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "landend",
+      "locator": "SingStat M890151 · 数据行 1 · Total Land Area",
+      "values": {
+        "2021": 733.1,
+        "2022": 734.3,
+        "2023": 735.2,
+        "2024": 735.7,
+        "2025": 744.3
+      },
+      "note": "年末地块统计，同年内可与六月口径不同。"
+    },
+    {
+      "domain": 1,
+      "name": "樟宜日最高气温年均值",
+      "unit": "℃",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "climate",
+      "locator": "SingStat M890191 · 数据行 1 · Air Temperature Means Daily Maximum",
+      "values": {
+        "2021": 31.7,
+        "2022": 31.6,
+        "2023": 31.9,
+        "2024": 32.1,
+        "2025": 31.8
+      },
+      "note": "樟宜指定气候站观测，仅代表该站。"
+    },
+    {
+      "domain": 1,
+      "name": "樟宜日最低气温年均值",
+      "unit": "℃",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "climate",
+      "locator": "SingStat M890191 · 数据行 2 · Air Temperature Means Daily Minimum",
+      "values": {
+        "2021": 25.3,
+        "2022": 25.2,
+        "2023": 25.7,
+        "2024": 25.9,
+        "2025": 25.4
+      },
+      "note": "樟宜指定气候站观测，仅代表该站。"
+    },
+    {
+      "domain": 1,
+      "name": "樟宜年极端最高气温",
+      "unit": "℃",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "climate",
+      "locator": "SingStat M890191 · 数据行 3 · Air Temperature Absolute Extremes Maximum",
+      "values": {
+        "2021": 34.7,
+        "2022": 35.4,
+        "2023": 35,
+        "2024": 35.8,
+        "2025": 35.9
+      },
+      "note": "樟宜指定气候站观测，仅代表该站。"
+    },
+    {
+      "domain": 1,
+      "name": "樟宜年极端最低气温",
+      "unit": "℃",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "climate",
+      "locator": "SingStat M890191 · 数据行 4 · Air Temperature Absolute Extremes Minimum",
+      "values": {
+        "2021": 21.7,
+        "2022": 22.2,
+        "2023": 21.7,
+        "2024": 22.4,
+        "2025": 22.1
+      },
+      "note": "樟宜指定气候站观测，仅代表该站。"
+    },
+    {
+      "domain": 1,
+      "name": "樟宜全年降水量",
+      "unit": "毫米",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "climate",
+      "locator": "SingStat M890191 · 数据行 5 · Total Rainfall",
+      "values": {
+        "2021": 2809.6,
+        "2022": 2207.2,
+        "2023": 2411.2,
+        "2024": 2432,
+        "2025": 2833.5
+      },
+      "note": "樟宜指定气候站观测，仅代表该站。"
+    },
+    {
+      "domain": 1,
+      "name": "樟宜最大单日降水量",
+      "unit": "毫米",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "climate",
+      "locator": "SingStat M890191 · 数据行 6 · Highest Daily Rainfall Total",
+      "values": {
+        "2021": 210.6,
+        "2022": 59.4,
+        "2023": 154.8,
+        "2024": 85.4,
+        "2025": 210.5
+      },
+      "note": "樟宜指定气候站观测，仅代表该站。"
+    },
+    {
+      "domain": 1,
+      "name": "樟宜雨日数",
+      "unit": "天",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "climate",
+      "locator": "SingStat M890191 · 数据行 7 · Number Of Rainy Days",
+      "values": {
+        "2021": 182,
+        "2022": 210,
+        "2023": 180,
+        "2024": 202,
+        "2025": 174
+      },
+      "note": "樟宜指定气候站观测，仅代表该站。"
+    },
+    {
+      "domain": 1,
+      "name": "樟宜日均日照时长",
+      "unit": "小时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "climate",
+      "locator": "SingStat M890191 · 数据行 8 · Bright Sunshine Daily Mean",
+      "values": {
+        "2021": 6.1,
+        "2022": 5.3,
+        "2023": 5.6,
+        "2024": 5.6,
+        "2025": 5.5
+      },
+      "note": "樟宜指定气候站观测，仅代表该站。"
+    },
+    {
+      "domain": 1,
+      "name": "樟宜最低相对湿度",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "climate",
+      "locator": "SingStat M890191 · 数据行 9 · Minimum Relative Humidity",
+      "values": {
+        "2021": 41,
+        "2022": 41,
+        "2023": 37,
+        "2024": 40,
+        "2025": 41
+      },
+      "note": "樟宜指定气候站观测，仅代表该站。"
+    },
+    {
+      "domain": 1,
+      "name": "樟宜全天平均相对湿度",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "climate",
+      "locator": "SingStat M890191 · 数据行 10 · 24 Hours Mean Relative Humidity",
+      "values": {
+        "2021": 78.5,
+        "2022": 78.6,
+        "2023": 77.1,
+        "2024": 77.9,
+        "2025": 81
+      },
+      "note": "樟宜指定气候站观测，仅代表该站。"
+    },
+    {
+      "domain": 2,
+      "name": "人口总数",
+      "unit": "人",
+      "period": "6 月末",
+      "kind": "公布值",
+      "source": "pop",
+      "locator": "SingStat M810001 · 数据行 1 · Total Population",
+      "values": {
+        "2021": 5453566,
+        "2022": 5637022,
+        "2023": 5917648,
+        "2024": 6036860,
+        "2025": 6111175,
+        "2026": 6208523
+      },
+      "note": "居民包括公民与永久居民，总人口还包括非居民。"
+    },
+    {
+      "domain": 2,
+      "name": "居民人数",
+      "unit": "人",
+      "period": "6 月末",
+      "kind": "公布值",
+      "source": "pop",
+      "locator": "SingStat M810001 · 数据行 2 · Resident Population",
+      "values": {
+        "2021": 3986842,
+        "2022": 4073239,
+        "2023": 4149253,
+        "2024": 4180868,
+        "2025": 4204515,
+        "2026": 4231524
+      },
+      "note": "居民包括公民与永久居民，总人口还包括非居民。"
+    },
+    {
+      "domain": 2,
+      "name": "公民人数",
+      "unit": "人",
+      "period": "6 月末",
+      "kind": "公布值",
+      "source": "pop",
+      "locator": "SingStat M810001 · 数据行 3 · Singapore Citizen Population",
+      "values": {
+        "2021": 3498191,
+        "2022": 3553749,
+        "2023": 3610658,
+        "2024": 3635937,
+        "2025": 3660683,
+        "2026": 3684888
+      },
+      "note": "居民包括公民与永久居民，总人口还包括非居民。"
+    },
+    {
+      "domain": 2,
+      "name": "永久居民人数",
+      "unit": "人",
+      "period": "6 月末",
+      "kind": "公布值",
+      "source": "pop",
+      "locator": "SingStat M810001 · 数据行 4 · Permanent Resident Population",
+      "values": {
+        "2021": 488651,
+        "2022": 519490,
+        "2023": 538595,
+        "2024": 544931,
+        "2025": 543832,
+        "2026": 546636
+      },
+      "note": "居民包括公民与永久居民，总人口还包括非居民。"
+    },
+    {
+      "domain": 2,
+      "name": "非居民人数",
+      "unit": "人",
+      "period": "6 月末",
+      "kind": "公布值",
+      "source": "pop",
+      "locator": "SingStat M810001 · 数据行 5 · Non-Resident Population",
+      "values": {
+        "2021": 1466724,
+        "2022": 1563783,
+        "2023": 1768395,
+        "2024": 1855992,
+        "2025": 1906660,
+        "2026": 1976999
+      },
+      "note": "居民包括公民与永久居民，总人口还包括非居民。"
+    },
+    {
+      "domain": 2,
+      "name": "总人口同比增速",
+      "unit": "%",
+      "period": "6 月末同比",
+      "kind": "公布值",
+      "source": "pop",
+      "locator": "SingStat M810001 · 数据行 6 · Total Population Growth",
+      "values": {
+        "2021": -4.1,
+        "2022": 3.4,
+        "2023": 5,
+        "2024": 2,
+        "2025": 1.2,
+        "2026": 1.6
+      },
+      "note": "居民包括公民与永久居民，总人口还包括非居民。"
+    },
+    {
+      "domain": 2,
+      "name": "居民人口同比增速",
+      "unit": "%",
+      "period": "6 月末同比",
+      "kind": "公布值",
+      "source": "pop",
+      "locator": "SingStat M810001 · 数据行 7 · Resident Population Growth",
+      "values": {
+        "2021": -1.4,
+        "2022": 2.2,
+        "2023": 1.9,
+        "2024": 0.8,
+        "2025": 0.6,
+        "2026": 0.6
+      },
+      "note": "居民包括公民与永久居民，总人口还包括非居民。"
+    },
+    {
+      "domain": 2,
+      "name": "总人口密度",
+      "unit": "人/平方公里",
+      "period": "6 月末",
+      "kind": "公布值",
+      "source": "pop",
+      "locator": "SingStat M810001 · 数据行 8 · Population Density",
+      "values": {
+        "2021": 7485,
+        "2022": 7688,
+        "2023": 8058,
+        "2024": 8207,
+        "2025": 8300,
+        "2026": 8332
+      },
+      "note": "按六月土地面积计算，采用统计局公布的整数。"
+    },
+    {
+      "domain": 2,
+      "name": "居民年龄中位数",
+      "unit": "岁",
+      "period": "6 月末",
+      "kind": "公布值",
+      "source": "pop",
+      "locator": "SingStat M810001 · 数据行 10 · Median Age Of Resident Population",
+      "values": {
+        "2021": 41.8,
+        "2022": 42.1,
+        "2023": 42.4,
+        "2024": 42.8,
+        "2025": 43.2,
+        "2026": 43.6
+      },
+      "note": "居民包括公民与永久居民，总人口还包括非居民。"
+    },
+    {
+      "domain": 2,
+      "name": "公民年龄中位数",
+      "unit": "岁",
+      "period": "6 月末",
+      "kind": "公布值",
+      "source": "pop",
+      "locator": "SingStat M810001 · 数据行 11 · Median Age Of Citizen Population",
+      "values": {
+        "2021": 42.5,
+        "2022": 42.8,
+        "2023": 43,
+        "2024": 43.4,
+        "2025": 43.7,
+        "2026": 44.1
+      },
+      "note": "居民包括公民与永久居民，总人口还包括非居民。"
+    },
+    {
+      "domain": 2,
+      "name": "居民老年支持比",
+      "unit": "人/名老人",
+      "period": "6 月末",
+      "kind": "公布值",
+      "source": "pop",
+      "locator": "SingStat M810001 · 数据行 12 · Old-Age Support Ratio: Residents Aged 15-64 Years Per Resident Aged 65 Years & Over",
+      "values": {
+        "2021": 4.3,
+        "2022": 4.1,
+        "2023": 4,
+        "2024": 3.8,
+        "2025": 3.6,
+        "2026": 3.4
+      },
+      "note": "每名年满 65 岁居民对应的 15 至 64 岁居民人数。"
+    },
+    {
+      "domain": 2,
+      "name": "居民总抚养比",
+      "unit": "人/百人",
+      "period": "6 月末",
+      "kind": "公布值",
+      "source": "pop",
+      "locator": "SingStat M810001 · 数据行 13 · Age Dependency Ratio: Residents Aged Under 15 Years And 65 Years & Over Per Hundred Residents Aged 15-64 Years",
+      "values": {
+        "2021": 43.9,
+        "2022": 44.8,
+        "2023": 45.6,
+        "2024": 46.7,
+        "2025": 47.9,
+        "2026": 48.9
+      },
+      "note": "分母为每百名 15 至 64 岁居民。少儿指未满 15 岁者，总抚养比另计年满 65 岁者。"
+    },
+    {
+      "domain": 2,
+      "name": "居民少儿抚养比",
+      "unit": "人/百人",
+      "period": "6 月末",
+      "kind": "公布值",
+      "source": "pop",
+      "locator": "SingStat M810001 · 数据行 14 · Child Dependency Ratio: Residents Aged Under 15 Years Per Hundred Residents Aged 15-64 Years",
+      "values": {
+        "2021": 20.8,
+        "2022": 20.7,
+        "2023": 20.4,
+        "2024": 20.2,
+        "2025": 20.1,
+        "2026": 19.9
+      },
+      "note": "分母为每百名 15 至 64 岁居民。少儿指未满 15 岁者，总抚养比另计年满 65 岁者。"
+    },
+    {
+      "domain": 3,
+      "name": "城市轨道总长",
+      "unit": "公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "transit",
+      "locator": "SingStat M651351 · 数据行 1 · Rail Length",
+      "values": {
+        "2021": 245.3,
+        "2022": 258.5,
+        "2023": 258.5,
+        "2024": 271.3,
+        "2025": 271.3
+      },
+      "note": "LTA 年度城市轨道数据，包括 MRT 地铁和 LRT 轻轨。"
+    },
+    {
+      "domain": 3,
+      "name": "地铁线路长度",
+      "unit": "公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "transit",
+      "locator": "SingStat M651351 · 数据行 2 · Mass Rapid Transit (MRT)",
+      "values": {
+        "2021": 216.5,
+        "2022": 229.7,
+        "2023": 229.7,
+        "2024": 242.5,
+        "2025": 242.5
+      },
+      "note": "LTA 年度城市轨道数据，包括 MRT 地铁和 LRT 轻轨。"
+    },
+    {
+      "domain": 3,
+      "name": "轻轨线路长度",
+      "unit": "公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "transit",
+      "locator": "SingStat M651351 · 数据行 3 · Light Rail Transit (LRT)",
+      "values": {
+        "2021": 28.8,
+        "2022": 28.8,
+        "2023": 28.8,
+        "2024": 28.8,
+        "2025": 28.8
+      },
+      "note": "LTA 年度城市轨道数据，包括 MRT 地铁和 LRT 轻轨。"
+    },
+    {
+      "domain": 3,
+      "name": "地铁日均客运量",
+      "unit": "千人次/日",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "transit",
+      "locator": "SingStat M651351 · 数据行 6 · Average Daily Ridership - MRT",
+      "values": {
+        "2021": 2100,
+        "2022": 2745,
+        "2023": 3243,
+        "2024": 3412,
+        "2025": 3490
+      },
+      "note": "全年日均乘车人次，同一人可能多次出行。"
+    },
+    {
+      "domain": 3,
+      "name": "轻轨日均客运量",
+      "unit": "千人次/日",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "transit",
+      "locator": "SingStat M651351 · 数据行 7 · Average Daily Ridership - LRT",
+      "values": {
+        "2021": 151,
+        "2022": 184,
+        "2023": 202,
+        "2024": 210,
+        "2025": 209
+      },
+      "note": "全年日均乘车人次，同一人可能多次出行。"
+    },
+    {
+      "domain": 4,
+      "name": "公共巴士日均客运量",
+      "unit": "千人次/日",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "transit",
+      "locator": "SingStat M651351 · 数据行 8 · Average Daily Ridership - Public Bus",
+      "values": {
+        "2021": 3008,
+        "2022": 3461,
+        "2023": 3747,
+        "2024": 3837,
+        "2025": 3841
+      },
+      "note": "全年日均乘车人次。"
+    },
+    {
+      "domain": 4,
+      "name": "出租车及私召车日均行程",
+      "unit": "千次/日",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "transit",
+      "locator": "SingStat M651351 · 数据行 9 · Average Daily Trip - Point-To-Point (P2P) Transport (Taxis And Private Hire Cars)",
+      "values": {
+        "2021": 553,
+        "2022": 582,
+        "2023": 606,
+        "2024": 618,
+        "2025": 626
+      },
+      "note": "点对点客运按行程计，一次行程可能有多名乘客。"
+    },
+    {
+      "domain": 4,
+      "name": "公共铺装道路规模",
+      "unit": "车道公里",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "roads",
+      "locator": "SingStat M650321 · 数据行 1 · Total Paved Roads",
+      "values": {
+        "2021": 9554,
+        "2022": 9608,
+        "2023": 9644,
+        "2024": 10191,
+        "2025": 10265
+      },
+      "note": "仅陆路交通管理局养护的公共道路，多车道分别计长。分项与合计最大相差 1 车道公里。"
+    },
+    {
+      "domain": 4,
+      "name": "高速公路规模",
+      "unit": "车道公里",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "roads",
+      "locator": "SingStat M650321 · 数据行 2 · Expressways",
+      "values": {
+        "2021": 1116,
+        "2022": 1122,
+        "2023": 1122,
+        "2024": 1567,
+        "2025": 1567
+      },
+      "note": "仅陆路交通管理局养护的公共道路，多车道分别计长。分项与合计最大相差 1 车道公里。"
+    },
+    {
+      "domain": 4,
+      "name": "干道规模",
+      "unit": "车道公里",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "roads",
+      "locator": "SingStat M650321 · 数据行 3 · Arterial Roads",
+      "values": {
+        "2021": 3359,
+        "2022": 3387,
+        "2023": 3397,
+        "2024": 3456,
+        "2025": 3513
+      },
+      "note": "仅陆路交通管理局养护的公共道路，多车道分别计长。分项与合计最大相差 1 车道公里。"
+    },
+    {
+      "domain": 4,
+      "name": "主要接入道路规模",
+      "unit": "车道公里",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "roads",
+      "locator": "SingStat M650321 · 数据行 4 · Primary Access",
+      "values": {
+        "2021": 1652,
+        "2022": 1674,
+        "2023": 1694,
+        "2024": 1736,
+        "2025": 1751
+      },
+      "note": "仅陆路交通管理局养护的公共道路，多车道分别计长。分项与合计最大相差 1 车道公里。"
+    },
+    {
+      "domain": 4,
+      "name": "地区接入道路规模",
+      "unit": "车道公里",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "roads",
+      "locator": "SingStat M650321 · 数据行 5 · Local Access",
+      "values": {
+        "2021": 3426,
+        "2022": 3426,
+        "2023": 3431,
+        "2024": 3432,
+        "2025": 3434
+      },
+      "note": "仅陆路交通管理局养护的公共道路，多车道分别计长。分项与合计最大相差 1 车道公里。"
+    },
+    {
+      "domain": 4,
+      "name": "机动车保有量",
+      "unit": "辆",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "motor",
+      "locator": "SingStat M650391 · 数据行 1 · Total",
+      "values": {
+        "2021": 988755,
+        "2022": 995746,
+        "2023": 996732,
+        "2024": 1007094,
+        "2025": 1012023
+      },
+      "note": "包括获豁免车辆配额或税费的车辆。"
+    },
+    {
+      "domain": 4,
+      "name": "私人及公司汽车保有量",
+      "unit": "辆",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "motor",
+      "locator": "SingStat M650391 · 数据行 2 · Private & Company Cars",
+      "values": {
+        "2021": 579369,
+        "2022": 580332,
+        "2023": 572014,
+        "2024": 569956,
+        "2025": 566584
+      },
+      "note": "包括获豁免车辆配额或税费的车辆。"
+    },
+    {
+      "domain": 4,
+      "name": "私召车保有量",
+      "unit": "辆",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "motor",
+      "locator": "SingStat M650391 · 数据行 3 · Private Hire Cars",
+      "values": {
+        "2021": 67990,
+        "2022": 72632,
+        "2023": 81754,
+        "2024": 90383,
+        "2025": 95857
+      },
+      "note": "包括获豁免车辆配额或税费的车辆。"
+    },
+    {
+      "domain": 4,
+      "name": "出租车保有量",
+      "unit": "辆",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "motor",
+      "locator": "SingStat M650391 · 数据行 4 · Taxis",
+      "values": {
+        "2021": 14887,
+        "2022": 14084,
+        "2023": 13620,
+        "2024": 13117,
+        "2025": 12161
+      },
+      "note": "包括获豁免车辆配额或税费的车辆。"
+    },
+    {
+      "domain": 4,
+      "name": "巴士保有量",
+      "unit": "辆",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "motor",
+      "locator": "SingStat M650391 · 数据行 5 · Buses",
+      "values": {
+        "2021": 18846,
+        "2022": 18239,
+        "2023": 18249,
+        "2024": 18698,
+        "2025": 18788
+      },
+      "note": "包括获豁免车辆配额或税费的车辆。"
+    },
+    {
+      "domain": 4,
+      "name": "摩托及踏板车保有量",
+      "unit": "辆",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "motor",
+      "locator": "SingStat M650391 · 数据行 6 · Motorcycles & Scooters",
+      "values": {
+        "2021": 142229,
+        "2022": 143092,
+        "2023": 143992,
+        "2024": 147883,
+        "2025": 152101
+      },
+      "note": "包括获豁免车辆配额或税费的车辆。"
+    },
+    {
+      "domain": 4,
+      "name": "货车及其他车辆保有量",
+      "unit": "辆",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "motor",
+      "locator": "SingStat M650391 · 数据行 7 · Goods & Other Vehicles",
+      "values": {
+        "2021": 165434,
+        "2022": 167367,
+        "2023": 167103,
+        "2024": 167057,
+        "2025": 166532
+      },
+      "note": "包括获豁免车辆配额或税费的车辆。"
+    },
+    {
+      "domain": 5,
+      "name": "港口货物总吞吐量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "port",
+      "locator": "SingStat M650381 · 数据行 1 · Total Cargo",
+      "values": {
+        "2021": 599642.7,
+        "2022": 578220.7,
+        "2023": 592008.9,
+        "2024": 622912.1,
+        "2025": 615888
+      },
+      "note": "MPA 港口货量按重量计，一般货物与散货构成合计。"
+    },
+    {
+      "domain": 5,
+      "name": "港口一般货物吞吐量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "port",
+      "locator": "SingStat M650381 · 数据行 2 · Cargo (General)",
+      "values": {
+        "2021": 385317.1,
+        "2022": 367104.9,
+        "2023": 377456.6,
+        "2024": 396628.3,
+        "2025": 398749.2
+      },
+      "note": "MPA 港口货量按重量计，一般货物与散货构成合计。"
+    },
+    {
+      "domain": 5,
+      "name": "港口散货吞吐量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "port",
+      "locator": "SingStat M650381 · 数据行 3 · Cargo (Bulk)",
+      "values": {
+        "2021": 214325.6,
+        "2022": 211115.9,
+        "2023": 214552.3,
+        "2024": 226283.7,
+        "2025": 217138.8
+      },
+      "note": "MPA 港口货量按重量计，一般货物与散货构成合计。"
+    },
+    {
+      "domain": 5,
+      "name": "港口集装箱吞吐量",
+      "unit": "千标准箱",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "port",
+      "locator": "SingStat M650381 · 数据行 4 · Total Container Throughput",
+      "values": {
+        "2021": 37571.2,
+        "2022": 37289.6,
+        "2023": 39012.9,
+        "2024": 41124.1,
+        "2025": 44663.7
+      },
+      "note": "按二十英尺标准箱当量（TEU）计。"
+    },
+    {
+      "domain": 5,
+      "name": "船用燃料销量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "port",
+      "locator": "SingStat M650381 · 数据行 5 · Bunker Sales",
+      "values": {
+        "2021": 50040,
+        "2022": 47896.6,
+        "2023": 51824,
+        "2024": 54920.6,
+        "2025": 56789.5
+      },
+      "note": "取 2026 年 11 月年表，2026 年 1 月新闻稿数字略有不同。"
+    },
+    {
+      "domain": 5,
+      "name": "新加坡船籍登记船舶数",
+      "unit": "艘",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "port",
+      "locator": "SingStat M650381 · 数据行 6 · Singapore Registry Of Ships (End Of Period) - Number",
+      "values": {
+        "2021": 4090,
+        "2022": 4023,
+        "2023": 3976,
+        "2024": 3966,
+        "2025": 4372
+      },
+      "note": "按船籍统计，区别于到港艘次。"
+    },
+    {
+      "domain": 5,
+      "name": "新加坡船籍登记总吨位",
+      "unit": "千总吨",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "port",
+      "locator": "SingStat M650381 · 数据行 7 · Singapore Registry Of Ships (End Of Period) - '000 GT",
+      "values": {
+        "2021": 92336,
+        "2022": 95472,
+        "2023": 99557,
+        "2024": 108017,
+        "2025": 137458
+      },
+      "note": "GT 为船舶总吨，反映船舶容积，与货物吨数不同。"
+    },
+    {
+      "domain": 6,
+      "name": "樟宜民航起降架次",
+      "unit": "架次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "air",
+      "locator": "SingStat M650601 · 数据行 1 · Total Aircraft Arrivals And Departures",
+      "values": {
+        "2021": 108892,
+        "2022": 218668,
+        "2023": 328292,
+        "2024": 365983,
+        "2025": 373961
+      },
+      "note": "樟宜机场民航统计，覆盖各类航班服务。"
+    },
+    {
+      "domain": 6,
+      "name": "樟宜民航抵达架次",
+      "unit": "架次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "air",
+      "locator": "SingStat M650601 · 数据行 2 · Aircraft Arrivals",
+      "values": {
+        "2021": 54387,
+        "2022": 109246,
+        "2023": 164124,
+        "2024": 182951,
+        "2025": 186942
+      },
+      "note": "樟宜机场民航统计，覆盖各类航班服务。"
+    },
+    {
+      "domain": 6,
+      "name": "樟宜民航离港架次",
+      "unit": "架次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "air",
+      "locator": "SingStat M650601 · 数据行 3 · Aircraft Departures",
+      "values": {
+        "2021": 54505,
+        "2022": 109422,
+        "2023": 164168,
+        "2024": 183032,
+        "2025": 187019
+      },
+      "note": "樟宜机场民航统计，覆盖各类航班服务。"
+    },
+    {
+      "domain": 6,
+      "name": "樟宜旅客吞吐量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "air",
+      "locator": "SingStat M650601 · 数据行 4 · Total Passengers",
+      "values": {
+        "2021": 3052925,
+        "2022": 32202122,
+        "2023": 58946083,
+        "2024": 67650201,
+        "2025": 69981737
+      },
+      "note": "樟宜机场民航统计，覆盖各类航班服务。旅客总量含到达、离港和过境三项。"
+    },
+    {
+      "domain": 6,
+      "name": "樟宜抵达旅客量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "air",
+      "locator": "SingStat M650601 · 数据行 5 · Passengers Arriving",
+      "values": {
+        "2021": 1447837,
+        "2022": 16106323,
+        "2023": 29464610,
+        "2024": 33874978,
+        "2025": 34969230
+      },
+      "note": "樟宜机场民航统计，覆盖各类航班服务。旅客总量含到达、离港和过境三项。"
+    },
+    {
+      "domain": 6,
+      "name": "樟宜离港旅客量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "air",
+      "locator": "SingStat M650601 · 数据行 6 · Passengers Departing",
+      "values": {
+        "2021": 1581473,
+        "2022": 15796050,
+        "2023": 28946142,
+        "2024": 33187728,
+        "2025": 34432145
+      },
+      "note": "樟宜机场民航统计，覆盖各类航班服务。旅客总量含到达、离港和过境三项。"
+    },
+    {
+      "domain": 6,
+      "name": "樟宜过境旅客量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "air",
+      "locator": "SingStat M650601 · 数据行 7 · Passengers In Transit",
+      "values": {
+        "2021": 23615,
+        "2022": 299749,
+        "2023": 535331,
+        "2024": 587495,
+        "2025": 580362
+      },
+      "note": "樟宜机场民航统计，覆盖各类航班服务。旅客总量含到达、离港和过境三项。"
+    },
+    {
+      "domain": 6,
+      "name": "樟宜航空货运量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "air",
+      "locator": "SingStat M650601 · 数据行 8 · Total Air Cargo Tonnage",
+      "values": {
+        "2021": 1946689,
+        "2022": 1852957,
+        "2023": 1740225,
+        "2024": 1994852,
+        "2025": 2083820
+      },
+      "note": "樟宜机场民航统计，覆盖各类航班服务。邮件单列。2023 年货运合计比进出口之和少 1 吨，原值保留。"
+    },
+    {
+      "domain": 6,
+      "name": "樟宜进口航空货运量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "air",
+      "locator": "SingStat M650601 · 数据行 9 · Imports Of Air Cargo Tonnage",
+      "values": {
+        "2021": 1011806,
+        "2022": 957991,
+        "2023": 919962,
+        "2024": 1071136,
+        "2025": 1130280
+      },
+      "note": "樟宜机场民航统计，覆盖各类航班服务。邮件单列。2023 年货运合计比进出口之和少 1 吨，原值保留。"
+    },
+    {
+      "domain": 6,
+      "name": "樟宜出口航空货运量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "air",
+      "locator": "SingStat M650601 · 数据行 10 · Exports Of Air Cargo Tonnage",
+      "values": {
+        "2021": 934883,
+        "2022": 894966,
+        "2023": 820264,
+        "2024": 923716,
+        "2025": 953540
+      },
+      "note": "樟宜机场民航统计，覆盖各类航班服务。邮件单列。2023 年货运合计比进出口之和少 1 吨，原值保留。"
+    },
+    {
+      "domain": 7,
+      "name": "全国发电量",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "power",
+      "locator": "SingStat M890841 · 数据行 1 · Electricity Generation",
+      "values": {
+        "2021": 55788.3,
+        "2022": 57113.7,
+        "2023": 57384.2,
+        "2024": 59616.1,
+        "2025": 60410.4
+      },
+      "note": "能源市场管理局年度数据。发电量与用电量为不同环节，差额不能直接解释为损耗。"
+    },
+    {
+      "domain": 7,
+      "name": "全国用电量",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "power",
+      "locator": "SingStat M890841 · 数据行 2 · Electricity Consumption",
+      "values": {
+        "2021": 53406.9,
+        "2022": 54663.6,
+        "2023": 55191.6,
+        "2024": 57198.7,
+        "2025": 58054.6
+      },
+      "note": "能源市场管理局年度数据。发电量与用电量为不同环节，差额不能直接解释为损耗。"
+    },
+    {
+      "domain": 7,
+      "name": "工业相关用电量",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "power",
+      "locator": "SingStat M890841 · 数据行 3 · Industrial-Related",
+      "values": {
+        "2021": 22258.6,
+        "2022": 22598.7,
+        "2023": 22045.7,
+        "2024": 22535.3,
+        "2025": 22710.9
+      },
+      "note": "2021 年起按 SSIC 2020 分类，制造业属工业组，信息通信业属商业与服务组。"
+    },
+    {
+      "domain": 7,
+      "name": "制造业用电量",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "power",
+      "locator": "SingStat M890841 · 数据行 4 · Manufacturing",
+      "values": {
+        "2021": 20316.6,
+        "2022": 20679.2,
+        "2023": 20185.7,
+        "2024": 20582.3,
+        "2025": 20599.5
+      },
+      "note": "2021 年起按 SSIC 2020 分类，制造业属工业组，信息通信业属商业与服务组。"
+    },
+    {
+      "domain": 7,
+      "name": "商业与服务相关用电量",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "power",
+      "locator": "SingStat M890841 · 数据行 8 · Commerce And Service-Related",
+      "values": {
+        "2021": 19792.1,
+        "2022": 21073,
+        "2023": 21954.1,
+        "2024": 23001.6,
+        "2025": 23875.4
+      },
+      "note": "2021 年起按 SSIC 2020 分类，制造业属工业组，信息通信业属商业与服务组。"
+    },
+    {
+      "domain": 7,
+      "name": "信息通信业用电量",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "power",
+      "locator": "SingStat M890841 · 数据行 11 · Information And Communications",
+      "values": {
+        "2021": 3974.7,
+        "2022": 4777.9,
+        "2023": 5313.1,
+        "2024": 5964.7,
+        "2025": 6609.3
+      },
+      "note": "2021 年起按 SSIC 2020 分类，制造业属工业组，信息通信业属商业与服务组。"
+    },
+    {
+      "domain": 7,
+      "name": "运输相关用电量",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "power",
+      "locator": "SingStat M890841 · 数据行 16 · Transport-Related",
+      "values": {
+        "2021": 2845.2,
+        "2022": 2882.1,
+        "2023": 3018.9,
+        "2024": 3158.1,
+        "2025": 3193.1
+      },
+      "note": "2021 年起按 SSIC 2020 分类，制造业属工业组，信息通信业属商业与服务组。"
+    },
+    {
+      "domain": 7,
+      "name": "家庭用电量",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "power",
+      "locator": "SingStat M890841 · 数据行 17 · Households",
+      "values": {
+        "2021": 8280.3,
+        "2022": 7917,
+        "2023": 8014.8,
+        "2024": 8385.3,
+        "2025": 8273.7
+      },
+      "note": "2021 年起按 SSIC 2020 分类，制造业属工业组，信息通信业属商业与服务组。"
+    },
+    {
+      "domain": 7,
+      "name": "其他用电量",
+      "unit": "吉瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "power",
+      "locator": "SingStat M890841 · 数据行 18 · Others",
+      "values": {
+        "2021": 230.7,
+        "2022": 192.8,
+        "2023": 158,
+        "2024": 118.5,
+        "2025": 1.4
+      },
+      "note": "2021 年起按 SSIC 2020 分类，制造业属工业组，信息通信业属商业与服务组。"
+    },
+    {
+      "domain": 8,
+      "name": "制造业从业人数",
+      "unit": "人",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "factory",
+      "locator": "SingStat M351361 · 数据行 2 · Workers",
+      "values": {
+        "2021": 347904,
+        "2022": 355236,
+        "2023": 360470,
+        "2024": 352361,
+        "2025": 350764
+      },
+      "note": "制造业调查，不含橡胶加工与花岗岩开采。2025 年为初步估计。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "工厂制造产出",
+      "unit": "千新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "factory",
+      "locator": "SingStat M351361 · 数据行 3 · Manufacturing Output",
+      "values": {
+        "2021": 379845202,
+        "2022": 444025502,
+        "2023": 392206183,
+        "2024": 413042606,
+        "2025": 459504077
+      },
+      "note": "制造业调查，不含橡胶加工与花岗岩开采。2025 年为初步估计。产出按基本价格计，制造产出与企业总产出分列。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "制造业材料成本",
+      "unit": "千新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "factory",
+      "locator": "SingStat M351361 · 数据行 4 · Materials",
+      "values": {
+        "2021": 192552554,
+        "2022": 228504883,
+        "2023": 207810159,
+        "2024": 209132962,
+        "2025": 231675925
+      },
+      "note": "制造业调查，不含橡胶加工与花岗岩开采。2025 年为初步估计。产出按基本价格计，制造产出与企业总产出分列。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "制造业人员报酬",
+      "unit": "千新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "factory",
+      "locator": "SingStat M351361 · 数据行 5 · Remuneration",
+      "values": {
+        "2021": 22782168,
+        "2022": 24589848,
+        "2023": 25220811,
+        "2024": 26023238,
+        "2025": 26444698
+      },
+      "note": "制造业调查，不含橡胶加工与花岗岩开采。2025 年为初步估计。产出按基本价格计，制造产出与企业总产出分列。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "制造业调查增加值",
+      "unit": "千新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "factory",
+      "locator": "SingStat M351361 · 数据行 7 · Value Added",
+      "values": {
+        "2021": 115076177,
+        "2022": 135951632,
+        "2023": 108605861,
+        "2024": 116595333,
+        "2025": 132813833
+      },
+      "note": "制造业调查，不含橡胶加工与花岗岩开采。2025 年为初步估计。产出按基本价格计，制造产出与企业总产出分列。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "制造企业总产出",
+      "unit": "千新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "factory",
+      "locator": "SingStat M351361 · 数据行 13 · Total Output",
+      "values": {
+        "2021": 394111495,
+        "2022": 461714376,
+        "2023": 410871003,
+        "2024": 429583809,
+        "2025": 479057131
+      },
+      "note": "制造业调查，不含橡胶加工与花岗岩开采。2025 年为初步估计。产出按基本价格计，制造产出与企业总产出分列。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "电子产业增加值",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "cluster",
+      "locator": "SingStat M355181 · 数据行 2 · Electronics",
+      "values": {
+        "2021": 51209.9,
+        "2022": 63901.4,
+        "2023": 39761.6,
+        "2024": 46812.6,
+        "2025": 57361.4
+      },
+      "note": "EDB 现价调查，SSIC 2025 分类。半导体包含于电子，医疗技术包含于生物医药制造。2025 年为初步估计。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "半导体增加值",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "cluster",
+      "locator": "SingStat M355181 · 数据行 3 · Semiconductors",
+      "values": {
+        "2021": 43229.3,
+        "2022": 55194.8,
+        "2023": 32474.5,
+        "2024": 38195,
+        "2025": 45992.6
+      },
+      "note": "EDB 现价调查，SSIC 2025 分类。半导体包含于电子，医疗技术包含于生物医药制造。2025 年为初步估计。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "化工产业增加值",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "cluster",
+      "locator": "SingStat M355181 · 数据行 7 · Chemicals",
+      "values": {
+        "2021": 20204.4,
+        "2022": 21670,
+        "2023": 20285.2,
+        "2024": 17511.6,
+        "2025": 15282.1
+      },
+      "note": "EDB 现价调查，SSIC 2025 分类。半导体包含于电子，医疗技术包含于生物医药制造。2025 年为初步估计。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "生物医药制造增加值",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "cluster",
+      "locator": "SingStat M355181 · 数据行 12 · Biomedical Manufacturing",
+      "values": {
+        "2021": 13975,
+        "2022": 14693.9,
+        "2023": 14978.2,
+        "2024": 12963.8,
+        "2025": 16390.2
+      },
+      "note": "EDB 现价调查，SSIC 2025 分类。半导体包含于电子，医疗技术包含于生物医药制造。2025 年为初步估计。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "医疗技术制造增加值",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "cluster",
+      "locator": "SingStat M355181 · 数据行 14 · Medical Technology",
+      "values": {
+        "2021": 5786.7,
+        "2022": 5852.8,
+        "2023": 6211.6,
+        "2024": 8675.8,
+        "2025": 9051.7
+      },
+      "note": "EDB 现价调查，SSIC 2025 分类。半导体包含于电子，医疗技术包含于生物医药制造。2025 年为初步估计。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "精密工程增加值",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "cluster",
+      "locator": "SingStat M355181 · 数据行 15 · Precision Engineering",
+      "values": {
+        "2021": 15652.8,
+        "2022": 19392.5,
+        "2023": 17307,
+        "2024": 17750.4,
+        "2025": 20627.9
+      },
+      "note": "EDB 现价调查，SSIC 2025 分类。半导体包含于电子，医疗技术包含于生物医药制造。2025 年为初步估计。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "运输工程增加值",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "cluster",
+      "locator": "SingStat M355181 · 数据行 18 · Transport Engineering",
+      "values": {
+        "2021": 6245.5,
+        "2022": 7913.8,
+        "2023": 8833.1,
+        "2024": 11174.9,
+        "2025": 13221.5
+      },
+      "note": "EDB 现价调查，SSIC 2025 分类。半导体包含于电子，医疗技术包含于生物医药制造。2025 年为初步估计。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "name": "一般制造业增加值",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "cluster",
+      "locator": "SingStat M355181 · 数据行 22 · General Manufacturing Industries",
+      "values": {
+        "2021": 7788.5,
+        "2022": 8380.1,
+        "2023": 7440.8,
+        "2024": 10382,
+        "2025": 9930.7
+      },
+      "note": "EDB 现价调查，SSIC 2025 分类。半导体包含于电子，医疗技术包含于生物医药制造。2025 年为初步估计。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "本地持牌食物农场数",
+      "unit": "家",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "farms",
+      "locator": "SingStat M891471 · 数据行 1 · Number Of Licensed Local Food Farms",
+      "values": {
+        "2021": 260,
+        "2022": 257,
+        "2023": 254,
+        "2024": 225,
+        "2025": 206
+      },
+      "note": "食品局各年度持牌农场分类，场数不能反映生产规模。"
+    },
+    {
+      "domain": 9,
+      "name": "持牌海上养殖场数",
+      "unit": "家",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "farms",
+      "locator": "SingStat M891471 · 数据行 2 · Sea-Based Farms",
+      "values": {
+        "2021": 110,
+        "2022": 109,
+        "2023": 98,
+        "2024": 72,
+        "2025": 67
+      },
+      "note": "食品局各年度持牌农场分类，场数不能反映生产规模。"
+    },
+    {
+      "domain": 9,
+      "name": "持牌陆上养殖场数",
+      "unit": "家",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "farms",
+      "locator": "SingStat M891471 · 数据行 3 · Land-Based Farms",
+      "values": {
+        "2021": 27,
+        "2022": 27,
+        "2023": 33,
+        "2024": 34,
+        "2025": 31
+      },
+      "note": "食品局各年度持牌农场分类，场数不能反映生产规模。"
+    },
+    {
+      "domain": 9,
+      "name": "持牌蔬菜农场数",
+      "unit": "家",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "farms",
+      "locator": "SingStat M891471 · 数据行 4 · Vegetables",
+      "values": {
+        "2021": 113,
+        "2022": 111,
+        "2023": 115,
+        "2024": 113,
+        "2025": 102
+      },
+      "note": "食品局各年度持牌农场分类，场数不能反映生产规模。"
+    },
+    {
+      "domain": 9,
+      "name": "持牌蛋鸡农场数",
+      "unit": "家",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "farms",
+      "locator": "SingStat M891471 · 数据行 5 · Hen Shell Eggs",
+      "values": {
+        "2021": 3,
+        "2022": 3,
+        "2023": 3,
+        "2024": 3,
+        "2025": 3
+      },
+      "note": "食品局各年度持牌农场分类，场数不能反映生产规模。"
+    },
+    {
+      "domain": 9,
+      "name": "其他持牌食物农场数",
+      "unit": "家",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "farms",
+      "locator": "SingStat M891471 · 数据行 6 · Others",
+      "values": {
+        "2021": 7,
+        "2022": 7,
+        "2023": 5,
+        "2024": 3,
+        "2025": 3
+      },
+      "note": "食品局各年度持牌农场分类，场数不能反映生产规模。"
+    },
+    {
+      "domain": 9,
+      "name": "本地海产品产量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "food",
+      "locator": "SingStat M890721 · 数据行 5 · Local Production Of Seafood",
+      "values": {
+        "2021": 5069,
+        "2022": 4440,
+        "2023": 4090,
+        "2024": 3533,
+        "2025": 3845
+      },
+      "note": "按食品局本地产量统计，不含进口。"
+    },
+    {
+      "domain": 9,
+      "name": "本地蔬菜产量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "food",
+      "locator": "SingStat M890721 · 数据行 6 · Local Production Of Vegetables",
+      "values": {
+        "2021": 23506,
+        "2022": 19881,
+        "2023": 16915,
+        "2024": 16391,
+        "2025": 16591
+      },
+      "note": "按食品局本地产量统计，不含进口。"
+    },
+    {
+      "domain": 9,
+      "name": "本地带壳鸡蛋产量",
+      "unit": "百万枚",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "food",
+      "locator": "SingStat M890721 · 数据行 7 · Local Production Of Hen Shell Eggs",
+      "values": {
+        "2021": 644,
+        "2022": 609,
+        "2023": 685,
+        "2024": 774,
+        "2025": 737
+      },
+      "note": "食品局带壳鸡蛋产量，统计表按百万枚取整。"
+    },
+    {
+      "domain": 9,
+      "name": "饮用水销售量",
+      "unit": "百万立方米",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "water",
+      "locator": "SingStat M890421 · 数据行 1 · Sales Of Potable Water",
+      "values": {
+        "2021": 501.4,
+        "2022": 506.7,
+        "2023": 509.5,
+        "2024": 517.6,
+        "2025": 515.5
+      },
+      "note": "PUB 年度销售量，新生水（NEWater）单列，勿计入饮用水销售分项。"
+    },
+    {
+      "domain": 9,
+      "name": "家庭饮用水销售量",
+      "unit": "百万立方米",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "water",
+      "locator": "SingStat M890421 · 数据行 2 · Domestic Use",
+      "values": {
+        "2021": 316.5,
+        "2022": 305.9,
+        "2023": 300.2,
+        "2024": 303.9,
+        "2025": 304.4
+      },
+      "note": "PUB 年度销售量，新生水（NEWater）单列，勿计入饮用水销售分项。"
+    },
+    {
+      "domain": 9,
+      "name": "非家庭饮用水销售量",
+      "unit": "百万立方米",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "water",
+      "locator": "SingStat M890421 · 数据行 3 · Non-Domestic Use",
+      "values": {
+        "2021": 184.9,
+        "2022": 200.8,
+        "2023": 209.3,
+        "2024": 213.7,
+        "2025": 211.1
+      },
+      "note": "PUB 年度销售量，新生水（NEWater）单列，勿计入饮用水销售分项。"
+    },
+    {
+      "domain": 9,
+      "name": "新生水销售量",
+      "unit": "百万立方米",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "water",
+      "locator": "SingStat M890421 · 数据行 4 · Sales Of Newater",
+      "values": {
+        "2021": 148.9,
+        "2022": 148.2,
+        "2023": 145.1,
+        "2024": 148.3,
+        "2025": 153.8
+      },
+      "note": "PUB 年度销售量，新生水（NEWater）单列，勿计入饮用水销售分项。"
+    },
+    {
+      "domain": 10,
+      "name": "经常账户余额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 1 · Current Account Balance",
+      "values": {
+        "2021": 114096.8,
+        "2022": 134158.7,
+        "2023": 112511.9,
+        "2024": 131673.9,
+        "2025": 131955.9
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。经常账户还包含初次及二次收入。"
+    },
+    {
+      "domain": 10,
+      "name": "货物贸易余额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 2 · Goods Balance",
+      "values": {
+        "2021": 161050,
+        "2022": 222589.4,
+        "2023": 216338.6,
+        "2024": 229579.8,
+        "2025": 230366.2
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。经常账户还包含初次及二次收入。"
+    },
+    {
+      "domain": 10,
+      "name": "货物出口额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 3 · Exports Of Goods",
+      "values": {
+        "2021": 687394.4,
+        "2022": 838790.6,
+        "2023": 767158.7,
+        "2024": 803253,
+        "2025": 851991.3
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。经常账户还包含初次及二次收入。"
+    },
+    {
+      "domain": 10,
+      "name": "货物进口额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 4 · Imports Of Goods",
+      "values": {
+        "2021": 526344.4,
+        "2022": 616201.2,
+        "2023": 550820.1,
+        "2024": 573673.2,
+        "2025": 621625.1
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。经常账户还包含初次及二次收入。"
+    },
+    {
+      "domain": 10,
+      "name": "服务贸易余额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 5 · Services Balance",
+      "values": {
+        "2021": 51022.9,
+        "2022": 59404.3,
+        "2023": 38718.7,
+        "2024": 46093.7,
+        "2025": 49103
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。经常账户还包含初次及二次收入。"
+    },
+    {
+      "domain": 10,
+      "name": "服务出口额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 6 · Exports Of Services",
+      "values": {
+        "2021": 386200.9,
+        "2022": 472903.5,
+        "2023": 471309.3,
+        "2024": 533733.2,
+        "2025": 552198.1
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。经常账户还包含初次及二次收入。"
+    },
+    {
+      "domain": 10,
+      "name": "服务进口额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 49 · Imports Of Services",
+      "values": {
+        "2021": 335178,
+        "2022": 413499.2,
+        "2023": 432590.6,
+        "2024": 487639.5,
+        "2025": 503095.1
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。经常账户还包含初次及二次收入。"
+    },
+    {
+      "domain": 10,
+      "name": "运输服务出口额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 9 · Transport",
+      "values": {
+        "2021": 143608.3,
+        "2022": 192306.1,
+        "2023": 149980.9,
+        "2024": 184751.5,
+        "2025": 176613.8
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。服务出口细项可存在上下级包含关系。"
+    },
+    {
+      "domain": 10,
+      "name": "海运服务出口额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 10 · Sea Transport",
+      "values": {
+        "2021": 138192.3,
+        "2022": 180126.5,
+        "2023": 135446.7,
+        "2024": 166705.6,
+        "2025": 158510.4
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。服务出口细项可存在上下级包含关系。"
+    },
+    {
+      "domain": 10,
+      "name": "海运货运服务出口额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 11 · Freight",
+      "values": {
+        "2021": 128349.9,
+        "2022": 168943.8,
+        "2023": 125408.4,
+        "2024": 148498.2,
+        "2025": 137951
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。服务出口细项可存在上下级包含关系。"
+    },
+    {
+      "domain": 10,
+      "name": "航空运输服务出口额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 13 · Air Transport",
+      "values": {
+        "2021": 4503,
+        "2022": 11327.6,
+        "2023": 12777.9,
+        "2024": 15121.3,
+        "2025": 15659.9
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。服务出口细项可存在上下级包含关系。"
+    },
+    {
+      "domain": 10,
+      "name": "旅行服务出口额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 16 · Travel",
+      "values": {
+        "2021": 5399.1,
+        "2022": 15719.8,
+        "2023": 28951.5,
+        "2024": 32736.7,
+        "2025": 35905.1
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。服务出口细项可存在上下级包含关系。"
+    },
+    {
+      "domain": 10,
+      "name": "金融服务出口额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 20 · Financial",
+      "values": {
+        "2021": 53129.7,
+        "2022": 55366.6,
+        "2023": 60188.7,
+        "2024": 67799.8,
+        "2025": 71565.9
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。服务出口细项可存在上下级包含关系。"
+    },
+    {
+      "domain": 10,
+      "name": "电信计算机与信息服务出口额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 23 · Telecommunications, Computer & Information",
+      "values": {
+        "2021": 31888.3,
+        "2022": 34224.7,
+        "2023": 37643.9,
+        "2024": 41521.2,
+        "2025": 43929.2
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。服务出口细项可存在上下级包含关系。"
+    },
+    {
+      "domain": 10,
+      "name": "计算机服务出口额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 25 · Computer Services",
+      "values": {
+        "2021": 26896.1,
+        "2022": 28659.2,
+        "2023": 30657.5,
+        "2024": 33398.6,
+        "2025": 35435.6
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。服务出口细项可存在上下级包含关系。"
+    },
+    {
+      "domain": 10,
+      "name": "知识产权使用费收入",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 27 · Charges For The Use Of Intellectual Property",
+      "values": {
+        "2021": 16376.9,
+        "2022": 17874.7,
+        "2023": 23422.1,
+        "2024": 18799.9,
+        "2025": 20501.4
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。服务出口细项可存在上下级包含关系。"
+    },
+    {
+      "domain": 10,
+      "name": "其他商业服务出口额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 36 · Other Business Services",
+      "values": {
+        "2021": 112483.8,
+        "2022": 128616.4,
+        "2023": 139513.2,
+        "2024": 154745.1,
+        "2025": 168202.3
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。服务出口细项可存在上下级包含关系。"
+    },
+    {
+      "domain": 10,
+      "name": "运输服务进口额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 52 · Transport",
+      "values": {
+        "2021": 119425.5,
+        "2022": 156667.8,
+        "2023": 150314.2,
+        "2024": 161469.2,
+        "2025": 157554
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。海运计入运输服务。"
+    },
+    {
+      "domain": 10,
+      "name": "海运服务进口额",
+      "unit": "百万新元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "bop",
+      "locator": "SingStat M060301 · 数据行 53 · Sea Transport",
+      "values": {
+        "2021": 93809.6,
+        "2022": 120080.8,
+        "2023": 118433.3,
+        "2024": 127474.5,
+        "2025": 122633.2
+      },
+      "note": "按国际收支经常账户计，货物交易按经济所有权记录。海运计入运输服务。"
+    },
+    {
+      "domain": 11,
+      "name": "实际国内生产总值",
+      "unit": "百万新元（2015 年链量）",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gdp",
+      "locator": "SingStat M015721 · 数据行 1 · GDP In Chained (2015) Dollars",
+      "values": {
+        "2021": 508695.3,
+        "2022": 529095.4,
+        "2023": 536768.7,
+        "2024": 565451,
+        "2025": 593869.9
+      },
+      "note": "以 2015 年为参照年，按 SSIC 2020 划分行业。链量分项通常不可直接加总。"
+    },
+    {
+      "domain": 11,
+      "name": "商品生产部门实际增加值",
+      "unit": "百万新元（2015 年链量）",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gdp",
+      "locator": "SingStat M015721 · 数据行 2 · Goods Producing Industries",
+      "values": {
+        "2021": 135970.5,
+        "2022": 141254.4,
+        "2023": 138505.7,
+        "2024": 144026.2,
+        "2025": 154924.3
+      },
+      "note": "以 2015 年为参照年，按 SSIC 2020 划分行业。链量分项通常不可直接加总。"
+    },
+    {
+      "domain": 11,
+      "name": "制造业实际增加值",
+      "unit": "百万新元（2015 年链量）",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gdp",
+      "locator": "SingStat M015721 · 数据行 3 · Manufacturing",
+      "values": {
+        "2021": 112695.1,
+        "2022": 115737.6,
+        "2023": 110841.6,
+        "2024": 115029.6,
+        "2025": 125050.2
+      },
+      "note": "以 2015 年为参照年，按 SSIC 2020 划分行业。链量分项通常不可直接加总。"
+    },
+    {
+      "domain": 11,
+      "name": "建筑业实际增加值",
+      "unit": "百万新元（2015 年链量）",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gdp",
+      "locator": "SingStat M015721 · 数据行 4 · Construction",
+      "values": {
+        "2021": 15908,
+        "2022": 18008.2,
+        "2023": 20149.3,
+        "2024": 21230.4,
+        "2025": 22343.5
+      },
+      "note": "以 2015 年为参照年，按 SSIC 2020 划分行业。链量分项通常不可直接加总。"
+    },
+    {
+      "domain": 11,
+      "name": "服务生产部门实际增加值",
+      "unit": "百万新元（2015 年链量）",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gdp",
+      "locator": "SingStat M015721 · 数据行 7 · Services Producing Industries",
+      "values": {
+        "2021": 323894.8,
+        "2022": 339836.6,
+        "2023": 348623.9,
+        "2024": 368891.2,
+        "2025": 384737.4
+      },
+      "note": "以 2015 年为参照年，按 SSIC 2020 划分行业。链量分项通常不可直接加总。"
+    },
+    {
+      "domain": 11,
+      "name": "批发业实际增加值",
+      "unit": "百万新元（2015 年链量）",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gdp",
+      "locator": "SingStat M015721 · 数据行 9 · Wholesale Trade",
+      "values": {
+        "2021": 67734.3,
+        "2022": 70317.7,
+        "2023": 70283.4,
+        "2024": 74225.4,
+        "2025": 78786.6
+      },
+      "note": "以 2015 年为参照年，按 SSIC 2020 划分行业。链量分项通常不可直接加总。"
+    },
+    {
+      "domain": 11,
+      "name": "运输仓储业实际增加值",
+      "unit": "百万新元（2015 年链量）",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gdp",
+      "locator": "SingStat M015721 · 数据行 11 · Transportation & Storage",
+      "values": {
+        "2021": 28873.2,
+        "2022": 30929.9,
+        "2023": 32165.7,
+        "2024": 34281.9,
+        "2025": 35424.4
+      },
+      "note": "以 2015 年为参照年，按 SSIC 2020 划分行业。链量分项通常不可直接加总。"
+    },
+    {
+      "domain": 11,
+      "name": "信息通信业实际增加值",
+      "unit": "百万新元（2015 年链量）",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gdp",
+      "locator": "SingStat M015721 · 数据行 15 · Information & Communications",
+      "values": {
+        "2021": 28731.9,
+        "2022": 29555.3,
+        "2023": 33180.3,
+        "2024": 37905.6,
+        "2025": 40204.8
+      },
+      "note": "以 2015 年为参照年，按 SSIC 2020 划分行业。链量分项通常不可直接加总。"
+    },
+    {
+      "domain": 11,
+      "name": "金融保险业实际增加值",
+      "unit": "百万新元（2015 年链量）",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "gdp",
+      "locator": "SingStat M015721 · 数据行 16 · Finance & Insurance",
+      "values": {
+        "2021": 72705.9,
+        "2022": 72703.4,
+        "2023": 73992.2,
+        "2024": 79419.5,
+        "2025": 82813.6
+      },
+      "note": "以 2015 年为参照年，按 SSIC 2020 划分行业。链量分项通常不可直接加总。"
+    },
+    {
+      "domain": 11,
+      "name": "第三季度实际GDP同比增速",
+      "unit": "%",
+      "period": "第三季度同比",
+      "kind": "公布值",
+      "source": "q3",
+      "locator": "SingStat M015911 · 数据行 1 · GDP In Chained (2015) Dollars · 各年 3Q 列",
+      "values": {
+        "2021": 9.7,
+        "2022": 4.4,
+        "2023": 1.6,
+        "2024": 7,
+        "2025": 4.5,
+        "2026": 6.1
+      },
+      "note": "取各年第三季度对上年同季的增长率。公布值随后可能修订。"
+    },
+    {
+      "domain": 11,
+      "name": "第三季度制造业实际增加值同比增速",
+      "unit": "%",
+      "period": "第三季度同比",
+      "kind": "公布值",
+      "source": "q3",
+      "locator": "SingStat M015911 · 数据行 3 · Manufacturing · 各年 3Q 列",
+      "values": {
+        "2021": 7.9,
+        "2022": 1.3,
+        "2023": -4.9,
+        "2024": 11.2,
+        "2025": 4.6,
+        "2026": 8.5
+      },
+      "note": "取各年第三季度对上年同季的增长率。公布值随后可能修订。"
+    },
+    {
+      "domain": 11,
+      "name": "第三季度建筑业实际增加值同比增速",
+      "unit": "%",
+      "period": "第三季度同比",
+      "kind": "公布值",
+      "source": "q3",
+      "locator": "SingStat M015911 · 数据行 4 · Construction · 各年 3Q 列",
+      "values": {
+        "2021": 88.8,
+        "2022": 15.4,
+        "2023": 11,
+        "2024": 5.8,
+        "2025": 5.6,
+        "2026": 9.5
+      },
+      "note": "取各年第三季度对上年同季的增长率。公布值随后可能修订。"
+    },
+    {
+      "domain": 11,
+      "name": "第三季度服务生产部门实际增加值同比增速",
+      "unit": "%",
+      "period": "第三季度同比",
+      "kind": "公布值",
+      "source": "q3",
+      "locator": "SingStat M015911 · 数据行 5 · Services Producing Industries · 各年 3Q 列",
+      "values": {
+        "2021": 9.6,
+        "2022": 5.6,
+        "2023": 2.9,
+        "2024": 6.2,
+        "2025": 4.3,
+        "2026": 6.1
+      },
+      "note": "取各年第三季度对上年同季的增长率。公布值随后可能修订。"
+    },
+    {
+      "domain": 11,
+      "name": "政府经常收入",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "revenue",
+      "locator": "SingStat M130571 · 数据行 1 · Total Government Operating Revenue",
+      "values": {
+        "2021": 82486.5,
+        "2022": 91015,
+        "2023": 103441.6,
+        "2024": 115520.8,
+        "2025": 130860.6,
+        "2026": 134753.9
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "税收总额",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "revenue",
+      "locator": "SingStat M130571 · 数据行 2 · Tax Revenue",
+      "values": {
+        "2021": 74760.9,
+        "2022": 82707.6,
+        "2023": 94328.6,
+        "2024": 103876.2,
+        "2025": 115832.6,
+        "2026": 119417.9
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "所得税收入",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "revenue",
+      "locator": "SingStat M130571 · 数据行 3 · Income Tax",
+      "values": {
+        "2021": 37132.4,
+        "2022": 42154.4,
+        "2023": 49434.5,
+        "2024": 52995.4,
+        "2025": 59214.4,
+        "2026": 62698.8
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "企业所得税收入",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "revenue",
+      "locator": "SingStat M130571 · 数据行 4 · Corporate Income Tax",
+      "values": {
+        "2021": 18195.9,
+        "2022": 23071.8,
+        "2023": 28985.9,
+        "2024": 30926.6,
+        "2025": 35242.8,
+        "2026": 37768.5
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "个人所得税收入",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "revenue",
+      "locator": "SingStat M130571 · 数据行 5 · Personal Income Tax",
+      "values": {
+        "2021": 14222.5,
+        "2022": 15524.2,
+        "2023": 17510.3,
+        "2024": 19058.2,
+        "2025": 20639.6,
+        "2026": 21797
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "碳税收入",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "revenue",
+      "locator": "SingStat M130571 · 数据行 18 · Carbon Tax",
+      "values": {
+        "2021": 197.9,
+        "2022": 211.6,
+        "2023": 200.2,
+        "2024": 196,
+        "2025": 658.8,
+        "2026": 657.3
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "消费税收入",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "revenue",
+      "locator": "SingStat M130571 · 数据行 19 · Goods And Services Tax",
+      "values": {
+        "2021": 12627.7,
+        "2022": 14093.4,
+        "2023": 16648.1,
+        "2024": 20044.3,
+        "2025": 21303.1,
+        "2026": 22254.9
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "节水税收入",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "revenue",
+      "locator": "SingStat M130571 · 数据行 24 · Water Conservation Tax",
+      "values": {
+        "2021": 331.7,
+        "2022": 333.9,
+        "2023": 335.8,
+        "2024": 360.7,
+        "2025": 404.9,
+        "2026": 410
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "政府经常支出",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "opex",
+      "locator": "SingStat M130581 · 数据行 1 · Total Operating Expenditure",
+      "values": {
+        "2021": 78542.9,
+        "2022": 84438,
+        "2023": 83829,
+        "2024": 88895.7,
+        "2025": 97468.1,
+        "2026": 103269.2
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "教育经常支出",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "opex",
+      "locator": "SingStat M130581 · 数据行 3 · Education",
+      "values": {
+        "2021": 12604.8,
+        "2022": 12890.3,
+        "2023": 13672.6,
+        "2024": 13987.4,
+        "2025": 14402,
+        "2026": 15265
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "卫生经常支出",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "opex",
+      "locator": "SingStat M130581 · 数据行 4 · Health",
+      "values": {
+        "2021": 16273.7,
+        "2022": 15908.6,
+        "2023": 15935.4,
+        "2024": 16859.6,
+        "2025": 18489.9,
+        "2026": 20035.4
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "交通经常支出",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "opex",
+      "locator": "SingStat M130581 · 数据行 16 · Transport",
+      "values": {
+        "2021": 3737.9,
+        "2022": 3692.3,
+        "2023": 2538.6,
+        "2024": 2502.8,
+        "2025": 2929.2,
+        "2026": 3109.2
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "政府发展支出",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "dev",
+      "locator": "SingStat M130591 · 数据行 1 · Total Development Expenditure",
+      "values": {
+        "2021": 16253.4,
+        "2022": 20417.4,
+        "2023": 21484.9,
+        "2024": 23384.6,
+        "2025": 26991.1,
+        "2026": 34054.3
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "教育发展支出",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "dev",
+      "locator": "SingStat M130591 · 数据行 3 · Education",
+      "values": {
+        "2021": 305.1,
+        "2022": 170.1,
+        "2023": 319.5,
+        "2024": 442.6,
+        "2025": 723,
+        "2026": 1185
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "卫生发展支出",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "dev",
+      "locator": "SingStat M130591 · 数据行 4 · Health",
+      "values": {
+        "2021": 1048.8,
+        "2022": 1203.8,
+        "2023": 1323.4,
+        "2024": 1365,
+        "2025": 1886.2,
+        "2026": 2467.6
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "交通发展支出",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "dev",
+      "locator": "SingStat M130591 · 数据行 16 · Transport",
+      "values": {
+        "2021": 6534.4,
+        "2022": 9156.8,
+        "2023": 10411.5,
+        "2024": 12125,
+        "2025": 13003.5,
+        "2026": 13040.4
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "移动电话订阅总数",
+      "unit": "千户",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "tel",
+      "locator": "SingStat M650241 · 数据行 1 · Total Mobile Phone Subscriptions, At End Of Period",
+      "values": {
+        "2021": 8348.5,
+        "2022": 9152.4,
+        "2023": 9589.6,
+        "2024": 10015.7,
+        "2025": 9831.5
+      },
+      "note": "按订阅账户统计，一人可持有多个号码。5G 在 2021 年未列数，保留缺口。"
+    },
+    {
+      "domain": 12,
+      "name": "4G移动电话订阅数",
+      "unit": "千户",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "tel",
+      "locator": "SingStat M650241 · 数据行 7 · Total Subscriptions (4G), At End Of Period",
+      "values": {
+        "2021": 7658.4,
+        "2022": 7367.6,
+        "2023": 7650.6,
+        "2024": 7688.5,
+        "2025": 6667
+      },
+      "note": "按订阅账户统计，一人可持有多个号码。5G 在 2021 年未列数，保留缺口。"
+    },
+    {
+      "domain": 12,
+      "name": "5G移动电话订阅数",
+      "unit": "千户",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "tel",
+      "locator": "SingStat M650241 · 数据行 10 · Total Subscriptions (5G), At End Of Period",
+      "values": {
+        "2022": 1242.6,
+        "2023": 1874.1,
+        "2024": 2327.2,
+        "2025": 3164.5
+      },
+      "note": "按订阅账户统计，一人可持有多个号码。5G 在 2021 年未列数，保留缺口。"
+    },
+    {
+      "domain": 12,
+      "name": "固定电话订阅总数",
+      "unit": "千户",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "tel",
+      "locator": "SingStat M650241 · 数据行 13 · Total Fixed Line Subscriptions, At End Of Period",
+      "values": {
+        "2021": 1889.8,
+        "2022": 1906.2,
+        "2023": 1912.4,
+        "2024": 2041,
+        "2025": 2007.4
+      },
+      "note": "资讯通信媒体发展局固定电话订阅量。"
+    },
+    {
+      "domain": 12,
+      "name": "住宅固定电话订阅数",
+      "unit": "千户",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "tel",
+      "locator": "SingStat M650241 · 数据行 14 · Residential Fixed Line Subscriptions, At End Of Period",
+      "values": {
+        "2021": 1224.9,
+        "2022": 1210.3,
+        "2023": 1193.3,
+        "2024": 1163.7,
+        "2025": 1185.9
+      },
+      "note": "资讯通信媒体发展局固定电话订阅量。"
+    },
+    {
+      "domain": 12,
+      "name": "企业固定电话订阅数",
+      "unit": "千户",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "tel",
+      "locator": "SingStat M650241 · 数据行 15 · Corporate/Business Fixed Line Subscriptions, At End Of Period",
+      "values": {
+        "2021": 664.9,
+        "2022": 695.9,
+        "2023": 719.1,
+        "2024": 877.3,
+        "2025": 821.5
+      },
+      "note": "资讯通信媒体发展局固定电话订阅量。"
+    },
+    {
+      "domain": 12,
+      "name": "宽带订阅总数",
+      "unit": "千户",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "tel",
+      "locator": "SingStat M650241 · 数据行 17 · Total Broadband Internet Subscriptions, At End Of Period",
+      "values": {
+        "2021": 11897.1,
+        "2022": 12557.4,
+        "2023": 12675.3,
+        "2024": 12750.1,
+        "2025": 12532.5
+      },
+      "note": "宽带以订阅计，含无线订阅的总量不可视为独立用户人数。"
+    },
+    {
+      "domain": 12,
+      "name": "无线宽带订阅数",
+      "unit": "千户",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "tel",
+      "locator": "SingStat M650241 · 数据行 18 · Total Wireless Broadband Subscriptions, At End Of Period",
+      "values": {
+        "2021": 10382.4,
+        "2022": 11018,
+        "2023": 11108,
+        "2024": 11165.8,
+        "2025": 10921.1
+      },
+      "note": "宽带以订阅计，含无线订阅的总量不可视为独立用户人数。"
+    },
+    {
+      "domain": 12,
+      "name": "住宅有线宽带订阅数",
+      "unit": "千户",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "tel",
+      "locator": "SingStat M650241 · 数据行 19 · Residential Wired Broadband Subscriptions, At End Of Period",
+      "values": {
+        "2021": 1385.1,
+        "2022": 1407.7,
+        "2023": 1429.4,
+        "2024": 1446.5,
+        "2025": 1470.6
+      },
+      "note": "宽带以订阅计，含无线订阅的总量不可视为独立用户人数。"
+    },
+    {
+      "domain": 12,
+      "name": "企业有线宽带订阅数",
+      "unit": "千户",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "tel",
+      "locator": "SingStat M650241 · 数据行 20 · Corporate Wired Broadband Subscriptions, At End Of Period",
+      "values": {
+        "2021": 129.7,
+        "2022": 131.7,
+        "2023": 137.9,
+        "2024": 137.8,
+        "2025": 140.9
+      },
+      "note": "宽带以订阅计，含无线订阅的总量不可视为独立用户人数。"
+    },
+    {
+      "domain": 13,
+      "name": "全国国防经常支出",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "opex",
+      "locator": "SingStat M130581 · 数据行 12 · Defence",
+      "values": {
+        "2021": 14737.4,
+        "2022": 16343,
+        "2023": 18495.8,
+        "2024": 19844.8,
+        "2025": 22076.8,
+        "2026": 23315.1
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。只列 Defence 全国汇总。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 13,
+      "name": "全国国防发展支出",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "dev",
+      "locator": "SingStat M130591 · 数据行 12 · Defence",
+      "values": {
+        "2021": 556.2,
+        "2022": 608.6,
+        "2023": 871.1,
+        "2024": 965.4,
+        "2025": 1363.5,
+        "2026": 1618.8
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。只列 Defence 全国汇总。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 14,
+      "name": "火灾总数",
+      "unit": "起",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "fire",
+      "locator": "SingStat M890181 · 数据行 1 · Total Number Of Fire Occurrences",
+      "values": {
+        "2021": 1844,
+        "2022": 1799,
+        "2023": 1954,
+        "2024": 1990,
+        "2025": 2050
+      },
+      "note": "2019 年起排除部分轻微火情，住宅及非住宅合计为建筑物火灾。"
+    },
+    {
+      "domain": 14,
+      "name": "建筑物火灾数",
+      "unit": "起",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "fire",
+      "locator": "SingStat M890181 · 数据行 2 · Fire Occurrences In Buildings",
+      "values": {
+        "2021": 1425,
+        "2022": 1369,
+        "2023": 1374,
+        "2024": 1383,
+        "2025": 1522
+      },
+      "note": "2019 年起排除部分轻微火情，住宅及非住宅合计为建筑物火灾。"
+    },
+    {
+      "domain": 14,
+      "name": "住宅火灾数",
+      "unit": "起",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "fire",
+      "locator": "SingStat M890181 · 数据行 3 · Fire Occurrences In Residential Buildings",
+      "values": {
+        "2021": 1010,
+        "2022": 935,
+        "2023": 970,
+        "2024": 968,
+        "2025": 1051
+      },
+      "note": "2019 年起排除部分轻微火情，住宅及非住宅合计为建筑物火灾。"
+    },
+    {
+      "domain": 14,
+      "name": "非住宅建筑火灾数",
+      "unit": "起",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "fire",
+      "locator": "SingStat M890181 · 数据行 4 · Fire Occurrences In Non-Residential Buildings",
+      "values": {
+        "2021": 415,
+        "2022": 434,
+        "2023": 404,
+        "2024": 415,
+        "2025": 471
+      },
+      "note": "2019 年起排除部分轻微火情，住宅及非住宅合计为建筑物火灾。"
+    },
+    {
+      "domain": 14,
+      "name": "非建筑结构火灾数",
+      "unit": "起",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "fire",
+      "locator": "SingStat M890181 · 数据行 5 · Fire Occurrences In Non-Building Structures",
+      "values": {
+        "2021": 419,
+        "2022": 430,
+        "2023": 580,
+        "2024": 607,
+        "2025": 528
+      },
+      "note": "2019 年起排除部分轻微火情，住宅及非住宅合计为建筑物火灾。"
+    },
+    {
+      "domain": 14,
+      "name": "紧急医疗服务来电总数",
+      "unit": "次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "ems",
+      "locator": "SingStat M890951 · 数据行 1 · Total Calls To Emergency Medical Services",
+      "values": {
+        "2021": 213615,
+        "2022": 256837,
+        "2023": 246832,
+        "2024": 245279,
+        "2025": 257158
+      },
+      "note": "按民防部队 2016 年后分类统计来电，不能推断独立患者人数或住院人数。"
+    },
+    {
+      "domain": 14,
+      "name": "紧急医疗服务紧急来电数",
+      "unit": "次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "ems",
+      "locator": "SingStat M890951 · 数据行 2 · Emergency Medical Services - Emergency Calls",
+      "values": {
+        "2021": 198967,
+        "2022": 239210,
+        "2023": 229823,
+        "2024": 228838,
+        "2025": 239855
+      },
+      "note": "按民防部队 2016 年后分类统计来电，不能推断独立患者人数或住院人数。"
+    },
+    {
+      "domain": 14,
+      "name": "紧急医疗服务非紧急来电数",
+      "unit": "次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "ems",
+      "locator": "SingStat M890951 · 数据行 3 · Emergency Medical Services - Non-Emergency Calls",
+      "values": {
+        "2021": 9050,
+        "2022": 11538,
+        "2023": 10724,
+        "2024": 10728,
+        "2025": 11064
+      },
+      "note": "按民防部队 2016 年后分类统计来电，不能推断独立患者人数或住院人数。"
+    },
+    {
+      "domain": 14,
+      "name": "紧急医疗服务误报数",
+      "unit": "次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "ems",
+      "locator": "SingStat M890951 · 数据行 4 · Emergency Medical Services - False Alarm Calls",
+      "values": {
+        "2021": 5598,
+        "2022": 6089,
+        "2023": 6285,
+        "2024": 5713,
+        "2025": 6239
+      },
+      "note": "按民防部队 2016 年后分类统计来电，不能推断独立患者人数或住院人数。"
+    },
+    {
+      "domain": 15,
+      "name": "外交事务经常支出",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "opex",
+      "locator": "SingStat M130581 · 数据行 14 · Foreign Affairs",
+      "values": {
+        "2021": 417.8,
+        "2022": 465.9,
+        "2023": 488.1,
+        "2024": 518.1,
+        "2025": 550.2,
+        "2026": 598
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。涵盖外交事务，不能直接用作援助额。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "外交事务发展支出",
+      "unit": "百万新元",
+      "period": "财年（4 月至次年 3 月）",
+      "kind": "审计实绩",
+      "source": "dev",
+      "locator": "SingStat M130591 · 数据行 14 · Foreign Affairs",
+      "values": {
+        "2021": 12.3,
+        "2022": 9.6,
+        "2023": 9.1,
+        "2024": 16.2,
+        "2025": 36.1,
+        "2026": 46.7
+      },
+      "note": "按财年起始年记。至 2024 财年为审计数，2025 财年为修订估计，2026 财年为预算。涵盖外交事务，不能直接用作援助额。",
+      "refs": {
+        "2025": {
+          "kind": "修订估计"
+        },
+        "2026": {
+          "kind": "预算"
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "name": "客运与货运恢复的时间不同",
+      "date": "2019—2025 年",
+      "text": "樟宜机场 2019 年接待旅客 68,282,840 人次，2021 年只有 3,052,925 人次。同期货运量从 2,014,097 吨变为 1,946,689 吨，仍约为基期的 96.7%。2025 年旅客和货物吞吐量分别超过 2019 年约 2.5% 和 3.5%，民航起降架次仍低约 2.2%。",
+      "limit": "2019 年基准取同表第 1、4、8 行。这里只比较业务量，无法据此判断企业利润或国际旅游消费是否恢复。",
+      "sources": [
+        "air"
+      ]
+    },
+    {
+      "name": "城市排水投资与易涝面积变化",
+      "date": "20 世纪 70 年代至 2026 年",
+      "text": "公用事业局在 2026 年 9 月更新的防洪说明中回顾，经过数十年排水设施投入，新加坡易涝面积由约 3,200 公顷减至不足 25 公顷，降幅超过 99%。降雨记录另显示，2025 年樟宜站仍有单日 210.5 毫米的强降水。",
+      "limit": "易涝面积为主管部门的阶段性描述，缺少逐年同口径序列。该指标无法说明某次暴雨的积水面积或恢复所需时间。",
+      "sources": [
+        "flood",
+        "climate"
+      ]
+    },
+    {
+      "name": "缅甸地震后的募款与饮水援助",
+      "date": "2025 年 3 月至 2026 年 4 月",
+      "text": "2025 年 3 月 30 日，新加坡政府宣布提供 15 万新元，支持红十字会启动震灾募捐。2026 年 4 月 13 日，新加坡红十字会回顾披露，已筹得 598 万新元支持救助和恢复，并向受灾社区交付 378 台滤水器。",
+      "limit": "两份公告分别描述启动款和累计募款，不将两笔数字相加。滤水器数量只确认物资交付，不能推定持续供水人数。",
+      "sources": [
+        "quake",
+        "recover"
+      ]
+    }
+  ]
+}

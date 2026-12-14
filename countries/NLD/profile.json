@@ -1,0 +1,4069 @@
+{
+  "id": "NLD",
+  "title": "荷兰",
+  "local": "Nederland",
+  "lead": "2025 年境内七类车辆累计行驶约 1,380 亿车公里，外国牌照车辆占 5.6%。2026 年前十个月内河干散货运输减少，液体散货增长只抵消了部分降幅。",
+  "sources": [
+    {
+      "id": "sdg_13_10",
+      "title": "Domestic net greenhouse gas emissions",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_13_10?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-12-09 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "a0774915605cb64fda13930bbb2fdf379bdaa4e7fff8f3af5f42ef3bfa56186a"
+    },
+    {
+      "id": "demo_gind",
+      "title": "Population change - Demographic balance and crude rates at national level",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-11-26 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "2628625ce68b41ff5c6099679bbe3fbdb6057c660c01e78b6ab266d4afa44dfc"
+    },
+    {
+      "id": "rail_go_typepas",
+      "title": "Goods transported by type of transport (detailed reporting only )",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_go_typepas?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-10-28 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "38b7d1c5b794801836c6f14430f940b65bb4b80abdab79820eb4ba9e5f12fca8"
+    },
+    {
+      "id": "rail_pa_typepas",
+      "title": "Passenger transport by type of transport (detailed reporting only)",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_pa_typepas?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-10-29 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "21b242c090a45cf4bfe03fb58cb8fbbee8e1ae52f3bd6a8ec7a630cf2f5ceea1"
+    },
+    {
+      "id": "rail_go_quartal",
+      "title": "Goods transported (detailed reporting only ) - quarterly data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_go_quartal?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-12-01 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "50004a39a9f7bcfba26a63325cc2c23bf2feccfb262003a99f4b555271b3a643"
+    },
+    {
+      "id": "rail_pa_quartal",
+      "title": "Passengers transported (detailed reporting only) - quarterly data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_pa_quartal?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-12-04 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "3b8f78279cbf56837426e878eb18fe809b159c9422b2b2f31ecce7ef9b9380bd"
+    },
+    {
+      "id": "road_go_ta_tott",
+      "title": "Road freight transport by type of operation and type of transport (t, tkm, vehicle-km) - annual data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_go_ta_tott?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-07-30 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "9a8b27e8aa399dd3d170e4669dd92caad9d491c2bc92d86f34516f91da0e6c0e"
+    },
+    {
+      "id": "mar_go_aa",
+      "title": "Gross weight of goods handled in all ports by direction - annual data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/mar_go_aa?lang=en&rep_mar=NL&sinceTimePeriod=2021",
+      "released": "2026-11-20 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "be0adbee2b6afe3096c2c153f7933239f3951cda33d1fc7d798a137f09cb16a6"
+    },
+    {
+      "id": "iww_go_atygo",
+      "title": "Transport by type of good (from 2007 onwards with NST2007)",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/iww_go_atygo?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-11-25 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "075b1f26e80caf736035fef279346bb9feb7eb57e0e51cbd4bf77dcea9e05cf8"
+    },
+    {
+      "id": "avia_paoc",
+      "title": "Air passenger transport by type of schedule, transport coverage and country",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_paoc?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-12-03 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "442f12fad34dfcf0b044e3ff0f5046128ef77f3ef0935d3425e4c9b33981b843"
+    },
+    {
+      "id": "avia_gooc",
+      "title": "Freight and mail air transport by type of schedule, transport coverage and country",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_gooc?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-12-03 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "1c357e9cd6d36ac30e5e7404ff5714048454a1ad63275eba86ade2b9b5cd0eaa"
+    },
+    {
+      "id": "nrg_bal_peh",
+      "title": "Electricity and derived heat production by type of fuel",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-12-10 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "2d92ecbb988729d8cf9c2e289b509ae38a4d0ae7a1c6af588e0be14577687ab7"
+    },
+    {
+      "id": "nrg_ind_id",
+      "title": "Energy imports dependency",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_id?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-12-11 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "6e41c742f0c7b6caf1afc4898024c96120a2e258582926b934480d6fa816cb04"
+    },
+    {
+      "id": "apro_cpsh1",
+      "title": "Crop production in EU standard humidity",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-12-11 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "2f6a589cdbe16034ba7f55f0eee73c9ed3c52114addee543aec8886fcd88d2f3"
+    },
+    {
+      "id": "apro_mk_cola",
+      "title": "Production of main cows' milk products - annual data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_mk_cola?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-11-05 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "37e2472b8282bf6a86a1137d6f1107f7371f675170feb21a9ff2c2080275d4d1"
+    },
+    {
+      "id": "env_wat_abs",
+      "title": "Annual freshwater abstraction by source and sector",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_wat_abs?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-09-16 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "92455748f81cf16ba419eb280075a083af53c14a25a4e2cbcd1faaa8afd39eac"
+    },
+    {
+      "id": "nama_10_gdp",
+      "title": "Gross domestic product (GDP) and main components (output, expenditure and income) - annual data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-12-09 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "53ad94c7f8fb01c2e3b38328631b1807d4b67a505ee7fba148d56836426226b3"
+    },
+    {
+      "id": "nama_10_pc",
+      "title": "Gross domestic product (GDP) and main components per capita - annual data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-12-10 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "8d8101396fc78fcd4b647eee1a4331e7cb3842c747530586780efebfd91756bb"
+    },
+    {
+      "id": "nama_10_a64",
+      "title": "Gross value added and income by detailed industry (NACE Rev.2 )",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-11-30 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "1b5961c3af7475c6ea445d285b6711aa54ecaa27fd2dad2685087a53eb6e34bb"
+    },
+    {
+      "id": "gov_10a_main",
+      "title": "Government revenue, expenditure and main aggregates",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-10-21 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "aab710efb9ec6151fc30f4da13deb20e8a9e7abcb2d596560bd9424a097e84b7"
+    },
+    {
+      "id": "gov_10dd_edpt1",
+      "title": "Government deficit/surplus, debt and associated data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-10-21 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "7681363c35315b6dfc249da54ec8fd180ad16c5aa4ce8ed2cce788bc29d687ba"
+    },
+    {
+      "id": "gov_10q_ggdebt",
+      "title": "Quarterly government debt",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggdebt?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-11-12 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "d4f1f4819dd82d782bb807848596d6f5c6ec46431123f0928202668e92312a4d"
+    },
+    {
+      "id": "gov_10a_exp",
+      "title": "General government expenditure by function (COFOG)",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?lang=en&sector=S13&unit=MIO_EUR&na_item=TE&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-10-21 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "bb884ef94d357b743c0cceecdb96dc432dc51e6b7ffe8412beed01cd5e740da5"
+    },
+    {
+      "id": "rd_e_gerdtot",
+      "title": "Gross domestic expenditure on R&D (GERD) by sector of performance",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rd_e_gerdtot?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-12-07 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "c9594c0f1d8a9977a0c342a65e6b1ac940165df02e7246e26f8d77c0da2b1419"
+    },
+    {
+      "id": "isoc_ci_in_h",
+      "title": "Households - level of internet access",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_in_h?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-06-25 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "1828551238a1f75c3060da686533273b465c430cc4955587f7a1b4f673739211"
+    },
+    {
+      "id": "sdg_01_10",
+      "title": "Persons at risk of poverty or social exclusion",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_01_10?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-12-08 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "135bf28f6628045587dccc3b9277eed4de68403661971a2ee830674574927bbc"
+    },
+    {
+      "id": "dac",
+      "org": "经合组织发展援助委员会（OECD DAC）",
+      "title": "DAC1 · Flows by provider, Netherlands",
+      "terms": "OECD (2026), OECD Data Explorer，2026-12-14检索，按OECD数据条款保留来源及后续署名义务。",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1,/NLD......?startPeriod=2021&endPeriod=2025&format=csvfilewithlabels",
+      "released": "2026-12-14检索",
+      "sha256": "5f5b0a464f9eb4e40ec2e887c848751f93faf9f16233a791f433e6f117c30939"
+    },
+    {
+      "id": "itf",
+      "org": "国际交通论坛（ITF／OECD）",
+      "title": "Annual transport trends · Netherlands",
+      "terms": "OECD (2026), OECD Data Explorer，2026-12-14检索，按OECD数据条款保留来源及后续署名义务。",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ITF,DSD_TRENDS@DF_TRENDS,/NLD.A.....?startPeriod=2021&endPeriod=2025&format=csvfilewithlabels",
+      "released": "2026-12-14检索",
+      "sha256": "377fc047e7a3dfd36acdbfab3a560600e9ce1307cf9885f4f53d90dbf150f95b"
+    },
+    {
+      "id": "train",
+      "title": "Goods and passenger train traffic performance",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_tf_trainmv?lang=en&geo=NL&sinceTimePeriod=2021",
+      "released": "2026-12-01 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "f68c764cf6ba4ca686a7dd3563eeb2844cd438a0d58aec6221199028d92d22f5"
+    },
+    {
+      "id": "roadTypedDataSet",
+      "org": "荷兰中央统计局 CBS",
+      "title": "86373NED · Verkeersprestaties wegvoertuigen · TypedDataSet",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86373NED/TypedDataSet?$format=json",
+      "released": "2026-11-05",
+      "terms": "CBS StatLine 开放数据，遵循 Creative Commons 署名要求，取数于2026-12-14，选列、翻译并加总。",
+      "sha256": "09310250c7eb6caa81008523d3a50abb5bb827bd53ed1aca0978605267713e8c"
+    },
+    {
+      "id": "carcat",
+      "org": "荷兰中央统计局 CBS",
+      "title": "86373NED · Verkeersprestaties wegvoertuigen · Voertuigsoort",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86373NED/Voertuigsoort?$format=json",
+      "released": "2026-11-05",
+      "terms": "CBS StatLine 开放数据，遵循 Creative Commons 署名要求，取数于2026-12-14，选列、翻译并加总。",
+      "sha256": "564e3330d59b7567cf0a8c28f99526adad38128b16e85f500772a38f695c3893"
+    },
+    {
+      "id": "riverTypedDataSet",
+      "org": "荷兰中央统计局 CBS",
+      "title": "85528NED · Binnenvaart · TypedDataSet",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/85528NED/TypedDataSet?$format=json",
+      "released": "2026-11-19",
+      "terms": "CBS StatLine 开放数据，遵循 Creative Commons 署名要求，取数于2026-12-14，选列、翻译并加总。",
+      "sha256": "62afceb727b20a5f2d0a866ad1fe7b16e693eb012d06327cb8dcebee88a90f8a"
+    },
+    {
+      "id": "shipcat",
+      "org": "荷兰中央统计局 CBS",
+      "title": "85528NED · Binnenvaart · SoortLading",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/85528NED/SoortLading?$format=json",
+      "released": "2026-11-19",
+      "terms": "CBS StatLine 开放数据，遵循 Creative Commons 署名要求，取数于2026-12-14，选列、翻译并加总。",
+      "sha256": "bcdffdd8898a320cfb29cf15285564e6b8f977f928ce36768c6cb6b5ceefb3f6"
+    },
+    {
+      "id": "flowcat",
+      "org": "荷兰中央统计局 CBS",
+      "title": "85528NED · Binnenvaart · Vervoerstromen",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/85528NED/Vervoerstromen?$format=json",
+      "released": "2026-11-19",
+      "terms": "CBS StatLine 开放数据，遵循 Creative Commons 署名要求，取数于2026-12-14，选列、翻译并加总。",
+      "sha256": "3e214ec7c60b53b51f4b97be25dd70076948e592a8dd3f9ef90ca79cc88a3f09"
+    },
+    {
+      "id": "clim",
+      "org": "荷兰皇家气象研究所 KNMI",
+      "title": "Jaar 2025 · 2025 was zeer warm, droog en zeer zonnig",
+      "url": "https://www.knmi.nl/nederland-nu/klimatologie/maand-en-seizoensoverzichten/2025/jaar",
+      "released": "2025年气候回顾",
+      "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。",
+      "sha256": null
+    },
+    {
+      "id": "dem",
+      "org": "荷兰中央统计局 CBS",
+      "title": "Bevolking groeit voor vierde jaar op rij minder hard",
+      "url": "https://www.cbs.nl/item?sc_itemid=bbe3a7cb-bc13-430c-9a83-5d4f41f10515&sc_lang=nl-nl",
+      "released": "2026-10-30",
+      "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。",
+      "sha256": null
+    },
+    {
+      "id": "ns",
+      "org": "荷兰铁路公司 NS",
+      "title": "NS Jaarverslag 2025 · Financiën",
+      "url": "https://www.nsjaarverslag.nl/jaarverslag-2025/prestaties-wat-we-hebben-gedaan/financien",
+      "released": "2025年报",
+      "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。",
+      "sha256": null
+    },
+    {
+      "id": "assist",
+      "org": "荷兰政府 Rijksoverheid",
+      "title": "Antwoorden Kamervragen · Wts Limburg · 第3页",
+      "url": "https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2023/10/02/antwoorden-kamervragen-over-het-bericht-drugsmaffia-biedt-hulp-aan-limburgse-horecaondernemers-die-sinds-de-watersnood-problemen-hebben-2/antwoorden-kamervragen-over-het-bericht-drugsmaffia-biedt-hulp-aan-limburgse-horecaondernemers-die-sinds-de-watersnood-problemen-hebben-2.pdf#page=3",
+      "released": "2023-10-02",
+      "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。",
+      "sha256": null
+    },
+    {
+      "id": "flood",
+      "org": "荷兰水利与公共工程总署 Rijkswaterstaat",
+      "title": "Watersnoodramp 1953",
+      "url": "https://www.rijkswaterstaat.nl/water/waterbeheer/bescherming-tegen-het-water/watersnoodramp-1953",
+      "released": "历史回顾，于2026-12-14查阅",
+      "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。",
+      "sha256": null
+    },
+    {
+      "id": "oecd",
+      "org": "OECD",
+      "title": "Development Co-operation Profiles · Netherlands",
+      "url": "https://www.oecd.org/en/publications/development-co-operation-profiles_04b376d7-en/netherlands_08ef430f-en.html",
+      "released": "2026-06版",
+      "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。",
+      "sha256": null
+    }
+  ],
+  "series": [
+    {
+      "domain": 1,
+      "name": "境内温室气体净排放量",
+      "unit": "百万吨二氧化碳当量",
+      "source": "sdg_13_10",
+      "locator": "sdg_13_10 · NL · src_crf=TOTXMEMO · unit=MTCO2E",
+      "values": {
+        "2021": 170.8,
+        "2022": 155.9,
+        "2023": 146.1,
+        "2024": 144.4,
+        "2025": 144.3
+      },
+      "note": "均剔除备忘项目。净排放含土地利用、土地利用变化及林业的排放和碳汇，另一口径排除该部门。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "不计土地利用的温室气体排放量",
+      "unit": "百万吨二氧化碳当量",
+      "source": "sdg_13_10",
+      "locator": "sdg_13_10 · NL · src_crf=TOTX4_MEMO · unit=MTCO2E",
+      "values": {
+        "2021": 167.7,
+        "2022": 153,
+        "2023": 142.8,
+        "2024": 140.7,
+        "2025": 140.6
+      },
+      "note": "均剔除备忘项目。净排放含土地利用、土地利用变化及林业的排放和碳汇，另一口径排除该部门。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "人均温室气体净排放量",
+      "unit": "吨二氧化碳当量/人",
+      "source": "sdg_13_10",
+      "locator": "sdg_13_10 · NL · src_crf=TOTXMEMO · unit=T_HAB",
+      "values": {
+        "2021": 9.7,
+        "2022": 8.8,
+        "2023": 8.2,
+        "2024": 8,
+        "2025": 8
+      },
+      "note": "均剔除备忘项目。净排放含土地利用、土地利用变化及林业的排放和碳汇，另一口径排除该部门。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "自动站全国年降水量",
+      "unit": "毫米",
+      "source": "clim",
+      "locator": "Neerslag · automatische KNMI-weerstations",
+      "values": {
+        "2025": 613
+      },
+      "note": "自动站平均，与P13测站组分列。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 1,
+      "name": "13站组年降水量",
+      "unit": "毫米",
+      "source": "clim",
+      "locator": "Neerslag · P13",
+      "values": {
+        "2025": 730
+      },
+      "note": "P13站组平均，原报告注明仍可订正。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 2,
+      "name": "欧盟口径年初常住人口",
+      "unit": "人",
+      "source": "demo_gind",
+      "locator": "demo_gind · NL · indic_de=JAN",
+      "values": {
+        "2021": 17475415,
+        "2022": 17590672,
+        "2023": 17811291,
+        "2024": 17942942,
+        "2025": 18044027,
+        "2026": 18130208
+      },
+      "note": "欧盟人口平衡口径。净迁移及统计调整是总变动与自然变动之差，可能包括普查重估。",
+      "period": "1月1日",
+      "kind": "公布值"
+    },
+    {
+      "domain": 2,
+      "name": "欧盟口径活产人数",
+      "unit": "人",
+      "source": "demo_gind",
+      "locator": "demo_gind · NL · indic_de=LBIRTH",
+      "values": {
+        "2021": 179441,
+        "2022": 167504,
+        "2023": 164487,
+        "2024": 166143,
+        "2025": 164870
+      },
+      "note": "欧盟人口平衡口径。净迁移及统计调整是总变动与自然变动之差，可能包括普查重估。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "name": "欧盟口径死亡人数",
+      "unit": "人",
+      "source": "demo_gind",
+      "locator": "demo_gind · NL · indic_de=DEATH",
+      "values": {
+        "2021": 170972,
+        "2022": 170112,
+        "2023": 169521,
+        "2024": 172165,
+        "2025": 173494
+      },
+      "note": "欧盟人口平衡口径。净迁移及统计调整是总变动与自然变动之差，可能包括普查重估。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "name": "欧盟口径人口自然变动",
+      "unit": "人",
+      "source": "demo_gind",
+      "locator": "demo_gind · NL · indic_de=NATGROW",
+      "values": {
+        "2021": 8469,
+        "2022": -2608,
+        "2023": -5034,
+        "2024": -6022,
+        "2025": -8624
+      },
+      "note": "欧盟人口平衡口径。净迁移及统计调整是总变动与自然变动之差，可能包括普查重估。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "name": "欧盟口径净迁移及统计调整",
+      "unit": "人",
+      "source": "demo_gind",
+      "locator": "demo_gind · NL · indic_de=CNMIGRAT",
+      "values": {
+        "2021": 106788,
+        "2022": 223227,
+        "2023": 136685,
+        "2024": 107107,
+        "2025": 94805
+      },
+      "note": "欧盟人口平衡口径。净迁移及统计调整是总变动与自然变动之差，可能包括普查重估。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "name": "欧盟口径人口总变动",
+      "unit": "人",
+      "source": "demo_gind",
+      "locator": "demo_gind · NL · indic_de=GROW",
+      "values": {
+        "2021": 115257,
+        "2022": 220619,
+        "2023": 131651,
+        "2024": 101085,
+        "2025": 86181
+      },
+      "note": "欧盟人口平衡口径。净迁移及统计调整是总变动与自然变动之差，可能包括普查重估。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 2,
+      "name": "前三季度人口增量",
+      "unit": "千人",
+      "source": "dem",
+      "locator": "Bevolkingsgroei · eerste drie kwartalen",
+      "values": {
+        "2021": 92.87,
+        "2022": 190.79,
+        "2023": 108.85,
+        "2024": 84.26,
+        "2025": 78.36,
+        "2026": 62.49
+      },
+      "note": "荷兰统计局同期表，2026年暂定。",
+      "period": "1至9月",
+      "kind": "公布值，末年暂定"
+    },
+    {
+      "domain": 2,
+      "name": "前三季度人口自然变动",
+      "unit": "千人",
+      "source": "dem",
+      "locator": "Natuurlijke aanwas · eerste drie kwartalen",
+      "values": {
+        "2021": 12.8,
+        "2022": 2.8,
+        "2023": -0.5,
+        "2024": -3,
+        "2025": -3.3,
+        "2026": -3.8
+      },
+      "note": "荷兰统计局同期表，2026年暂定。",
+      "period": "1至9月",
+      "kind": "公布值，末年暂定"
+    },
+    {
+      "domain": 3,
+      "name": "铁路全部货运量（详细报表）",
+      "unit": "千吨",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · NL · unit=THS_T · tra_cov=TOTAL",
+      "values": {
+        "2021": 42621,
+        "2022": 44469,
+        "2023": 39340,
+        "2024": 38548,
+        "2025": 36894
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路全部货运周转量（详细报表）",
+      "unit": "百万吨公里",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · NL · unit=MIO_TKM · tra_cov=TOTAL",
+      "values": {
+        "2021": 7188,
+        "2022": 7176,
+        "2023": 6493,
+        "2024": 6276,
+        "2025": 6097
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路国内货运量（详细报表）",
+      "unit": "千吨",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · NL · unit=THS_T · tra_cov=NAT",
+      "values": {
+        "2021": 3142,
+        "2022": 3161,
+        "2023": 2297,
+        "2024": 2452,
+        "2025": 2570
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路国内货运周转量（详细报表）",
+      "unit": "百万吨公里",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · NL · unit=MIO_TKM · tra_cov=NAT",
+      "values": {
+        "2021": 541,
+        "2022": 551,
+        "2023": 399,
+        "2024": 411,
+        "2025": 423
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路国际货运量（详细报表）",
+      "unit": "千吨",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · NL · unit=THS_T · tra_cov=INTL",
+      "values": {
+        "2021": 35985,
+        "2022": 37706,
+        "2023": 34010,
+        "2024": 32920,
+        "2025": 31620
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路国际货运周转量（详细报表）",
+      "unit": "百万吨公里",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · NL · unit=MIO_TKM · tra_cov=INTL",
+      "values": {
+        "2021": 5967,
+        "2022": 5997,
+        "2023": 5577,
+        "2024": 5358,
+        "2025": 5252
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路过境货运量（详细报表）",
+      "unit": "千吨",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · NL · unit=THS_T · tra_cov=TRS",
+      "values": {
+        "2021": 3493,
+        "2022": 3601,
+        "2023": 3033,
+        "2024": 3176,
+        "2025": 2704
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路过境货运周转量（详细报表）",
+      "unit": "百万吨公里",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · NL · unit=MIO_TKM · tra_cov=TRS",
+      "values": {
+        "2021": 680,
+        "2022": 629,
+        "2023": 517,
+        "2024": 507,
+        "2025": 422
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路全部客运量（详细报表）",
+      "unit": "千人次",
+      "source": "rail_pa_typepas",
+      "locator": "rail_pa_typepas · NL · unit=THS_PAS · tra_cov=TOTAL",
+      "values": {
+        "2021": 207165,
+        "2022": 318943,
+        "2023": 358458,
+        "2024": 382406,
+        "2025": 388016
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。人次按行程计算，非独立人数。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2024": {
+          "kind": "序列断点"
+        }
+      }
+    },
+    {
+      "domain": 3,
+      "name": "铁路全部客运周转量（详细报表）",
+      "unit": "百万人公里",
+      "source": "rail_pa_typepas",
+      "locator": "rail_pa_typepas · NL · unit=MIO_PKM · tra_cov=TOTAL",
+      "values": {
+        "2021": 10852,
+        "2022": 17105,
+        "2023": 19195,
+        "2024": 17552,
+        "2025": 17729
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。人次按行程计算，非独立人数。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2024": {
+          "kind": "序列断点"
+        }
+      }
+    },
+    {
+      "domain": 3,
+      "name": "铁路国内客运量（详细报表）",
+      "unit": "千人次",
+      "source": "rail_pa_typepas",
+      "locator": "rail_pa_typepas · NL · unit=THS_PAS · tra_cov=NAT",
+      "values": {
+        "2024": 371475,
+        "2025": 376304
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。人次按行程计算，非独立人数。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2024": {
+          "kind": "序列断点"
+        }
+      }
+    },
+    {
+      "domain": 3,
+      "name": "铁路国内客运周转量（详细报表）",
+      "unit": "百万人公里",
+      "source": "rail_pa_typepas",
+      "locator": "rail_pa_typepas · NL · unit=MIO_PKM · tra_cov=NAT",
+      "values": {
+        "2024": 16571,
+        "2025": 16718
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。人次按行程计算，非独立人数。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2024": {
+          "kind": "序列断点"
+        }
+      }
+    },
+    {
+      "domain": 3,
+      "name": "铁路国际客运量（详细报表）",
+      "unit": "千人次",
+      "source": "rail_pa_typepas",
+      "locator": "rail_pa_typepas · NL · unit=THS_PAS · tra_cov=INTL",
+      "values": {
+        "2024": 10931,
+        "2025": 11713
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。人次按行程计算，非独立人数。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2024": {
+          "kind": "序列断点"
+        }
+      }
+    },
+    {
+      "domain": 3,
+      "name": "铁路国际客运周转量（详细报表）",
+      "unit": "百万人公里",
+      "source": "rail_pa_typepas",
+      "locator": "rail_pa_typepas · NL · unit=MIO_PKM · tra_cov=INTL",
+      "values": {
+        "2024": 982,
+        "2025": 1011
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。人次按行程计算，非独立人数。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2024": {
+          "kind": "序列断点"
+        }
+      }
+    },
+    {
+      "domain": 3,
+      "name": "上半年铁路货运周转量（详细报表）",
+      "unit": "百万吨公里",
+      "source": "rail_go_quartal",
+      "locator": "rail_go_quartal · NL · unit=MIO_TKM",
+      "values": {
+        "2021": 3648,
+        "2022": 3640,
+        "2023": 3397,
+        "2024": 3200,
+        "2025": 3065,
+        "2026": 3101
+      },
+      "note": "每年采用同一季度报表首两季合计，不能视为全年或与年度序列相加。",
+      "period": "1至6月",
+      "kind": "季度加总"
+    },
+    {
+      "domain": 3,
+      "name": "上半年铁路货运量（详细报表）",
+      "unit": "千吨",
+      "source": "rail_go_quartal",
+      "locator": "rail_go_quartal · NL · unit=THS_T",
+      "values": {
+        "2021": 21637,
+        "2022": 22208,
+        "2023": 20584,
+        "2024": 19557,
+        "2025": 18873,
+        "2026": 18729
+      },
+      "note": "每年采用同一季度报表首两季合计，不能视为全年或与年度序列相加。",
+      "period": "1至6月",
+      "kind": "季度加总"
+    },
+    {
+      "domain": 3,
+      "name": "上半年铁路客运周转量（详细报表）",
+      "unit": "百万人公里",
+      "source": "rail_pa_quartal",
+      "locator": "rail_pa_quartal · NL · unit=MIO_PKM",
+      "values": {
+        "2021": 3947,
+        "2022": 7973,
+        "2023": 9486,
+        "2024": 8721,
+        "2025": 8710,
+        "2026": 8817
+      },
+      "note": "每年采用同一季度报表首两季合计，不能视为全年或与年度序列相加。",
+      "period": "1至6月",
+      "kind": "季度加总"
+    },
+    {
+      "domain": 3,
+      "name": "上半年铁路客运量（详细报表）",
+      "unit": "千人次",
+      "source": "rail_pa_quartal",
+      "locator": "rail_pa_quartal · NL · unit=THS_PAS",
+      "values": {
+        "2021": 76007,
+        "2022": 149422,
+        "2023": 178508,
+        "2024": 191493,
+        "2025": 191911,
+        "2026": 193233
+      },
+      "note": "每年采用同一季度报表首两季合计，不能视为全年或与年度序列相加。",
+      "period": "1至6月",
+      "kind": "季度加总"
+    },
+    {
+      "domain": 3,
+      "name": "铁路货运列车运行里程",
+      "unit": "千列车公里",
+      "source": "train",
+      "locator": "train · NL · unit=THS_TRKM · train=TRN_GD",
+      "values": {
+        "2021": 8974,
+        "2022": 8979,
+        "2023": 8322,
+        "2024": 7708,
+        "2025": 7663
+      },
+      "note": "Eurostat 表 rail_tf_trainmv，列车在统计期实际行驶的距离，不能与网络长度或旅客周转量混用。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路集装箱货运量",
+      "unit": "千吨",
+      "source": "itf",
+      "locator": "DSD_TRENDS · NLD.A.CONTAINER.T.RAIL._T._T",
+      "values": {
+        "2021": 19463.0,
+        "2022": 20473.0,
+        "2023": 18251.0,
+        "2024": 14726.0,
+        "2025": 14467.0
+      },
+      "note": "ITF年度统计。标准箱为20英尺等值单位。箱量、吨数及吨公里不能互相替代。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路集装箱运量（标准箱）",
+      "unit": "标准箱",
+      "source": "itf",
+      "locator": "DSD_TRENDS · NLD.A.CONTAINER.TEU.RAIL._T._T",
+      "values": {
+        "2021": 1815000.0,
+        "2022": 1883000.0,
+        "2023": 1666000.0,
+        "2024": 1970000.0,
+        "2025": 1920000.0
+      },
+      "note": "ITF年度统计。标准箱为20英尺等值单位。箱量、吨数及吨公里不能互相替代。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路轨道长度",
+      "unit": "公里",
+      "source": "itf",
+      "locator": "DSD_TRENDS · NLD.A.INFRASTRUCTURE.KM.RAIL._T.TRACKS",
+      "values": {
+        "2021": 5185.0,
+        "2022": 5187.0,
+        "2023": 5187.0,
+        "2024": 5189.0,
+        "2025": 5189.0
+      },
+      "note": "轨道长度逐轨累计，多轨线路会重复计入。轨道公里与线路公里不能混用。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路电气化轨道长度",
+      "unit": "公里",
+      "source": "itf",
+      "locator": "DSD_TRENDS · NLD.A.INFRASTRUCTURE.KM.RAIL._T.ELEC",
+      "values": {
+        "2021": 4223.0,
+        "2022": 4227.0,
+        "2023": 4223.0,
+        "2024": 4219.0,
+        "2025": 4219.0
+      },
+      "note": "轨道长度逐轨累计，多轨线路会重复计入。轨道公里与线路公里不能混用。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "本国登记货车全部货运周转量",
+      "unit": "百万吨公里",
+      "source": "road_go_ta_tott",
+      "locator": "road_go_ta_tott · NL · tra_type=TOTAL · tra_oper=TOTAL · unit=MIO_TKM",
+      "values": {
+        "2021": 69559,
+        "2022": 65466,
+        "2023": 62600,
+        "2024": 62872,
+        "2025": 61959
+      },
+      "note": "按车辆登记国统计调查范围内的货运，包含在境外产生的周转量。国内与国际按装卸地分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "本国登记货车国内货运周转量",
+      "unit": "百万吨公里",
+      "source": "road_go_ta_tott",
+      "locator": "road_go_ta_tott · NL · tra_type=TOTAL · tra_oper=LNAT · unit=MIO_TKM",
+      "values": {
+        "2021": 36271,
+        "2022": 35433,
+        "2023": 33127,
+        "2024": 33636,
+        "2025": 33514
+      },
+      "note": "按车辆登记国统计调查范围内的货运，包含在境外产生的周转量。国内与国际按装卸地分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "本国登记货车国际货运周转量",
+      "unit": "百万吨公里",
+      "source": "road_go_ta_tott",
+      "locator": "road_go_ta_tott · NL · tra_type=TOTAL · tra_oper=LINTL · unit=MIO_TKM",
+      "values": {
+        "2021": 33287,
+        "2022": 30032,
+        "2023": 29473,
+        "2024": 29236,
+        "2025": 28445
+      },
+      "note": "按车辆登记国统计调查范围内的货运，包含在境外产生的周转量。国内与国际按装卸地分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "公路网长度（ITF）",
+      "unit": "公里",
+      "source": "itf",
+      "locator": "DSD_TRENDS · NLD.A.INFRASTRUCTURE.KM.ROAD._T.ROAD",
+      "values": {
+        "2021": 141242.0,
+        "2022": 141820.0,
+        "2023": 143068.0,
+        "2024": 142713.0,
+        "2025": 143870.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "道路货物周转量（ITF）",
+      "unit": "百万吨公里",
+      "source": "itf",
+      "locator": "DSD_TRENDS · NLD.A.FREIGHT.TKM.ROAD._T._T",
+      "values": {
+        "2021": 44762.0,
+        "2022": 43178.0,
+        "2023": 40864.0,
+        "2024": 41483.0,
+        "2025": 41211.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "道路伤亡事故（ITF）",
+      "unit": "起",
+      "source": "itf",
+      "locator": "DSD_TRENDS · NLD.A.CRASHES.CRA.ROAD._T._T",
+      "values": {
+        "2021": 18449.0,
+        "2022": 22885.0,
+        "2023": 23795.0,
+        "2024": 25416.0,
+        "2025": 26901.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "道路事故死亡人数（ITF）",
+      "unit": "人",
+      "source": "itf",
+      "locator": "DSD_TRENDS · NLD.A.FATALITIES.PS.ROAD._T._T",
+      "values": {
+        "2021": 582.0,
+        "2022": 745.0,
+        "2023": 684.0,
+        "2024": 675.0,
+        "2025": 759.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "道路事故受伤人数（ITF）",
+      "unit": "人",
+      "source": "itf",
+      "locator": "DSD_TRENDS · NLD.A.INJURED.PS.ROAD._T._T",
+      "values": {
+        "2021": 6760.0,
+        "2022": 8260.0,
+        "2023": 7390.0,
+        "2024": 7800.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "高速公路长度",
+      "unit": "公里",
+      "source": "itf",
+      "locator": "DSD_TRENDS · NLD.A.INFRASTRUCTURE.KM.ROAD._T.MOTORWAYS",
+      "values": {
+        "2021": 2790.0,
+        "2022": 2793.0,
+        "2023": 2793.0,
+        "2024": 2806.0,
+        "2025": 2808.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "各类道路车辆境内行驶总里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A018927 Totaal wegvoertuigen · TotaalKilometersInNederland_1 · JJ00",
+      "values": {
+        "2021": 123364.5,
+        "2022": 129906.4,
+        "2023": 134050.4,
+        "2024": 137288.1,
+        "2025": 138014.7
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "各类道路车辆本国车境内里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A018927 Totaal wegvoertuigen · KilometersDoorNederlandseVoertuigen_2 · JJ00",
+      "values": {
+        "2021": 118317.5,
+        "2022": 123176.7,
+        "2023": 126753.1,
+        "2024": 129963.5,
+        "2025": 130353.1
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "各类道路车辆外国车境内里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A018927 Totaal wegvoertuigen · KilometersDoorBuitenlandseVoertuigen_3 · JJ00",
+      "values": {
+        "2021": 5047.0,
+        "2022": 6729.7,
+        "2023": 7297.3,
+        "2024": 7324.6,
+        "2025": 7661.6
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "各类道路车辆本国车全球里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A018927 Totaal wegvoertuigen · TotaalKilometersNederlandseVoertuigen_4 · JJ00",
+      "values": {
+        "2021": 134154.8,
+        "2022": 144098.2,
+        "2023": 148841.6,
+        "2024": 151740.5,
+        "2025": 153482.3
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "各类道路车辆本国车境外里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A018927 Totaal wegvoertuigen · KilometersInHetBuitenland_6 · JJ00",
+      "values": {
+        "2021": 15837.2,
+        "2022": 20921.4,
+        "2023": 22088.5,
+        "2024": 21777.0,
+        "2025": 23129.3
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "小客车境内行驶总里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A018943 Personenauto · TotaalKilometersInNederland_1 · JJ00",
+      "values": {
+        "2021": 96263.7,
+        "2022": 101999.4,
+        "2023": 106334.5,
+        "2024": 109330.6,
+        "2025": 109884.8
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "小客车外国车境内里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A018943 Personenauto · KilometersDoorBuitenlandseVoertuigen_3 · JJ00",
+      "values": {
+        "2021": 3306.6,
+        "2022": 4883.7,
+        "2023": 5430.9,
+        "2024": 5455.2,
+        "2025": 5740.1
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "轻型厢式车境内行驶总里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A018935 Bestelauto · TotaalKilometersInNederland_1 · JJ00",
+      "values": {
+        "2021": 18731.5,
+        "2022": 19148.7,
+        "2023": 19116.7,
+        "2024": 19227.7,
+        "2025": 19295.0
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "轻型厢式车外国车境内里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A018935 Bestelauto · KilometersDoorBuitenlandseVoertuigen_3 · JJ00",
+      "values": {
+        "2021": 749.3,
+        "2022": 765.9,
+        "2023": 764.7,
+        "2024": 769.1,
+        "2025": 771.8
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "载货汽车（不含半挂牵引车）境内行驶总里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A018936 Vrachtauto (excl. trekker voor oplegger) · TotaalKilometersInNederland_1 · JJ00",
+      "values": {
+        "2021": 2296.3,
+        "2022": 2327.8,
+        "2023": 2278.7,
+        "2024": 2290.1,
+        "2025": 2304.0
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "载货汽车（不含半挂牵引车）外国车境内里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A018936 Vrachtauto (excl. trekker voor oplegger) · KilometersDoorBuitenlandseVoertuigen_3 · JJ00",
+      "values": {
+        "2021": 177.9,
+        "2022": 202.7,
+        "2023": 202.3,
+        "2024": 181.7,
+        "2025": 188.8
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "半挂牵引车境内行驶总里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A018937 Trekker voor oplegger · TotaalKilometersInNederland_1 · JJ00",
+      "values": {
+        "2021": 5260.2,
+        "2022": 5468.9,
+        "2023": 5368.4,
+        "2024": 5480.9,
+        "2025": 5473.3
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "半挂牵引车外国车境内里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A018937 Trekker voor oplegger · KilometersDoorBuitenlandseVoertuigen_3 · JJ00",
+      "values": {
+        "2021": 765.3,
+        "2022": 764.1,
+        "2023": 767.2,
+        "2024": 776.9,
+        "2025": 804.8
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "线路公交车境内行驶总里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A069742 Lijnbus · TotaalKilometersInNederland_1 · JJ00",
+      "values": {
+        "2021": 412.5,
+        "2022": 390.4,
+        "2023": 369.8,
+        "2024": 386.2,
+        "2025": 429.9
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "线路公交车外国车境内里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A069742 Lijnbus · KilometersDoorBuitenlandseVoertuigen_3 · JJ00",
+      "values": {
+        "2021": 1.9,
+        "2022": 2.0,
+        "2023": 2.0,
+        "2024": 2.0,
+        "2025": 2.2
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "旅游客车境内行驶总里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A069743 Touringcar · TotaalKilometersInNederland_1 · JJ00",
+      "values": {
+        "2021": 65.1,
+        "2022": 90.2,
+        "2023": 97.2,
+        "2024": 110.3,
+        "2025": 114.3
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "旅游客车外国车境内里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A069743 Touringcar · KilometersDoorBuitenlandseVoertuigen_3 · JJ00",
+      "values": {
+        "2021": 6.8,
+        "2022": 13.7,
+        "2023": 15.2,
+        "2024": 14.6,
+        "2025": 15.3
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "露营车境内行驶总里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A069745 Camper · TotaalKilometersInNederland_1 · JJ00",
+      "values": {
+        "2021": 335.2,
+        "2022": 480.9,
+        "2023": 485.0,
+        "2024": 462.2,
+        "2025": 513.4
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 4,
+      "name": "露营车外国车境内里程",
+      "unit": "百万车公里",
+      "source": "roadTypedDataSet",
+      "locator": "86373NED · A069745 Camper · KilometersDoorBuitenlandseVoertuigen_3 · JJ00",
+      "values": {
+        "2021": 39.2,
+        "2022": 97.7,
+        "2023": 115.0,
+        "2024": 125.2,
+        "2025": 138.6
+      },
+      "note": "CBS按车辆登记地和行驶地交叉估计，统计七类车辆。每车行驶一公里计一车公里。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "海港货物总吞吐量",
+      "unit": "千吨",
+      "source": "mar_go_aa",
+      "locator": "mar_go_aa · NL · direct=TOTAL · unit=THS_T",
+      "values": {
+        "2021": 580179,
+        "2022": 589935,
+        "2023": 545105,
+        "2024": 538120,
+        "2025": 536064
+      },
+      "note": "按港口装卸统计，国内两港之间的运输可能在两端分别计算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "海港进港货物吞吐量",
+      "unit": "千吨",
+      "source": "mar_go_aa",
+      "locator": "mar_go_aa · NL · direct=IN · unit=THS_T",
+      "values": {
+        "2021": 397119,
+        "2022": 417214,
+        "2023": 380844,
+        "2024": 374945,
+        "2025": 380580
+      },
+      "note": "按港口装卸统计，国内两港之间的运输可能在两端分别计算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "海港出港货物吞吐量",
+      "unit": "千吨",
+      "source": "mar_go_aa",
+      "locator": "mar_go_aa · NL · direct=OUT · unit=THS_T",
+      "values": {
+        "2021": 183060,
+        "2022": 172721,
+        "2023": 164261,
+        "2024": 163175,
+        "2025": 155484
+      },
+      "note": "按港口装卸统计，国内两港之间的运输可能在两端分别计算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "内河全部货运周转量",
+      "unit": "百万吨公里",
+      "source": "iww_go_atygo",
+      "locator": "iww_go_atygo · NL · tra_cov=TOTAL · nst07=TOTAL · typpack=TOTAL · unit=MIO_TKM",
+      "values": {
+        "2021": 46591,
+        "2022": 44551,
+        "2023": 41631,
+        "2024": 42309,
+        "2025": 42188
+      },
+      "note": "欧盟内河运输表，国际和过境分列。独立年度版本可能与较早国内公报略有不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "内河国内货运周转量",
+      "unit": "百万吨公里",
+      "source": "iww_go_atygo",
+      "locator": "iww_go_atygo · NL · tra_cov=NAT · nst07=TOTAL · typpack=TOTAL · unit=MIO_TKM",
+      "values": {
+        "2021": 13375,
+        "2022": 12802,
+        "2023": 12057,
+        "2024": 12346,
+        "2025": 12262
+      },
+      "note": "欧盟内河运输表，国际和过境分列。独立年度版本可能与较早国内公报略有不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "内河国际货运周转量",
+      "unit": "百万吨公里",
+      "source": "iww_go_atygo",
+      "locator": "iww_go_atygo · NL · tra_cov=INTL · nst07=TOTAL · typpack=TOTAL · unit=MIO_TKM",
+      "values": {
+        "2021": 25178,
+        "2022": 24413,
+        "2023": 22562,
+        "2024": 22959,
+        "2025": 23252
+      },
+      "note": "欧盟内河运输表，国际和过境分列。独立年度版本可能与较早国内公报略有不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "内河过境货运周转量",
+      "unit": "百万吨公里",
+      "source": "iww_go_atygo",
+      "locator": "iww_go_atygo · NL · tra_cov=TRS · nst07=TOTAL · typpack=TOTAL · unit=MIO_TKM",
+      "values": {
+        "2021": 8038,
+        "2022": 7336,
+        "2023": 7011,
+        "2024": 7004,
+        "2025": 6674
+      },
+      "note": "欧盟内河运输表，国际和过境分列。独立年度版本可能与较早国内公报略有不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "内河货运总量",
+      "unit": "千吨",
+      "source": "iww_go_atygo",
+      "locator": "iww_go_atygo · NL · tra_cov=TOTAL · nst07=TOTAL · typpack=TOTAL · unit=THS_T",
+      "values": {
+        "2021": 357594,
+        "2022": 345479,
+        "2023": 327479,
+        "2024": 332409,
+        "2025": 332827
+      },
+      "note": "欧盟内河货运统计，所有货类、所有包装。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "海港集装箱货物重量",
+      "unit": "千吨",
+      "source": "itf",
+      "locator": "DSD_TRENDS · NLD.A.CONTAINER.T.MAR._T._T",
+      "values": {
+        "2021": 162115.0,
+        "2022": 146080.0,
+        "2023": 136241.0,
+        "2024": 139534.0,
+        "2025": 138849.0
+      },
+      "note": "ITF年度统计。标准箱为20英尺等值单位。箱量、吨数及吨公里不能互相替代。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "海港集装箱处理量",
+      "unit": "标准箱",
+      "source": "itf",
+      "locator": "DSD_TRENDS · NLD.A.CONTAINER.TEU.MAR._T._T",
+      "values": {
+        "2021": 15088000.0,
+        "2022": 15254000.0,
+        "2023": 14180000.0,
+        "2024": 14529000.0,
+        "2025": 14976000.0
+      },
+      "note": "ITF年度统计。标准箱为20英尺等值单位。箱量、吨数及吨公里不能互相替代。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "内河航道长度",
+      "unit": "公里",
+      "source": "itf",
+      "locator": "DSD_TRENDS · NLD.A.INFRASTRUCTURE.KM.IWW._T.IWW",
+      "values": {
+        "2021": 6805.0,
+        "2022": 6919.0,
+        "2023": 7040.0,
+        "2024": 6920.0,
+        "2025": 7095.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年全部货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · T001448 Totaal · T001292 Totaal · VervoerdLadinggewicht_1 · JJ00",
+      "values": {
+        "2021": 357507,
+        "2022": 345449,
+        "2023": 327478,
+        "2024": 332409,
+        "2025": 332826
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河前十月全部货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · T001448 Totaal · T001292 Totaal · VervoerdLadinggewicht_1 · MM01–MM10",
+      "values": {
+        "2021": 298111,
+        "2022": 290262,
+        "2023": 275037,
+        "2024": 279647,
+        "2025": 276243,
+        "2026": 269600
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "1至10月",
+      "kind": "暂定月报加总"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年全部周转量",
+      "unit": "百万吨公里",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · T001448 Totaal · T001292 Totaal · Vervoersprestatie_2 · JJ00",
+      "values": {
+        "2021": 46578,
+        "2022": 44548,
+        "2023": 41630,
+        "2024": 42308,
+        "2025": 42188
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河前十月全部周转量",
+      "unit": "百万吨公里",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · T001448 Totaal · T001292 Totaal · Vervoersprestatie_2 · MM01–MM10",
+      "values": {
+        "2021": 38812,
+        "2022": 37455,
+        "2023": 34932,
+        "2024": 35585,
+        "2025": 35072,
+        "2026": 33253
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "1至10月",
+      "kind": "暂定月报加总"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年全部标准箱运量",
+      "unit": "千标准箱",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · T001448 Totaal · T001292 Totaal · VervoerdeContainereenheden_3 · JJ00",
+      "values": {
+        "2021": 5310,
+        "2022": 5078,
+        "2023": 4439,
+        "2024": 4600,
+        "2025": 4831
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河前十月全部标准箱运量",
+      "unit": "千标准箱",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · T001448 Totaal · T001292 Totaal · VervoerdeContainereenheden_3 · MM01–MM10",
+      "values": {
+        "2021": 4459,
+        "2022": 4312,
+        "2023": 3765,
+        "2024": 3850,
+        "2025": 4016,
+        "2026": 3984
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "1至10月",
+      "kind": "暂定月报加总"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年国内货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045747 Binnenlands vervoer · T001292 Totaal · VervoerdLadinggewicht_1 · JJ00",
+      "values": {
+        "2021": 119069,
+        "2022": 115324,
+        "2023": 110547,
+        "2024": 112381,
+        "2025": 111788
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河前十月国内货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045747 Binnenlands vervoer · T001292 Totaal · VervoerdLadinggewicht_1 · MM01–MM10",
+      "values": {
+        "2021": 99630,
+        "2022": 97085,
+        "2023": 93012,
+        "2024": 95066,
+        "2025": 93047,
+        "2026": 94644
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "1至10月",
+      "kind": "暂定月报加总"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年国内周转量",
+      "unit": "百万吨公里",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045747 Binnenlands vervoer · T001292 Totaal · Vervoersprestatie_2 · JJ00",
+      "values": {
+        "2021": 13366,
+        "2022": 12800,
+        "2023": 12057,
+        "2024": 12346,
+        "2025": 12262
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年国内标准箱运量",
+      "unit": "千标准箱",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045747 Binnenlands vervoer · T001292 Totaal · VervoerdeContainereenheden_3 · JJ00",
+      "values": {
+        "2021": 2317,
+        "2022": 2303,
+        "2023": 2076,
+        "2024": 2206,
+        "2025": 2335
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河前十月国内标准箱运量",
+      "unit": "千标准箱",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045747 Binnenlands vervoer · T001292 Totaal · VervoerdeContainereenheden_3 · MM01–MM10",
+      "values": {
+        "2021": 1930,
+        "2022": 1951,
+        "2023": 1745,
+        "2024": 1844,
+        "2025": 1943,
+        "2026": 2018
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "1至10月",
+      "kind": "暂定月报加总"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年入境货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045748 Aanvoer · T001292 Totaal · VervoerdLadinggewicht_1 · JJ00",
+      "values": {
+        "2021": 67501,
+        "2022": 60828,
+        "2023": 60717,
+        "2024": 64072,
+        "2025": 64551
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河前十月入境货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045748 Aanvoer · T001292 Totaal · VervoerdLadinggewicht_1 · MM01–MM10",
+      "values": {
+        "2021": 56986,
+        "2022": 51345,
+        "2023": 51040,
+        "2024": 53864,
+        "2025": 52990,
+        "2026": 52009
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "1至10月",
+      "kind": "暂定月报加总"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年入境周转量",
+      "unit": "百万吨公里",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045748 Aanvoer · T001292 Totaal · Vervoersprestatie_2 · JJ00",
+      "values": {
+        "2021": 8843,
+        "2022": 8002,
+        "2023": 7963,
+        "2024": 8289,
+        "2025": 8357
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年入境标准箱运量",
+      "unit": "千标准箱",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045748 Aanvoer · T001292 Totaal · VervoerdeContainereenheden_3 · JJ00",
+      "values": {
+        "2021": 782,
+        "2022": 705,
+        "2023": 633,
+        "2024": 630,
+        "2025": 720
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河前十月入境标准箱运量",
+      "unit": "千标准箱",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045748 Aanvoer · T001292 Totaal · VervoerdeContainereenheden_3 · MM01–MM10",
+      "values": {
+        "2021": 661,
+        "2022": 592,
+        "2023": 537,
+        "2024": 525,
+        "2025": 583,
+        "2026": 517
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "1至10月",
+      "kind": "暂定月报加总"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年出境货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045749 Afvoer · T001292 Totaal · VervoerdLadinggewicht_1 · JJ00",
+      "values": {
+        "2021": 123208,
+        "2022": 125212,
+        "2023": 113109,
+        "2024": 112474,
+        "2025": 114542
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河前十月出境货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045749 Afvoer · T001292 Totaal · VervoerdLadinggewicht_1 · MM01–MM10",
+      "values": {
+        "2021": 101762,
+        "2022": 104747,
+        "2023": 94960,
+        "2024": 94104,
+        "2025": 95296,
+        "2026": 92011
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "1至10月",
+      "kind": "暂定月报加总"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年出境周转量",
+      "unit": "百万吨公里",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045749 Afvoer · T001292 Totaal · Vervoersprestatie_2 · JJ00",
+      "values": {
+        "2021": 16332,
+        "2022": 16409,
+        "2023": 14598,
+        "2024": 14669,
+        "2025": 14894
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年出境标准箱运量",
+      "unit": "千标准箱",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045749 Afvoer · T001292 Totaal · VervoerdeContainereenheden_3 · JJ00",
+      "values": {
+        "2021": 1190,
+        "2022": 1103,
+        "2023": 874,
+        "2024": 934,
+        "2025": 955
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河前十月出境标准箱运量",
+      "unit": "千标准箱",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045749 Afvoer · T001292 Totaal · VervoerdeContainereenheden_3 · MM01–MM10",
+      "values": {
+        "2021": 1013,
+        "2022": 948,
+        "2023": 742,
+        "2024": 774,
+        "2025": 791,
+        "2026": 791
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "1至10月",
+      "kind": "暂定月报加总"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年过境货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045750 Doorvoer · T001292 Totaal · VervoerdLadinggewicht_1 · JJ00",
+      "values": {
+        "2021": 47728,
+        "2022": 44084,
+        "2023": 43103,
+        "2024": 43480,
+        "2025": 41944
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河前十月过境货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045750 Doorvoer · T001292 Totaal · VervoerdLadinggewicht_1 · MM01–MM10",
+      "values": {
+        "2021": 39717,
+        "2022": 37066,
+        "2023": 36007,
+        "2024": 36599,
+        "2025": 34898,
+        "2026": 30918
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "1至10月",
+      "kind": "暂定月报加总"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年过境周转量",
+      "unit": "百万吨公里",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045750 Doorvoer · T001292 Totaal · Vervoersprestatie_2 · JJ00",
+      "values": {
+        "2021": 8036,
+        "2022": 7335,
+        "2023": 7011,
+        "2024": 7003,
+        "2025": 6673
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年过境标准箱运量",
+      "unit": "千标准箱",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045750 Doorvoer · T001292 Totaal · VervoerdeContainereenheden_3 · JJ00",
+      "values": {
+        "2021": 1020,
+        "2022": 966,
+        "2023": 855,
+        "2024": 828,
+        "2025": 818
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河前十月过境标准箱运量",
+      "unit": "千标准箱",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · A045750 Doorvoer · T001292 Totaal · VervoerdeContainereenheden_3 · MM01–MM10",
+      "values": {
+        "2021": 843,
+        "2022": 807,
+        "2023": 726,
+        "2024": 693,
+        "2025": 685,
+        "2026": 641
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "1至10月",
+      "kind": "暂定月报加总"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年干散货货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · T001448 Totaal · A041789 Droge bulk · VervoerdLadinggewicht_1 · JJ00",
+      "values": {
+        "2021": 184450,
+        "2022": 181357,
+        "2023": 168581,
+        "2024": 168732,
+        "2025": 170531
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河前十月干散货货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · T001448 Totaal · A041789 Droge bulk · VervoerdLadinggewicht_1 · MM01–MM10",
+      "values": {
+        "2021": 152753,
+        "2022": 152417,
+        "2023": 142275,
+        "2024": 142294,
+        "2025": 141769,
+        "2026": 131361
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "1至10月",
+      "kind": "暂定月报加总"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年干散货周转量",
+      "unit": "百万吨公里",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · T001448 Totaal · A041789 Droge bulk · Vervoersprestatie_2 · JJ00",
+      "values": {
+        "2021": 24674,
+        "2022": 24071,
+        "2023": 21984,
+        "2024": 21975,
+        "2025": 22206
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年液体散货货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · T001448 Totaal · A041790 Natte bulk · VervoerdLadinggewicht_1 · JJ00",
+      "values": {
+        "2021": 122617,
+        "2022": 118541,
+        "2023": 119269,
+        "2024": 122702,
+        "2025": 120478
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河前十月液体散货货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · T001448 Totaal · A041790 Natte bulk · VervoerdLadinggewicht_1 · MM01–MM10",
+      "values": {
+        "2021": 102779,
+        "2022": 99123,
+        "2023": 99311,
+        "2024": 102952,
+        "2025": 99773,
+        "2026": 104294
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "1至10月",
+      "kind": "暂定月报加总"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年液体散货周转量",
+      "unit": "百万吨公里",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · T001448 Totaal · A041790 Natte bulk · Vervoersprestatie_2 · JJ00",
+      "values": {
+        "2021": 14935,
+        "2022": 14320,
+        "2023": 14355,
+        "2024": 14877,
+        "2025": 14481
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年集装箱货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · T001448 Totaal · A041791 Container · VervoerdLadinggewicht_1 · JJ00",
+      "values": {
+        "2021": 50439,
+        "2022": 45550,
+        "2023": 39627,
+        "2024": 40973,
+        "2025": 41816
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河前十月集装箱货物量",
+      "unit": "千吨",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · T001448 Totaal · A041791 Container · VervoerdLadinggewicht_1 · MM01–MM10",
+      "values": {
+        "2021": 42565,
+        "2022": 38712,
+        "2023": 33438,
+        "2024": 34394,
+        "2025": 34693,
+        "2026": 33932
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "1至10月",
+      "kind": "暂定月报加总"
+    },
+    {
+      "domain": 5,
+      "name": "荷兰内河全年集装箱周转量",
+      "unit": "百万吨公里",
+      "source": "riverTypedDataSet",
+      "locator": "85528NED · T001448 Totaal · A041791 Container · Vervoersprestatie_2 · JJ00",
+      "values": {
+        "2021": 6968,
+        "2022": 6156,
+        "2023": 5290,
+        "2024": 5456,
+        "2025": 5499
+      },
+      "note": "按荷兰境内水路运输统计。按流向与货类两种拆分不可重复加总。月度数经取整，十个月相加可能有舍入差。",
+      "period": "自然年",
+      "kind": "暂定"
+    },
+    {
+      "domain": 6,
+      "name": "民航全部旅客量",
+      "unit": "人次",
+      "source": "avia_paoc",
+      "locator": "avia_paoc · NL · unit=PAS · tra_meas=PAS_CRD · tra_cov=TOTAL · schedule=TOTAL",
+      "values": {
+        "2021": 29082583,
+        "2022": 61289771,
+        "2023": 71335806,
+        "2024": 76266294,
+        "2025": 78417027
+      },
+      "note": "商业航空实际承运旅客，排除直接过境者。国内航段在国家汇总时去重。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "民航国内旅客量",
+      "unit": "人次",
+      "source": "avia_paoc",
+      "locator": "avia_paoc · NL · unit=PAS · tra_meas=PAS_CRD · tra_cov=NAT · schedule=TOTAL",
+      "values": {
+        "2021": 2310,
+        "2022": 4293,
+        "2023": 6228,
+        "2024": 2035,
+        "2025": 4363
+      },
+      "note": "商业航空实际承运旅客，排除直接过境者。国内航段在国家汇总时去重。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "民航国际旅客量",
+      "unit": "人次",
+      "source": "avia_paoc",
+      "locator": "avia_paoc · NL · unit=PAS · tra_meas=PAS_CRD · tra_cov=INTL · schedule=TOTAL",
+      "values": {
+        "2021": 29080273,
+        "2022": 61285478,
+        "2023": 71329578,
+        "2024": 76264259,
+        "2025": 78412664
+      },
+      "note": "商业航空实际承运旅客，排除直接过境者。国内航段在国家汇总时去重。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "商业客运航班量",
+      "unit": "架次",
+      "source": "avia_paoc",
+      "locator": "avia_paoc · NL · unit=FLIGHT · tra_meas=CAF_PAS · tra_cov=TOTAL · schedule=TOTAL",
+      "values": {
+        "2021": 271333,
+        "2022": 437940,
+        "2023": 485813,
+        "2024": 517268,
+        "2025": 522336
+      },
+      "note": "商业客运航班，包括定期及非定期。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "民航全部货邮装卸量",
+      "unit": "吨",
+      "source": "avia_gooc",
+      "locator": "avia_gooc · NL · unit=T · tra_meas=FRM_LD_NLD · schedule=TOTAL · tra_cov=TOTAL",
+      "values": {
+        "2021": 1807924.4,
+        "2022": 1553481.8,
+        "2023": 1416215.3,
+        "2024": 1527761.4,
+        "2025": 1478495
+      },
+      "note": "商业航班装卸的货物及邮件，按实际装卸计量，直接过境货物不计。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "民航国内货邮装卸量",
+      "unit": "吨",
+      "source": "avia_gooc",
+      "locator": "avia_gooc · NL · unit=T · tra_meas=FRM_LD_NLD · schedule=TOTAL · tra_cov=NAT",
+      "values": {
+        "2021": 0,
+        "2022": 268.2,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0
+      },
+      "note": "商业航班装卸的货物及邮件，按实际装卸计量，直接过境货物不计。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2024": {
+          "kind": "不显著"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "name": "民航国际货邮装卸量",
+      "unit": "吨",
+      "source": "avia_gooc",
+      "locator": "avia_gooc · NL · unit=T · tra_meas=FRM_LD_NLD · schedule=TOTAL · tra_cov=INTL",
+      "values": {
+        "2021": 1807924.4,
+        "2022": 1553213.6,
+        "2023": 1416215.3,
+        "2024": 1527761.4,
+        "2025": 1478495
+      },
+      "note": "商业航班装卸的货物及邮件，按实际装卸计量，直接过境货物不计。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "全国毛发电量",
+      "unit": "吉瓦时",
+      "source": "nrg_bal_peh",
+      "locator": "nrg_bal_peh · NL · nrg_bal=GEP · siec=TOTAL · unit=GWH",
+      "values": {
+        "2021": 122169.237,
+        "2022": 121584.671,
+        "2023": 121639.45,
+        "2024": 124157.831,
+        "2025": 136198.159
+      },
+      "note": "电厂总发电量，未扣厂用电。部分能源未分列，不能将选列项加总替代官方总量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "水电毛发电量",
+      "unit": "吉瓦时",
+      "source": "nrg_bal_peh",
+      "locator": "nrg_bal_peh · NL · nrg_bal=GEP · siec=RA100 · unit=GWH",
+      "values": {
+        "2021": 88.24,
+        "2022": 49.998,
+        "2023": 69.369,
+        "2024": 85.391,
+        "2025": 56.522
+      },
+      "note": "电厂总发电量，未扣厂用电。部分能源未分列，不能将选列项加总替代官方总量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "风电毛发电量",
+      "unit": "吉瓦时",
+      "source": "nrg_bal_peh",
+      "locator": "nrg_bal_peh · NL · nrg_bal=GEP · siec=RA300 · unit=GWH",
+      "values": {
+        "2021": 18123.359,
+        "2022": 21565.971,
+        "2023": 29634.139,
+        "2024": 33519.187,
+        "2025": 32884.958
+      },
+      "note": "电厂总发电量，未扣厂用电。部分能源未分列，不能将选列项加总替代官方总量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "光伏毛发电量",
+      "unit": "吉瓦时",
+      "source": "nrg_bal_peh",
+      "locator": "nrg_bal_peh · NL · nrg_bal=GEP · siec=RA420 · unit=GWH",
+      "values": {
+        "2021": 11303.873,
+        "2022": 16658.849,
+        "2023": 19607.192,
+        "2024": 21941.686,
+        "2025": 25812.663
+      },
+      "note": "电厂总发电量，未扣厂用电。部分能源未分列，不能将选列项加总替代官方总量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "核能毛发电量",
+      "unit": "吉瓦时",
+      "source": "nrg_bal_peh",
+      "locator": "nrg_bal_peh · NL · nrg_bal=GEP · siec=N900H · unit=GWH",
+      "values": {
+        "2021": 3827.956,
+        "2022": 4156.313,
+        "2023": 3985.293,
+        "2024": 3573.592,
+        "2025": 4016.261
+      },
+      "note": "电厂总发电量，未扣厂用电。部分能源未分列，不能将选列项加总替代官方总量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "天然气毛发电量",
+      "unit": "吉瓦时",
+      "source": "nrg_bal_peh",
+      "locator": "nrg_bal_peh · NL · nrg_bal=GEP · siec=G3000 · unit=GWH",
+      "values": {
+        "2021": 56689.376,
+        "2022": 47745.198,
+        "2023": 46089.056,
+        "2024": 44351.083,
+        "2025": 49455.275
+      },
+      "note": "电厂总发电量，未扣厂用电。部分能源未分列，不能将选列项加总替代官方总量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "固体化石燃料毛发电量",
+      "unit": "吉瓦时",
+      "source": "nrg_bal_peh",
+      "locator": "nrg_bal_peh · NL · nrg_bal=GEP · siec=C0000X0350-0370 · unit=GWH",
+      "values": {
+        "2021": 14599.849,
+        "2022": 14802.201,
+        "2023": 8711.754,
+        "2024": 7467.01,
+        "2025": 10177.674
+      },
+      "note": "电厂总发电量，未扣厂用电。部分能源未分列，不能将选列项加总替代官方总量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "能源进口依存度",
+      "unit": "%",
+      "source": "nrg_ind_id",
+      "locator": "nrg_ind_id · NL · siec=TOTAL · unit=PC",
+      "values": {
+        "2021": 58.451,
+        "2022": 80.298,
+        "2023": 70.812,
+        "2024": 70.59,
+        "2025": 72.903
+      },
+      "note": "净进口量占可用能源总量的比例。库存变化等可能使比值超过100%。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "天然气进口依存度",
+      "unit": "%",
+      "source": "nrg_ind_id",
+      "locator": "nrg_ind_id · NL · siec=G3000 · unit=PC",
+      "values": {
+        "2021": 33.688,
+        "2022": 64.555,
+        "2023": 65.249,
+        "2024": 56.491,
+        "2025": 67.583
+      },
+      "note": "净进口量占可用能源总量的比例。库存变化等可能使比值超过100%。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "石油及油品进口依存度",
+      "unit": "%",
+      "source": "nrg_ind_id",
+      "locator": "nrg_ind_id · NL · siec=O4000XBIO · unit=PC",
+      "values": {
+        "2021": 85.675,
+        "2022": 107.429,
+        "2023": 92.779,
+        "2024": 98.457,
+        "2025": 98.864
+      },
+      "note": "净进口量占可用能源总量的比例。库存变化等可能使比值超过100%。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "采矿业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · NL · unit=CLV20_MEUR · nace_r2=B · na_item=B1G",
+      "values": {
+        "2021": 2322,
+        "2022": 1964.9,
+        "2023": 1323.4,
+        "2024": 1193,
+        "2025": 1146.7
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "电力、燃气与供热业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · NL · unit=CLV20_MEUR · nace_r2=D · na_item=B1G",
+      "values": {
+        "2021": 10621,
+        "2022": 10694.3,
+        "2023": 10811.2,
+        "2024": 11827.8,
+        "2025": 12279.6
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "制造业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · NL · unit=CLV20_MEUR · nace_r2=C · na_item=B1G",
+      "values": {
+        "2021": 95257,
+        "2022": 99925.2,
+        "2023": 98250,
+        "2024": 101723.8,
+        "2025": 104596.7
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "食品饮料与烟草制造业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · NL · unit=CLV20_MEUR · nace_r2=C10-C12 · na_item=B1G",
+      "values": {
+        "2021": 16972,
+        "2022": 17017,
+        "2023": 16535.1,
+        "2024": 17227.6,
+        "2025": 17639.2
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "化学品制造业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · NL · unit=CLV20_MEUR · nace_r2=C20 · na_item=B1G",
+      "values": {
+        "2021": 9370,
+        "2022": 8985.9,
+        "2023": 7388,
+        "2024": 8574.5,
+        "2025": 8204.3
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "机械设备制造业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · NL · unit=CLV20_MEUR · nace_r2=C28 · na_item=B1G",
+      "values": {
+        "2021": 18440,
+        "2022": 19845.9,
+        "2023": 21634.4,
+        "2024": 21819.4,
+        "2025": 24240.8
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "汽车、挂车及半挂车制造业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · NL · unit=CLV20_MEUR · nace_r2=C29 · na_item=B1G",
+      "values": {
+        "2021": 2795,
+        "2022": 2948.4,
+        "2023": 3253.8,
+        "2024": 2771.5,
+        "2025": 2600.9
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "小麦和斯佩耳特小麦收获量",
+      "unit": "千吨",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · NL · crops=C1100 · strucpro=HPRD_HUMD_EU_THS_T",
+      "values": {
+        "2021": 947.25,
+        "2022": 1162.86,
+        "2023": 1096.82,
+        "2024": 668.17,
+        "2025": 1019.24
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "小麦和斯佩耳特小麦面积",
+      "unit": "千公顷",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · NL · crops=C1100 · strucpro=AR_THS_HA",
+      "values": {
+        "2021": 118.14,
+        "2022": 123.8,
+        "2023": 129.54,
+        "2024": 95.85,
+        "2025": 112.3,
+        "2026": 114.14
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值",
+      "refs": {
+        "2026": {
+          "kind": "当期报送"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "小麦和斯佩耳特小麦单产",
+      "unit": "吨/公顷",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · NL · crops=C1100 · strucpro=YLD_HUMD_EU_T_HA",
+      "values": {
+        "2022": 9.39,
+        "2023": 8.43,
+        "2024": 6.97,
+        "2025": 9.08
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "大麦收获量",
+      "unit": "千吨",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · NL · crops=C1300 · strucpro=HPRD_HUMD_EU_THS_T",
+      "values": {
+        "2021": 196.59,
+        "2022": 283.23,
+        "2023": 230.51,
+        "2024": 235.71,
+        "2025": 257.61
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "大麦面积",
+      "unit": "千公顷",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · NL · crops=C1300 · strucpro=AR_THS_HA",
+      "values": {
+        "2021": 29.67,
+        "2022": 36.6,
+        "2023": 35.34,
+        "2024": 38.18,
+        "2025": 34.94,
+        "2026": 44.81
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值",
+      "refs": {
+        "2026": {
+          "kind": "当期报送"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "大麦单产",
+      "unit": "吨/公顷",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · NL · crops=C1300 · strucpro=YLD_HUMD_EU_T_HA",
+      "values": {
+        "2021": 6.63,
+        "2022": 7.75,
+        "2023": 6.46,
+        "2024": 6.17,
+        "2025": 7.37
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "籽粒玉米及穗轴混合物收获量",
+      "unit": "千吨",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · NL · crops=C1500 · strucpro=HPRD_HUMD_EU_THS_T",
+      "values": {
+        "2021": 171.42,
+        "2022": 176.9,
+        "2023": 151.93,
+        "2024": 122.71,
+        "2025": 109.77
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "马铃薯收获量",
+      "unit": "千吨",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · NL · crops=R1000 · strucpro=HPRD_HUMD_EU_THS_T",
+      "values": {
+        "2021": 6675.59,
+        "2022": 6915.9,
+        "2023": 6491.89,
+        "2024": 6366.75,
+        "2025": 7550.84
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "甜菜收获量",
+      "unit": "千吨",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · NL · crops=R2000 · strucpro=HPRD_HUMD_EU_THS_T",
+      "values": {
+        "2021": 6555.96,
+        "2022": 7256.6,
+        "2023": 6942.51,
+        "2024": 6353.71,
+        "2025": 7254.64
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "油菜籽和芜菁油菜籽收获量",
+      "unit": "千吨",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · NL · crops=I1110 · strucpro=HPRD_HUMD_EU_THS_T",
+      "values": {
+        "2021": 4.39,
+        "2022": 7.17,
+        "2023": 7.86,
+        "2024": 4.44,
+        "2025": 5.94
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "油菜籽和芜菁油菜籽面积",
+      "unit": "千公顷",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · NL · crops=I1110 · strucpro=AR_THS_HA",
+      "values": {
+        "2021": 1.45,
+        "2022": 1.6,
+        "2023": 2.08,
+        "2024": 1.46,
+        "2025": 1.62,
+        "2026": 2.39
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值",
+      "refs": {
+        "2026": {
+          "kind": "当期报送"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "油菜籽和芜菁油菜籽单产",
+      "unit": "吨/公顷",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · NL · crops=I1110 · strucpro=YLD_HUMD_EU_T_HA",
+      "values": {
+        "2021": 3.02,
+        "2022": 4.41,
+        "2023": 3.85,
+        "2024": 3.15,
+        "2025": 3.67
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "向乳品厂交付的生牛乳",
+      "unit": "千吨",
+      "source": "apro_mk_cola",
+      "locator": "apro_mk_cola · NL · milkitem=PRD · dairyprod=D1110D · unit=THS_T",
+      "values": {
+        "2021": 13603.4,
+        "2022": 13762,
+        "2023": 13893.9,
+        "2024": 13660.2,
+        "2025": 13924.33
+      },
+      "note": "乳品厂年度统计，交付量不覆盖所有农场产奶。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "饮用奶产量",
+      "unit": "千吨",
+      "source": "apro_mk_cola",
+      "locator": "apro_mk_cola · NL · milkitem=PRD · dairyprod=D2100 · unit=THS_T",
+      "values": {
+        "2024": 469.7,
+        "2025": 507.6
+      },
+      "note": "乳品厂年度统计，交付量不覆盖所有农场产奶。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "纯牛奶奶酪产量",
+      "unit": "千吨",
+      "source": "apro_mk_cola",
+      "locator": "apro_mk_cola · NL · milkitem=PRD · dairyprod=D7121 · unit=THS_T",
+      "values": {
+        "2021": 946.8,
+        "2022": 942.1,
+        "2023": 949.4,
+        "2024": 935.5,
+        "2025": 937.1
+      },
+      "note": "乳品厂年度统计，交付量不覆盖所有农场产奶。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "淡水取用总量",
+      "unit": "百万立方米",
+      "source": "env_wat_abs",
+      "locator": "env_wat_abs · NL · wat_proc=ABST · wat_src=FRW · unit=MIO_M3",
+      "values": {
+        "2021": 7946.2,
+        "2022": 8234.2,
+        "2023": 7367.6
+      },
+      "note": "从地表水和地下水获取的淡水。取水与消耗量不同，缺报年份不补值。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "公共供水淡水取用量",
+      "unit": "百万立方米",
+      "source": "env_wat_abs",
+      "locator": "env_wat_abs · NL · wat_proc=ABS_PWS · wat_src=FRW · unit=MIO_M3",
+      "values": {
+        "2021": 1294.8,
+        "2022": 1294.7,
+        "2023": 1259.4
+      },
+      "note": "从地表水和地下水获取的淡水。取水与消耗量不同，缺报年份不补值。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "农业淡水取用量",
+      "unit": "百万立方米",
+      "source": "env_wat_abs",
+      "locator": "env_wat_abs · NL · wat_proc=ABS_AGR · wat_src=FRW · unit=MIO_M3",
+      "values": {
+        "2021": 83.8,
+        "2022": 265.1,
+        "2023": 167.4
+      },
+      "note": "从地表水和地下水获取的淡水。取水与消耗量不同，缺报年份不补值。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "农林渔业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · NL · unit=CLV20_MEUR · nace_r2=A · na_item=B1G",
+      "values": {
+        "2021": 14535,
+        "2022": 14422.7,
+        "2023": 14238,
+        "2024": 13999.5,
+        "2025": 14088.3
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "货物和服务出口额",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · NL · unit=CP_MEUR · na_item=P6",
+      "values": {
+        "2021": 770745,
+        "2022": 958476,
+        "2023": 918720,
+        "2024": 928108,
+        "2025": 955285
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "货物出口额",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · NL · unit=CP_MEUR · na_item=P61",
+      "values": {
+        "2021": 560235,
+        "2022": 705159,
+        "2023": 652257,
+        "2024": 642922,
+        "2025": 660280
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "服务出口额",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · NL · unit=CP_MEUR · na_item=P62",
+      "values": {
+        "2021": 210510,
+        "2022": 253317,
+        "2023": 266463,
+        "2024": 285186,
+        "2025": 295005
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "货物和服务进口额",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · NL · unit=CP_MEUR · na_item=P7",
+      "values": {
+        "2021": 683862,
+        "2022": 871221,
+        "2023": 814319,
+        "2024": 817292,
+        "2025": 832585
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "货物进口额",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · NL · unit=CP_MEUR · na_item=P71",
+      "values": {
+        "2021": 495280,
+        "2022": 650159,
+        "2023": 584803,
+        "2024": 573267,
+        "2025": 580985
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "服务进口额",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · NL · unit=CP_MEUR · na_item=P72",
+      "values": {
+        "2021": 188582,
+        "2022": 221062,
+        "2023": 229516,
+        "2024": 244025,
+        "2025": 251600
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "运输仓储业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · NL · unit=CLV20_MEUR · nace_r2=H · na_item=B1G",
+      "values": {
+        "2021": 33949,
+        "2022": 38965.8,
+        "2023": 38609.3,
+        "2024": 39374.8,
+        "2025": 40423.4
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "名义国内生产总值",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · NL · unit=CP_MEUR · na_item=B1GQ",
+      "values": {
+        "2021": 891550,
+        "2022": 993820,
+        "2023": 1050133,
+        "2024": 1115252,
+        "2025": 1170579
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "固定资本形成总额",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · NL · unit=CP_MEUR · na_item=P51G",
+      "values": {
+        "2021": 184425,
+        "2022": 203422,
+        "2023": 213665,
+        "2024": 225786,
+        "2025": 235432
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "实际GDP增长率",
+      "unit": "%",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · NL · unit=CLV_PCH_PRE · na_item=B1GQ",
+      "values": {
+        "2021": 6.3,
+        "2022": 5,
+        "2023": -0.6,
+        "2024": 1.1,
+        "2025": 1.6
+      },
+      "note": "链式物量较上年增速。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "实际人均GDP增长率",
+      "unit": "%",
+      "source": "nama_10_pc",
+      "locator": "nama_10_pc · NL · unit=CLV_PCH_PRE_HAB · na_item=B1GQ",
+      "values": {
+        "2021": 5.7,
+        "2022": 4,
+        "2023": -1.6,
+        "2024": 0.4,
+        "2025": 1
+      },
+      "note": "人均链式物量较上年增速。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2024": {
+          "kind": "暂定"
+        },
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "建筑业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · NL · unit=CLV20_MEUR · nace_r2=F · na_item=B1G",
+      "values": {
+        "2021": 40009,
+        "2022": 42531.6,
+        "2023": 43778.1,
+        "2024": 41272.4,
+        "2025": 41784.8
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府总支出",
+      "unit": "百万欧元",
+      "source": "gov_10a_main",
+      "locator": "gov_10a_main · NL · unit=MIO_EUR · sector=S13 · na_item=TE",
+      "values": {
+        "2021": 409251,
+        "2022": 429980,
+        "2023": 462169,
+        "2024": 497477,
+        "2025": 529090
+      },
+      "note": "国民账户一般政府口径，覆盖中央及地方等政府分部门，按权责发生制。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "一般政府总收入",
+      "unit": "百万欧元",
+      "source": "gov_10a_main",
+      "locator": "gov_10a_main · NL · unit=MIO_EUR · sector=S13 · na_item=TR",
+      "values": {
+        "2021": 389062,
+        "2022": 430021,
+        "2023": 458557,
+        "2024": 489402,
+        "2025": 510195
+      },
+      "note": "国民账户一般政府口径，覆盖中央及地方等政府分部门，按权责发生制。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "一般政府生产与进口税收入",
+      "unit": "百万欧元",
+      "source": "gov_10a_main",
+      "locator": "gov_10a_main · NL · unit=MIO_EUR · sector=S13 · na_item=D2REC",
+      "values": {
+        "2021": 110269,
+        "2022": 114003,
+        "2023": 118880,
+        "2024": 126765,
+        "2025": 131417
+      },
+      "note": "国民账户一般政府口径，覆盖中央及地方等政府分部门，按权责发生制。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "一般政府所得及财产等经常税收入",
+      "unit": "百万欧元",
+      "source": "gov_10a_main",
+      "locator": "gov_10a_main · NL · unit=MIO_EUR · sector=S13 · na_item=D5REC",
+      "values": {
+        "2021": 114962,
+        "2022": 133182,
+        "2023": 156229,
+        "2024": 167843,
+        "2025": 171803
+      },
+      "note": "国民账户一般政府口径，覆盖中央及地方等政府分部门，按权责发生制。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "一般政府净借出或净借入",
+      "unit": "百万欧元",
+      "source": "gov_10dd_edpt1",
+      "locator": "gov_10dd_edpt1 · NL · unit=MIO_EUR · sector=S13 · na_item=B9",
+      "values": {
+        "2021": -20189,
+        "2022": 41,
+        "2023": -3612,
+        "2024": -8075,
+        "2025": -18895
+      },
+      "note": "欧盟过度赤字程序统一统计。余额为负表示净借入。债务取期末合并毛额。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府净借出或净借入占GDP比重",
+      "unit": "%",
+      "source": "gov_10dd_edpt1",
+      "locator": "gov_10dd_edpt1 · NL · unit=PC_GDP · sector=S13 · na_item=B9",
+      "values": {
+        "2021": -2.3,
+        "2022": 0,
+        "2023": -0.3,
+        "2024": -0.7,
+        "2025": -1.6
+      },
+      "note": "欧盟过度赤字程序统一统计。余额为负表示净借入。债务取期末合并毛额。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府合并总债务",
+      "unit": "百万欧元",
+      "source": "gov_10dd_edpt1",
+      "locator": "gov_10dd_edpt1 · NL · unit=MIO_EUR · sector=S13 · na_item=GD",
+      "values": {
+        "2021": 450255,
+        "2022": 481198,
+        "2023": 481635,
+        "2024": 491251,
+        "2025": 523720
+      },
+      "note": "欧盟过度赤字程序统一统计。余额为负表示净借入。债务取期末合并毛额。",
+      "period": "年末",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府合并总债务占GDP比重",
+      "unit": "%",
+      "source": "gov_10dd_edpt1",
+      "locator": "gov_10dd_edpt1 · NL · unit=PC_GDP · sector=S13 · na_item=GD",
+      "values": {
+        "2021": 50.5,
+        "2022": 48.4,
+        "2023": 45.9,
+        "2024": 44,
+        "2025": 44.7
+      },
+      "note": "欧盟过度赤字程序统一统计。余额为负表示净借入。债务取期末合并毛额。",
+      "period": "年末",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府应付利息",
+      "unit": "百万欧元",
+      "source": "gov_10dd_edpt1",
+      "locator": "gov_10dd_edpt1 · NL · unit=MIO_EUR · sector=S13 · na_item=D41PAY",
+      "values": {
+        "2021": 4849,
+        "2022": 5653,
+        "2023": 7125,
+        "2024": 7882,
+        "2025": 8496
+      },
+      "note": "欧盟过度赤字程序统一统计。余额为负表示净借入。债务取期末合并毛额。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府固定资本形成总额",
+      "unit": "百万欧元",
+      "source": "gov_10dd_edpt1",
+      "locator": "gov_10dd_edpt1 · NL · unit=MIO_EUR · sector=S13 · na_item=P51G",
+      "values": {
+        "2021": 30411,
+        "2022": 31587,
+        "2023": 34710,
+        "2024": 36660,
+        "2025": 41017
+      },
+      "note": "欧盟过度赤字程序统一统计。余额为负表示净借入。债务取期末合并毛额。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "年中一般政府合并总债务占GDP比重",
+      "unit": "%",
+      "source": "gov_10q_ggdebt",
+      "locator": "gov_10q_ggdebt · NL · na_item=GD · sector=S13 · unit=PC_GDP",
+      "values": {
+        "2021": 52.9,
+        "2022": 48.6,
+        "2023": 45.8,
+        "2024": 44,
+        "2025": 43,
+        "2026": 43.7
+      },
+      "note": "二季度末债务除以截至该季度的四季度名义GDP，与年末比重区分。",
+      "period": "6月底",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        },
+        "2026": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "一般政府医疗卫生功能支出",
+      "unit": "百万欧元",
+      "source": "gov_10a_exp",
+      "locator": "gov_10a_exp · NL · unit=MIO_EUR · sector=S13 · cofog99=GF07 · na_item=TE",
+      "values": {
+        "2021": 73736,
+        "2022": 71318,
+        "2023": 74408,
+        "2024": 81501
+      },
+      "note": "政府职能分类COFOG的S13一般政府实际支出合计，与中央财政单独列支的口径不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府教育功能支出",
+      "unit": "百万欧元",
+      "source": "gov_10a_exp",
+      "locator": "gov_10a_exp · NL · unit=MIO_EUR · sector=S13 · cofog99=GF09 · na_item=TE",
+      "values": {
+        "2021": 44200,
+        "2022": 48327,
+        "2023": 53256,
+        "2024": 57152
+      },
+      "note": "政府职能分类COFOG的S13一般政府实际支出合计，与中央财政单独列支的口径不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府社会保护功能支出",
+      "unit": "百万欧元",
+      "source": "gov_10a_exp",
+      "locator": "gov_10a_exp · NL · unit=MIO_EUR · sector=S13 · cofog99=GF10 · na_item=TE",
+      "values": {
+        "2021": 146491,
+        "2022": 156338,
+        "2023": 172109,
+        "2024": 186030
+      },
+      "note": "政府职能分类COFOG的S13一般政府实际支出合计，与中央财政单独列支的口径不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 12,
+      "name": "信息通信业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · NL · unit=CLV20_MEUR · nace_r2=J · na_item=B1G",
+      "values": {
+        "2021": 38975,
+        "2022": 44531.7,
+        "2023": 45397.8,
+        "2024": 47394.1,
+        "2025": 47319.8
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 12,
+      "name": "电信业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · NL · unit=CLV20_MEUR · nace_r2=J61 · na_item=B1G",
+      "values": {
+        "2021": 8064,
+        "2022": 8809.7,
+        "2023": 9131.7,
+        "2024": 9193.4,
+        "2025": 9364.7
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 12,
+      "name": "国内研发经费总额",
+      "unit": "百万欧元",
+      "source": "rd_e_gerdtot",
+      "locator": "rd_e_gerdtot · NL · sectperf=TOTAL · unit=MIO_EUR",
+      "values": {
+        "2021": 19751.581,
+        "2022": 21618.46,
+        "2023": 24204.475,
+        "2024": 26437.444,
+        "2025": 28055
+      },
+      "note": "按执行部门统计境内研发活动，现价。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2022": {
+          "kind": "序列断点"
+        },
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "企业部门执行研发经费",
+      "unit": "百万欧元",
+      "source": "rd_e_gerdtot",
+      "locator": "rd_e_gerdtot · NL · sectperf=BES · unit=MIO_EUR",
+      "values": {
+        "2021": 13048.183,
+        "2022": 14805.849,
+        "2023": 16710.895,
+        "2024": 18720.502,
+        "2025": 19834.501
+      },
+      "note": "按执行部门统计境内研发活动，现价。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2022": {
+          "kind": "序列断点"
+        },
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "高等教育部门执行研发经费",
+      "unit": "百万欧元",
+      "source": "rd_e_gerdtot",
+      "locator": "rd_e_gerdtot · NL · sectperf=HES · unit=MIO_EUR",
+      "values": {
+        "2021": 5623,
+        "2022": 5778.274,
+        "2023": 6327.07,
+        "2024": 6428.664,
+        "2025": 6811.83
+      },
+      "note": "按执行部门统计境内研发活动，现价。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2024": {
+          "kind": "序列断点"
+        },
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "国内研发经费占GDP比重",
+      "unit": "%",
+      "source": "rd_e_gerdtot",
+      "locator": "rd_e_gerdtot · NL · sectperf=TOTAL · unit=PC_GDP",
+      "values": {
+        "2021": 2.22,
+        "2022": 2.18,
+        "2023": 2.3,
+        "2024": 2.37,
+        "2025": 2.4
+      },
+      "note": "以相同研发统计版本所列的比重为准。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2022": {
+          "kind": "序列断点"
+        },
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "全国家庭互联网接入率",
+      "unit": "%",
+      "source": "isoc_ci_in_h",
+      "locator": "isoc_ci_in_h · NL · unit=PC_HH · hhtyp=TOTAL",
+      "values": {
+        "2021": 98.56,
+        "2022": 98.28,
+        "2023": 98.86,
+        "2024": 99.04,
+        "2025": 99.28
+      },
+      "note": "调查对象为至少一名成员年龄在16至74岁之间的住户，按城市化程度分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 12,
+      "name": "城市家庭互联网接入率",
+      "unit": "%",
+      "source": "isoc_ci_in_h",
+      "locator": "isoc_ci_in_h · NL · unit=PC_HH · hhtyp=HH_DEG1",
+      "values": {
+        "2021": 98.57,
+        "2022": 98.5,
+        "2023": 98.98,
+        "2024": 99.05,
+        "2025": 99.41
+      },
+      "note": "调查对象为至少一名成员年龄在16至74岁之间的住户，按城市化程度分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 12,
+      "name": "乡村家庭互联网接入率",
+      "unit": "%",
+      "source": "isoc_ci_in_h",
+      "locator": "isoc_ci_in_h · NL · unit=PC_HH · hhtyp=HH_DEG3",
+      "values": {
+        "2021": 98.5,
+        "2022": 98.32,
+        "2023": 98.32,
+        "2024": 98.57,
+        "2025": 98.94
+      },
+      "note": "调查对象为至少一名成员年龄在16至74岁之间的住户，按城市化程度分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 13,
+      "name": "一般政府国防功能支出",
+      "unit": "百万欧元",
+      "source": "gov_10a_exp",
+      "locator": "gov_10a_exp · NL · unit=MIO_EUR · sector=S13 · cofog99=GF02 · na_item=TE",
+      "values": {
+        "2021": 11177,
+        "2022": 12818,
+        "2023": 14387,
+        "2024": 18279
+      },
+      "note": "政府职能分类COFOG的S13一般政府实际支出合计，与中央财政单独列支的口径不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 14,
+      "name": "全体人口面临贫困或社会排斥风险的比例",
+      "unit": "%",
+      "source": "sdg_01_10",
+      "locator": "sdg_01_10 · NL · age=TOTAL · unit=PC",
+      "values": {
+        "2021": 16.6,
+        "2022": 16.5,
+        "2023": 15.8,
+        "2024": 15.4,
+        "2025": 15.8
+      },
+      "note": "EU-SILC调查中符合收入贫困、严重物质和社会匮乏或家庭工作强度极低至少一项的比例。仅作社会状况背景。",
+      "period": "调查年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 14,
+      "name": "未满18岁人口面临贫困或社会排斥风险的比例",
+      "unit": "%",
+      "source": "sdg_01_10",
+      "locator": "sdg_01_10 · NL · age=Y_LT18 · unit=PC",
+      "values": {
+        "2021": 14.9,
+        "2022": 13.9,
+        "2023": 15.9,
+        "2024": 15.8,
+        "2025": 12.7
+      },
+      "note": "EU-SILC调查中符合收入贫困、严重物质和社会匮乏或家庭工作强度极低至少一项的比例。仅作社会状况背景。",
+      "period": "调查年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 15,
+      "name": "官方发展援助总额",
+      "unit": "百万美元",
+      "source": "dac",
+      "locator": "DAC1 · NLD._Z.11010._Z.1160.USD.V",
+      "values": {
+        "2021": 5287.54,
+        "2022": 6469.96,
+        "2023": 7361.15,
+        "2024": 7522.38,
+        "2025": 7686.11
+      },
+      "note": "赠款等值法。金额采用当年价格。按OECD国别报告将2025年标为暂定。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "双边发展援助",
+      "unit": "百万美元",
+      "source": "dac",
+      "locator": "DAC1 · NLD._Z.11015._Z.1160.USD.V",
+      "values": {
+        "2021": 3789.78,
+        "2022": 4303.39,
+        "2023": 5097.81,
+        "2024": 5227.22,
+        "2025": 4870.23
+      },
+      "note": "赠款等值法。金额采用当年价格。按OECD国别报告将2025年标为暂定。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "多边发展援助",
+      "unit": "百万美元",
+      "source": "dac",
+      "locator": "DAC1 · NLD._Z.12000._Z.1160.USD.V",
+      "values": {
+        "2021": 1497.77,
+        "2022": 2166.57,
+        "2023": 2263.33,
+        "2024": 2295.16,
+        "2025": 2815.88
+      },
+      "note": "赠款等值法。金额采用当年价格。按OECD国别报告将2025年标为暂定。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "官方发展援助占国民总收入比重",
+      "unit": "%",
+      "source": "dac",
+      "locator": "DAC1 · NLD._Z.11002._Z.1160.PT_B5G.V",
+      "values": {
+        "2021": 0.52,
+        "2022": 0.67,
+        "2023": 0.66,
+        "2024": 0.62,
+        "2025": 0.58
+      },
+      "note": "赠款等值法。金额采用当年价格。按OECD国别报告将2025年标为暂定。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "官方发展援助不变价金额",
+      "unit": "百万美元",
+      "source": "dac",
+      "locator": "DAC1 · NLD._Z.11010._Z.1160.USD.Q",
+      "values": {
+        "2021": 5771.75,
+        "2022": 7481.03,
+        "2023": 7786.38,
+        "2024": 7522.38,
+        "2025": 7150.61
+      },
+      "note": "赠款等值法。按2024年价格和汇率。按OECD国别报告将2025年标为暂定。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "官方发展援助欧元金额",
+      "unit": "百万欧元",
+      "source": "dac",
+      "locator": "DAC1 · NLD._Z.11010._Z.1160.XDC.V",
+      "values": {
+        "2021": 4471.14,
+        "2022": 6152.28,
+        "2023": 6807.59,
+        "2024": 6955.19,
+        "2025": 6814.51
+      },
+      "note": "赠款等值法。金额采用当年价格。按OECD国别报告将2025年标为暂定。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    }
+  ],
+  "sections": [
+    {
+      "domain": 1,
+      "text": "2025 年 KNMI 自动气象站的全国平均降水量为 613 毫米，较常值 795 毫米偏少约 23%。同期另一组 13 个降水站记录 730 毫米。境内温室气体净排放量暂计 1.443 亿吨二氧化碳当量。",
+      "limit": "两个降水统计使用不同站点组合，不能混用。降水站小样本的年值还可能修订。",
+      "sources": [
+        "sdg_13_10",
+        "clim"
+      ]
+    },
+    {
+      "domain": 2,
+      "text": "2025 年人口自然减少 8,624 人，净迁移与统计调整增加 94,805 人。2026 年前三季度人口暂增约 6.25 万人，较上年同期少增约 1.59 万人。这一时期的人口增量已连续四年下降。",
+      "limit": "前三季度出自荷兰统计局，年度人口平衡出自欧盟报表。两者不能相加。",
+      "sources": [
+        "demo_gind",
+        "dem"
+      ]
+    },
+    {
+      "domain": 3,
+      "text": "2025 年铁路客运周转量增长约 1%，货运周转量下降约 2.9%。2026 年上半年，客运和货运周转量分别同比增长约 1.2%。",
+      "limit": "NS 年报另报旅客周转量增长 2.9%，已调整罢工和闰年影响。单一运营商的调整后增幅不能替代全国报表。",
+      "sources": [
+        "itf",
+        "rail_go_quartal",
+        "rail_go_typepas",
+        "rail_pa_quartal",
+        "rail_pa_typepas",
+        "train",
+        "ns"
+      ]
+    },
+    {
+      "domain": 4,
+      "text": "2025 年在荷兰境内行驶的七类车辆共行驶 1,380.15 亿车公里，小客车约占 79.6%。外国牌照车辆约占 5.6%。荷兰牌照车辆另在境外行驶 231.29 亿车公里，较上年增长约 6.2%。",
+      "limit": "CBS 暂定估计按登记地与行驶地交叉分类。车公里衡量车辆行驶距离，货物运输的吨公里还要计入重量。",
+      "sources": [
+        "itf",
+        "road_go_ta_tott",
+        "roadTypedDataSet",
+        "carcat"
+      ]
+    },
+    {
+      "domain": 5,
+      "text": "2025 年海港装卸约 5.36 亿吨，内河货运量约 3.33 亿吨。2026 年前十个月内河货运量同比少 664 万吨，其中干散货减少约 1,041 万吨，液体散货增加 452 万吨，抵消了部分降幅。",
+      "limit": "同一批货物可先后经过海港和内河，两个运输环节不能相加。十个月数据按已取整的暂定月报逐月加总。",
+      "sources": [
+        "itf",
+        "iww_go_atygo",
+        "mar_go_aa",
+        "riverTypedDataSet",
+        "shipcat",
+        "flowcat"
+      ]
+    },
+    {
+      "domain": 6,
+      "text": "2025 年民航旅客量为 7,842 万人次，同比增长 2.8%，其中绝大多数是国际航线。货邮装卸量由 152.8 万吨降至 147.8 万吨，与旅客量变动方向相反。",
+      "limit": "按机场实际承运统计，旅客量不含直接过境旅客。货邮重量不能用于推断全货机与客机腹舱各自运量。",
+      "sources": [
+        "avia_gooc",
+        "avia_paoc"
+      ]
+    },
+    {
+      "domain": 7,
+      "text": "2025 年毛发电量升至 1,362 亿千瓦时，光伏增长 17.6%，风电略降。风电与光伏合计约占发电量的 43.1%。全能源进口依存度从 70.6% 升至 72.9%。",
+      "limit": "电力只是能源体系的一部分，进口依存度还计入其他能源品种。",
+      "sources": [
+        "nama_10_a64",
+        "nrg_bal_peh",
+        "nrg_ind_id"
+      ]
+    },
+    {
+      "domain": 8,
+      "text": "2025 年制造业实际增加值增长 2.8%。机械设备制造增加值增长约 11.1%，化学品制造下降 4.3%，汽车及挂车制造下降 6.2%。",
+      "limit": "各行业以 2020 年为参考年的链式物量计。行业增长率可以比较，链式金额不能严格相加。",
+      "sources": [
+        "nama_10_a64"
+      ]
+    },
+    {
+      "domain": 9,
+      "text": "2025 年小麦及斯佩耳特小麦种植面积由 9.59 万增至 11.23 万公顷，单产由每公顷 6.97 吨增至 9.08 吨，收获量升至约 102 万吨。2026 年报送面积为 11.41 万公顷。",
+      "limit": "2026 年面积不能代替收获量。淡水总取水量序列只到 2023 年，不能用来解释 2025 年单产反弹。",
+      "sources": [
+        "apro_cpsh1",
+        "apro_mk_cola",
+        "env_wat_abs",
+        "nama_10_a64"
+      ]
+    },
+    {
+      "domain": 10,
+      "text": "2025 年国民账户货物顺差为 792.95 亿欧元，服务顺差为 434.05 亿欧元，合计顺差达 1,227 亿欧元，较上年扩大约 119 亿欧元。",
+      "limit": "货物和服务按居民与非居民之间的经济交易记账，涉及转口和国际分工，不能从港口货量推算贸易余额。",
+      "sources": [
+        "nama_10_a64",
+        "nama_10_gdp"
+      ]
+    },
+    {
+      "domain": 11,
+      "text": "2025 年实际 GDP 增长 1.6%，一般政府赤字从 GDP 的 0.7% 扩大至 1.6%。年末合并总债务为 GDP 的 44.7%，2026 年二季度末比重为 43.7%，较上年同期高 0.7 个百分点。",
+      "limit": "债务按时点计量，年中比重使用滚动四季度 GDP。赤字是全年流量，不直接等于债务变化。",
+      "sources": [
+        "gov_10a_exp",
+        "gov_10a_main",
+        "gov_10dd_edpt1",
+        "gov_10q_ggdebt",
+        "nama_10_a64",
+        "nama_10_gdp",
+        "nama_10_pc"
+      ]
+    },
+    {
+      "domain": 12,
+      "text": "2025 年研发经费占 GDP 的 2.40%，比上年上升 0.03 个百分点。乡村家庭互联网接入率达到 98.94%，与城市的差距从 0.48 个百分点缩至 0.47 个百分点。",
+      "limit": "接入率接近上限，零点几个百分点的差距仍受抽样影响。没有据此判断网速或数字技能。",
+      "sources": [
+        "isoc_ci_in_h",
+        "nama_10_a64",
+        "rd_e_gerdtot"
+      ]
+    },
+    {
+      "domain": 13,
+      "text": "2024 年一般政府按国防职能归类的实际支出为 182.79 亿欧元，较 2023 年增加 38.92 亿欧元，占一般政府当年总支出约 3.67%。",
+      "limit": "只取全国年度职能分类的名义执行额。该表截至 2024 年，后续年度预算编列额不用于续接。",
+      "sources": [
+        "gov_10a_exp",
+        "gov_10a_main"
+      ]
+    },
+    {
+      "domain": 14,
+      "text": "2025 年全体人口中，面临贫困或社会排斥风险者占 15.8%，未满 18 岁者为 12.7%。应对洪灾的历史记录可分别追踪工程封堵完成时间和企业补偿实际支付金额。",
+      "limit": "调查年度与收入参考期未必一致。抽样统计不能用于评价某一受灾群体的获赔率。",
+      "sources": [
+        "sdg_01_10",
+        "assist",
+        "flood"
+      ]
+    },
+    {
+      "domain": 15,
+      "text": "2025 年官方发展援助按现价欧元下降约 2%，折合当年美元却从 75.22 亿增至 76.86 亿。按 2024 年价格和汇率计算，实际下降约 4.9%。援助强度降至国民总收入的 0.58%。",
+      "limit": "2025 年数据为暂定赠款等值。现价美元增幅受汇率影响，不能据此判断实物援助规模。",
+      "sources": [
+        "dac",
+        "oecd"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "name": "北海风暴潮后的工程恢复",
+      "date": "1953 年 2 月至 11 月",
+      "text": "2 月 1 日风暴潮引发洪灾。荷兰水利与公共工程总署回顾记载，最后一处堤防决口于 11 月 6 日封堵，从灾害发生到完成封堵历时约九个月。",
+      "limit": "封堵完成记录工程阶段，居民返家、土地恢复和长期水利建设另有周期。",
+      "sources": [
+        "flood"
+      ]
+    },
+    {
+      "name": "洪灾后企业获偿",
+      "date": "2021 年 7 月至 2023 年 10 月",
+      "text": "荷兰政府 2023 年 10 月提交议会的书面答复显示，林堡洪灾后有 419 名经营者向企业管理局申请灾损补偿，向经营者支付的金额合计约 3,050 万欧元。",
+      "limit": "申请人数不等于获批人数。金额不代表居民损失、保险赔付或全部营业损失。",
+      "sources": [
+        "assist"
+      ]
+    }
+  ]
+}

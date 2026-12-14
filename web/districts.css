@@ -1,0 +1,57 @@
+.district-main{padding-top:26px}
+.regional-head,.regional-picks,.plot-title,.plot-caption{display:flex;align-items:center;gap:15px;justify-content:space-between;flex-wrap:wrap}
+.regional-head h1{font-size:clamp(24px,3.4vw,38px)}
+#admSearch{width:min(380px,100%)}
+.regional-picks{justify-content:flex-start;margin:21px 0 16px;align-items:flex-end}
+.regional-picks label{font-size:13px;color:var(--muted);font-weight:550;min-width:0}
+.regional-picks select{display:block;color:var(--ink);min-width:120px;width:100%;font-size:15px;font-weight:450;margin-top:4px}
+.regional-picks .wide{flex:1}
+.regional-picks .wide select{max-width:100%}
+.regional-spread{display:grid;grid-template-columns:minmax(0,1fr) minmax(328px,30%);border:1px solid #becdc3;border-radius:10px;overflow:clip;background:#fff}
+.plot-map{display:flex;flex-direction:column;min-width:0;background:#e6eeec}
+.plot-title,.plot-caption{padding:16px 21px 0;gap:10px;color:#426365;font-size:13px}
+.plot-title h2{color:#163f44;font-size:18px;line-height:1.5}
+.plot-caption{padding:10px 20px 16px}
+.plot-caption button{min-height:33px;font-size:13px}
+#admFrame{isolation:isolate;position:relative;min-height:clamp(386px,36vw,628px);flex:1;overflow:clip}
+#admCanvas{position:absolute;inset:0;width:100%;height:100%;outline-offset:-4px;cursor:grab;touch-action:none}
+#admCanvas:active{cursor:grabbing}
+#admTip{position:absolute;pointer-events:none;background:#082f36ee;color:#fff;border:1px solid #ffffff26;padding:8px 13px;border-radius:6px;font-size:13px;max-width:min(260px,75%);box-shadow:var(--sh)}
+#admTip b{display:block;font-size:15px}
+#blankMap{position:absolute;top:30%;left:10%;right:10%}
+.map-tool{position:absolute;display:flex;flex-direction:column;gap:5px;bottom:12px;right:17px}
+.map-tool button{box-shadow:0 3px 8px #17362d12;font-size:19px;padding:0;width:39px;min-height:39px}
+#admScale{display:flex;gap:6px 18px;flex-wrap:wrap;justify-content:center;font-size:12px;color:#304f53;padding:8px 14px 1px}
+#admScale span{display:inline-flex;align-items:center;gap:6px}
+#admScale i{display:inline-block;height:12px;width:16px;border-radius:2px;border:1px solid #00403534}
+#admFacts{border:0;border-left:1px solid var(--rule);border-radius:0;display:flex;flex-direction:column;justify-content:flex-start}
+#admFacts h2{font-size:23px;line-height:1.42}
+#admFacts p{margin:6px 0 8px}
+#admFacts .stat{color:var(--jade);margin:14px 0 0}
+#admFacts .stat small{font-size:13px}
+#admFacts .chart{margin:6px 0}
+#admFacts .controls{margin-top:auto;padding-top:16px}
+#admFacts .facts{font-size:14px;margin:10px 0}
+.facts div{border-top:1px solid var(--rule);display:flex;justify-content:space-between;padding:7px 0;gap:12px}
+.facts dd{font-weight:600;margin:auto 0 auto auto;text-align:right;font-variant-numeric:tabular-nums}
+.region-meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(255px,30%);gap:25px;background:var(--panel);border:1px solid var(--rule);padding:21px 24px;border-radius:10px}
+.region-meta .controls{margin:12px 0 0}
+#match{padding:0 0 0 23px;border-left:1px solid var(--rule)}
+#match b{font-size:19px}
+#match p{margin:4px 0 0}
+#match .poor{color:#99420d;font-weight:650}
+#regionalTable{max-height:580px;margin:18px 0 10px;font-variant-numeric:tabular-nums}
+#regionalTable th button{color:var(--jade);text-decoration:underline;text-align:left;background:none;border:0;justify-content:flex-start;padding:2px 0}
+#regionalTable td{text-align:right}
+#regionalTable tr.focus :is(td,th){background:#d9f1e6}
+#regionalTable .local{text-align:left}
+#regionalHelp p{margin:10px 0}
+#regionalHelp .duo{margin:14px 0}
+#admFacts .note{overflow-wrap:anywhere}
+@media(max-width:950px){.regional-spread,.region-meta{grid-template-columns:1fr}#admFacts{border-left:0;border-top:1px solid var(--rule)}#admFacts .chart{max-width:478px}#match{padding:16px 0 0;border-top:1px solid var(--rule);border-left:0}#admFrame{min-height:50vw}}
+@media(max-width:690px){.regional-picks{display:grid;grid-template-columns:minmax(0,1fr) 108px;gap:9px}.regional-picks select{min-width:0;font-size:16px}.regional-picks .wide{min-width:0}.regional-picks button{padding:6px}#admFrame{min-height:max(334px,84vw)}.plot-title,.plot-caption{padding-inline:12px;font-size:12px}.plot-title h2{font-size:16px}.plot-caption span{max-width:65%}.map-tool{right:9px}.map-tool button{min-height:37px;width:37px}.region-meta{padding:16px}#admSearch{width:100%}#admScale{justify-content:flex-start}.district-main{padding-top:19px}}
+
+
+.area-tools{display:flex;flex-wrap:wrap;gap:6px}.plot-caption .area-tools button{min-height:35px}.plot-caption{align-items:center}.map-tool{z-index:3}
+@media(max-width:680px){.plot-caption span{max-width:none}.area-tools{width:100%}.plot-caption .area-tools button{flex:1}}
+

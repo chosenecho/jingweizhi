@@ -1,0 +1,4119 @@
+{
+  "id": "FIN",
+  "title": "芬兰",
+  "local": "Suomi · Finland",
+  "lead": "2025 年芬兰铁路客运量增长，平均行程缩短。街道和私人道路贡献了全部汽车行驶量的净增长。国内水运另列漂木运输，避免把它计入船运。",
+  "sources": [
+    {
+      "id": "sdg_13_10",
+      "title": "Domestic net greenhouse gas emissions",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_13_10?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-12-09 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "74daff266cc6538cb80e076b330317ff79b36616050303f4c8aba88d2a106c74"
+    },
+    {
+      "id": "demo_gind",
+      "title": "Population change - Demographic balance and crude rates at national level",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-11-26 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "3c40a3eadc909000eb33f42378af706dc34e8f4b134a56ef257aefd8202f7463"
+    },
+    {
+      "id": "rail_go_typepas",
+      "title": "Goods transported by type of transport (detailed reporting only )",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_go_typepas?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-10-28 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "e498193679df77c0d4a8cae095372ff92ee19698536300addf0be4f6374e2137"
+    },
+    {
+      "id": "rail_pa_typepas",
+      "title": "Passenger transport by type of transport (detailed reporting only)",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_pa_typepas?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-10-29 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "8956eb833ffa8e5f51975510e7a79342e405ff81cf6c285f33aa76e64ac2d321"
+    },
+    {
+      "id": "rail_go_quartal",
+      "title": "Goods transported (detailed reporting only ) - quarterly data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_go_quartal?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-12-01 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "cac58345e4dbd14b6524e244e153c524239cacccbed4b28dee5e8d939e5d11a7"
+    },
+    {
+      "id": "rail_pa_quartal",
+      "title": "Passengers transported (detailed reporting only) - quarterly data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_pa_quartal?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-12-04 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "4f868b8ad1ea01f8337cdb1a60f25ea86e7d07e77fae41c1372da765f751ffd6"
+    },
+    {
+      "id": "road_go_ta_tott",
+      "title": "Road freight transport by type of operation and type of transport (t, tkm, vehicle-km) - annual data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_go_ta_tott?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-07-30 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "8dbdb384b9aae04fd1c838cf6ccc4fdb9c3d8750b446947c40abf23d81ad3a45"
+    },
+    {
+      "id": "mar_go_aa",
+      "title": "Gross weight of goods handled in all ports by direction - annual data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/mar_go_aa?lang=en&rep_mar=FI&sinceTimePeriod=2021",
+      "released": "2026-11-20 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "a3196783c5e90973139d05969e8f1f155e6c17de55894eb41b55c8caaf0d8393"
+    },
+    {
+      "id": "iww_go_atygo",
+      "title": "Transport by type of good (from 2007 onwards with NST2007)",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/iww_go_atygo?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-11-25 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "6056cbaccfa5d398ac2c3374caf322182ebd5d0a5d88b7ba5b12ea97f0bd31b2"
+    },
+    {
+      "id": "avia_paoc",
+      "title": "Air passenger transport by type of schedule, transport coverage and country",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_paoc?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-12-03 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "fe4bb6b3bc11c21a2ddb6d380eb9176ff6952dc53aae9199690e3287e6a17158"
+    },
+    {
+      "id": "avia_gooc",
+      "title": "Freight and mail air transport by type of schedule, transport coverage and country",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_gooc?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-12-03 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "985d9117cfbca6d940467540cc2c40f5971febbee2ba016f65dc16ce4fd33e7b"
+    },
+    {
+      "id": "nrg_bal_peh",
+      "title": "Electricity and derived heat production by type of fuel",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-12-10 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "44e847ae85f0527f193b17dd4b7f0bf4aad66f76d56d21abe9955cbbee453cd7"
+    },
+    {
+      "id": "nrg_ind_id",
+      "title": "Energy imports dependency",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_id?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-12-11 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "2e649784c5135768e0f9d8cb1e057eacc3f363f7e2d0002bfc9a114d7cb8daed"
+    },
+    {
+      "id": "apro_cpsh1",
+      "title": "Crop production in EU standard humidity",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-12-11 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "834c19ae4d882d3d5bd1040f3042e5f541c813b978fcfecf51a7ed506dd16c34"
+    },
+    {
+      "id": "apro_mk_cola",
+      "title": "Production of main cows' milk products - annual data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_mk_cola?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-11-05 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "25c6d650abacdf5c9270a8816fece56b3e92fa041cf45102e40475fd6b78e16d"
+    },
+    {
+      "id": "nama_10_gdp",
+      "title": "Gross domestic product (GDP) and main components (output, expenditure and income) - annual data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-12-09 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "6f1181b48174681299b06579fd6b3c7c045b57927fc746c5a460b19ee9a07991"
+    },
+    {
+      "id": "nama_10_pc",
+      "title": "Gross domestic product (GDP) and main components per capita - annual data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-12-10 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "46b4f90ccc229fa5beb24db8b9e0cd410d719a2fbca23d5b18decec64e9ed421"
+    },
+    {
+      "id": "nama_10_a64",
+      "title": "Gross value added and income by detailed industry (NACE Rev.2 )",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-11-30 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "8711df31bca5da336fea7751d51238aab472dc80fd25b16bb5e9333f6a7d6c87"
+    },
+    {
+      "id": "gov_10a_main",
+      "title": "Government revenue, expenditure and main aggregates",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-10-21 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "b0a2d167ecaef6f7edcd4d95837df45e8be4d26a5a63de7d53cd8ad4dd5bc225"
+    },
+    {
+      "id": "gov_10dd_edpt1",
+      "title": "Government deficit/surplus, debt and associated data",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-10-21 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "a50a14380a505890339092451a6d364e314e0bb4c925955633d3b37ef4985dcd"
+    },
+    {
+      "id": "gov_10q_ggdebt",
+      "title": "Quarterly government debt",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggdebt?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-11-12 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "72845c03d9cdb152ec62179655ee5c3c84106fed7f64794d97b7721160439e99"
+    },
+    {
+      "id": "gov_10a_exp",
+      "title": "General government expenditure by function (COFOG)",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?lang=en&sector=S13&unit=MIO_EUR&na_item=TE&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-10-21 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "6bd9aa3811d617cbcca30e676b3ca7db504313c309c02cc3fd126a0c5a3f4cb4"
+    },
+    {
+      "id": "rd_e_gerdtot",
+      "title": "Gross domestic expenditure on R&D (GERD) by sector of performance",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rd_e_gerdtot?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-12-07 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "3c47e096c7f594224cd95b61f4feb89980002f22fb62ebe170735efb90c8bf06"
+    },
+    {
+      "id": "isoc_ci_in_h",
+      "title": "Households - level of internet access",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_in_h?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-06-25 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "e5f25697a59087ef1f8fb803f8878172359cd712beee92cb1cb43ae45caa444f"
+    },
+    {
+      "id": "sdg_01_10",
+      "title": "Persons at risk of poverty or social exclusion",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_01_10?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-12-08 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "07eda44ce06d650d011c6c2144d99c81853dde5f3238538ed240068d63093344"
+    },
+    {
+      "id": "dac",
+      "org": "经合组织发展援助委员会（OECD DAC）",
+      "title": "DAC1 · Flows by provider, Finland",
+      "terms": "OECD (2026), OECD Data Explorer，2026-12-14检索，按OECD数据条款保留来源及后续署名义务。",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1,/FIN......?startPeriod=2021&endPeriod=2025&format=csvfilewithlabels",
+      "released": "2026-12-14检索",
+      "sha256": "da5147aafb9b06bb680ebf1525d9f95f574f9529c9e9dde1cab6e71fa6ccaaa0"
+    },
+    {
+      "id": "itf",
+      "org": "国际交通论坛（ITF／OECD）",
+      "title": "Annual transport trends · Finland",
+      "terms": "OECD (2026), OECD Data Explorer，2026-12-14检索，按OECD数据条款保留来源及后续署名义务。",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ITF,DSD_TRENDS@DF_TRENDS,/FIN.A.....?startPeriod=2021&endPeriod=2025&format=csvfilewithlabels",
+      "released": "2026-12-14检索",
+      "sha256": "4fd651ee0011e843a5dc90d83fb479ca5898ecf9cd87a9bcfcb727f8b278c64a"
+    },
+    {
+      "id": "train",
+      "title": "Goods and passenger train traffic performance",
+      "org": "欧盟委员会统计局（Eurostat）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rail_tf_trainmv?lang=en&geo=FI&sinceTimePeriod=2021",
+      "released": "2026-12-01 数据库更新",
+      "terms": "© European Union, Eurostat，2026-12-14提取。依统计数据再利用条件署名，保留第三方例外。已筛选、翻译及整理。",
+      "sha256": "3c75d6054b0ec110cc6d9decd2d5675b4807bc504e4a8b4651d58ad66407dd43"
+    },
+    {
+      "id": "fi12md",
+      "org": "芬兰统计局 Statistics Finland",
+      "title": "12md · Historical overview · Railways",
+      "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/rtie/12md.px",
+      "released": "2026-08-28",
+      "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。",
+      "sha256": "66ad715b990c53cbd4a3d81660f52e10f8174df263621ee15de4663e30b427b4"
+    },
+    {
+      "id": "fi12m5",
+      "org": "芬兰统计局 Statistics Finland",
+      "title": "12m5 · Passenger traffic by category",
+      "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/rtie/12m5.px",
+      "released": "2026-08-28",
+      "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。",
+      "sha256": "8b33b82e6b4075d54f02712eddd8918321fc5d51ff25e55253a4f427147c546d"
+    },
+    {
+      "id": "fi12m6",
+      "org": "芬兰统计局 Statistics Finland",
+      "title": "12m6 · Freight traffic",
+      "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/rtie/12m6.px",
+      "released": "2026-08-28",
+      "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。",
+      "sha256": "96d1fae31ad1e162051cd2a23507bac63f6e6edb35fed08e117706ed15b4b6f8"
+    },
+    {
+      "id": "fi12ra",
+      "org": "芬兰统计局 Statistics Finland",
+      "title": "12ra · Passenger traffic by quarter",
+      "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/rtie/12ra.px",
+      "released": "2026-11-05更正",
+      "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。",
+      "sha256": "5089ee49b3e936ca58f3a70bb22e4e08a0adef485e82682d4d67363f719a5565"
+    },
+    {
+      "id": "fi12rb",
+      "org": "芬兰统计局 Statistics Finland",
+      "title": "12rb · Freight traffic by quarter",
+      "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/rtie/12rb.px",
+      "released": "2026-09-25",
+      "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。",
+      "sha256": "22bd7c64dd7e5b54d3b72401bed4f41b206a5daef96c39277f49ec1d39c88b3c"
+    },
+    {
+      "id": "fi12jx",
+      "org": "芬兰统计局 Statistics Finland",
+      "title": "12jx · Traffic performance in streets and highways by vehicle class",
+      "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/tiet/12jx.px",
+      "released": "2026-04-16",
+      "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。",
+      "sha256": "ab9c7fc98057b10ceb66dad51dcea32f1f20f7a352e6098f08bec8a2e813caf9"
+    },
+    {
+      "id": "fi12jy",
+      "org": "芬兰统计局 Statistics Finland",
+      "title": "12jy · Passenger traffic mileage by vehicle class",
+      "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/tiet/12jy.px",
+      "released": "2026-04-16",
+      "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。",
+      "sha256": "3d6ed4b4e314c6a3fa41499279a38a20efb7889e417f79a4ebbd63764a4cd555"
+    },
+    {
+      "id": "fi12iq",
+      "org": "芬兰统计局 Statistics Finland",
+      "title": "12iq · Goods volumes and transport performance in domestic waterborne traffic",
+      "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/kvliik/12iq.px",
+      "released": "2026-06-11",
+      "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。",
+      "sha256": "0da533f69ab5226e1e62a2c9033489c1f719055317092d62e904b9c0354bf824"
+    },
+    {
+      "id": "fi157u",
+      "org": "芬兰统计局 Statistics Finland",
+      "title": "157u · Domestic waterborne traffic by quarter",
+      "url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/kvliik/157u.px",
+      "released": "2026-11-06",
+      "terms": "Statistics Finland，CC BY 4.0，2026-12-14经StatFin接口选列和翻译。链接为元数据端点，取数维度见源码。",
+      "sha256": "02d358ec6d20a777968014d0eef4c4d9eb93efbb8f90bcde871800f91b9bee6e"
+    },
+    {
+      "id": "cl",
+      "org": "芬兰气象研究所 FMI",
+      "title": "Year 2025 was Finland’s second warmest year on record",
+      "url": "https://en.ilmatieteenlaitos.fi/news/2mV6FGVh8kkpwJG9DfKjTL",
+      "released": "2026-01-08",
+      "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。",
+      "sha256": null
+    },
+    {
+      "id": "ag",
+      "org": "芬兰自然资源研究所 Luke",
+      "title": "Farmland management and irrigation 2023",
+      "url": "https://www.luke.fi/en/statistics/farmland-management-and-irrigation/farmland-management-and-irrigation-2023",
+      "released": "2025-04-04",
+      "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。",
+      "sha256": null
+    },
+    {
+      "id": "storm",
+      "org": "芬兰金融行业协会 Finanssiala",
+      "title": "Tapani- ja Hannu-myrskyjen korvaukset täsmentyivät yli 100 miljoonaan euroon",
+      "url": "https://www.finanssiala.fi/uutiset/tapani-ja-hannu-myrskyjen-korvaukset-tasmentyivat-yli-100-miljoonaan-euroon/",
+      "released": "2012-06-20",
+      "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。",
+      "sha256": null
+    },
+    {
+      "id": "bus",
+      "org": "芬兰交通通信管理局 Traficom",
+      "title": "Sustainability Report 2021 · p.23",
+      "url": "https://www.traficom.fi/files/media/publication/Traficomin_vastuullisuusraportti_2021_EN.pdf#page=23",
+      "released": "2021年报告",
+      "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。",
+      "sha256": null
+    },
+    {
+      "id": "oecd",
+      "org": "OECD",
+      "title": "Development Co-operation Profiles · Finland",
+      "url": "https://www.oecd.org/en/publications/development-co-operation-profiles_04b376d7-en/finland_3fffb451-en.html",
+      "released": "2026-06版",
+      "terms": "仅摘录必要的公开事实，选列并翻译。保留发布机构、标题和链接，不随包分发原件。",
+      "sha256": null
+    }
+  ],
+  "series": [
+    {
+      "domain": 1,
+      "name": "境内温室气体净排放量",
+      "unit": "百万吨二氧化碳当量",
+      "source": "sdg_13_10",
+      "locator": "sdg_13_10 · FI · src_crf=TOTXMEMO · unit=MTCO2E",
+      "values": {
+        "2021": 55.5,
+        "2022": 53.7,
+        "2023": 48.1,
+        "2024": 49.1,
+        "2025": 45.9
+      },
+      "note": "均剔除备忘项目。净排放含土地利用、土地利用变化及林业的排放和碳汇，另一口径排除该部门。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "不计土地利用的温室气体排放量",
+      "unit": "百万吨二氧化碳当量",
+      "source": "sdg_13_10",
+      "locator": "sdg_13_10 · FI · src_crf=TOTX4_MEMO · unit=MTCO2E",
+      "values": {
+        "2021": 48,
+        "2022": 45.8,
+        "2023": 41.2,
+        "2024": 39.3,
+        "2025": 36.5
+      },
+      "note": "均剔除备忘项目。净排放含土地利用、土地利用变化及林业的排放和碳汇，另一口径排除该部门。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "人均温室气体净排放量",
+      "unit": "吨二氧化碳当量/人",
+      "source": "sdg_13_10",
+      "locator": "sdg_13_10 · FI · src_crf=TOTXMEMO · unit=T_HAB",
+      "values": {
+        "2021": 10,
+        "2022": 9.7,
+        "2023": 8.6,
+        "2024": 8.7,
+        "2025": 8.1
+      },
+      "note": "均剔除备忘项目。净排放含土地利用、土地利用变化及林业的排放和碳汇，另一口径排除该部门。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "全国年均气温",
+      "unit": "℃",
+      "source": "cl",
+      "locator": "Average temperature for the whole country",
+      "values": {
+        "2025": 4.5
+      },
+      "note": "芬兰气象研究所全国均值。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 2,
+      "name": "欧盟口径年初常住人口",
+      "unit": "人",
+      "source": "demo_gind",
+      "locator": "demo_gind · FI · indic_de=JAN",
+      "values": {
+        "2021": 5533793,
+        "2022": 5548241,
+        "2023": 5563970,
+        "2024": 5603851,
+        "2025": 5635971,
+        "2026": 5652881
+      },
+      "note": "欧盟人口平衡口径。净迁移及统计调整是总变动与自然变动之差，可能包括普查重估。",
+      "period": "1月1日",
+      "kind": "公布值"
+    },
+    {
+      "domain": 2,
+      "name": "欧盟口径活产人数",
+      "unit": "人",
+      "source": "demo_gind",
+      "locator": "demo_gind · FI · indic_de=LBIRTH",
+      "values": {
+        "2021": 49594,
+        "2022": 44951,
+        "2023": 43383,
+        "2024": 43720,
+        "2025": 45832
+      },
+      "note": "欧盟人口平衡口径。净迁移及统计调整是总变动与自然变动之差，可能包括普查重估。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 2,
+      "name": "欧盟口径死亡人数",
+      "unit": "人",
+      "source": "demo_gind",
+      "locator": "demo_gind · FI · indic_de=DEATH",
+      "values": {
+        "2021": 57659,
+        "2022": 63219,
+        "2023": 61339,
+        "2024": 58267,
+        "2025": 59209
+      },
+      "note": "欧盟人口平衡口径。净迁移及统计调整是总变动与自然变动之差，可能包括普查重估。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 2,
+      "name": "欧盟口径人口自然变动",
+      "unit": "人",
+      "source": "demo_gind",
+      "locator": "demo_gind · FI · indic_de=NATGROW",
+      "values": {
+        "2021": -8065,
+        "2022": -18268,
+        "2023": -17956,
+        "2024": -14547,
+        "2025": -13377
+      },
+      "note": "欧盟人口平衡口径。净迁移及统计调整是总变动与自然变动之差，可能包括普查重估。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 2,
+      "name": "欧盟口径净迁移及统计调整",
+      "unit": "人",
+      "source": "demo_gind",
+      "locator": "demo_gind · FI · indic_de=CNMIGRAT",
+      "values": {
+        "2021": 22513,
+        "2022": 33997,
+        "2023": 57837,
+        "2024": 46667,
+        "2025": 30287
+      },
+      "note": "欧盟人口平衡口径。净迁移及统计调整是总变动与自然变动之差，可能包括普查重估。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 2,
+      "name": "欧盟口径人口总变动",
+      "unit": "人",
+      "source": "demo_gind",
+      "locator": "demo_gind · FI · indic_de=GROW",
+      "values": {
+        "2021": 14448,
+        "2022": 15729,
+        "2023": 39881,
+        "2024": 32120,
+        "2025": 16910
+      },
+      "note": "欧盟人口平衡口径。净迁移及统计调整是总变动与自然变动之差，可能包括普查重估。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路全部货运量（详细报表）",
+      "unit": "千吨",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · FI · unit=THS_T · tra_cov=TOTAL",
+      "values": {
+        "2021": 40180,
+        "2022": 31229,
+        "2023": 27066,
+        "2024": 26640,
+        "2025": 29165
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路全部货运周转量（详细报表）",
+      "unit": "百万吨公里",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · FI · unit=MIO_TKM · tra_cov=TOTAL",
+      "values": {
+        "2021": 10750,
+        "2022": 8844,
+        "2023": 7869,
+        "2024": 8226,
+        "2025": 8442
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路国内货运量（详细报表）",
+      "unit": "千吨",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · FI · unit=THS_T · tra_cov=NAT",
+      "values": {
+        "2021": 24314,
+        "2022": 24163,
+        "2023": 24148,
+        "2024": 24102,
+        "2025": 25826
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路国内货运周转量（详细报表）",
+      "unit": "百万吨公里",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · FI · unit=MIO_TKM · tra_cov=NAT",
+      "values": {
+        "2021": 7169,
+        "2022": 7370,
+        "2023": 7389,
+        "2024": 7793,
+        "2025": 7872
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路国际货运量（详细报表）",
+      "unit": "千吨",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · FI · unit=THS_T · tra_cov=INTL",
+      "values": {
+        "2021": 15866,
+        "2022": 7066,
+        "2023": 2918,
+        "2024": 2538,
+        "2025": 3339
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路国际货运周转量（详细报表）",
+      "unit": "百万吨公里",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · FI · unit=MIO_TKM · tra_cov=INTL",
+      "values": {
+        "2021": 3581,
+        "2022": 1474,
+        "2023": 479,
+        "2024": 434,
+        "2025": 570
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路过境货运量（详细报表）",
+      "unit": "千吨",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · FI · unit=THS_T · tra_cov=TRS",
+      "values": {
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路过境货运周转量（详细报表）",
+      "unit": "百万吨公里",
+      "source": "rail_go_typepas",
+      "locator": "rail_go_typepas · FI · unit=MIO_TKM · tra_cov=TRS",
+      "values": {
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。国际和过境分列，总数有舍入。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路全部客运量（详细报表）",
+      "unit": "千人次",
+      "source": "rail_pa_typepas",
+      "locator": "rail_pa_typepas · FI · unit=THS_PAS · tra_cov=TOTAL",
+      "values": {
+        "2021": 55009,
+        "2022": 76089,
+        "2023": 82406,
+        "2024": 84574,
+        "2025": 89720
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。人次按行程计算，非独立人数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路全部客运周转量（详细报表）",
+      "unit": "百万人公里",
+      "source": "rail_pa_typepas",
+      "locator": "rail_pa_typepas · FI · unit=MIO_PKM · tra_cov=TOTAL",
+      "values": {
+        "2021": 2903,
+        "2022": 4572,
+        "2023": 5199,
+        "2024": 5436,
+        "2025": 5428
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。人次按行程计算，非独立人数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路国内客运量（详细报表）",
+      "unit": "千人次",
+      "source": "rail_pa_typepas",
+      "locator": "rail_pa_typepas · FI · unit=THS_PAS · tra_cov=NAT",
+      "values": {
+        "2021": 55005,
+        "2022": 76058,
+        "2023": 82406,
+        "2024": 84574,
+        "2025": 89720
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。人次按行程计算，非独立人数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路国内客运周转量（详细报表）",
+      "unit": "百万人公里",
+      "source": "rail_pa_typepas",
+      "locator": "rail_pa_typepas · FI · unit=MIO_PKM · tra_cov=NAT",
+      "values": {
+        "2021": 2902,
+        "2022": 4564,
+        "2023": 5199,
+        "2024": 5436,
+        "2025": 5428
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。人次按行程计算，非独立人数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路国际客运量（详细报表）",
+      "unit": "千人次",
+      "source": "rail_pa_typepas",
+      "locator": "rail_pa_typepas · FI · unit=THS_PAS · tra_cov=INTL",
+      "values": {
+        "2021": 4,
+        "2022": 31,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。人次按行程计算，非独立人数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路国际客运周转量（详细报表）",
+      "unit": "百万人公里",
+      "source": "rail_pa_typepas",
+      "locator": "rail_pa_typepas · FI · unit=MIO_PKM · tra_cov=INTL",
+      "values": {
+        "2021": 1,
+        "2022": 8,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0
+      },
+      "note": "欧盟铁路详细报表覆盖主要运输企业，也可含低于报告门槛的企业。人次按行程计算，非独立人数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "上半年铁路货运周转量（详细报表）",
+      "unit": "百万吨公里",
+      "source": "rail_go_quartal",
+      "locator": "rail_go_quartal · FI · unit=MIO_TKM",
+      "values": {
+        "2021": 5166,
+        "2022": 4400,
+        "2023": 4128,
+        "2024": 3790,
+        "2025": 4701,
+        "2026": 4236
+      },
+      "note": "每年采用同一季度报表首两季合计，不能视为全年或与年度序列相加。",
+      "period": "1至6月",
+      "kind": "季度加总"
+    },
+    {
+      "domain": 3,
+      "name": "上半年铁路货运量（详细报表）",
+      "unit": "千吨",
+      "source": "rail_go_quartal",
+      "locator": "rail_go_quartal · FI · unit=THS_T",
+      "values": {
+        "2021": 19862,
+        "2022": 15608,
+        "2023": 13885,
+        "2024": 12392,
+        "2025": 15811,
+        "2026": 14625
+      },
+      "note": "每年采用同一季度报表首两季合计，不能视为全年或与年度序列相加。",
+      "period": "1至6月",
+      "kind": "季度加总"
+    },
+    {
+      "domain": 3,
+      "name": "上半年铁路客运周转量（详细报表）",
+      "unit": "百万人公里",
+      "source": "rail_pa_quartal",
+      "locator": "rail_pa_quartal · FI · unit=MIO_PKM",
+      "values": {
+        "2021": 1061,
+        "2022": 1977,
+        "2023": 2490,
+        "2024": 2647,
+        "2025": 2701,
+        "2026": 2717
+      },
+      "note": "每年采用同一季度报表首两季合计，不能视为全年或与年度序列相加。",
+      "period": "1至6月",
+      "kind": "季度加总"
+    },
+    {
+      "domain": 3,
+      "name": "上半年铁路客运量（详细报表）",
+      "unit": "千人次",
+      "source": "rail_pa_quartal",
+      "locator": "rail_pa_quartal · FI · unit=THS_PAS",
+      "values": {
+        "2021": 22763,
+        "2022": 34427,
+        "2023": 40388,
+        "2024": 43304,
+        "2025": 43942,
+        "2026": 44418
+      },
+      "note": "每年采用同一季度报表首两季合计，不能视为全年或与年度序列相加。",
+      "period": "1至6月",
+      "kind": "季度加总"
+    },
+    {
+      "domain": 3,
+      "name": "铁路全部列车运行里程",
+      "unit": "千列车公里",
+      "source": "train",
+      "locator": "train · FI · unit=THS_TRKM · train=TOTAL",
+      "values": {
+        "2021": 47437,
+        "2022": 48482,
+        "2023": 47398,
+        "2024": 48563
+      },
+      "note": "Eurostat 表 rail_tf_trainmv，列车在统计期实际行驶的距离，不能与网络长度或旅客周转量混用。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路客运列车运行里程",
+      "unit": "千列车公里",
+      "source": "train",
+      "locator": "train · FI · unit=THS_TRKM · train=TRN_PAS",
+      "values": {
+        "2021": 32748,
+        "2022": 34532,
+        "2023": 34864,
+        "2024": 35852,
+        "2025": 37751
+      },
+      "note": "Eurostat 表 rail_tf_trainmv，列车在统计期实际行驶的距离，不能与网络长度或旅客周转量混用。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路货运列车运行里程",
+      "unit": "千列车公里",
+      "source": "train",
+      "locator": "train · FI · unit=THS_TRKM · train=TRN_GD",
+      "values": {
+        "2021": 14689,
+        "2022": 13950,
+        "2023": 12534,
+        "2024": 12711
+      },
+      "note": "Eurostat 表 rail_tf_trainmv，列车在统计期实际行驶的距离，不能与网络长度或旅客周转量混用。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路集装箱货运量",
+      "unit": "千吨",
+      "source": "itf",
+      "locator": "DSD_TRENDS · FIN.A.CONTAINER.T.RAIL._T._T",
+      "values": {
+        "2021": 804.0,
+        "2022": 631.0,
+        "2023": 96.0,
+        "2024": 83.0,
+        "2025": 101.0
+      },
+      "note": "ITF年度统计。标准箱为20英尺等值单位。箱量、吨数及吨公里不能互相替代。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路集装箱运量（标准箱）",
+      "unit": "标准箱",
+      "source": "itf",
+      "locator": "DSD_TRENDS · FIN.A.CONTAINER.TEU.RAIL._T._T",
+      "values": {
+        "2021": 60919.0,
+        "2022": 35536.0,
+        "2023": 7774.0,
+        "2024": 8002.0,
+        "2025": 9069.0
+      },
+      "note": "ITF年度统计。标准箱为20英尺等值单位。箱量、吨数及吨公里不能互相替代。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路轨道长度",
+      "unit": "公里",
+      "source": "itf",
+      "locator": "DSD_TRENDS · FIN.A.INFRASTRUCTURE.KM.RAIL._T.TRACKS",
+      "values": {
+        "2021": 6707.0,
+        "2022": 6728.0,
+        "2023": 6731.0,
+        "2024": 6739.0,
+        "2025": 6740.0
+      },
+      "note": "轨道长度逐轨累计，多轨线路会重复计入。轨道公里与线路公里不能混用。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "铁路电气化轨道长度",
+      "unit": "公里",
+      "source": "itf",
+      "locator": "DSD_TRENDS · FIN.A.INFRASTRUCTURE.KM.RAIL._T.ELEC",
+      "values": {
+        "2021": 4145.0,
+        "2022": 4235.0,
+        "2023": 4236.0,
+        "2024": 4454.0,
+        "2025": 4574.0
+      },
+      "note": "轨道长度逐轨累计，多轨线路会重复计入。轨道公里与线路公里不能混用。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路线路长",
+      "unit": "公里",
+      "source": "fi12md",
+      "locator": "12md · ratapituus",
+      "values": {
+        "2021": 5918,
+        "2022": 5918,
+        "2023": 5915,
+        "2024": 5915,
+        "2025": 5916
+      },
+      "note": "线路长和按轨道累计的长度分列。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路轨道长",
+      "unit": "公里",
+      "source": "fi12md",
+      "locator": "12md · raidepituus",
+      "values": {
+        "2021": 8593,
+        "2022": 8577,
+        "2023": 8546,
+        "2024": 8538,
+        "2025": 8554
+      },
+      "note": "线路长和按轨道累计的长度分列。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路全部客运量",
+      "unit": "千人次",
+      "source": "fi12m5",
+      "locator": "12m5 · SSS · hliiklkm",
+      "values": {
+        "2021": 55009,
+        "2022": 76089,
+        "2023": 82406,
+        "2024": 84574,
+        "2025": 89720
+      },
+      "note": "铁路年报按运输类别拆分。客运量按指标标签的千人次列示，平均距离为统计局另报数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路全部客运周转量",
+      "unit": "百万人公里",
+      "source": "fi12m5",
+      "locator": "12m5 · SSS · hliikkm",
+      "values": {
+        "2021": 2903,
+        "2022": 4572,
+        "2023": 5198,
+        "2024": 5436,
+        "2025": 5428
+      },
+      "note": "铁路年报按运输类别拆分。客运量按指标标签的千人次列示，平均距离为统计局另报数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路全部平均出行距离",
+      "unit": "公里",
+      "source": "fi12m5",
+      "locator": "12m5 · SSS · matkpit",
+      "values": {
+        "2021": 52.8,
+        "2022": 60.1,
+        "2023": 63.1,
+        "2024": 64.3,
+        "2025": 60.5
+      },
+      "note": "铁路年报按运输类别拆分。客运量按指标标签的千人次列示，平均距离为统计局另报数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路长途客运量",
+      "unit": "千人次",
+      "source": "fi12m5",
+      "locator": "12m5 · 112 · hliiklkm",
+      "values": {
+        "2021": 8513,
+        "2022": 13241,
+        "2023": 15121,
+        "2024": 15338,
+        "2025": 16103
+      },
+      "note": "铁路年报按运输类别拆分。客运量按指标标签的千人次列示，平均距离为统计局另报数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路长途客运周转量",
+      "unit": "百万人公里",
+      "source": "fi12m5",
+      "locator": "12m5 · 112 · hliikkm",
+      "values": {
+        "2021": 2205,
+        "2022": 3560,
+        "2023": 4088,
+        "2024": 4186,
+        "2025": 4355
+      },
+      "note": "铁路年报按运输类别拆分。客运量按指标标签的千人次列示，平均距离为统计局另报数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路通勤客运量",
+      "unit": "千人次",
+      "source": "fi12m5",
+      "locator": "12m5 · 111 · hliiklkm",
+      "values": {
+        "2021": 46496,
+        "2022": 62848,
+        "2023": 67285,
+        "2024": 69236,
+        "2025": 73617
+      },
+      "note": "铁路年报按运输类别拆分。客运量按指标标签的千人次列示，平均距离为统计局另报数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路通勤客运周转量",
+      "unit": "百万人公里",
+      "source": "fi12m5",
+      "locator": "12m5 · 111 · hliikkm",
+      "values": {
+        "2021": 698,
+        "2022": 1012,
+        "2023": 1110,
+        "2024": 1250,
+        "2025": 1072
+      },
+      "note": "铁路年报按运输类别拆分。客运量按指标标签的千人次列示，平均距离为统计局另报数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路全部货运量",
+      "unit": "千吨",
+      "source": "fi12m6",
+      "locator": "12m6 · SSS · tliikpaino",
+      "values": {
+        "2021": 40181,
+        "2022": 31229,
+        "2023": 27065,
+        "2024": 26640,
+        "2025": 29188
+      },
+      "note": "铁路年报按运输类别拆分。客运量按指标标签的千人次列示，平均距离为统计局另报数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路全部货运周转量",
+      "unit": "百万吨公里",
+      "source": "fi12m6",
+      "locator": "12m6 · SSS · tliiktonni",
+      "values": {
+        "2021": 10749,
+        "2022": 8844,
+        "2023": 7868,
+        "2024": 8226,
+        "2025": 8451
+      },
+      "note": "铁路年报按运输类别拆分。客运量按指标标签的千人次列示，平均距离为统计局另报数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路全部货物平均运距",
+      "unit": "公里",
+      "source": "fi12m6",
+      "locator": "12m6 · SSS · matkpit",
+      "values": {
+        "2021": 268,
+        "2022": 283,
+        "2023": 291,
+        "2024": 309,
+        "2025": 290
+      },
+      "note": "铁路年报按运输类别拆分。客运量按指标标签的千人次列示，平均距离为统计局另报数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路国内货运量",
+      "unit": "千吨",
+      "source": "fi12m6",
+      "locator": "12m6 · 100 · tliikpaino",
+      "values": {
+        "2021": 24315,
+        "2022": 24163,
+        "2023": 24147,
+        "2024": 24102,
+        "2025": 25849
+      },
+      "note": "铁路年报按运输类别拆分。客运量按指标标签的千人次列示，平均距离为统计局另报数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路国内货运周转量",
+      "unit": "百万吨公里",
+      "source": "fi12m6",
+      "locator": "12m6 · 100 · tliiktonni",
+      "values": {
+        "2021": 7168,
+        "2022": 7370,
+        "2023": 7389,
+        "2024": 7793,
+        "2025": 7881
+      },
+      "note": "铁路年报按运输类别拆分。客运量按指标标签的千人次列示，平均距离为统计局另报数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路国际货运量",
+      "unit": "千吨",
+      "source": "fi12m6",
+      "locator": "12m6 · 102 · tliikpaino",
+      "values": {
+        "2021": 15866,
+        "2022": 7066,
+        "2023": 2918,
+        "2024": 2538,
+        "2025": 3339
+      },
+      "note": "铁路年报按运输类别拆分。客运量按指标标签的千人次列示，平均距离为统计局另报数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路国际货运周转量",
+      "unit": "百万吨公里",
+      "source": "fi12m6",
+      "locator": "12m6 · 102 · tliiktonni",
+      "values": {
+        "2021": 3581,
+        "2022": 1474,
+        "2023": 479,
+        "2024": 433,
+        "2025": 570
+      },
+      "note": "铁路年报按运输类别拆分。客运量按指标标签的千人次列示，平均距离为统计局另报数。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路第二季度客运量",
+      "unit": "千人次",
+      "source": "fi12ra",
+      "locator": "12ra · hliiklkm",
+      "values": {
+        "2021": 12183,
+        "2022": 19273,
+        "2023": 20690,
+        "2024": 21622,
+        "2025": 22052,
+        "2026": 21903
+      },
+      "note": "取第二季度表中的本季数。按2026年11月5日更正版，2023年第四季度至2026年第二季度的客运量和周转量经更正。",
+      "period": "4至6月",
+      "kind": "更正版"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路上半年客运量",
+      "unit": "千人次",
+      "source": "fi12ra",
+      "locator": "12ra · hliiklkm_vuosikum",
+      "values": {
+        "2021": 22763,
+        "2022": 34427,
+        "2023": 40388,
+        "2024": 43304,
+        "2025": 43942,
+        "2026": 44418
+      },
+      "note": "取第二季度表中的年初累计数。按2026年11月5日更正版，2023年第四季度至2026年第二季度的客运量和周转量经更正。",
+      "period": "1至6月",
+      "kind": "更正版"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路第二季度客运周转量",
+      "unit": "百万人公里",
+      "source": "fi12ra",
+      "locator": "12ra · hliikkm",
+      "values": {
+        "2021": 586,
+        "2022": 1166,
+        "2023": 1302,
+        "2024": 1361,
+        "2025": 1342,
+        "2026": 1377
+      },
+      "note": "取第二季度表中的本季数。按2026年11月5日更正版，2023年第四季度至2026年第二季度的客运量和周转量经更正。",
+      "period": "4至6月",
+      "kind": "更正版"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路上半年客运周转量",
+      "unit": "百万人公里",
+      "source": "fi12ra",
+      "locator": "12ra · hliikkm_vuosikum",
+      "values": {
+        "2021": 1061,
+        "2022": 1977,
+        "2023": 2490,
+        "2024": 2647,
+        "2025": 2701,
+        "2026": 2717
+      },
+      "note": "取第二季度表中的年初累计数。按2026年11月5日更正版，2023年第四季度至2026年第二季度的客运量和周转量经更正。",
+      "period": "1至6月",
+      "kind": "更正版"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路第二季度货运量",
+      "unit": "千吨",
+      "source": "fi12rb",
+      "locator": "12rb · tliikpaino",
+      "values": {
+        "2021": 10450,
+        "2022": 7224,
+        "2023": 7044,
+        "2024": 6767,
+        "2025": 7620,
+        "2026": 7145
+      },
+      "note": "取第二季度表中的本季数。",
+      "period": "4至6月",
+      "kind": "季度公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路上半年货运量",
+      "unit": "千吨",
+      "source": "fi12rb",
+      "locator": "12rb · tkliikpaino_vuosikum",
+      "values": {
+        "2021": 19862,
+        "2022": 15608,
+        "2023": 13885,
+        "2024": 12392,
+        "2025": 15811,
+        "2026": 14612
+      },
+      "note": "取第二季度表中的年初累计数。",
+      "period": "1至6月",
+      "kind": "季度公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路第二季度货运周转量",
+      "unit": "百万吨公里",
+      "source": "fi12rb",
+      "locator": "12rb · tliiktonni",
+      "values": {
+        "2021": 2737,
+        "2022": 2071,
+        "2023": 2056,
+        "2024": 2172,
+        "2025": 2273,
+        "2026": 2092
+      },
+      "note": "取第二季度表中的本季数。",
+      "period": "4至6月",
+      "kind": "季度公布值"
+    },
+    {
+      "domain": 3,
+      "name": "芬兰铁路上半年货运周转量",
+      "unit": "百万吨公里",
+      "source": "fi12rb",
+      "locator": "12rb · tkliiktonni_vuosikum",
+      "values": {
+        "2021": 5166,
+        "2022": 4400,
+        "2023": 4128,
+        "2024": 3790,
+        "2025": 4701,
+        "2026": 4232
+      },
+      "note": "取第二季度表中的年初累计数。",
+      "period": "1至6月",
+      "kind": "季度公布值"
+    },
+    {
+      "domain": 4,
+      "name": "本国登记货车全部货运周转量",
+      "unit": "百万吨公里",
+      "source": "road_go_ta_tott",
+      "locator": "road_go_ta_tott · FI · tra_type=TOTAL · tra_oper=TOTAL · unit=MIO_TKM",
+      "values": {
+        "2021": 29618,
+        "2022": 30590,
+        "2023": 28255,
+        "2024": 27603,
+        "2025": 25537
+      },
+      "note": "按车辆登记国统计调查范围内的货运，包含在境外产生的周转量。国内与国际按装卸地分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "本国登记货车国内货运周转量",
+      "unit": "百万吨公里",
+      "source": "road_go_ta_tott",
+      "locator": "road_go_ta_tott · FI · tra_type=TOTAL · tra_oper=LNAT · unit=MIO_TKM",
+      "values": {
+        "2021": 27652,
+        "2022": 29005,
+        "2023": 26472,
+        "2024": 25845,
+        "2025": 24052
+      },
+      "note": "按车辆登记国统计调查范围内的货运，包含在境外产生的周转量。国内与国际按装卸地分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "本国登记货车国际货运周转量",
+      "unit": "百万吨公里",
+      "source": "road_go_ta_tott",
+      "locator": "road_go_ta_tott · FI · tra_type=TOTAL · tra_oper=LINTL · unit=MIO_TKM",
+      "values": {
+        "2021": 1966,
+        "2022": 1585,
+        "2023": 1782,
+        "2024": 1758,
+        "2025": 1485
+      },
+      "note": "按车辆登记国统计调查范围内的货运，包含在境外产生的周转量。国内与国际按装卸地分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "公路网长度（ITF）",
+      "unit": "公里",
+      "source": "itf",
+      "locator": "DSD_TRENDS · FIN.A.INFRASTRUCTURE.KM.ROAD._T.ROAD",
+      "values": {
+        "2021": 77906.0,
+        "2022": 77848.0,
+        "2023": 77804.0,
+        "2024": 77765.0,
+        "2025": 77766.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值",
+      "refs": {
+        "2021": {
+          "kind": "序列断点"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "道路旅客周转量（ITF）",
+      "unit": "百万人公里",
+      "source": "itf",
+      "locator": "DSD_TRENDS · FIN.A.PASSENGER.PASKM.ROAD.ROAD._T",
+      "values": {
+        "2021": 69600.0,
+        "2022": 67400.0,
+        "2023": 68300.0,
+        "2024": 68400.0,
+        "2025": 69100.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "道路货物周转量（ITF）",
+      "unit": "百万吨公里",
+      "source": "itf",
+      "locator": "DSD_TRENDS · FIN.A.FREIGHT.TKM.ROAD._T._T",
+      "values": {
+        "2021": 32198.0,
+        "2022": 33793.0,
+        "2023": 31096.0,
+        "2024": 29671.0,
+        "2025": 29791.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "道路伤亡事故（ITF）",
+      "unit": "起",
+      "source": "itf",
+      "locator": "DSD_TRENDS · FIN.A.CRASHES.CRA.ROAD._T._T",
+      "values": {
+        "2021": 3243.0,
+        "2022": 3110.0,
+        "2023": 2944.0,
+        "2024": 2811.0,
+        "2025": 2638.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "道路事故死亡人数（ITF）",
+      "unit": "人",
+      "source": "itf",
+      "locator": "DSD_TRENDS · FIN.A.FATALITIES.PS.ROAD._T._T",
+      "values": {
+        "2021": 225.0,
+        "2022": 196.0,
+        "2023": 185.0,
+        "2024": 181.0,
+        "2025": 193.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "道路事故受伤人数（ITF）",
+      "unit": "人",
+      "source": "itf",
+      "locator": "DSD_TRENDS · FIN.A.INJURED.PS.ROAD._T._T",
+      "values": {
+        "2021": 3886.0,
+        "2022": 3838.0,
+        "2023": 3642.0,
+        "2024": 3471.0,
+        "2025": 3213.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "高速公路长度",
+      "unit": "公里",
+      "source": "itf",
+      "locator": "DSD_TRENDS · FIN.A.INFRASTRUCTURE.KM.ROAD._T.MOTORWAYS",
+      "values": {
+        "2021": 944.0,
+        "2022": 948.0,
+        "2023": 948.0,
+        "2024": 948.0,
+        "2025": 948.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "各类汽车在全部道路的行驶量",
+      "unit": "百万车公里",
+      "source": "fi12jx",
+      "locator": "12jx · 00 · YH · lsuorite",
+      "values": {
+        "2021": 48305,
+        "2022": 47695,
+        "2023": 47755,
+        "2024": 47720,
+        "2025": 48043
+      },
+      "note": "按车辆类别、道路类型分列。公路指表中Highway，与高速公路有别。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "各类汽车在公路的行驶量",
+      "unit": "百万车公里",
+      "source": "fi12jx",
+      "locator": "12jx · 00 · 9 · lsuorite",
+      "values": {
+        "2021": 36594,
+        "2022": 36179,
+        "2023": 36319,
+        "2024": 36265,
+        "2025": 36215
+      },
+      "note": "按车辆类别、道路类型分列。公路指表中Highway，与高速公路有别。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "各类汽车在街道及私人道路的行驶量",
+      "unit": "百万车公里",
+      "source": "fi12jx",
+      "locator": "12jx · 00 · 10 · lsuorite",
+      "values": {
+        "2021": 11711,
+        "2022": 11516,
+        "2023": 11435,
+        "2024": 11455,
+        "2025": 11828
+      },
+      "note": "按车辆类别、道路类型分列。公路指表中Highway，与高速公路有别。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "小客车在全部道路的行驶量",
+      "unit": "百万车公里",
+      "source": "fi12jx",
+      "locator": "12jx · 01 · YH · lsuorite",
+      "values": {
+        "2021": 38771,
+        "2022": 38385,
+        "2023": 38592,
+        "2024": 38619,
+        "2025": 39019
+      },
+      "note": "按车辆类别、道路类型分列。公路指表中Highway，与高速公路有别。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "小客车在公路的行驶量",
+      "unit": "百万车公里",
+      "source": "fi12jx",
+      "locator": "12jx · 01 · 9 · lsuorite",
+      "values": {
+        "2021": 28986,
+        "2022": 28770,
+        "2023": 29044,
+        "2024": 29046,
+        "2025": 29136
+      },
+      "note": "按车辆类别、道路类型分列。公路指表中Highway，与高速公路有别。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "小客车在街道及私人道路的行驶量",
+      "unit": "百万车公里",
+      "source": "fi12jx",
+      "locator": "12jx · 01 · 10 · lsuorite",
+      "values": {
+        "2021": 9785,
+        "2022": 9615,
+        "2023": 9548,
+        "2024": 9573,
+        "2025": 9883
+      },
+      "note": "按车辆类别、道路类型分列。公路指表中Highway，与高速公路有别。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "厢式车在全部道路的行驶量",
+      "unit": "百万车公里",
+      "source": "fi12jx",
+      "locator": "12jx · 02 · YH · lsuorite",
+      "values": {
+        "2021": 5777,
+        "2022": 5598,
+        "2023": 5611,
+        "2024": 5596,
+        "2025": 5461
+      },
+      "note": "按车辆类别、道路类型分列。公路指表中Highway，与高速公路有别。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "厢式车在公路的行驶量",
+      "unit": "百万车公里",
+      "source": "fi12jx",
+      "locator": "12jx · 02 · 9 · lsuorite",
+      "values": {
+        "2021": 4335,
+        "2022": 4209,
+        "2023": 4235,
+        "2024": 4221,
+        "2025": 4085
+      },
+      "note": "按车辆类别、道路类型分列。公路指表中Highway，与高速公路有别。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "厢式车在街道及私人道路的行驶量",
+      "unit": "百万车公里",
+      "source": "fi12jx",
+      "locator": "12jx · 02 · 10 · lsuorite",
+      "values": {
+        "2021": 1442,
+        "2022": 1389,
+        "2023": 1376,
+        "2024": 1375,
+        "2025": 1376
+      },
+      "note": "按车辆类别、道路类型分列。公路指表中Highway，与高速公路有别。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "3.5吨以上货车在全部道路的行驶量",
+      "unit": "百万车公里",
+      "source": "fi12jx",
+      "locator": "12jx · 03 · YH · lsuorite",
+      "values": {
+        "2021": 3296,
+        "2022": 3190,
+        "2023": 2993,
+        "2024": 2941,
+        "2025": 2997
+      },
+      "note": "按车辆类别、道路类型分列。公路指表中Highway，与高速公路有别。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "3.5吨以上货车在公路的行驶量",
+      "unit": "百万车公里",
+      "source": "fi12jx",
+      "locator": "12jx · 03 · 9 · lsuorite",
+      "values": {
+        "2021": 2958,
+        "2022": 2844,
+        "2023": 2658,
+        "2024": 2612,
+        "2025": 2607
+      },
+      "note": "按车辆类别、道路类型分列。公路指表中Highway，与高速公路有别。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "3.5吨以上货车在街道及私人道路的行驶量",
+      "unit": "百万车公里",
+      "source": "fi12jx",
+      "locator": "12jx · 03 · 10 · lsuorite",
+      "values": {
+        "2021": 338,
+        "2022": 346,
+        "2023": 335,
+        "2024": 329,
+        "2025": 390
+      },
+      "note": "按车辆类别、道路类型分列。公路指表中Highway，与高速公路有别。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "巴士在全部道路的行驶量",
+      "unit": "百万车公里",
+      "source": "fi12jx",
+      "locator": "12jx · 04 · YH · lsuorite",
+      "values": {
+        "2021": 461,
+        "2022": 522,
+        "2023": 559,
+        "2024": 564,
+        "2025": 566
+      },
+      "note": "按车辆类别、道路类型分列。公路指表中Highway，与高速公路有别。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "巴士在公路的行驶量",
+      "unit": "百万车公里",
+      "source": "fi12jx",
+      "locator": "12jx · 04 · 9 · lsuorite",
+      "values": {
+        "2021": 315,
+        "2022": 357,
+        "2023": 382,
+        "2024": 386,
+        "2025": 387
+      },
+      "note": "按车辆类别、道路类型分列。公路指表中Highway，与高速公路有别。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "巴士在街道及私人道路的行驶量",
+      "unit": "百万车公里",
+      "source": "fi12jx",
+      "locator": "12jx · 04 · 10 · lsuorite",
+      "values": {
+        "2021": 146,
+        "2022": 165,
+        "2023": 176,
+        "2024": 178,
+        "2025": 179
+      },
+      "note": "按车辆类别、道路类型分列。公路指表中Highway，与高速公路有别。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "道路客运周转量（合计）",
+      "unit": "十亿人公里",
+      "source": "fi12jy",
+      "locator": "12jy · YH · hlsuorite",
+      "values": {
+        "2021": 69.6,
+        "2022": 67.4,
+        "2023": 68.3,
+        "2024": 68.4,
+        "2025": 69.1
+      },
+      "note": "含小客车和巴士。人员出行里程与车辆行驶里程量纲不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "道路客运周转量（小客车）",
+      "unit": "十亿人公里",
+      "source": "fi12jy",
+      "locator": "12jy · 01 · hlsuorite",
+      "values": {
+        "2021": 63.6,
+        "2022": 60.6,
+        "2023": 61,
+        "2024": 61,
+        "2025": 61.7
+      },
+      "note": "含小客车和巴士。人员出行里程与车辆行驶里程量纲不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 4,
+      "name": "道路客运周转量（巴士）",
+      "unit": "十亿人公里",
+      "source": "fi12jy",
+      "locator": "12jy · 04 · hlsuorite",
+      "values": {
+        "2021": 6,
+        "2022": 6.8,
+        "2023": 7.3,
+        "2024": 7.4,
+        "2025": 7.4
+      },
+      "note": "含小客车和巴士。人员出行里程与车辆行驶里程量纲不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "海港货物总吞吐量",
+      "unit": "千吨",
+      "source": "mar_go_aa",
+      "locator": "mar_go_aa · FI · direct=TOTAL · unit=THS_T",
+      "values": {
+        "2021": 102518,
+        "2022": 105092,
+        "2023": 95640,
+        "2024": 93024,
+        "2025": 96570
+      },
+      "note": "按港口装卸统计，国内两港之间的运输可能在两端分别计算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "海港进港货物吞吐量",
+      "unit": "千吨",
+      "source": "mar_go_aa",
+      "locator": "mar_go_aa · FI · direct=IN · unit=THS_T",
+      "values": {
+        "2021": 47892,
+        "2022": 53991,
+        "2023": 49231,
+        "2024": 48776,
+        "2025": 48199
+      },
+      "note": "按港口装卸统计，国内两港之间的运输可能在两端分别计算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "海港出港货物吞吐量",
+      "unit": "千吨",
+      "source": "mar_go_aa",
+      "locator": "mar_go_aa · FI · direct=OUT · unit=THS_T",
+      "values": {
+        "2021": 54627,
+        "2022": 51102,
+        "2023": 46409,
+        "2024": 44248,
+        "2025": 48371
+      },
+      "note": "按港口装卸统计，国内两港之间的运输可能在两端分别计算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "内河全部货运周转量",
+      "unit": "百万吨公里",
+      "source": "iww_go_atygo",
+      "locator": "iww_go_atygo · FI · tra_cov=TOTAL · nst07=TOTAL · typpack=TOTAL · unit=MIO_TKM",
+      "values": {
+        "2021": 148,
+        "2022": 194,
+        "2023": 221,
+        "2024": 205,
+        "2025": 217
+      },
+      "note": "欧盟内河运输表，国际和过境分列。独立年度版本可能与较早国内公报略有不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "内河国内货运周转量",
+      "unit": "百万吨公里",
+      "source": "iww_go_atygo",
+      "locator": "iww_go_atygo · FI · tra_cov=NAT · nst07=TOTAL · typpack=TOTAL · unit=MIO_TKM",
+      "values": {
+        "2021": 148,
+        "2022": 194,
+        "2023": 221,
+        "2024": 205,
+        "2025": 217
+      },
+      "note": "欧盟内河运输表，国际和过境分列。独立年度版本可能与较早国内公报略有不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "内河货运总量",
+      "unit": "千吨",
+      "source": "iww_go_atygo",
+      "locator": "iww_go_atygo · FI · tra_cov=TOTAL · nst07=TOTAL · typpack=TOTAL · unit=THS_T",
+      "values": {
+        "2021": 579,
+        "2022": 721,
+        "2023": 826,
+        "2024": 793,
+        "2025": 772
+      },
+      "note": "欧盟内河货运统计，所有货类、所有包装。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内沿海航运货物周转量（ITF）",
+      "unit": "百万吨公里",
+      "source": "itf",
+      "locator": "DSD_TRENDS · FIN.A.FREIGHT.TKM.COASTAL._T._T",
+      "values": {
+        "2021": 2208.0,
+        "2022": 2512.0,
+        "2023": 2245.0,
+        "2024": 1904.0,
+        "2025": 1895.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 5,
+      "name": "海港集装箱货物重量",
+      "unit": "千吨",
+      "source": "itf",
+      "locator": "DSD_TRENDS · FIN.A.CONTAINER.T.MAR._T._T",
+      "values": {
+        "2021": 11412.0,
+        "2022": 11160.0,
+        "2023": 10730.0,
+        "2024": 10333.0,
+        "2025": 11158.0
+      },
+      "note": "ITF年度统计。标准箱为20英尺等值单位。箱量、吨数及吨公里不能互相替代。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "海港集装箱处理量",
+      "unit": "标准箱",
+      "source": "itf",
+      "locator": "DSD_TRENDS · FIN.A.CONTAINER.TEU.MAR._T._T",
+      "values": {
+        "2021": 1408634.0,
+        "2022": 1445896.0,
+        "2023": 1383155.0,
+        "2024": 1323887.0,
+        "2025": 1441502.0
+      },
+      "note": "ITF年度统计。标准箱为20英尺等值单位。箱量、吨数及吨公里不能互相替代。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "内河航道长度",
+      "unit": "公里",
+      "source": "itf",
+      "locator": "DSD_TRENDS · FIN.A.INFRASTRUCTURE.KM.IWW._T.IWW",
+      "values": {
+        "2021": 9955.0,
+        "2022": 10010.0,
+        "2023": 10010.0,
+        "2024": 10010.0,
+        "2025": 10010.0
+      },
+      "note": "ITF年度统计。按ITF原始口径，保留各年发布状态。",
+      "period": "ITF报告年度",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内全年全部水运运量",
+      "unit": "吨",
+      "source": "fi12iq",
+      "locator": "12iq · toyh",
+      "values": {
+        "2021": 5219668,
+        "2022": 6362726,
+        "2023": 5541946,
+        "2024": 4682790,
+        "2025": 4622209
+      },
+      "note": "仅芬兰国内运输，含漂木。沿海与内河按航行水域分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内全年全部水运周转量",
+      "unit": "吨公里",
+      "source": "fi12iq",
+      "locator": "12iq · kmyh",
+      "values": {
+        "2021": 2468642529,
+        "2022": 2842219179,
+        "2023": 2631728826,
+        "2024": 2252331480,
+        "2025": 2068394822
+      },
+      "note": "仅芬兰国内运输，含漂木。沿海与内河按航行水域分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内全年船舶合计运量",
+      "unit": "吨",
+      "source": "fi12iq",
+      "locator": "12iq · tona",
+      "values": {
+        "2021": 4831895,
+        "2022": 5861854,
+        "2023": 4972997,
+        "2024": 4199374,
+        "2025": 3988220
+      },
+      "note": "仅芬兰国内运输，不含漂木。沿海与内河按航行水域分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内全年船舶合计周转量",
+      "unit": "吨公里",
+      "source": "fi12iq",
+      "locator": "12iq · toka",
+      "values": {
+        "2021": 2356469870,
+        "2022": 2705481123,
+        "2023": 2466490440,
+        "2024": 2109103290,
+        "2025": 1895315825
+      },
+      "note": "仅芬兰国内运输，不含漂木。沿海与内河按航行水域分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内全年沿海船舶运量",
+      "unit": "吨",
+      "source": "fi12iq",
+      "locator": "12iq · tonr",
+      "values": {
+        "2021": 4252657,
+        "2022": 5140729,
+        "2023": 4147122,
+        "2024": 3406847,
+        "2025": 3216708
+      },
+      "note": "仅芬兰国内运输，不含漂木。沿海与内河按航行水域分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内全年沿海船舶周转量",
+      "unit": "吨公里",
+      "source": "fi12iq",
+      "locator": "12iq · tkmr",
+      "values": {
+        "2021": 2208028331,
+        "2022": 2511591273,
+        "2023": 2245431548,
+        "2024": 1904272408,
+        "2025": 1678597509
+      },
+      "note": "仅芬兰国内运输，不含漂木。沿海与内河按航行水域分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内全年内河船舶运量",
+      "unit": "吨",
+      "source": "fi12iq",
+      "locator": "12iq · tons",
+      "values": {
+        "2021": 579238,
+        "2022": 721125,
+        "2023": 825875,
+        "2024": 792527,
+        "2025": 771512
+      },
+      "note": "仅芬兰国内运输，不含漂木。沿海与内河按航行水域分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内全年内河船舶周转量",
+      "unit": "吨公里",
+      "source": "fi12iq",
+      "locator": "12iq · tkms",
+      "values": {
+        "2021": 148441539,
+        "2022": 193889850,
+        "2023": 221058892,
+        "2024": 204830882,
+        "2025": 216718316
+      },
+      "note": "仅芬兰国内运输，不含漂木。沿海与内河按航行水域分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内全年漂木运量",
+      "unit": "吨",
+      "source": "fi12iq",
+      "locator": "12iq · uitt",
+      "values": {
+        "2021": 387773,
+        "2022": 500872,
+        "2023": 568949,
+        "2024": 483416,
+        "2025": 633989
+      },
+      "note": "仅芬兰国内运输，以木材漂运统计。沿海与内河按航行水域分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内全年漂木周转量",
+      "unit": "吨公里",
+      "source": "fi12iq",
+      "locator": "12iq · uikm",
+      "values": {
+        "2021": 112172659,
+        "2022": 136738056,
+        "2023": 165238386,
+        "2024": 143228190,
+        "2025": 173078997
+      },
+      "note": "仅芬兰国内运输，以木材漂运统计。沿海与内河按航行水域分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内第三季度船舶合计运量",
+      "unit": "吨",
+      "source": "fi157u",
+      "locator": "157u · tona",
+      "values": {
+        "2021": 1243664,
+        "2022": 1698459,
+        "2023": 1202018,
+        "2024": 1037374,
+        "2025": 1108297,
+        "2026": 1001408
+      },
+      "note": "仅芬兰国内运输，不含漂木。沿海与内河按航行水域分类。",
+      "period": "7至9月",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内第三季度船舶合计周转量",
+      "unit": "吨公里",
+      "source": "fi157u",
+      "locator": "157u · toka",
+      "values": {
+        "2021": 632206480,
+        "2022": 733367974,
+        "2023": 591827690,
+        "2024": 495674932,
+        "2025": 536128507,
+        "2026": 464058353
+      },
+      "note": "仅芬兰国内运输，不含漂木。沿海与内河按航行水域分类。",
+      "period": "7至9月",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内第三季度沿海船舶运量",
+      "unit": "吨",
+      "source": "fi157u",
+      "locator": "157u · tonr",
+      "values": {
+        "2021": 1098096,
+        "2022": 1399992,
+        "2023": 949435,
+        "2024": 838160,
+        "2025": 803627,
+        "2026": 914934
+      },
+      "note": "仅芬兰国内运输，不含漂木。沿海与内河按航行水域分类。",
+      "period": "7至9月",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内第三季度沿海船舶周转量",
+      "unit": "吨公里",
+      "source": "fi157u",
+      "locator": "157u · tkmr",
+      "values": {
+        "2021": 581528685,
+        "2022": 661026778,
+        "2023": 518371238,
+        "2024": 438317554,
+        "2025": 446199781,
+        "2026": 443367818
+      },
+      "note": "仅芬兰国内运输，不含漂木。沿海与内河按航行水域分类。",
+      "period": "7至9月",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内第三季度内河船舶运量",
+      "unit": "吨",
+      "source": "fi157u",
+      "locator": "157u · tons",
+      "values": {
+        "2021": 145568,
+        "2022": 298467,
+        "2023": 252583,
+        "2024": 199214,
+        "2025": 304670,
+        "2026": 86474
+      },
+      "note": "仅芬兰国内运输，不含漂木。沿海与内河按航行水域分类。",
+      "period": "7至9月",
+      "kind": "公布值"
+    },
+    {
+      "domain": 5,
+      "name": "国内第三季度内河船舶周转量",
+      "unit": "吨公里",
+      "source": "fi157u",
+      "locator": "157u · tkms",
+      "values": {
+        "2021": 50677795,
+        "2022": 72341196,
+        "2023": 73456452,
+        "2024": 57357378,
+        "2025": 89928726,
+        "2026": 20690535
+      },
+      "note": "仅芬兰国内运输，不含漂木。沿海与内河按航行水域分类。",
+      "period": "7至9月",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "民航全部旅客量",
+      "unit": "人次",
+      "source": "avia_paoc",
+      "locator": "avia_paoc · FI · unit=PAS · tra_meas=PAS_CRD · tra_cov=TOTAL · schedule=TOTAL",
+      "values": {
+        "2021": 4554497,
+        "2022": 13812577,
+        "2023": 16602938,
+        "2024": 17814324,
+        "2025": 18695293
+      },
+      "note": "商业航空实际承运旅客，排除直接过境者。国内航段在国家汇总时去重。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "民航国内旅客量",
+      "unit": "人次",
+      "source": "avia_paoc",
+      "locator": "avia_paoc · FI · unit=PAS · tra_meas=PAS_CRD · tra_cov=NAT · schedule=TOTAL",
+      "values": {
+        "2021": 868332,
+        "2022": 1709373,
+        "2023": 1802272,
+        "2024": 1877486,
+        "2025": 1865119
+      },
+      "note": "商业航空实际承运旅客，排除直接过境者。国内航段在国家汇总时去重。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "民航国际旅客量",
+      "unit": "人次",
+      "source": "avia_paoc",
+      "locator": "avia_paoc · FI · unit=PAS · tra_meas=PAS_CRD · tra_cov=INTL · schedule=TOTAL",
+      "values": {
+        "2021": 3686165,
+        "2022": 12103204,
+        "2023": 14800666,
+        "2024": 15936838,
+        "2025": 16830174
+      },
+      "note": "商业航空实际承运旅客，排除直接过境者。国内航段在国家汇总时去重。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "商业客运航班量",
+      "unit": "架次",
+      "source": "avia_paoc",
+      "locator": "avia_paoc · FI · unit=FLIGHT · tra_meas=CAF_PAS · tra_cov=TOTAL · schedule=TOTAL",
+      "values": {
+        "2021": 63695,
+        "2022": 132332,
+        "2023": 146357,
+        "2024": 158922,
+        "2025": 162639
+      },
+      "note": "商业客运航班，包括定期及非定期。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "民航全部货邮装卸量",
+      "unit": "吨",
+      "source": "avia_gooc",
+      "locator": "avia_gooc · FI · unit=T · tra_meas=FRM_LD_NLD · schedule=TOTAL · tra_cov=TOTAL",
+      "values": {
+        "2021": 178606.1,
+        "2022": 160726.7,
+        "2023": 175259.2,
+        "2024": 182477.6,
+        "2025": 185113
+      },
+      "note": "商业航班装卸的货物及邮件，按实际装卸计量，直接过境货物不计。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "民航国内货邮装卸量",
+      "unit": "吨",
+      "source": "avia_gooc",
+      "locator": "avia_gooc · FI · unit=T · tra_meas=FRM_LD_NLD · schedule=TOTAL · tra_cov=NAT",
+      "values": {
+        "2021": 1294,
+        "2022": 1241.7,
+        "2023": 1664.2,
+        "2024": 1301.3,
+        "2025": 580.2
+      },
+      "note": "商业航班装卸的货物及邮件，按实际装卸计量，直接过境货物不计。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 6,
+      "name": "民航国际货邮装卸量",
+      "unit": "吨",
+      "source": "avia_gooc",
+      "locator": "avia_gooc · FI · unit=T · tra_meas=FRM_LD_NLD · schedule=TOTAL · tra_cov=INTL",
+      "values": {
+        "2021": 177312.2,
+        "2022": 159485,
+        "2023": 173594.9,
+        "2024": 181176.3,
+        "2025": 184532.8
+      },
+      "note": "商业航班装卸的货物及邮件，按实际装卸计量，直接过境货物不计。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "全国毛发电量",
+      "unit": "吉瓦时",
+      "source": "nrg_bal_peh",
+      "locator": "nrg_bal_peh · FI · nrg_bal=GEP · siec=TOTAL · unit=GWH",
+      "values": {
+        "2021": 72120.231,
+        "2022": 72186.834,
+        "2023": 81540.775,
+        "2024": 83152.987,
+        "2025": 82631.677
+      },
+      "note": "电厂总发电量，未扣厂用电。部分能源未分列，不能将选列项加总替代官方总量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "水电毛发电量",
+      "unit": "吉瓦时",
+      "source": "nrg_bal_peh",
+      "locator": "nrg_bal_peh · FI · nrg_bal=GEP · siec=RA100 · unit=GWH",
+      "values": {
+        "2021": 15791.129,
+        "2022": 13491.76,
+        "2023": 15200.385,
+        "2024": 14299.241,
+        "2025": 12382.223
+      },
+      "note": "电厂总发电量，未扣厂用电。部分能源未分列，不能将选列项加总替代官方总量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "风电毛发电量",
+      "unit": "吉瓦时",
+      "source": "nrg_bal_peh",
+      "locator": "nrg_bal_peh · FI · nrg_bal=GEP · siec=RA300 · unit=GWH",
+      "values": {
+        "2021": 8506.734,
+        "2022": 12021.995,
+        "2023": 15043.174,
+        "2024": 21046.257,
+        "2025": 22843.382
+      },
+      "note": "电厂总发电量，未扣厂用电。部分能源未分列，不能将选列项加总替代官方总量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "光伏毛发电量",
+      "unit": "吉瓦时",
+      "source": "nrg_bal_peh",
+      "locator": "nrg_bal_peh · FI · nrg_bal=GEP · siec=RA420 · unit=GWH",
+      "values": {
+        "2021": 297.518,
+        "2022": 392.342,
+        "2023": 716.44,
+        "2024": 939.941,
+        "2025": 1086.271
+      },
+      "note": "电厂总发电量，未扣厂用电。部分能源未分列，不能将选列项加总替代官方总量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "核能毛发电量",
+      "unit": "吉瓦时",
+      "source": "nrg_bal_peh",
+      "locator": "nrg_bal_peh · FI · nrg_bal=GEP · siec=N900H · unit=GWH",
+      "values": {
+        "2021": 23598,
+        "2022": 25336,
+        "2023": 34308,
+        "2024": 32599,
+        "2025": 32821.275
+      },
+      "note": "电厂总发电量，未扣厂用电。部分能源未分列，不能将选列项加总替代官方总量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "天然气毛发电量",
+      "unit": "吉瓦时",
+      "source": "nrg_bal_peh",
+      "locator": "nrg_bal_peh · FI · nrg_bal=GEP · siec=G3000 · unit=GWH",
+      "values": {
+        "2021": 3826,
+        "2022": 957,
+        "2023": 660,
+        "2024": 782,
+        "2025": 735.829
+      },
+      "note": "电厂总发电量，未扣厂用电。部分能源未分列，不能将选列项加总替代官方总量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "固体化石燃料毛发电量",
+      "unit": "吉瓦时",
+      "source": "nrg_bal_peh",
+      "locator": "nrg_bal_peh · FI · nrg_bal=GEP · siec=C0000X0350-0370 · unit=GWH",
+      "values": {
+        "2021": 2673,
+        "2022": 3442,
+        "2023": 1562,
+        "2024": 830,
+        "2025": 260.471
+      },
+      "note": "电厂总发电量，未扣厂用电。部分能源未分列，不能将选列项加总替代官方总量。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "能源进口依存度",
+      "unit": "%",
+      "source": "nrg_ind_id",
+      "locator": "nrg_ind_id · FI · siec=TOTAL · unit=PC",
+      "values": {
+        "2021": 37.933,
+        "2022": 40.921,
+        "2023": 29.702,
+        "2024": 33.018,
+        "2025": 32.372
+      },
+      "note": "净进口量占可用能源总量的比例。库存变化等可能使比值超过100%。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "天然气进口依存度",
+      "unit": "%",
+      "source": "nrg_ind_id",
+      "locator": "nrg_ind_id · FI · siec=G3000 · unit=PC",
+      "values": {
+        "2021": 99.625,
+        "2022": 103.086,
+        "2023": 103.545,
+        "2024": 100.335,
+        "2025": 94.441
+      },
+      "note": "净进口量占可用能源总量的比例。库存变化等可能使比值超过100%。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "石油及油品进口依存度",
+      "unit": "%",
+      "source": "nrg_ind_id",
+      "locator": "nrg_ind_id · FI · siec=O4000XBIO · unit=PC",
+      "values": {
+        "2021": 95.498,
+        "2022": 101.73,
+        "2023": 88.442,
+        "2024": 98.843,
+        "2025": 99.336
+      },
+      "note": "净进口量占可用能源总量的比例。库存变化等可能使比值超过100%。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "采矿业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · FI · unit=CLV20_MEUR · nace_r2=B · na_item=B1G",
+      "values": {
+        "2021": 981.6,
+        "2022": 800.6,
+        "2023": 784.3,
+        "2024": 886.1,
+        "2025": 980.3
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 7,
+      "name": "电力、燃气与供热业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · FI · unit=CLV20_MEUR · nace_r2=D · na_item=B1G",
+      "values": {
+        "2021": 4469.7,
+        "2022": 4527.4,
+        "2023": 5856.9,
+        "2024": 6284.8,
+        "2025": 5926.5
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "制造业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · FI · unit=CLV20_MEUR · nace_r2=C · na_item=B1G",
+      "values": {
+        "2021": 34080.2,
+        "2022": 31695.6,
+        "2023": 30555.2,
+        "2024": 32110.6,
+        "2025": 32193.2
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "食品饮料与烟草制造业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · FI · unit=CLV20_MEUR · nace_r2=C10-C12 · na_item=B1G",
+      "values": {
+        "2021": 3120.1,
+        "2022": 3130.3,
+        "2023": 2690.8,
+        "2024": 2670.4,
+        "2025": 2689.8
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "化学品制造业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · FI · unit=CLV20_MEUR · nace_r2=C20 · na_item=B1G",
+      "values": {
+        "2021": 2085.5,
+        "2022": 1522.9,
+        "2023": 1954.3,
+        "2024": 2250.3,
+        "2025": 2133.3
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "机械设备制造业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · FI · unit=CLV20_MEUR · nace_r2=C28 · na_item=B1G",
+      "values": {
+        "2021": 6234,
+        "2022": 5823.5,
+        "2023": 6019.1,
+        "2024": 6260.9,
+        "2025": 6424.2
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 8,
+      "name": "汽车、挂车及半挂车制造业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · FI · unit=CLV20_MEUR · nace_r2=C29 · na_item=B1G",
+      "values": {
+        "2021": 774.1,
+        "2022": 678.7,
+        "2023": 672.1,
+        "2024": 607.8,
+        "2025": 617.7
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "小麦和斯佩耳特小麦收获量",
+      "unit": "千吨",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · FI · crops=C1100 · strucpro=HPRD_HUMD_EU_THS_T",
+      "values": {
+        "2021": 687.16,
+        "2022": 844.24,
+        "2023": 749.03,
+        "2024": 759.38,
+        "2025": 975.22,
+        "2026": 828.67
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值",
+      "refs": {
+        "2026": {
+          "kind": "当期报送"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "小麦和斯佩耳特小麦面积",
+      "unit": "千公顷",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · FI · crops=C1100 · strucpro=AR_THS_HA",
+      "values": {
+        "2021": 212.4,
+        "2022": 219.64,
+        "2023": 229.16,
+        "2024": 214.75,
+        "2025": 221.78,
+        "2026": 199.46
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值",
+      "refs": {
+        "2026": {
+          "kind": "当期报送"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "小麦和斯佩耳特小麦单产",
+      "unit": "吨/公顷",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · FI · crops=C1100 · strucpro=YLD_HUMD_EU_T_HA",
+      "values": {
+        "2021": 3.23,
+        "2022": 3.84,
+        "2023": 3.27,
+        "2024": 3.54,
+        "2025": 4.4,
+        "2026": 4.15
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值",
+      "refs": {
+        "2026": {
+          "kind": "当期报送"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "大麦收获量",
+      "unit": "千吨",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · FI · crops=C1300 · strucpro=HPRD_HUMD_EU_THS_T",
+      "values": {
+        "2021": 1045.5,
+        "2022": 1426.3,
+        "2023": 1078.7,
+        "2024": 1178.95,
+        "2025": 1214.27,
+        "2026": 1172.77
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值",
+      "refs": {
+        "2026": {
+          "kind": "当期报送"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "大麦面积",
+      "unit": "千公顷",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · FI · crops=C1300 · strucpro=AR_THS_HA",
+      "values": {
+        "2021": 387.95,
+        "2022": 368.97,
+        "2023": 340.7,
+        "2024": 321.9,
+        "2025": 318.59,
+        "2026": 302.62
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值",
+      "refs": {
+        "2026": {
+          "kind": "当期报送"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "大麦单产",
+      "unit": "吨/公顷",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · FI · crops=C1300 · strucpro=YLD_HUMD_EU_T_HA",
+      "values": {
+        "2021": 2.69,
+        "2022": 3.86,
+        "2023": 3.17,
+        "2024": 3.66,
+        "2025": 3.81,
+        "2026": 3.88
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值",
+      "refs": {
+        "2026": {
+          "kind": "当期报送"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "籽粒玉米及穗轴混合物收获量",
+      "unit": "千吨",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · FI · crops=C1500 · strucpro=HPRD_HUMD_EU_THS_T",
+      "values": {
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值",
+      "refs": {
+        "2022": {
+          "kind": "不显著"
+        },
+        "2025": {
+          "kind": "不显著"
+        },
+        "2026": {
+          "kind": "不显著"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "马铃薯收获量",
+      "unit": "千吨",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · FI · crops=R1000 · strucpro=HPRD_HUMD_EU_THS_T",
+      "values": {
+        "2021": 558.79,
+        "2022": 533.29,
+        "2023": 498.1,
+        "2024": 553.1,
+        "2025": 551.02,
+        "2026": 625.43
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值",
+      "refs": {
+        "2026": {
+          "kind": "当期报送"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "甜菜收获量",
+      "unit": "千吨",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · FI · crops=R2000 · strucpro=HPRD_HUMD_EU_THS_T",
+      "values": {
+        "2021": 402.96,
+        "2022": 380.2,
+        "2023": 420.9,
+        "2024": 666.6,
+        "2025": 684.51,
+        "2026": 664.6
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值",
+      "refs": {
+        "2026": {
+          "kind": "当期报送"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "油菜籽和芜菁油菜籽收获量",
+      "unit": "千吨",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · FI · crops=I1110 · strucpro=HPRD_HUMD_EU_THS_T",
+      "values": {
+        "2021": 41.21,
+        "2022": 56.77,
+        "2023": 40.6,
+        "2024": 49.1,
+        "2025": 61.07,
+        "2026": 93.49
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值",
+      "refs": {
+        "2026": {
+          "kind": "当期报送"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "油菜籽和芜菁油菜籽面积",
+      "unit": "千公顷",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · FI · crops=I1110 · strucpro=AR_THS_HA",
+      "values": {
+        "2021": 34.24,
+        "2022": 40.87,
+        "2023": 31,
+        "2024": 36.8,
+        "2025": 56.56,
+        "2026": 68.2
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值",
+      "refs": {
+        "2026": {
+          "kind": "当期报送"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "油菜籽和芜菁油菜籽单产",
+      "unit": "吨/公顷",
+      "source": "apro_cpsh1",
+      "locator": "apro_cpsh1 · FI · crops=I1110 · strucpro=YLD_HUMD_EU_T_HA",
+      "values": {
+        "2021": 1.2,
+        "2022": 1.39,
+        "2023": 1.31,
+        "2024": 1.33,
+        "2025": 1.08,
+        "2026": 1.37
+      },
+      "note": "欧盟标准含水率口径。最新作物年度为当期报送版，后续仍可修订。",
+      "period": "作物年度",
+      "kind": "公布值",
+      "refs": {
+        "2026": {
+          "kind": "当期报送"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "向乳品厂交付的生牛乳",
+      "unit": "千吨",
+      "source": "apro_mk_cola",
+      "locator": "apro_mk_cola · FI · milkitem=PRD · dairyprod=D1110D · unit=THS_T",
+      "values": {
+        "2021": 2271.91,
+        "2022": 2215.58,
+        "2023": 2195.95,
+        "2024": 2166.06,
+        "2025": 2157.1
+      },
+      "note": "乳品厂年度统计，交付量不覆盖所有农场产奶。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "饮用奶产量",
+      "unit": "千吨",
+      "source": "apro_mk_cola",
+      "locator": "apro_mk_cola · FI · milkitem=PRD · dairyprod=D2100 · unit=THS_T",
+      "values": {
+        "2021": 566.53,
+        "2022": 533.25
+      },
+      "note": "乳品厂年度统计，交付量不覆盖所有农场产奶。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "纯牛奶奶酪产量",
+      "unit": "千吨",
+      "source": "apro_mk_cola",
+      "locator": "apro_mk_cola · FI · milkitem=PRD · dairyprod=D7121 · unit=THS_T",
+      "values": {
+        "2021": 83.6,
+        "2022": 82.13,
+        "2023": 84.72,
+        "2024": 82.92,
+        "2025": 87.3
+      },
+      "note": "乳品厂年度统计，交付量不覆盖所有农场产奶。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "农林渔业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · FI · unit=CLV20_MEUR · nace_r2=A · na_item=B1G",
+      "values": {
+        "2021": 5229.5,
+        "2022": 5442.2,
+        "2023": 5114.3,
+        "2024": 5320.4,
+        "2025": 5455.5
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 9,
+      "name": "实际灌溉耕地及园艺用地面积",
+      "unit": "公顷",
+      "source": "ag",
+      "locator": "Farmland management and irrigation 2023 · irrigation",
+      "values": {
+        "2023": 11900
+      },
+      "note": "当年实际灌溉，未计入具备灌溉能力但未使用的农地。",
+      "period": "调查年度",
+      "kind": "约数"
+    },
+    {
+      "domain": 10,
+      "name": "货物和服务出口额",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · FI · unit=CP_MEUR · na_item=P6",
+      "values": {
+        "2021": 99311,
+        "2022": 122895,
+        "2023": 116880,
+        "2024": 114823,
+        "2025": 120740
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "货物出口额",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · FI · unit=CP_MEUR · na_item=P61",
+      "values": {
+        "2021": 70236,
+        "2022": 88574,
+        "2023": 82759,
+        "2024": 76415,
+        "2025": 80889
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "服务出口额",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · FI · unit=CP_MEUR · na_item=P62",
+      "values": {
+        "2021": 29075,
+        "2022": 34321,
+        "2023": 34121,
+        "2024": 38408,
+        "2025": 39851
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "货物和服务进口额",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · FI · unit=CP_MEUR · na_item=P7",
+      "values": {
+        "2021": 99176,
+        "2022": 128665,
+        "2023": 117088,
+        "2024": 114533,
+        "2025": 116500
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "货物进口额",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · FI · unit=CP_MEUR · na_item=P71",
+      "values": {
+        "2021": 68041,
+        "2022": 89272,
+        "2023": 74848,
+        "2024": 70642,
+        "2025": 72224
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "服务进口额",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · FI · unit=CP_MEUR · na_item=P72",
+      "values": {
+        "2021": 31135,
+        "2022": 39393,
+        "2023": 42240,
+        "2024": 43891,
+        "2025": 44276
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 10,
+      "name": "运输仓储业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · FI · unit=CLV20_MEUR · nace_r2=H · na_item=B1G",
+      "values": {
+        "2021": 8082.9,
+        "2022": 8246.4,
+        "2023": 7990.8,
+        "2024": 7938.1,
+        "2025": 8263.9
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "名义国内生产总值",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · FI · unit=CP_MEUR · na_item=B1GQ",
+      "values": {
+        "2021": 248764,
+        "2022": 265669,
+        "2023": 272735,
+        "2024": 276151,
+        "2025": 281783
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "固定资本形成总额",
+      "unit": "百万欧元",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · FI · unit=CP_MEUR · na_item=P51G",
+      "values": {
+        "2021": 60750,
+        "2022": 65640,
+        "2023": 63879,
+        "2024": 60816,
+        "2025": 61739
+      },
+      "note": "国民账户当年价格，交易按经济所有权变动核算。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "实际GDP增长率",
+      "unit": "%",
+      "source": "nama_10_gdp",
+      "locator": "nama_10_gdp · FI · unit=CLV_PCH_PRE · na_item=B1GQ",
+      "values": {
+        "2021": 2.7,
+        "2022": 0.6,
+        "2023": -1.2,
+        "2024": 1,
+        "2025": 0.8
+      },
+      "note": "链式物量较上年增速。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "实际人均GDP增长率",
+      "unit": "%",
+      "source": "nama_10_pc",
+      "locator": "nama_10_pc · FI · unit=CLV_PCH_PRE_HAB · na_item=B1GQ",
+      "values": {
+        "2021": 2.5,
+        "2022": 0.3,
+        "2023": -1.6,
+        "2024": 0.2,
+        "2025": 0.3
+      },
+      "note": "人均链式物量较上年增速。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "建筑业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · FI · unit=CLV20_MEUR · nace_r2=F · na_item=B1G",
+      "values": {
+        "2021": 15352.4,
+        "2022": 15305.5,
+        "2023": 13585.9,
+        "2024": 12795.2,
+        "2025": 13071.3
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府总支出",
+      "unit": "百万欧元",
+      "source": "gov_10a_main",
+      "locator": "gov_10a_main · FI · unit=MIO_EUR · sector=S13 · na_item=TE",
+      "values": {
+        "2021": 137103,
+        "2022": 140085,
+        "2023": 152878,
+        "2024": 159790,
+        "2025": 161966
+      },
+      "note": "国民账户一般政府口径，覆盖中央及地方等政府分部门，按权责发生制。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府总收入",
+      "unit": "百万欧元",
+      "source": "gov_10a_main",
+      "locator": "gov_10a_main · FI · unit=MIO_EUR · sector=S13 · na_item=TR",
+      "values": {
+        "2021": 130505,
+        "2022": 139608,
+        "2023": 144809,
+        "2024": 147513,
+        "2025": 151221
+      },
+      "note": "国民账户一般政府口径，覆盖中央及地方等政府分部门，按权责发生制。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府生产与进口税收入",
+      "unit": "百万欧元",
+      "source": "gov_10a_main",
+      "locator": "gov_10a_main · FI · unit=MIO_EUR · sector=S13 · na_item=D2REC",
+      "values": {
+        "2021": 36649,
+        "2022": 38426,
+        "2023": 37572,
+        "2024": 38500,
+        "2025": 39540
+      },
+      "note": "国民账户一般政府口径，覆盖中央及地方等政府分部门，按权责发生制。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府所得及财产等经常税收入",
+      "unit": "百万欧元",
+      "source": "gov_10a_main",
+      "locator": "gov_10a_main · FI · unit=MIO_EUR · sector=S13 · na_item=D5REC",
+      "values": {
+        "2021": 40178,
+        "2022": 43677,
+        "2023": 43563,
+        "2024": 44129,
+        "2025": 44718
+      },
+      "note": "国民账户一般政府口径，覆盖中央及地方等政府分部门，按权责发生制。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府净借出或净借入",
+      "unit": "百万欧元",
+      "source": "gov_10dd_edpt1",
+      "locator": "gov_10dd_edpt1 · FI · unit=MIO_EUR · sector=S13 · na_item=B9",
+      "values": {
+        "2021": -6598,
+        "2022": -477,
+        "2023": -8069,
+        "2024": -12277,
+        "2025": -10745
+      },
+      "note": "欧盟过度赤字程序统一统计。余额为负表示净借入。债务取期末合并毛额。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府净借出或净借入占GDP比重",
+      "unit": "%",
+      "source": "gov_10dd_edpt1",
+      "locator": "gov_10dd_edpt1 · FI · unit=PC_GDP · sector=S13 · na_item=B9",
+      "values": {
+        "2021": -2.7,
+        "2022": -0.2,
+        "2023": -3,
+        "2024": -4.4,
+        "2025": -3.8
+      },
+      "note": "欧盟过度赤字程序统一统计。余额为负表示净借入。债务取期末合并毛额。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府合并总债务",
+      "unit": "百万欧元",
+      "source": "gov_10dd_edpt1",
+      "locator": "gov_10dd_edpt1 · FI · unit=MIO_EUR · sector=S13 · na_item=GD",
+      "values": {
+        "2021": 181911,
+        "2022": 196844,
+        "2023": 210542,
+        "2024": 227752,
+        "2025": 249225
+      },
+      "note": "欧盟过度赤字程序统一统计。余额为负表示净借入。债务取期末合并毛额。",
+      "period": "年末",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府合并总债务占GDP比重",
+      "unit": "%",
+      "source": "gov_10dd_edpt1",
+      "locator": "gov_10dd_edpt1 · FI · unit=PC_GDP · sector=S13 · na_item=GD",
+      "values": {
+        "2021": 73.1,
+        "2022": 74.1,
+        "2023": 77.2,
+        "2024": 82.5,
+        "2025": 88.4
+      },
+      "note": "欧盟过度赤字程序统一统计。余额为负表示净借入。债务取期末合并毛额。",
+      "period": "年末",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府应付利息",
+      "unit": "百万欧元",
+      "source": "gov_10dd_edpt1",
+      "locator": "gov_10dd_edpt1 · FI · unit=MIO_EUR · sector=S13 · na_item=D41PAY",
+      "values": {
+        "2021": 1265,
+        "2022": 1497,
+        "2023": 3173,
+        "2024": 4340,
+        "2025": 4559
+      },
+      "note": "欧盟过度赤字程序统一统计。余额为负表示净借入。债务取期末合并毛额。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府固定资本形成总额",
+      "unit": "百万欧元",
+      "source": "gov_10dd_edpt1",
+      "locator": "gov_10dd_edpt1 · FI · unit=MIO_EUR · sector=S13 · na_item=P51G",
+      "values": {
+        "2021": 10503,
+        "2022": 11025,
+        "2023": 11046,
+        "2024": 12336,
+        "2025": 12760
+      },
+      "note": "欧盟过度赤字程序统一统计。余额为负表示净借入。债务取期末合并毛额。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "年中一般政府合并总债务占GDP比重",
+      "unit": "%",
+      "source": "gov_10q_ggdebt",
+      "locator": "gov_10q_ggdebt · FI · na_item=GD · sector=S13 · unit=PC_GDP",
+      "values": {
+        "2021": 75.2,
+        "2022": 73.2,
+        "2023": 74.7,
+        "2024": 80.7,
+        "2025": 88.3,
+        "2026": 90.2
+      },
+      "note": "二季度末债务除以截至该季度的四季度名义GDP，与年末比重区分。",
+      "period": "6月底",
+      "kind": "公布值",
+      "refs": {
+        "2026": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "name": "一般政府医疗卫生功能支出",
+      "unit": "百万欧元",
+      "source": "gov_10a_exp",
+      "locator": "gov_10a_exp · FI · unit=MIO_EUR · sector=S13 · cofog99=GF07 · na_item=TE",
+      "values": {
+        "2021": 19498,
+        "2022": 20077,
+        "2023": 20793,
+        "2024": 21330
+      },
+      "note": "政府职能分类COFOG的S13一般政府实际支出合计，与中央财政单独列支的口径不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府教育功能支出",
+      "unit": "百万欧元",
+      "source": "gov_10a_exp",
+      "locator": "gov_10a_exp · FI · unit=MIO_EUR · sector=S13 · cofog99=GF09 · na_item=TE",
+      "values": {
+        "2021": 14749,
+        "2022": 15411,
+        "2023": 16698,
+        "2024": 17270
+      },
+      "note": "政府职能分类COFOG的S13一般政府实际支出合计，与中央财政单独列支的口径不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 11,
+      "name": "一般政府社会保护功能支出",
+      "unit": "百万欧元",
+      "source": "gov_10a_exp",
+      "locator": "gov_10a_exp · FI · unit=MIO_EUR · sector=S13 · cofog99=GF10 · na_item=TE",
+      "values": {
+        "2021": 62375,
+        "2022": 63410,
+        "2023": 69973,
+        "2024": 73006
+      },
+      "note": "政府职能分类COFOG的S13一般政府实际支出合计，与中央财政单独列支的口径不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 12,
+      "name": "信息通信业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · FI · unit=CLV20_MEUR · nace_r2=J · na_item=B1G",
+      "values": {
+        "2021": 13993.5,
+        "2022": 14253,
+        "2023": 14988.5,
+        "2024": 15551.4,
+        "2025": 17133.3
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 12,
+      "name": "电信业实际增加值",
+      "unit": "百万欧元",
+      "source": "nama_10_a64",
+      "locator": "nama_10_a64 · FI · unit=CLV20_MEUR · nace_r2=J61 · na_item=B1G",
+      "values": {
+        "2021": 2452.9,
+        "2022": 2468.2,
+        "2023": 2752.4,
+        "2024": 2978.5,
+        "2025": 3027.4
+      },
+      "note": "链式物量，2020年参考价。分类之间的金额一般不可直接相加。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 12,
+      "name": "国内研发经费总额",
+      "unit": "百万欧元",
+      "source": "rd_e_gerdtot",
+      "locator": "rd_e_gerdtot · FI · sectperf=TOTAL · unit=MIO_EUR",
+      "values": {
+        "2021": 7491.1,
+        "2022": 7936.14,
+        "2023": 8439.339,
+        "2024": 8892.565,
+        "2025": 9358.579
+      },
+      "note": "按执行部门统计境内研发活动，现价。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "企业部门执行研发经费",
+      "unit": "百万欧元",
+      "source": "rd_e_gerdtot",
+      "locator": "rd_e_gerdtot · FI · sectperf=BES · unit=MIO_EUR",
+      "values": {
+        "2021": 5152.745,
+        "2022": 5396.934,
+        "2023": 5703.063,
+        "2024": 6038.776,
+        "2025": 6309.183
+      },
+      "note": "按执行部门统计境内研发活动，现价。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "高等教育部门执行研发经费",
+      "unit": "百万欧元",
+      "source": "rd_e_gerdtot",
+      "locator": "rd_e_gerdtot · FI · sectperf=HES · unit=MIO_EUR",
+      "values": {
+        "2021": 1731.338,
+        "2022": 1902.32,
+        "2023": 2040.446,
+        "2024": 2146.133,
+        "2025": 2316.69
+      },
+      "note": "按执行部门统计境内研发活动，现价。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "国内研发经费占GDP比重",
+      "unit": "%",
+      "source": "rd_e_gerdtot",
+      "locator": "rd_e_gerdtot · FI · sectperf=TOTAL · unit=PC_GDP",
+      "values": {
+        "2021": 3.01,
+        "2022": 2.99,
+        "2023": 3.09,
+        "2024": 3.22,
+        "2025": 3.32
+      },
+      "note": "以相同研发统计版本所列的比重为准。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "全国家庭互联网接入率",
+      "unit": "%",
+      "source": "isoc_ci_in_h",
+      "locator": "isoc_ci_in_h · FI · unit=PC_HH · hhtyp=TOTAL",
+      "values": {
+        "2021": 96.56,
+        "2022": 97.59,
+        "2023": 96.78,
+        "2024": 97.35,
+        "2025": 97.62
+      },
+      "note": "调查对象为至少一名成员年龄在16至74岁之间的住户，按城市化程度分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 12,
+      "name": "城市家庭互联网接入率",
+      "unit": "%",
+      "source": "isoc_ci_in_h",
+      "locator": "isoc_ci_in_h · FI · unit=PC_HH · hhtyp=HH_DEG1",
+      "values": {
+        "2021": 98.1,
+        "2022": 98.58,
+        "2023": 98.37,
+        "2024": 98.32,
+        "2025": 99.11
+      },
+      "note": "调查对象为至少一名成员年龄在16至74岁之间的住户，按城市化程度分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 12,
+      "name": "乡村家庭互联网接入率",
+      "unit": "%",
+      "source": "isoc_ci_in_h",
+      "locator": "isoc_ci_in_h · FI · unit=PC_HH · hhtyp=HH_DEG3",
+      "values": {
+        "2021": 95.41,
+        "2022": 97.07,
+        "2023": 95.63,
+        "2024": 96.36,
+        "2025": 94.69
+      },
+      "note": "调查对象为至少一名成员年龄在16至74岁之间的住户，按城市化程度分类。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 13,
+      "name": "一般政府国防功能支出",
+      "unit": "百万欧元",
+      "source": "gov_10a_exp",
+      "locator": "gov_10a_exp · FI · unit=MIO_EUR · sector=S13 · cofog99=GF02 · na_item=TE",
+      "values": {
+        "2021": 2895,
+        "2022": 3269,
+        "2023": 3883,
+        "2024": 4300
+      },
+      "note": "政府职能分类COFOG的S13一般政府实际支出合计，与中央财政单独列支的口径不同。",
+      "period": "自然年",
+      "kind": "公布值"
+    },
+    {
+      "domain": 14,
+      "name": "全体人口面临贫困或社会排斥风险的比例",
+      "unit": "%",
+      "source": "sdg_01_10",
+      "locator": "sdg_01_10 · FI · age=TOTAL · unit=PC",
+      "values": {
+        "2021": 14.2,
+        "2022": 16.3,
+        "2023": 15.8,
+        "2024": 16.8,
+        "2025": 17.2
+      },
+      "note": "EU-SILC调查中符合收入贫困、严重物质和社会匮乏或家庭工作强度极低至少一项的比例。仅作社会状况背景。",
+      "period": "调查年度",
+      "kind": "公布值",
+      "refs": {
+        "2022": {
+          "kind": "序列断点"
+        }
+      }
+    },
+    {
+      "domain": 14,
+      "name": "未满18岁人口面临贫困或社会排斥风险的比例",
+      "unit": "%",
+      "source": "sdg_01_10",
+      "locator": "sdg_01_10 · FI · age=Y_LT18 · unit=PC",
+      "values": {
+        "2021": 13.2,
+        "2022": 14.9,
+        "2023": 13.8,
+        "2024": 17.3,
+        "2025": 17.1
+      },
+      "note": "EU-SILC调查中符合收入贫困、严重物质和社会匮乏或家庭工作强度极低至少一项的比例。仅作社会状况背景。",
+      "period": "调查年度",
+      "kind": "公布值",
+      "refs": {
+        "2022": {
+          "kind": "序列断点"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "官方发展援助总额",
+      "unit": "百万美元",
+      "source": "dac",
+      "locator": "DAC1 · FIN._Z.11010._Z.1160.USD.V",
+      "values": {
+        "2021": 1441.22,
+        "2022": 1615.62,
+        "2023": 1586.15,
+        "2024": 1408.0,
+        "2025": 1411.26
+      },
+      "note": "赠款等值法。金额采用当年价格。按OECD国别报告将2025年标为暂定。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "双边发展援助",
+      "unit": "百万美元",
+      "source": "dac",
+      "locator": "DAC1 · FIN._Z.11015._Z.1160.USD.V",
+      "values": {
+        "2021": 702.17,
+        "2022": 1019.5,
+        "2023": 897.8,
+        "2024": 794.27,
+        "2025": 790.57
+      },
+      "note": "赠款等值法。金额采用当年价格。按OECD国别报告将2025年标为暂定。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "多边发展援助",
+      "unit": "百万美元",
+      "source": "dac",
+      "locator": "DAC1 · FIN._Z.12000._Z.1160.USD.V",
+      "values": {
+        "2021": 739.06,
+        "2022": 596.12,
+        "2023": 688.35,
+        "2024": 613.73,
+        "2025": 620.69
+      },
+      "note": "赠款等值法。金额采用当年价格。按OECD国别报告将2025年标为暂定。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "官方发展援助占国民总收入比重",
+      "unit": "%",
+      "source": "dac",
+      "locator": "DAC1 · FIN._Z.11002._Z.1160.PT_B5G.V",
+      "values": {
+        "2021": 0.47,
+        "2022": 0.57,
+        "2023": 0.54,
+        "2024": 0.47,
+        "2025": 0.44
+      },
+      "note": "赠款等值法。金额采用当年价格。按OECD国别报告将2025年标为暂定。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "官方发展援助不变价金额",
+      "unit": "百万美元",
+      "source": "dac",
+      "locator": "DAC1 · FIN._Z.11010._Z.1160.USD.Q",
+      "values": {
+        "2021": 1458.81,
+        "2022": 1732.06,
+        "2023": 1597.93,
+        "2024": 1408.0,
+        "2025": 1331.53
+      },
+      "note": "赠款等值法。按2024年价格和汇率。按OECD国别报告将2025年标为暂定。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "官方发展援助欧元金额",
+      "unit": "百万欧元",
+      "source": "dac",
+      "locator": "DAC1 · FIN._Z.11010._Z.1160.XDC.V",
+      "values": {
+        "2021": 1218.7,
+        "2022": 1536.29,
+        "2023": 1466.87,
+        "2024": 1301.84,
+        "2025": 1251.22
+      },
+      "note": "赠款等值法。金额采用当年价格。按OECD国别报告将2025年标为暂定。",
+      "period": "自然年",
+      "kind": "公布值",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    }
+  ],
+  "sections": [
+    {
+      "domain": 1,
+      "text": "2025 年芬兰全国平均气温为 4.5℃，比 1991 至 2020 年常值高 1.6℃，为有记录以来第二暖的年份。东部降水偏少，西部和北部偏多。同期境内温室气体净排放暂计 4,590 万吨二氧化碳当量。",
+      "limit": "全国气温距平不能代替地方降水记录。净排放包括土地利用和林业部门。",
+      "sources": [
+        "sdg_13_10",
+        "cl"
+      ]
+    },
+    {
+      "domain": 2,
+      "text": "2025 年人口增加 16,910 人，约为上年增量的一半。净迁移及统计调整由 46,667 人降至 30,287 人。出生少于死亡的差额则由 14,547 人收窄到 13,377 人。",
+      "limit": "净迁移项含统计调整。2026 年初人口为 565.29 万人，与上一年末同一时点。",
+      "sources": [
+        "demo_gind"
+      ]
+    },
+    {
+      "domain": 3,
+      "text": "2025 年铁路客运达到 8,972 万人次，其中通勤占 82.1%。平均行程由 64.3 公里降至 60.5 公里，客运周转量近乎不变。2026 年上半年客运周转量为 27.17 亿人公里，与上年同期相比增加约 0.6%。",
+      "limit": "季度客运采用 2026 年 11 月 5 日更正版。本国 2025 年货运周转量比欧盟详细报表多 900 万吨公里，两个口径分列。",
+      "sources": [
+        "itf",
+        "rail_go_quartal",
+        "rail_go_typepas",
+        "rail_pa_quartal",
+        "rail_pa_typepas",
+        "train",
+        "fi12md",
+        "fi12m5",
+        "fi12m6",
+        "fi12ra",
+        "fi12rb"
+      ]
+    },
+    {
+      "domain": 4,
+      "text": "2025 年各类汽车累计行驶 480.43 亿车公里，比上年增加 3.23 亿。增长来自街道和私人道路，其行驶量增加 3.73 亿车公里，公路则减少 0.50 亿车公里。",
+      "limit": "公路对应表中的 Highway，不限于高速公路。另列的小客车和巴士旅客周转量采用人公里，不能与车公里相加。",
+      "sources": [
+        "itf",
+        "road_go_ta_tott",
+        "fi12jx",
+        "fi12jy"
+      ]
+    },
+    {
+      "domain": 5,
+      "text": "2025 年国内水运合计约 462 万吨，其中船舶运送 399 万吨，另有 63 万吨通过漂木运输。2026 年第三季度沿海船运同比增加 11.13 万吨，内河船运却减少 21.82 万吨。",
+      "limit": "第三季度船舶统计不含漂木。全国港口吞吐量包括外贸，不能与国内水运合计。",
+      "sources": [
+        "itf",
+        "iww_go_atygo",
+        "mar_go_aa",
+        "fi12iq",
+        "fi157u"
+      ]
+    },
+    {
+      "domain": 6,
+      "text": "2025 年民航旅客量达到 1,870 万人次，比上年多约 88 万。国际航线增加约 89 万，国内航线略减约 1.2 万，增长主要来自国际出行。",
+      "limit": "旅客量是承运人次，不含直接过境。货邮按装卸吨数统计。",
+      "sources": [
+        "avia_gooc",
+        "avia_paoc"
+      ]
+    },
+    {
+      "domain": 7,
+      "text": "2025 年毛发电量为 826.32 亿千瓦时，其中核电和风电合计约占 67.4%。风电较上年增加约 18 亿千瓦时，接近同期水电减少的 19 亿千瓦时。",
+      "limit": "毛发电量与最终电力消费量不同。能源进口依存度覆盖电力及其他能源。",
+      "sources": [
+        "nama_10_a64",
+        "nrg_bal_peh",
+        "nrg_ind_id"
+      ]
+    },
+    {
+      "domain": 8,
+      "text": "2025 年制造业实际增加值约增 0.3%，部门表现差异较大。机械设备增长约 2.6%，化学品制造下降约 5.2%。",
+      "limit": "按 2020 年参考价链式物量计算，衡量产出扣除中间投入后的变化，无法直接反映销售收入。",
+      "sources": [
+        "nama_10_a64"
+      ]
+    },
+    {
+      "domain": 9,
+      "text": "按欧盟当期报送值，2026 年小麦及斯佩耳特小麦收成约 82.9 万吨，低于上年的 97.5 万吨。自然资源研究所的 2023 年调查显示，实际灌溉耕地及园艺用地约 1.19 万公顷。",
+      "limit": "2026 年作物数据仍可能修订。灌溉调查早于收获年度，不能单独据此归因。",
+      "sources": [
+        "apro_cpsh1",
+        "apro_mk_cola",
+        "nama_10_a64",
+        "ag"
+      ]
+    },
+    {
+      "domain": 10,
+      "text": "2025 年货物顺差 86.65 亿欧元，服务逆差 44.25 亿欧元，两者合计顺差 42.4 亿欧元。上年合计顺差仅 2.9 亿欧元，货物与服务两侧均有改善。",
+      "limit": "采用现价国民账户，不含投资收益和经常转移，与经常账户余额有别。",
+      "sources": [
+        "nama_10_a64",
+        "nama_10_gdp"
+      ]
+    },
+    {
+      "domain": 11,
+      "text": "2025 年实际 GDP 增长 0.8%。一般政府赤字占 GDP 比重由 4.4% 降至 3.8%，年末总债务占比却从 82.5% 升至 88.4%。2026 年 6 月末为 90.2%。",
+      "limit": "赤字收窄仍意味着净借入。债务是存量，季度比重以滚动四季度 GDP 为分母。",
+      "sources": [
+        "gov_10a_exp",
+        "gov_10a_main",
+        "gov_10dd_edpt1",
+        "gov_10q_ggdebt",
+        "nama_10_a64",
+        "nama_10_gdp",
+        "nama_10_pc"
+      ]
+    },
+    {
+      "domain": 12,
+      "text": "2025 年研发强度由 3.22% 升至 3.32%。城市家庭互联网接入率为 99.11%，乡村为 94.69%，差距从 1.96 个百分点扩大到 4.42 个百分点。",
+      "limit": "家庭调查有抽样误差，城乡分类也会影响比较，尚不能断定差距将持续扩大。",
+      "sources": [
+        "isoc_ci_in_h",
+        "nama_10_a64",
+        "rd_e_gerdtot"
+      ]
+    },
+    {
+      "domain": 13,
+      "text": "2024 年一般政府国防职能支出为 43 亿欧元，比上年增加 4.17 亿欧元，约占当年一般政府总支出的 2.69%。",
+      "limit": "只取年度全国职能合计，按现价列示。未以其他年份的预算编列额续接这一口径。",
+      "sources": [
+        "gov_10a_exp",
+        "gov_10a_main"
+      ]
+    },
+    {
+      "domain": 14,
+      "text": "2025 年面临贫困或社会排斥风险的人口比例为 17.2%，较上年高 0.4 个百分点。儿童比例为 17.1%，略低于上年。灾害保险理赔与疫情期间公交资助另有实际支付或核准记录。",
+      "limit": "保险赔偿、公共服务补贴与住户调查的对象和统计时间各不相同。",
+      "sources": [
+        "sdg_01_10",
+        "storm",
+        "bus"
+      ]
+    },
+    {
+      "domain": 15,
+      "text": "2025 年官方发展援助以当年美元计算约为 14.11 亿，与上年接近。按 2024 年价格和汇率计算则减少约 5.4%。援助占国民总收入比重由 0.47% 降至 0.44%。",
+      "limit": "2025 年为暂定赠款等值。以本币现价、美元现价和不变价衡量时，增速会受汇率及物价变化影响。",
+      "sources": [
+        "dac",
+        "oecd"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "name": "冬季风暴后保险赔偿修订",
+      "date": "2011 年 12 月至 2012 年 6 月",
+      "text": "芬兰金融行业协会最初预计，两场冬季风暴的保险赔偿约 7,000 万欧元。2012 年 6 月公布的核赔金额修订为 1.025 亿欧元，覆盖约 4.3 万件获赔案件，其中约三分之一的金额涉及林木损失。",
+      "limit": "只覆盖保险业记录的赔偿。理赔件数与受灾人数、重建完成的房屋数量不同。",
+      "sources": [
+        "storm"
+      ]
+    },
+    {
+      "name": "疫情期间城市公共交通服务支持",
+      "date": "2020 至 2021 年",
+      "text": "为维持公交服务水平并限制票价上涨，芬兰交通通信管理局 2020 年核准约 8,500 万欧元应急支持，2021 年略高于 9,000 万欧元。该局估计两年合计覆盖了略多于一半的城市客票收入损失。",
+      "limit": "核准资助不同于实际到账金额。票款损失补偿率是主管部门估计，不表示客流已经恢复。",
+      "sources": [
+        "bus"
+      ]
+    }
+  ]
+}

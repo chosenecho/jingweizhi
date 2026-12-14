@@ -1,0 +1,200 @@
+[
+  {
+    "id": "gdp",
+    "org": "泰国国家经济与社会发展委员会办公室 NESDC",
+    "title": "All Tables QGDP · Gross Domestic Product Q3/2026",
+    "released": "2026-11-17 工作簿",
+    "url": "https://www.nesdc.go.th/?p=122021&ddl=122135",
+    "sha256": "2769e2ca132202e320c327fb2a08f1d1bad46e05c7d6a00fabf473294f3ba3c1",
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "macro",
+    "org": "泰国国家经济与社会发展委员会办公室 NESDC",
+    "title": "Gross Domestic Product · Q3/2026",
+    "released": "2026-11-16",
+    "url": "https://www.nesdc.go.th/?p=122036&ddl=122037",
+    "sha256": "400e74c61cc34ddabbb800d906fe4a9634364d49c823526c21a9ef9aff6be6f2",
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "log",
+    "org": "泰国国家经济与社会发展委员会办公室 NESDC",
+    "title": "รายงานโลจิสติกส์ของประเทศไทย ประจำปี 2568",
+    "released": "2026-09 · 2025 年报告",
+    "url": "https://www.nesdc.go.th/wp-content/uploads/2026/09/logistics-2568-Full-Report-TH-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%9C%E0%B8%A2%E0%B9%81%E0%B8%9E%E0%B8%A3%E0%B9%88.pdf",
+    "sha256": "f0d7a2fd8f3c1f3a4b86358b31aa00f90008d010bcfbb0b6e0ad50c3d26cc5dd",
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "prior",
+    "org": "泰国国家经济与社会发展委员会办公室 NESDC",
+    "title": "Thailand’s Logistics Report 2024",
+    "released": "2025-09",
+    "url": "https://www.nesdc.go.th/wordpress/wp-content/uploads/2025/09/logistics-2567-Full-Report-ENG-F.pdf",
+    "sha256": "f320c392966fc5ec94daa323ad7b460acb6faa7515d9b1d9b14a4112970a71d0",
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "social",
+    "org": "泰国国家经济与社会发展委员会办公室 NESDC",
+    "title": "รายงานภาวะสังคมไทย ไตรมาสสาม ปี 2569",
+    "released": "2026-11-23",
+    "url": "https://www.nesdc.go.th/?p=122544&ddl=122550",
+    "sha256": "6e0c7cb7c993db5c0c5c2eb3ced16a90b2ea2a444221da07c60bed9727e8f290",
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "socialq",
+    "org": "泰国国家经济与社会发展委员会办公室 NESDC",
+    "title": "Thailand’s Social Outlook in the Third Quarter of 2026",
+    "released": "2026-11-23",
+    "url": "https://www.nesdc.go.th/?p=122543&ddl=122546",
+    "sha256": "beeed983ec9b2cadf33abffa5e8c75dd28b4abee4763d386a1323b85ea821bd1",
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "e2",
+    "org": "泰国能源政策与规划办公室 EPPO",
+    "title": "Table 5.2-1 Power Generation by Type of Fuel",
+    "released": "2026-11-13 文件更新时间",
+    "url": "https://www.eppo.go.th/wp-content/uploads/2026/04/T05_02_01.xls",
+    "sha256": "2855e9e76a01df392a79aac037bf82d8b76fc09ce69781dc6027b3988baa2c86",
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "e24",
+    "org": "泰国能源政策与规划办公室 EPPO",
+    "title": "Table 5.3-4 Electricity Consumption for the Whole Country (Classified by Sector)",
+    "released": "2026-11-13 文件更新时间",
+    "url": "https://www.eppo.go.th/wp-content/uploads/2026/04/T05_03_04.xls",
+    "sha256": "9ec754987f081a9b3328287a4794af4ea283634b3d956106fa3d4b9d08b2e550",
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "e45",
+    "org": "泰国能源政策与规划办公室 EPPO",
+    "title": "Table 5.5-1 Import of Electricity",
+    "released": "2026-11-13 文件更新时间",
+    "url": "https://www.eppo.go.th/wp-content/uploads/2026/04/T05_05_01.xls",
+    "sha256": "50c972597b763cfc7b4af4e9799adeaab7ea0c50ef2b283cf05be80514848353",
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "e47",
+    "org": "泰国能源政策与规划办公室 EPPO",
+    "title": "Table 5.5-2 Export of Electricity",
+    "released": "2026-11-13 文件更新时间",
+    "url": "https://www.eppo.go.th/wp-content/uploads/2026/04/T05_05_02.xls",
+    "sha256": "019a52beb0ec9b524b6571779145f15ae6609f93a51764eb0bff82907db57fc3",
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "e101",
+    "org": "泰国能源政策与规划办公室 EPPO",
+    "title": "Table 9.1-1 CO₂ Emission by Energy Type",
+    "released": "2026-11-13 文件更新时间",
+    "url": "https://www.eppo.go.th/wp-content/uploads/2026/04/T09_01_01.xls",
+    "sha256": "ca109cb0c9773f1bd4ad0d1adc52c279a32f47e9b965bc2199e15579b1d4210a",
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "e104",
+    "org": "泰国能源政策与规划办公室 EPPO",
+    "title": "Table 9.1-2 CO₂ Emission from Energy Consumption by Sector",
+    "released": "2026-11-13 文件更新时间",
+    "url": "https://www.eppo.go.th/wp-content/uploads/2026/04/T09_01_02.xls",
+    "sha256": "7e7c07d444c5873827eb6e22feb06db106bce651310a9fa8a179eb8beba83de6",
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "bot638",
+    "org": "泰国银行 BOT · 泰国国家统计局",
+    "title": "EC_RL_009_S4 Labour Force Survey (New Series ISIC Rev.4)",
+    "released": "2026-11-30",
+    "url": "https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=638",
+    "sha256": null,
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "bot875",
+    "org": "泰国银行 BOT · 泰国旅游与体育部",
+    "title": "EC_EI_028_S2 Tourism Indicators",
+    "released": "2026-12-01",
+    "url": "https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875",
+    "sha256": null,
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "bot949",
+    "org": "泰国银行 BOT · 支付系统统计",
+    "title": "PS_PT_009_S2 Use of Mobile Banking and Internet Banking",
+    "released": "2026-12-01",
+    "url": "https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=949",
+    "sha256": null,
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "bot973",
+    "org": "泰国银行 BOT · 泰国财政部主计厅及公共债务管理局",
+    "title": "EC_PF_010_S3 Government Expenditure Classified by Function",
+    "released": "2026-11-30",
+    "url": "https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=973",
+    "sha256": null,
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "bot978",
+    "org": "泰国银行 BOT · 泰国海关",
+    "title": "EC_XT_008_S3 Total Value and Quantity of Exports Classified by Product Group",
+    "released": "2026-11-30",
+    "url": "https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=978",
+    "sha256": null,
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "nso",
+    "org": "泰国国家统计局及内政部地方行政厅",
+    "title": "Statistical Yearbook Thailand 2026",
+    "released": "2026 年版",
+    "url": "https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2026_webPage/File_SYB/2026/Full/Statistical_Yearbook_Thailand_2026.pdf",
+    "sha256": null,
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "caat",
+    "org": "泰国民航局 CAAT",
+    "title": "Thailand’s Aviation Industry Status Report 2025",
+    "released": "2026-06 · 2025 年报告",
+    "url": "https://www.caat.or.th/wp-content/uploads/2026/06/CAAT-%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E0%B8%9B%E0%B8%B5-2568_50M_U.pdf",
+    "sha256": null,
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "wb",
+    "org": "世界银行及泰国政府",
+    "title": "Thai Flood 2011 · Rapid Assessment for Resilient Recovery and Reconstruction Planning",
+    "released": "2012 年版",
+    "url": "https://openknowledge.worldbank.org/bitstream/10986/26862/1/698220WP0v20P10se0Only060Box370022B.pdf",
+    "sha256": null,
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "oda",
+    "org": "经济合作与发展组织 OECD",
+    "title": "Development Co-operation Profiles · Thailand",
+    "released": "2026-06-16",
+    "url": "https://www.oecd.org/en/publications/development-co-operation-profiles_04b376d7-en/thailand_701f6430-en.html",
+    "sha256": null,
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  },
+  {
+    "id": "mfa",
+    "org": "泰国外交部",
+    "title": "Royal Thai Government presents financial contribution in support of humanitarian assistance for earthquake-affected communities in Myanmar",
+    "released": "2025-05-10",
+    "url": "https://www.mfa.go.th/en/content/fin-contrib-assist-mm-earthquake-en",
+    "sha256": null,
+    "terms": "限公开汇总数字及研究事实，原表与原文版权归发布机构。"
+  }
+]

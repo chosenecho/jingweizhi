@@ -1,0 +1,3753 @@
+{
+  "id": "ISR",
+  "title": "以色列",
+  "local": "ישראל · Israel",
+  "lead": "2021至2025年，以色列铁路客流翻了一倍多，铁路货物运输量却仍低于起点。2025年国际航空旅客吞吐量同比回升33%，但低于2023年。旅游酒店的总住宿量掩盖了临时安置需求下降和其他住宿需求回升这两种变化。",
+  "sources": [
+    {
+      "id": "t24",
+      "org": "以色列中央统计局（CBS）",
+      "title": "Transport Statistics Quarterly No. 3, 2024 · רבעון לסטטיסטיקה של תחבורה",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2024/rt0324/h_print.pdf",
+      "released": "2024-09 · 第3期",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "e1670a8e9d2755ec8912d0e7a388e84c6b2386202815bf0a4311475544c7704c"
+    },
+    {
+      "id": "t25",
+      "org": "以色列中央统计局（CBS）",
+      "title": "Transport Statistics Quarterly No. 3, 2025 · רבעון לסטטיסטיקה של תחבורה",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/rt0325/h_print.pdf",
+      "released": "2025-09 · 第3期",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "d067e0816cc3bbbc9d7c09f9189ee98dd93bbab264510e448e7469e3d19953f3"
+    },
+    {
+      "id": "t26",
+      "org": "以色列中央统计局（CBS）",
+      "title": "Transport Statistics Quarterly No. 3, 2026 · רבעון לסטטיסטיקה של תחבורה",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2026/rt0326/h_print.pdf",
+      "released": "2026-09 · 第3期",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "8415104c0729743e92a63663c6c7cd7250eb097a2af201ae03c04286610f6aaf"
+    },
+    {
+      "id": "c22",
+      "org": "以色列中央统计局（CBS）",
+      "title": "Israel in Figures 2022",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/isr_in_n/sr_in_n22e.pdf",
+      "released": "2022 年版，主要数据为2021年",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "bbd18da23242d748ca143e1b27b476d0820223272f95e01e85106ae16bca62df"
+    },
+    {
+      "id": "c23",
+      "org": "以色列中央统计局（CBS）",
+      "title": "Israel in Figures 2023",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/isr_in_n/isr_in_n23e.pdf",
+      "released": "2023 年版，主要数据为2022年",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "ad79487447e9d54b1eb960bb393c66e7e3f7292bec74f16b09d750efbccb8c79"
+    },
+    {
+      "id": "c24",
+      "org": "以色列中央统计局（CBS）",
+      "title": "Israel in Figures 2024",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/isr_in_n/isr_in_n24e.pdf",
+      "released": "2024 年版，主要数据为2023年",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "2918f72f0783c6510832686323752a76466229ac0bba1b657e6212f75f5cd021"
+    },
+    {
+      "id": "c25",
+      "org": "以色列中央统计局（CBS）",
+      "title": "Israel in Figures 2025",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/isr_in_n/isr_in_n25e.pdf",
+      "released": "2025 年版，主要数据为2024年",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "6556303e7d9534dc28784deb34d2cd0a0efa0ca90da56c568e779c1c359d6cdc"
+    },
+    {
+      "id": "c26",
+      "org": "以色列中央统计局（CBS）",
+      "title": "ישראל במספרים ערב ראש השנה · Selected Annual Data 2026 · 282/2026",
+      "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/282/11_26_282b.pdf",
+      "released": "2026-09-09",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "463f69afe85b24a74432d215c7772c173cd6f98c0f99dae73d99443e006095ff"
+    },
+    {
+      "id": "oda",
+      "org": "以色列中央统计局（CBS）",
+      "title": "Official Development Assistance (ODA) From Israel 2024 · No. 1990",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2026/1990/e_print.pdf",
+      "released": "2026-11",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "9d939943213086825130d1de11265c55c0cef424922a815d360ed1215e4d3b5f"
+    },
+    {
+      "id": "dac",
+      "org": "经济合作与发展组织（OECD）",
+      "title": "Development Co-operation Profiles · Israel",
+      "url": "https://www.oecd.org/en/publications/development-co-operation-profiles_04b376d7-en/israel_be801ea8-en.html",
+      "released": "2026 版，2025 年为初步数",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": null
+    },
+    {
+      "id": "it",
+      "org": "以色列中央统计局（CBS）",
+      "title": "מדדי איכות חיים, קיימות וחוסן לאומי 2024 · Statistical 201",
+      "url": "https://www.cbs.gov.il/he/Statistical/statistical-201.pdf",
+      "released": "2026-06 文件版本",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "9eb26ecfb52d2f24b5053a1d88aa3ee62c6930b8e4ce635bc01f0373c363e0df"
+    },
+    {
+      "id": "rd",
+      "org": "以色列中央统计局（CBS）",
+      "title": "The National Expenditure on R&D in 2025 · 357/2026",
+      "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/357/12_26_357b.pdf",
+      "released": "2026-11-12",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "8427fc9544c81fe848ba478267a24cd9b5ce7d680099832917a6de24f07ef66c"
+    },
+    {
+      "id": "boi1",
+      "org": "以色列银行（Bank of Israel）",
+      "title": "2025 Statistical Appendix and Complementary Data · Chapter 1 · The Economy and Economic Policy",
+      "url": "https://www.boi.org.il/boi_files/Statistics/a_1_e_2025.xlsx",
+      "released": "2026-03-23",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "6066cabe4a5a7a2d21d7e9ad934fcd0659023c8ec400385ff37e78ae8d8529cf"
+    },
+    {
+      "id": "boi2",
+      "org": "以色列银行（Bank of Israel）",
+      "title": "2025 Statistical Appendix and Complementary Data · Chapter 2 · GDP and Employment",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter2_english_2025.zip",
+      "released": "2026-03-23",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "eda2e79608c2cba128066b1b404c37ff429a54da8bc798af96bdc86a2ea8fed0"
+    },
+    {
+      "id": "boi5",
+      "org": "以色列银行（Bank of Israel）",
+      "title": "2025 Statistical Appendix and Complementary Data · Chapter 5 · The Labor Market",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter5_english_2025.zip",
+      "released": "2026-03-23",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "1fc701fd65956b2ad55779f966ef561dd0cf6981030f9ff0bb34a8406ffa1831"
+    },
+    {
+      "id": "boi6",
+      "org": "以色列银行（Bank of Israel）",
+      "title": "2025 Statistical Appendix and Complementary Data · Chapter 6 · The Public Sector and Its Financing",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "released": "2026-03-23",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "1e488ebf56f1246d9a877b8e89beec9b85e2b8855edce4af269d03744f08880b"
+    },
+    {
+      "id": "report",
+      "org": "以色列银行（Bank of Israel）",
+      "title": "Bank of Israel Annual Report 2025",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "released": "2025 年报，2026-07 英文文件",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "3f9b491262c8b49decdd8c94b3f42c7f1b350e544b66a3f1059dc65ff2162e12"
+    },
+    {
+      "id": "km24",
+      "org": "以色列中央统计局（CBS）",
+      "title": "Vehicle Kilometers Travelled 2024 · No. 1984",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2026/1984/e_print.pdf",
+      "released": "2026-02",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "c6b3243fb296175fc2644859356adc5ae96d2fa3f053564bb3ea0eea1485bc91"
+    },
+    {
+      "id": "km25",
+      "org": "以色列中央统计局（CBS）",
+      "title": "נסועה בשנת 2025 · Vehicle Kilometers Travelled 2025 · 330/2026",
+      "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/330/27_26_330b.pdf",
+      "released": "2026-10-18",
+      "terms": "仅摘录少量全国统计事实及自行计算的指标，保留机构和原表出处。原报告、表格及图像权利归各自权利人。",
+      "sha256": "c2dae9e19589c9de68fc7ef8b6d0ecc636dd4a51de0f8ff61b902c2b231f05eb"
+    }
+  ],
+  "sections": [
+    {
+      "domain": 1,
+      "text": "2024/25雨年全国降水总体积为33.3亿立方米，比上一雨年的69.9亿立方米少一半以上，也比统计局给出的1991至2020年平均值低45.7%。同期年度空气污染统计中，二氧化硫排放量由2024年的1.65万吨降至2025年的0.68万吨。",
+      "limit": "雨年按结束年份归类，与日历年排放统计的起止时间不同。全国降水总体积不能说明各地供水量，也不代表地下水补给。",
+      "sources": [
+        "c23",
+        "c24",
+        "c25",
+        "c26"
+      ]
+    },
+    {
+      "domain": 2,
+      "text": "2021至2025年，私人家庭户从276.7万户增至302.9万户，增长9.5%，户均人数从3.23人降至3.17人。2025年住宅开工约8万套，竣工约5.97万套。住宅供给与家庭户变化比较时，竣工量比开工量更接近当年可新增的住房。",
+      "limit": "住宅竣工不等于净新增可入住房，也不反映城市之间的供需差异。2022年人口普查调整了外籍人口等统计定义，因此年末人口只列新版年份，央行的年平均人口单列。",
+      "sources": [
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26",
+        "boi1",
+        "boi2"
+      ]
+    },
+    {
+      "domain": 3,
+      "text": "2025年铁路旅客达7,184.6万人次，比2021年多105.2%，两年平均乘距都接近56公里。相比之下，2025年铁路货运虽同比回升7.3%至659.7万吨，仍比2021年少10.3%。2026年一季度，铁路旅客同比减少20.1%，货运吨数下降2.7%。",
+      "limit": "旅客人次按以色列铁路口径统计，不含城市轻轨。平均乘距以全年旅客周转量除以人次计算。单季对比不能推算全年变化。",
+      "sources": [
+        "t24",
+        "t25",
+        "t26"
+      ]
+    },
+    {
+      "domain": 4,
+      "text": "2025年全国机动车行驶693.14亿车公里，比2024年增长2.6%。小客车贡献80.5%的行驶量，单车年均约1.47万公里，近三年按年册精度看基本持平。货车行驶85.13亿车公里，占全部里程12.3%。同期固定线路巴士月均行驶量从6,835万降至6,336万公里。",
+      "limit": "固定线路服务调查覆盖的车辆与全部登记巴士不同。货车行驶里程包含空驶，不能据此折算载重或货物周转量。道路长度仅列已核实的2021至2023年。",
+      "sources": [
+        "t24",
+        "t25",
+        "t26",
+        "km24",
+        "km25",
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26"
+      ]
+    },
+    {
+      "domain": 5,
+      "text": "2025年港口合计装卸约5,657万吨货物，较上年增长4.1%。其中卸船量增加约330万吨，装船量减少约105万吨。同期集装箱装卸量增至344.6万标准箱，增幅12.7%。2026年上半年，货物吞吐量比上年同期增加4.6%。",
+      "limit": "货物总量统一取按货类统计的表19。按港口统计的表18在2022年的装船与卸船小计之和，比表列总计高30.1万吨。标准箱、自然箱和吨位计量不同。",
+      "sources": [
+        "t25",
+        "t26"
+      ]
+    },
+    {
+      "domain": 6,
+      "text": "2025年国际航空旅客吞吐量由上年的1,385.4万回升至1,844.5万人次，仍比2023年低12.6%。国际货物吞吐量达到37.31万吨，反而超过2023年的33.58万吨。2026年一季度，国际航空旅客与货物吞吐量分别同比下降21.3%和11.6%。",
+      "limit": "旅客包括出发和到达，不含过境。国际航班起飞和落地分别计次。货物与邮件单列，航空客流不能直接换算成入境旅游人数。",
+      "sources": [
+        "t25",
+        "t26"
+      ]
+    },
+    {
+      "domain": 7,
+      "text": "按发电投入的能量计算，2021至2025年天然气占比从66.3%升到77.9%，煤炭占比从28.3%降到13.0%，可再生能源从4.7%升到8.3%。终端用电量在这五个观测年间由616亿增至671亿千瓦时。",
+      "limit": "发电燃料投入份额与发电量份额的区别来自转换效率和能源折算方法。一次能源供应优先采用后续年册的修订值。",
+      "sources": [
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26"
+      ]
+    },
+    {
+      "domain": 8,
+      "text": "央行年报显示，2025年不含钻石的工业生产指数同比上升8.3%，行业差异较大。电子元件及设备在2024年回落13.9%后增长6.7%，还没有回到2023年的水平。食品饮料及烟草增长3.3%，化学和石油产品则下降11.7%。",
+      "limit": "合计项含采矿业，制造业各分项按2011年行业分类独立列示。增速没有行业权重信息，不能从增速大小推断对总量的贡献。",
+      "sources": [
+        "boi2"
+      ]
+    },
+    {
+      "domain": 9,
+      "text": "2025年农业总产出按当年价格增长2.9%，实际农业企业部门增加值增长约0.8%。同期番茄产量由31.6万增至35万吨，香蕉由19.7万降至14.8万吨。最近核实的2024年海水淡化量为5.60亿立方米，再生污水为5.96亿立方米。",
+      "limit": "名义总产出与按不变价计的增加值概念不同。水务指标滞后一年，且覆盖农业以外的用水，不以两项合计估算灌溉供水。",
+      "sources": [
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26",
+        "boi2"
+      ]
+    },
+    {
+      "domain": 10,
+      "text": "按央行年报，2025年货物和服务出口额为1,662.9亿美元，进口额为1,533.1亿美元，分别比上年增长9.7%和10.6%。两者差额约130亿美元，与2024年接近。按可比价格计算，进口量增长8.2%，低于当年美元金额的增幅。",
+      "limit": "货物与服务贸易包含无法按实物运输量计量的服务。汇率、价格与贸易构成都会影响名义金额，不能从差额直接判断运输需求。",
+      "sources": [
+        "boi1",
+        "boi2"
+      ]
+    },
+    {
+      "domain": 11,
+      "text": "以色列银行2026年3月公布的年报附表中，2025年实际GDP增速为2.93%，广义政府赤字相当于GDP的6.54%。中央统计局同年9月年册分别列3.5%与5.1%。两套资料都显示经济增速较2024年回升，赤字占比下降。",
+      "limit": "央行附表用于五年比较，另列CBS九月版对应数。资料的编制时间和口径可能不同，不能混用两套数值计算增长率。赤字在收支余额指标中以负数表示。",
+      "sources": [
+        "boi1",
+        "boi2",
+        "boi6",
+        "c26"
+      ]
+    },
+    {
+      "domain": 12,
+      "text": "统计局2026年11月专项报告给出的2025年全国研发支出为1,412亿新谢克尔，占GDP的6.6%，比2024年低0.4个百分点。按不变价计算，2024和2025年分别下降2.4%与3.3%。社会调查显示，2025年20岁及以上人口中89.1%在访谈前3个月使用过互联网。",
+      "limit": "研发支出采用专项报告的回溯修订版，2025年为初值。互联网使用来自受访者自报，跨年需注意调查设计和回忆期，不能等同于家庭网络覆盖率。",
+      "sources": [
+        "rd",
+        "it",
+        "c22",
+        "c23",
+        "c24",
+        "c26"
+      ]
+    },
+    {
+      "domain": 13,
+      "text": "按以色列银行统一的国民账户口径，国防净消费占GDP比重从2022年的4.15%升到2024年的7.74%，2025年回落至7.37%，仍高于2022年3.22个百分点。同期民用公共消费占比从2024年的17.47%升至17.60%。",
+      "limit": "这里只比较全国年度净消费比重。预算授权、现金支出和国民账户消费的确认时间及范围不同，两项比重的变化也不能直接证明资金挤占。",
+      "sources": [
+        "boi6"
+      ]
+    },
+    {
+      "domain": 14,
+      "text": "2024至2025年，旅游酒店总住宿量从2,250万降至2,100万人夜，其中疏散居民住宿量从750万降至73.1万人夜。剔除这部分后，其他住宿量反而由约1,500万升至2,027万人夜。同期民用公共服务就业占民用就业的比重从37.85%升至38.48%。",
+      "limit": "2023年10月起酒店统计包含安置活动。其他住宿量按已取整的总数相减，包含本国居民及外国旅客。人夜数不能推算返家人数。",
+      "sources": [
+        "boi1",
+        "boi2",
+        "boi5",
+        "boi6",
+        "report",
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26"
+      ]
+    },
+    {
+      "domain": 15,
+      "text": "中央统计局将2024年3.169亿美元官方发展援助拆分为2.834亿美元双边援助和3,350万美元多边援助。其2026年9月年册列2025年援助为3.552亿美元，高于2024年。OECD较早公布的2025年初值为3.088亿美元，两版相差4,640万美元，连同比方向也不同。",
+      "limit": "主序列采用本国统计局口径。两机构资料未提供完整的差异对照表，因此不推定差异成因。来自境外的政府间转移收入按相反的资金流向单列。",
+      "sources": [
+        "oda",
+        "c26",
+        "dac",
+        "boi6",
+        "c22",
+        "c23",
+        "c24",
+        "c25"
+      ]
+    }
+  ],
+  "series": [
+    {
+      "domain": 1,
+      "name": "全国雨年降水总体积",
+      "unit": "十亿立方米",
+      "period": "跨年雨季，按结束年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第4页 · פרק 1 · נפח המשקעים",
+      "values": {
+        "2021": 5.76,
+        "2022": 6.34,
+        "2023": 5.82,
+        "2024": 6.99,
+        "2025": 3.33
+      },
+      "note": "按雨年结束年份登记，指降水总体积，不等于可供使用的水量。",
+      "refs": {
+        "2021": {
+          "source": "c23",
+          "locator": "第23章 · Water Sources · 2020/21 对照列"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第23章 · Water Sources"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第23章 · Water Sources"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第23章 · Water Sources"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "一氧化碳排放量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第22章 · Air Pollutant Emissions · CO",
+      "values": {
+        "2021": 131.1,
+        "2022": 132.6,
+        "2023": 125.7,
+        "2024": 124.8,
+        "2025": 121.9
+      },
+      "note": "2021至2024年优先采用后一版年报中的上年比较数，英文版按吨除以一千。排放量与环境浓度不同。",
+      "refs": {
+        "2021": {
+          "source": "c23",
+          "locator": "第22章 · Air Pollutant Emissions · CO"
+        },
+        "2022": {
+          "source": "c24",
+          "locator": "第22章 · Air Pollutant Emissions · CO"
+        },
+        "2023": {
+          "source": "c25",
+          "locator": "第22章 · Air Pollutant Emissions · CO"
+        },
+        "2024": {
+          "source": "c26",
+          "locator": "第22章 · Air Pollutant Emissions · CO"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "二氧化硫排放量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第22章 · Air Pollutant Emissions · SO₂",
+      "values": {
+        "2021": 23.1,
+        "2022": 22,
+        "2023": 18.1,
+        "2024": 16.5,
+        "2025": 6.8
+      },
+      "note": "2021至2024年优先采用后一版年报中的上年比较数，英文版按吨除以一千。排放量与环境浓度不同。",
+      "refs": {
+        "2021": {
+          "source": "c23",
+          "locator": "第22章 · Air Pollutant Emissions · SO₂"
+        },
+        "2022": {
+          "source": "c24",
+          "locator": "第22章 · Air Pollutant Emissions · SO₂"
+        },
+        "2023": {
+          "source": "c25",
+          "locator": "第22章 · Air Pollutant Emissions · SO₂"
+        },
+        "2024": {
+          "source": "c26",
+          "locator": "第22章 · Air Pollutant Emissions · SO₂"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "氮氧化物排放量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第22章 · Air Pollutant Emissions · NOₓ",
+      "values": {
+        "2021": 68.5,
+        "2022": 69.8,
+        "2023": 66.3,
+        "2024": 59.4,
+        "2025": 48.9
+      },
+      "note": "2021至2024年优先采用后一版年报中的上年比较数，英文版按吨除以一千。排放量与环境浓度不同。",
+      "refs": {
+        "2021": {
+          "source": "c23",
+          "locator": "第22章 · Air Pollutant Emissions · NOₓ"
+        },
+        "2022": {
+          "source": "c24",
+          "locator": "第22章 · Air Pollutant Emissions · NOₓ"
+        },
+        "2023": {
+          "source": "c25",
+          "locator": "第22章 · Air Pollutant Emissions · NOₓ"
+        },
+        "2024": {
+          "source": "c26",
+          "locator": "第22章 · Air Pollutant Emissions · NOₓ"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "悬浮颗粒物排放量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第22章 · Air Pollutant Emissions · SPM",
+      "values": {
+        "2021": 3.5,
+        "2022": 3.5,
+        "2023": 3,
+        "2024": 2.8,
+        "2025": 2.3
+      },
+      "note": "2021至2024年优先采用后一版年报中的上年比较数，英文版按吨除以一千。排放量与环境浓度不同。",
+      "refs": {
+        "2021": {
+          "source": "c23",
+          "locator": "第22章 · Air Pollutant Emissions · SPM"
+        },
+        "2022": {
+          "source": "c24",
+          "locator": "第22章 · Air Pollutant Emissions · SPM"
+        },
+        "2023": {
+          "source": "c25",
+          "locator": "第22章 · Air Pollutant Emissions · SPM"
+        },
+        "2024": {
+          "source": "c26",
+          "locator": "第22章 · Air Pollutant Emissions · SPM"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "name": "地方政府辖区废物量",
+      "unit": "百万吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第22章 · Waste in the local authorities",
+      "values": {
+        "2021": 6.1,
+        "2022": 6.2,
+        "2023": 6.3,
+        "2024": 6.4,
+        "2025": 6.5
+      },
+      "note": "包括地方当局统计的废物，不等于工业和全国所有废弃物。",
+      "refs": {
+        "2021": {
+          "source": "c23",
+          "locator": "第22章 · Waste in the local authorities"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第22章 · Waste in the local authorities"
+        },
+        "2023": {
+          "source": "c25",
+          "locator": "第22章 · Waste in the local authorities"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第22章 · Waste in the local authorities"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "name": "年末人口估计（2022年人口普查后口径）",
+      "unit": "千人",
+      "period": "年末",
+      "kind": "估计值",
+      "source": "c26",
+      "locator": "第5页 · פרק 2 · אוכלוסייה",
+      "values": {
+        "2023": 9915,
+        "2024": 10065,
+        "2025": 10203
+      },
+      "note": "2023年起的新版年末估计，含外籍人口。",
+      "refs": {
+        "2023": {
+          "source": "c24",
+          "locator": "第2章 · Population of Israel"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第2章 · Population of Israel"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "name": "年平均人口",
+      "unit": "千人",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第5行 M:Q · Mean population",
+      "values": {
+        "2021": 9371.4,
+        "2022": 9557.5,
+        "2023": 9848.6,
+        "2024": 9987.6,
+        "2025": 10123.14
+      },
+      "note": "年度平均人口与年末估计的时点不同。采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 2,
+      "name": "以色列就业人数",
+      "unit": "千人",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第6行 M:Q · Israelis employed",
+      "values": {
+        "2021": 3957,
+        "2022": 4187,
+        "2023": 4324.1,
+        "2024": 4374.9,
+        "2025": 4341.4
+      },
+      "note": "按年报的以色列人就业统计，不含全部外来劳工。采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 2,
+      "name": "住宅竣工套数",
+      "unit": "千套",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.34 · b_34_e.xlsx · F列 · 2021至2025年度行 · Residential completions",
+      "values": {
+        "2021": 47.136,
+        "2022": 53.273,
+        "2023": 60.992,
+        "2024": 54.435,
+        "2025": 59.745
+      },
+      "note": "当年竣工与开工可对应不同项目，不直接相减估算未完工量。"
+    },
+    {
+      "domain": 2,
+      "name": "住宅开工套数",
+      "unit": "千套",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.34 · b_34_e.xlsx · J列 · 2021至2025年度行 · Residential starts",
+      "values": {
+        "2021": 64.624,
+        "2022": 69.465,
+        "2023": 65.199,
+        "2024": 69.813,
+        "2025": 80.011
+      },
+      "note": "当年竣工与开工可对应不同项目，不直接相减估算未完工量。"
+    },
+    {
+      "domain": 2,
+      "name": "私人家庭户数",
+      "unit": "户",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第2章 · Private households",
+      "values": {
+        "2021": 2766800,
+        "2022": 2857300,
+        "2023": 2920300,
+        "2024": 2979400,
+        "2025": 3029300
+      },
+      "note": "私人住户调查口径，集体居住人口另计。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第2章 · Private households"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第2章 · Private households"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第2章 · Private households"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第2章 · Private households"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "name": "私人家庭户均人数",
+      "unit": "人/户",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第2章 · Average number of persons per household",
+      "values": {
+        "2021": 3.23,
+        "2022": 3.19,
+        "2023": 3.19,
+        "2024": 3.18,
+        "2025": 3.17
+      },
+      "note": "家庭户成员均值，不能直接用全国总人口除以私人户数替代。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第2章 · Average number of persons per household"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第2章 · Average number of persons per household"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第2章 · Average number of persons per household"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第2章 · Average number of persons per household"
+        }
+      }
+    },
+    {
+      "domain": 3,
+      "name": "铁路旅客发送量",
+      "unit": "千人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表10 · Passengers / Total · 年度行",
+      "values": {
+        "2021": 35021.5,
+        "2022": 54718.3,
+        "2023": 62503.2,
+        "2024": 65384.4,
+        "2025": 71846.3
+      },
+      "note": "以色列铁路全国总量，不含城市轻轨，各年取季报年度行。",
+      "refs": {
+        "2021": {
+          "source": "t24"
+        },
+        "2022": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 3,
+      "name": "铁路旅客发送量（第一季度）",
+      "unit": "千人次",
+      "period": "自然年1至3月",
+      "kind": "同期统计",
+      "source": "t26",
+      "locator": "表10 · Passengers / Total · I–III 行",
+      "values": {
+        "2025": 18081.4,
+        "2026": 14443.7
+      },
+      "note": "以色列铁路全国总量，不含城市轻轨，各年取季报年度行。 与上年同季比较，不能直接折算全年。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路旅客周转量",
+      "unit": "百万人公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表10 · Passenger-km · 年度行",
+      "values": {
+        "2021": 1956,
+        "2022": 3018.7,
+        "2023": 3401.3,
+        "2024": 3588.3,
+        "2025": 3999.8
+      },
+      "note": "以色列铁路全国总量，不含城市轻轨，各年取季报年度行。",
+      "refs": {
+        "2021": {
+          "source": "t24"
+        },
+        "2022": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 3,
+      "name": "铁路旅客周转量（第一季度）",
+      "unit": "百万人公里",
+      "period": "自然年1至3月",
+      "kind": "同期统计",
+      "source": "t26",
+      "locator": "表10 · Passenger-km · I–III 行",
+      "values": {
+        "2025": 985.5,
+        "2026": 809.5
+      },
+      "note": "以色列铁路全国总量，不含城市轻轨，各年取季报年度行。 与上年同季比较，不能直接折算全年。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路货物运输量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表8 · Total · 年度行",
+      "values": {
+        "2021": 7355.3,
+        "2022": 6167.9,
+        "2023": 5953.7,
+        "2024": 6149.2,
+        "2025": 6597.2
+      },
+      "note": "以色列铁路全国总量，不含城市轻轨，各年取季报年度行。",
+      "refs": {
+        "2021": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 3,
+      "name": "铁路货物运输量（第一季度）",
+      "unit": "千吨",
+      "period": "自然年1至3月",
+      "kind": "同期统计",
+      "source": "t26",
+      "locator": "表8 · Total · I–III 行",
+      "values": {
+        "2025": 1679.3,
+        "2026": 1634.5
+      },
+      "note": "以色列铁路全国总量，不含城市轻轨，各年取季报年度行。 与上年同季比较，不能直接折算全年。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路货物周转量",
+      "unit": "百万吨公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表9 · Total · 年度行",
+      "values": {
+        "2021": 1085,
+        "2022": 991.6,
+        "2023": 895.4,
+        "2024": 905.9,
+        "2025": 964
+      },
+      "note": "以色列铁路全国总量，不含城市轻轨，各年取季报年度行。",
+      "refs": {
+        "2021": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 3,
+      "name": "铁路货物周转量（第一季度）",
+      "unit": "百万吨公里",
+      "period": "自然年1至3月",
+      "kind": "同期统计",
+      "source": "t26",
+      "locator": "表9 · Total · I–III 行",
+      "values": {
+        "2025": 243.9,
+        "2026": 239.7
+      },
+      "note": "以色列铁路全国总量，不含城市轻轨，各年取季报年度行。 与上年同季比较，不能直接折算全年。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路旅客平均乘距",
+      "unit": "公里",
+      "period": "自然年",
+      "kind": "复算值",
+      "source": "t26",
+      "locator": "表10 · 百万人公里÷千人次×1000",
+      "values": {
+        "2021": 55.85,
+        "2022": 55.17,
+        "2023": 54.42,
+        "2024": 54.88,
+        "2025": 55.67
+      },
+      "note": "使用全年周转量与客货运输量之比。",
+      "refs": {
+        "2021": {
+          "source": "t24"
+        },
+        "2022": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 3,
+      "name": "铁路货物平均运距",
+      "unit": "公里",
+      "period": "自然年",
+      "kind": "复算值",
+      "source": "t26",
+      "locator": "表9百万吨公里÷表8千吨×1000",
+      "values": {
+        "2021": 147.51,
+        "2022": 160.77,
+        "2023": 150.39,
+        "2024": 147.32,
+        "2025": 146.12
+      },
+      "note": "使用全年周转量与客货运输量之比。",
+      "refs": {
+        "2021": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "巴士单车月均行驶距离",
+      "unit": "公里/辆",
+      "period": "全年各月平均",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表14 · Kilometers travelled / Average per bus · 年度行",
+      "values": {
+        "2021": 5637,
+        "2022": 5223,
+        "2023": 5181,
+        "2024": 5156,
+        "2025": 4808
+      },
+      "note": "固定线路巴士调查月均数，统计范围按季报表注，与年末全部登记巴士不同。",
+      "refs": {
+        "2021": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "固定线路巴士月均行驶里程",
+      "unit": "千公里",
+      "period": "全年各月平均",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表14 · Kilometers travelled / Total · 年度行",
+      "values": {
+        "2021": 60488,
+        "2022": 56579,
+        "2023": 64028,
+        "2024": 68348,
+        "2025": 63356
+      },
+      "note": "固定线路巴士调查月均数，统计范围按季报表注，与年末全部登记巴士不同。",
+      "refs": {
+        "2021": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "固定线路巴士月均行驶里程（第一季度）",
+      "unit": "千公里",
+      "period": "1至3月月均",
+      "kind": "同期统计",
+      "source": "t26",
+      "locator": "表14 · Kilometers travelled / Total · I–III 行",
+      "values": {
+        "2025": 69610,
+        "2026": 63376
+      },
+      "note": "固定线路巴士调查月均数，统计范围按季报表注，与年末全部登记巴士不同。 与上年同季比较，不能直接折算全年。"
+    },
+    {
+      "domain": 4,
+      "name": "固定线路巴士月均座位数",
+      "unit": "千座",
+      "period": "全年各月平均",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表14 · Seats · 年度行",
+      "values": {
+        "2021": 447.8,
+        "2022": 448.3,
+        "2023": 512.8,
+        "2024": 546.6,
+        "2025": 541.6
+      },
+      "note": "固定线路巴士调查月均数，统计范围按季报表注，与年末全部登记巴士不同。",
+      "refs": {
+        "2021": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "固定线路巴士月均车辆数",
+      "unit": "辆",
+      "period": "全年各月平均",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表14 · Buses · 年度行",
+      "values": {
+        "2021": 10731,
+        "2022": 10833,
+        "2023": 12358,
+        "2024": 13257,
+        "2025": 13177
+      },
+      "note": "固定线路巴士调查月均数，统计范围按季报表注，与年末全部登记巴士不同。",
+      "refs": {
+        "2021": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "机动车保有量",
+      "unit": "辆",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表38 · Total · 年度行",
+      "values": {
+        "2021": 3840629,
+        "2022": 3973922,
+        "2023": 4102154,
+        "2024": 4221359,
+        "2025": 4349099
+      },
+      "note": "期末车辆存量，各类车型按CBS登记口径。",
+      "refs": {
+        "2021": {
+          "source": "t24"
+        },
+        "2022": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "小客车保有量",
+      "unit": "辆",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表38 · Private cars · 年度行",
+      "values": {
+        "2021": 3312626,
+        "2022": 3433446,
+        "2023": 3556678,
+        "2024": 3671711,
+        "2025": 3790025
+      },
+      "note": "期末车辆存量，各类车型按CBS登记口径。",
+      "refs": {
+        "2021": {
+          "source": "t24"
+        },
+        "2022": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "货车保有量",
+      "unit": "辆",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表38 · Trucks · 年度行",
+      "values": {
+        "2021": 305724,
+        "2022": 308202,
+        "2023": 307427,
+        "2024": 305165,
+        "2025": 307964
+      },
+      "note": "期末车辆存量，各类车型按CBS登记口径。",
+      "refs": {
+        "2021": {
+          "source": "t24"
+        },
+        "2022": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "巴士保有量",
+      "unit": "辆",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表38 · Buses · 年度行",
+      "values": {
+        "2021": 22968,
+        "2022": 24016,
+        "2023": 25329,
+        "2024": 25797,
+        "2025": 25983
+      },
+      "note": "期末车辆存量，各类车型按CBS登记口径。",
+      "refs": {
+        "2021": {
+          "source": "t24"
+        },
+        "2022": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "出租车保有量",
+      "unit": "辆",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表38 · Taxis · 年度行",
+      "values": {
+        "2021": 21488,
+        "2022": 22413,
+        "2023": 22447,
+        "2024": 22453,
+        "2025": 22712
+      },
+      "note": "期末车辆存量，各类车型按CBS登记口径。",
+      "refs": {
+        "2021": {
+          "source": "t24"
+        },
+        "2022": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "摩托车保有量",
+      "unit": "辆",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表38 · Motorcycles · 年度行",
+      "values": {
+        "2021": 156475,
+        "2022": 163807,
+        "2023": 167714,
+        "2024": 173366,
+        "2025": 179413
+      },
+      "note": "期末车辆存量，各类车型按CBS登记口径。",
+      "refs": {
+        "2021": {
+          "source": "t24"
+        },
+        "2022": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "小客车年均行驶距离",
+      "unit": "公里/辆",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第19章 · Vehicle Kilometers Travelled · Private cars",
+      "values": {
+        "2021": 15300,
+        "2022": 15200,
+        "2023": 14700,
+        "2024": 14700,
+        "2025": 14700
+      },
+      "note": "每辆小客车年均里程。2024年数值亦由2026版第31页对照行确认。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第19章 · Vehicle Kilometers Travelled · Private cars"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第19章 · Vehicle Kilometers Travelled · Private cars"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第19章 · Vehicle Kilometers Travelled · Private cars"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第19章 · Vehicle Kilometers Travelled · Private cars"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "有人员伤亡的道路事故数",
+      "unit": "起",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第19章 · Road Accidents With Casualties",
+      "values": {
+        "2021": 11554,
+        "2022": 10404,
+        "2023": 8832,
+        "2024": 8315,
+        "2025": 7717
+      },
+      "note": "CBS扩展事故统计，按原表合计及其地理范围保留。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第19章 · Road Accidents With Casualties"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第19章 · Road Accidents With Casualties"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第19章 · Road Accidents With Casualties"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第19章 · Road Accidents With Casualties"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "道路总长度",
+      "unit": "公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c24",
+      "locator": "第19章 · Length of Roads",
+      "values": {
+        "2021": 20400,
+        "2022": 20500,
+        "2023": 21100
+      },
+      "note": "年册所列道路长度，原表约至百公里。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第19章 · Length of Roads"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第19章 · Length of Roads"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "机动车行驶总里程",
+      "unit": "百万车公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "km25",
+      "locator": "第5页 · 表ג · Grand total",
+      "values": {
+        "2021": 64001,
+        "2022": 65900,
+        "2023": 65945,
+        "2024": 67538,
+        "2025": 69314
+      },
+      "note": "按车型累计的行驶距离。含固定线路以外车辆，货车里程包含空车行驶。",
+      "refs": {
+        "2021": {
+          "source": "km24",
+          "locator": "表1 · Grand total / Total · Million km"
+        },
+        "2022": {
+          "source": "km24",
+          "locator": "表1 · Grand total / Total · Million km"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "小客车行驶总里程",
+      "unit": "百万车公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "km25",
+      "locator": "第5页 · 表ג · Private car",
+      "values": {
+        "2021": 50595,
+        "2022": 52205,
+        "2023": 52572,
+        "2024": 54216,
+        "2025": 55776
+      },
+      "note": "按车型累计的行驶距离。含固定线路以外车辆，货车里程包含空车行驶。",
+      "refs": {
+        "2021": {
+          "source": "km24",
+          "locator": "表1 · Private car / Total · Million km"
+        },
+        "2022": {
+          "source": "km24",
+          "locator": "表1 · Private car / Total · Million km"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "货车行驶总里程",
+      "unit": "百万车公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "km25",
+      "locator": "第5页 · 表ג · Truck",
+      "values": {
+        "2021": 8619,
+        "2022": 8684,
+        "2023": 8420,
+        "2024": 8358,
+        "2025": 8513
+      },
+      "note": "按车型累计的行驶距离。含固定线路以外车辆，货车里程包含空车行驶。",
+      "refs": {
+        "2021": {
+          "source": "km24",
+          "locator": "表1 · Truck / Total · Million km"
+        },
+        "2022": {
+          "source": "km24",
+          "locator": "表1 · Truck / Total · Million km"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "出租车行驶总里程",
+      "unit": "百万车公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "km25",
+      "locator": "第5页 · 表ג · Taxi",
+      "values": {
+        "2021": 1497,
+        "2022": 1596,
+        "2023": 1555,
+        "2024": 1507,
+        "2025": 1519
+      },
+      "note": "按车型累计的行驶距离。含固定线路以外车辆，货车里程包含空车行驶。",
+      "refs": {
+        "2021": {
+          "source": "km24",
+          "locator": "表1 · Taxi / Total · Million km"
+        },
+        "2022": {
+          "source": "km24",
+          "locator": "表1 · Taxi / Total · Million km"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "巴士行驶总里程",
+      "unit": "百万车公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "km25",
+      "locator": "第5页 · 表ג · Bus",
+      "values": {
+        "2021": 1277,
+        "2022": 1318,
+        "2023": 1318,
+        "2024": 1335,
+        "2025": 1353
+      },
+      "note": "按车型累计的行驶距离。含固定线路以外车辆，货车里程包含空车行驶。",
+      "refs": {
+        "2021": {
+          "source": "km24",
+          "locator": "表1 · Bus / Total · Million km"
+        },
+        "2022": {
+          "source": "km24",
+          "locator": "表1 · Bus / Total · Million km"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "小型巴士行驶总里程",
+      "unit": "百万车公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "km25",
+      "locator": "第5页 · 表ג · Minibus",
+      "values": {
+        "2021": 722,
+        "2022": 757,
+        "2023": 700,
+        "2024": 648,
+        "2025": 643
+      },
+      "note": "按车型累计的行驶距离。含固定线路以外车辆，货车里程包含空车行驶。",
+      "refs": {
+        "2021": {
+          "source": "km24",
+          "locator": "表1 · Minibus / Total · Million km"
+        },
+        "2022": {
+          "source": "km24",
+          "locator": "表1 · Minibus / Total · Million km"
+        }
+      }
+    },
+    {
+      "domain": 4,
+      "name": "摩托车行驶总里程",
+      "unit": "百万车公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "km25",
+      "locator": "第5页 · 表ג · Motorcycle",
+      "values": {
+        "2021": 1174,
+        "2022": 1220,
+        "2023": 1254,
+        "2024": 1345,
+        "2025": 1375
+      },
+      "note": "按车型累计的行驶距离。含固定线路以外车辆，货车里程包含空车行驶。",
+      "refs": {
+        "2021": {
+          "source": "km24",
+          "locator": "表1 · Motorcycle / Total · Million km"
+        },
+        "2022": {
+          "source": "km24",
+          "locator": "表1 · Motorcycle / Total · Million km"
+        }
+      }
+    },
+    {
+      "domain": 5,
+      "name": "港口货物装船量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表19 · Loaded / Total · 年度行",
+      "values": {
+        "2021": 19141,
+        "2022": 19246,
+        "2023": 19678,
+        "2024": 17380,
+        "2025": 16328
+      },
+      "note": "统一使用按货类汇总的表19，含离岸装卸。另一张分港表合计有差异，未混用。"
+    },
+    {
+      "domain": 5,
+      "name": "港口货物卸船量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表19 · Unloaded / Total · 年度行",
+      "values": {
+        "2021": 40624,
+        "2022": 41461,
+        "2023": 40987,
+        "2024": 36943,
+        "2025": 40238
+      },
+      "note": "统一使用按货类汇总的表19，含离岸装卸。另一张分港表合计有差异，未混用。"
+    },
+    {
+      "domain": 5,
+      "name": "港口货物吞吐量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表19 · Loaded and unloaded / Total · 年度行",
+      "values": {
+        "2021": 59765,
+        "2022": 60707,
+        "2023": 60665,
+        "2024": 54323,
+        "2025": 56565
+      },
+      "note": "统一使用按货类汇总的表19，含离岸装卸。另一张分港表合计有差异，未混用。"
+    },
+    {
+      "domain": 5,
+      "name": "港口货物吞吐量（第一季度）",
+      "unit": "千吨",
+      "period": "自然年1至3月",
+      "kind": "同期统计",
+      "source": "t26",
+      "locator": "表19 · Loaded and unloaded / Total · I–III 行",
+      "values": {
+        "2025": 14216,
+        "2026": 14527
+      },
+      "note": "统一使用按货类汇总的表19，含离岸装卸。另一张分港表合计有差异，未混用。 与上年同季比较，不能直接折算全年。"
+    },
+    {
+      "domain": 5,
+      "name": "港口集装箱装卸自然箱量",
+      "unit": "千箱",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表20 · Containers / Total · 年度行",
+      "values": {
+        "2021": 1938.2,
+        "2022": 1902.2,
+        "2023": 1926.9,
+        "2024": 1829.5,
+        "2025": 2045.3
+      },
+      "note": "自然箱按箱数，标准箱按二十英尺当量计。集装箱重量是货运量的组成部分。"
+    },
+    {
+      "domain": 5,
+      "name": "港口集装箱装卸标准箱量",
+      "unit": "千TEU",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表20 · TEU / Total · 年度行",
+      "values": {
+        "2021": 3133,
+        "2022": 3118,
+        "2023": 3142,
+        "2024": 3059,
+        "2025": 3446
+      },
+      "note": "自然箱按箱数，标准箱按二十英尺当量计。集装箱重量是货运量的组成部分。"
+    },
+    {
+      "domain": 5,
+      "name": "港口集装箱装卸标准箱量（第一季度）",
+      "unit": "千TEU",
+      "period": "自然年1至3月",
+      "kind": "同期统计",
+      "source": "t26",
+      "locator": "表20 · TEU / Total · I–III 行",
+      "values": {
+        "2025": 824,
+        "2026": 890
+      },
+      "note": "自然箱按箱数，标准箱按二十英尺当量计。集装箱重量是货运量的组成部分。 与上年同季比较，不能直接折算全年。"
+    },
+    {
+      "domain": 5,
+      "name": "港口集装箱装卸货重",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表20 · Tons / Total · 年度行",
+      "values": {
+        "2021": 27825,
+        "2022": 27371,
+        "2023": 28364,
+        "2024": 26465,
+        "2025": 28747
+      },
+      "note": "自然箱按箱数，标准箱按二十英尺当量计。集装箱重量是货运量的组成部分。"
+    },
+    {
+      "domain": 5,
+      "name": "商港客流量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表23 · Total · 年度行",
+      "values": {
+        "2021": 378,
+        "2022": 426880,
+        "2023": 463884,
+        "2024": 146123,
+        "2025": 212221
+      },
+      "note": "出入商港的旅客合计。",
+      "refs": {
+        "2021": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 5,
+      "name": "港口货物吞吐量（上半年）",
+      "unit": "千吨",
+      "period": "自然年1至6月",
+      "kind": "季度加总",
+      "source": "t26",
+      "locator": "表19 · Total · I–III + IV–VI",
+      "values": {
+        "2025": 28230,
+        "2026": 29520
+      },
+      "note": "全国按货类汇总的港口装卸量。"
+    },
+    {
+      "domain": 5,
+      "name": "港口集装箱装卸标准箱量（上半年）",
+      "unit": "千TEU",
+      "period": "自然年1至6月",
+      "kind": "季度加总",
+      "source": "t26",
+      "locator": "表20 · TEU Total · I–III + IV–VI",
+      "values": {
+        "2025": 1664,
+        "2026": 1810
+      },
+      "note": "按二十英尺当量。各季已按千标准箱取整。"
+    },
+    {
+      "domain": 6,
+      "name": "国际航班起降架次",
+      "unit": "架次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表25 · Aircraft movements / Total · 年度行",
+      "values": {
+        "2021": 57549,
+        "2022": 121854,
+        "2023": 135000,
+        "2024": 92509,
+        "2025": 123814
+      },
+      "note": "起飞与降落分别计次。",
+      "refs": {
+        "2021": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "name": "国际航班起降架次（第一季度）",
+      "unit": "架次",
+      "period": "自然年1至3月",
+      "kind": "同期统计",
+      "source": "t26",
+      "locator": "表25 · Aircraft movements / Total · I–III 行",
+      "values": {
+        "2025": 25083,
+        "2026": 21226
+      },
+      "note": "起飞与降落分别计次。 与上年同季比较，不能直接折算全年。"
+    },
+    {
+      "domain": 6,
+      "name": "国际航空旅客吞吐量",
+      "unit": "千人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表27 · Passengers / Total · 年度行",
+      "values": {
+        "2021": 6066.1,
+        "2022": 19202.2,
+        "2023": 21108.6,
+        "2024": 13854,
+        "2025": 18444.8
+      },
+      "note": "到达和离境相加，不含过境旅客。",
+      "refs": {
+        "2021": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "name": "国际航空旅客吞吐量（第一季度）",
+      "unit": "千人次",
+      "period": "自然年1至3月",
+      "kind": "同期统计",
+      "source": "t26",
+      "locator": "表27 · Passengers / Total · I–III 行",
+      "values": {
+        "2025": 3581.2,
+        "2026": 2818
+      },
+      "note": "到达和离境相加，不含过境旅客。 与上年同季比较，不能直接折算全年。"
+    },
+    {
+      "domain": 6,
+      "name": "本国航司承运国际旅客量",
+      "unit": "千人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表27 · Passengers / Israel · 年度行",
+      "values": {
+        "2021": 1988.2,
+        "2022": 5714.8,
+        "2023": 7268.3,
+        "2024": 9117.7,
+        "2025": 10675.4
+      },
+      "note": "按航空公司所属国分类，旅客国籍不限。",
+      "refs": {
+        "2021": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "name": "国际航空货物装载量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表33 · Loaded / Freight · 年度行",
+      "values": {
+        "2021": 140307,
+        "2022": 143355,
+        "2023": 126897,
+        "2024": 121027,
+        "2025": 126909
+      },
+      "note": "货物与邮件分列，分项取整后可能相差一吨。",
+      "refs": {
+        "2021": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "name": "国际航空货物卸载量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表33 · Unloaded / Freight · 年度行",
+      "values": {
+        "2021": 227516,
+        "2022": 226259,
+        "2023": 208921,
+        "2024": 218098,
+        "2025": 246153
+      },
+      "note": "货物与邮件分列，分项取整后可能相差一吨。",
+      "refs": {
+        "2021": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "name": "国际航空货物吞吐量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表33 · Total / Freight · 年度行",
+      "values": {
+        "2021": 367823,
+        "2022": 369614,
+        "2023": 335818,
+        "2024": 339125,
+        "2025": 373061
+      },
+      "note": "货物与邮件分列，分项取整后可能相差一吨。",
+      "refs": {
+        "2021": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 6,
+      "name": "国际航空货物吞吐量（第一季度）",
+      "unit": "吨",
+      "period": "自然年1至3月",
+      "kind": "同期统计",
+      "source": "t26",
+      "locator": "表33 · Total / Freight · I–III 行",
+      "values": {
+        "2025": 90789,
+        "2026": 80243
+      },
+      "note": "货物与邮件分列，分项取整后可能相差一吨。 与上年同季比较，不能直接折算全年。"
+    },
+    {
+      "domain": 6,
+      "name": "国际航空邮件吞吐量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "t26",
+      "locator": "表33 · Total / Mail · 年度行",
+      "values": {
+        "2021": 7280,
+        "2022": 7677,
+        "2023": 6759,
+        "2024": 5126,
+        "2025": 4554
+      },
+      "note": "货物与邮件分列，分项取整后可能相差一吨。",
+      "refs": {
+        "2021": {
+          "source": "t25"
+        }
+      }
+    },
+    {
+      "domain": 7,
+      "name": "一次能源供应总量",
+      "unit": "百万吨油当量",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第24章 · Total Primary Energy Supply",
+      "values": {
+        "2021": 23.1,
+        "2022": 23.9,
+        "2023": 24.2,
+        "2024": 24.4,
+        "2025": 24.2
+      },
+      "note": "优先使用后续年鉴中列出的修订数，2024年取2026版第38页比较列。",
+      "refs": {
+        "2021": {
+          "source": "c23",
+          "locator": "第24章 · Total Primary Energy Supply"
+        },
+        "2022": {
+          "source": "c24",
+          "locator": "第24章 · Total Primary Energy Supply"
+        },
+        "2023": {
+          "source": "c25",
+          "locator": "第24章 · Total Primary Energy Supply"
+        },
+        "2024": {
+          "source": "c26",
+          "locator": "第24章 · Total Primary Energy Supply"
+        }
+      }
+    },
+    {
+      "domain": 7,
+      "name": "终端能源消费量",
+      "unit": "百万吨油当量",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第24章 · Final Consumption of Energy",
+      "values": {
+        "2021": 15.1,
+        "2022": 15.7,
+        "2023": 15.7,
+        "2024": 16,
+        "2025": 15.6
+      },
+      "note": "采用终端用户的消费口径，不含中间转换。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第24章 · Final Consumption of Energy"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第24章 · Final Consumption of Energy"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第24章 · Final Consumption of Energy"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第24章 · Final Consumption of Energy"
+        }
+      }
+    },
+    {
+      "domain": 7,
+      "name": "终端用电量",
+      "unit": "十亿千瓦时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第24章 · Final consumption of electricity",
+      "values": {
+        "2021": 61.6,
+        "2022": 64.5,
+        "2023": 64.5,
+        "2024": 66.9,
+        "2025": 67.1
+      },
+      "note": "采用终端用户的消费口径，不含中间转换。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第24章 · Final consumption of electricity"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第24章 · Final consumption of electricity"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第24章 · Final consumption of electricity"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第24章 · Final consumption of electricity"
+        }
+      }
+    },
+    {
+      "domain": 7,
+      "name": "发电投入中天然气占比",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第24章 · Natural gas",
+      "values": {
+        "2021": 66.3,
+        "2022": 67.1,
+        "2023": 70.4,
+        "2024": 72.9,
+        "2025": 77.9
+      },
+      "note": "按发电投入的能量折算，占比与上网电量构成不同。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第24章 · Natural gas"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第24章 · Natural gas"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第24章 · Natural gas"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第24章 · Natural gas"
+        }
+      }
+    },
+    {
+      "domain": 7,
+      "name": "发电投入中煤炭占比",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第24章 · Coal",
+      "values": {
+        "2021": 28.3,
+        "2022": 27,
+        "2023": 22.2,
+        "2024": 18.8,
+        "2025": 13
+      },
+      "note": "按发电投入的能量折算，占比与上网电量构成不同。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第24章 · Coal"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第24章 · Coal"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第24章 · Coal"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第24章 · Coal"
+        }
+      }
+    },
+    {
+      "domain": 7,
+      "name": "发电投入中可再生能源占比",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第24章 · Renewable energy",
+      "values": {
+        "2021": 4.7,
+        "2022": 5.1,
+        "2023": 6.6,
+        "2024": 7.5,
+        "2025": 8.3
+      },
+      "note": "按发电投入的能量折算，占比与上网电量构成不同。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第24章 · Renewable energy"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第24章 · Renewable energy"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第24章 · Renewable energy"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第24章 · Renewable energy"
+        }
+      }
+    },
+    {
+      "domain": 7,
+      "name": "电力与水务业企业部门实际增加值增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.10 · b_10_e.xlsx · F列 · 2021至2025年度行 · Domestic Business Sector Product",
+      "values": {
+        "2021": 3.31,
+        "2022": -3.33,
+        "2023": 1.02,
+        "2024": 2.64,
+        "2025": 3.65
+      },
+      "note": "年报企业部门按行业划分的实际产出，比上年变动。"
+    },
+    {
+      "domain": 8,
+      "name": "工业企业部门实际增加值增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.10 · b_10_e.xlsx · B列 · 2021至2025年度行 · Domestic Business Sector Product",
+      "values": {
+        "2021": 8.7,
+        "2022": 1.69,
+        "2023": 1.34,
+        "2024": 2.21,
+        "2025": 7.66
+      },
+      "note": "年报企业部门按行业划分的实际产出，比上年变动。"
+    },
+    {
+      "domain": 8,
+      "name": "工业生产（不含钻石）生产指数同比增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.19 · b_19_e.xlsx · X列 · 2021至2025年度行 · Manufacturing Production Index · B+C",
+      "values": {
+        "2021": 5.85,
+        "2022": 14.98,
+        "2023": 1.33,
+        "2024": -0.56,
+        "2025": 8.32
+      },
+      "note": "原表采用2011年行业分类。B+C合计含采矿和制造，不含钻石，行业指数不能等权相加。"
+    },
+    {
+      "domain": 8,
+      "name": "食品饮料及烟草制造生产指数同比增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.19 · b_19_e.xlsx · C列 · 2021至2025年度行 · Manufacturing Production Index · 10–12",
+      "values": {
+        "2021": 3.77,
+        "2022": 3.52,
+        "2023": -0.32,
+        "2024": -1.32,
+        "2025": 3.27
+      },
+      "note": "原表采用2011年行业分类。B+C合计含采矿和制造，不含钻石，行业指数不能等权相加。"
+    },
+    {
+      "domain": 8,
+      "name": "纺织服装与皮革制造生产指数同比增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.19 · b_19_e.xlsx · D列 · 2021至2025年度行 · Manufacturing Production Index · 13–15",
+      "values": {
+        "2021": 10.14,
+        "2022": 2.71,
+        "2023": -7.43,
+        "2024": 10.83,
+        "2025": -4.11
+      },
+      "note": "原表采用2011年行业分类。B+C合计含采矿和制造，不含钻石，行业指数不能等权相加。"
+    },
+    {
+      "domain": 8,
+      "name": "纸及纸制品制造生产指数同比增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.19 · b_19_e.xlsx · H列 · 2021至2025年度行 · Manufacturing Production Index · 17",
+      "values": {
+        "2021": 4.36,
+        "2022": 0.72,
+        "2023": -2.11,
+        "2024": 0.07,
+        "2025": -1.28
+      },
+      "note": "原表采用2011年行业分类。B+C合计含采矿和制造，不含钻石，行业指数不能等权相加。"
+    },
+    {
+      "domain": 8,
+      "name": "化学和石油产品制造生产指数同比增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.19 · b_19_e.xlsx · K列 · 2021至2025年度行 · Manufacturing Production Index · 19–21",
+      "values": {
+        "2021": -9.91,
+        "2022": 11.82,
+        "2023": -5.07,
+        "2024": 9.81,
+        "2025": -11.73
+      },
+      "note": "原表采用2011年行业分类。B+C合计含采矿和制造，不含钻石，行业指数不能等权相加。"
+    },
+    {
+      "domain": 8,
+      "name": "塑料与橡胶制品制造生产指数同比增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.19 · b_19_e.xlsx · L列 · 2021至2025年度行 · Manufacturing Production Index · 22",
+      "values": {
+        "2021": 1.67,
+        "2022": -0.37,
+        "2023": -3.99,
+        "2024": 3.92,
+        "2025": -2.42
+      },
+      "note": "原表采用2011年行业分类。B+C合计含采矿和制造，不含钻石，行业指数不能等权相加。"
+    },
+    {
+      "domain": 8,
+      "name": "电子元件及设备制造生产指数同比增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.19 · b_19_e.xlsx · Q列 · 2021至2025年度行 · Manufacturing Production Index · 261,265–267",
+      "values": {
+        "2021": 7.85,
+        "2022": 11.16,
+        "2023": -4.88,
+        "2024": -13.91,
+        "2025": 6.69
+      },
+      "note": "原表采用2011年行业分类。B+C合计含采矿和制造，不含钻石，行业指数不能等权相加。"
+    },
+    {
+      "domain": 8,
+      "name": "通信设备制造生产指数同比增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.19 · b_19_e.xlsx · R列 · 2021至2025年度行 · Manufacturing Production Index · 263",
+      "values": {
+        "2021": 0.23,
+        "2022": 22.43,
+        "2023": 37.63,
+        "2024": 28.6,
+        "2025": 52.69
+      },
+      "note": "原表采用2011年行业分类。B+C合计含采矿和制造，不含钻石，行业指数不能等权相加。"
+    },
+    {
+      "domain": 8,
+      "name": "机械设备制造生产指数同比增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.19 · b_19_e.xlsx · T列 · 2021至2025年度行 · Manufacturing Production Index · 28",
+      "values": {
+        "2021": 9.41,
+        "2022": 7.89,
+        "2023": -6.18,
+        "2024": 3.13,
+        "2025": -0.76
+      },
+      "note": "原表采用2011年行业分类。B+C合计含采矿和制造，不含钻石，行业指数不能等权相加。"
+    },
+    {
+      "domain": 8,
+      "name": "运输工具制造生产指数同比增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.19 · b_19_e.xlsx · U列 · 2021至2025年度行 · Manufacturing Production Index · 29–30",
+      "values": {
+        "2021": 1.48,
+        "2022": 7.53,
+        "2023": 10.03,
+        "2024": 1.88,
+        "2025": 5.61
+      },
+      "note": "原表采用2011年行业分类。B+C合计含采矿和制造，不含钻石，行业指数不能等权相加。"
+    },
+    {
+      "domain": 9,
+      "name": "农业总产出价值",
+      "unit": "十亿新谢克尔",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第21章 · Agricultural Output Value",
+      "values": {
+        "2021": 32.2,
+        "2022": 34.9,
+        "2023": 37.7,
+        "2024": 37.9,
+        "2025": 39
+      },
+      "note": "当年价格。总投入含折旧，产出扣除此项所得与毛增加值不同。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第21章 · Agricultural Output Value"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第21章 · Agricultural Output Value"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第21章 · Agricultural Output Value"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第21章 · Agricultural Output Value"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "农业总投入价值（含折旧）",
+      "unit": "十亿新谢克尔",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第21章 · Agricultural Input Value",
+      "values": {
+        "2021": 19.4,
+        "2022": 22.1,
+        "2023": 22.2,
+        "2024": 22.8,
+        "2025": 22.3
+      },
+      "note": "当年价格。总投入含折旧，产出扣除此项所得与毛增加值不同。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第21章 · Agricultural Input Value"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第21章 · Agricultural Input Value"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第21章 · Agricultural Input Value"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第21章 · Agricultural Input Value"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "农业增加值",
+      "unit": "十亿新谢克尔",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第21章 · Gross Domestic Product",
+      "values": {
+        "2021": 15.3,
+        "2022": 15.1,
+        "2023": 17.9,
+        "2024": 17.6,
+        "2025": 19.3
+      },
+      "note": "当年价格。总投入含折旧，产出扣除此项所得与毛增加值不同。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第21章 · Gross Domestic Product"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第21章 · Gross Domestic Product"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第21章 · Gross Domestic Product"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第21章 · Gross Domestic Product"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "马铃薯产量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第21章 · Potatoes",
+      "values": {
+        "2021": 523,
+        "2022": 488,
+        "2023": 505,
+        "2024": 512,
+        "2025": 564
+      },
+      "note": "按各版年册主要农产品产量，肉鸡按吨数换算成千吨。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第21章 · Potatoes"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第21章 · Potatoes"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第21章 · Potatoes"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第21章 · Potatoes"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "番茄产量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第21章 · Tomatoes",
+      "values": {
+        "2021": 379,
+        "2022": 294,
+        "2023": 325,
+        "2024": 316,
+        "2025": 350
+      },
+      "note": "按各版年册主要农产品产量，肉鸡按吨数换算成千吨。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第21章 · Tomatoes"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第21章 · Tomatoes"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第21章 · Tomatoes"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第21章 · Tomatoes"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "牛油果产量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第21章 · Avocados",
+      "values": {
+        "2021": 165,
+        "2022": 190,
+        "2023": 177,
+        "2024": 247,
+        "2025": 270
+      },
+      "note": "按各版年册主要农产品产量，肉鸡按吨数换算成千吨。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第21章 · Avocados"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第21章 · Avocados"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第21章 · Avocados"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第21章 · Avocados"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "香蕉产量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第21章 · Bananas",
+      "values": {
+        "2021": 173,
+        "2022": 183,
+        "2023": 192,
+        "2024": 197,
+        "2025": 148
+      },
+      "note": "按各版年册主要农产品产量，肉鸡按吨数换算成千吨。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第21章 · Bananas"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第21章 · Bananas"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第21章 · Bananas"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第21章 · Bananas"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "肉鸡产量",
+      "unit": "千吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第21章 · Broilers",
+      "values": {
+        "2021": 541,
+        "2022": 553,
+        "2023": 581,
+        "2024": 600,
+        "2025": 630
+      },
+      "note": "按各版年册主要农产品产量，肉鸡按吨数换算成千吨。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第21章 · Broilers"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第21章 · Broilers"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第21章 · Broilers"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第21章 · Broilers"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "海水淡化量",
+      "unit": "百万立方米",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第23章 · Desalination of sea water",
+      "values": {
+        "2021": 533,
+        "2022": 540,
+        "2023": 587,
+        "2024": 560
+      },
+      "note": "2026版列的是2024年数据。不同处理阶段的统计边界可有差异，不依此计算污水回用率。",
+      "refs": {
+        "2021": {
+          "source": "c23",
+          "locator": "第23章 · Desalination of sea water"
+        },
+        "2022": {
+          "source": "c24",
+          "locator": "第23章 · Desalination of sea water"
+        },
+        "2023": {
+          "source": "c25",
+          "locator": "第23章 · Desalination of sea water"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "污水处理厂原污水量",
+      "unit": "百万立方米",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第23章 · Raw sewage in treatment plants",
+      "values": {
+        "2021": 570,
+        "2022": 589,
+        "2023": 594,
+        "2024": 620
+      },
+      "note": "2026版列的是2024年数据。不同处理阶段的统计边界可有差异，不依此计算污水回用率。",
+      "refs": {
+        "2021": {
+          "source": "c23",
+          "locator": "第23章 · Raw sewage in treatment plants"
+        },
+        "2022": {
+          "source": "c24",
+          "locator": "第23章 · Raw sewage in treatment plants"
+        },
+        "2023": {
+          "source": "c25",
+          "locator": "第23章 · Raw sewage in treatment plants"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "再生污水量",
+      "unit": "百万立方米",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第23章 · Reclaimed sewage (effluents)",
+      "values": {
+        "2021": 557,
+        "2022": 562,
+        "2023": 595,
+        "2024": 596
+      },
+      "note": "2026版列的是2024年数据。不同处理阶段的统计边界可有差异，不依此计算污水回用率。",
+      "refs": {
+        "2021": {
+          "source": "c23",
+          "locator": "第23章 · Reclaimed sewage (effluents)"
+        },
+        "2022": {
+          "source": "c24",
+          "locator": "第23章 · Reclaimed sewage (effluents)"
+        },
+        "2023": {
+          "source": "c25",
+          "locator": "第23章 · Reclaimed sewage (effluents)"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "name": "农业企业部门实际增加值增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.10 · b_10_e.xlsx · C列 · 2021至2025年度行 · Domestic Business Sector Product",
+      "values": {
+        "2021": 8.42,
+        "2022": 1.81,
+        "2023": 4.59,
+        "2024": -16.91,
+        "2025": 0.75
+      },
+      "note": "年报企业部门按行业划分的实际产出，比上年变动。"
+    },
+    {
+      "domain": 10,
+      "name": "新谢克尔兑美元报价变动率",
+      "unit": "%",
+      "period": "12月比上年12月",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第17行 M:Q · NIS/$ exchange rate · December / December",
+      "values": {
+        "2021": -3.56,
+        "2022": 10.2,
+        "2023": 6.36,
+        "2024": -1.45,
+        "2025": -11.13
+      },
+      "note": "每美元所需的新谢克尔数量，负值表示新谢克尔对美元升值。采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 10,
+      "name": "货物与服务出口额",
+      "unit": "十亿美元",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第26行 M:Q · Goods and services exports",
+      "values": {
+        "2021": 135.83,
+        "2022": 159.6,
+        "2023": 151.92,
+        "2024": 151.63,
+        "2025": 166.29
+      },
+      "note": "当年价格。采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 10,
+      "name": "货物与服务进口额",
+      "unit": "十亿美元",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第27行 M:Q · Goods and services imports",
+      "values": {
+        "2021": 122.21,
+        "2022": 148.67,
+        "2023": 137.95,
+        "2024": 138.6,
+        "2025": 153.31
+      },
+      "note": "当年价格。采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 10,
+      "name": "经常账户余额占国内生产总值比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第28行 M:Q · Current account",
+      "values": {
+        "2021": 3.08,
+        "2022": 2.74,
+        "2023": 3.15,
+        "2024": 2.92,
+        "2025": 1.46
+      },
+      "note": "采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 10,
+      "name": "货物与服务实际进口增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.1 · b_1_e.xlsx · E列 · 2021至2025年度行 · Sources and Uses · volume change",
+      "values": {
+        "2021": 19.64,
+        "2022": 11.7,
+        "2023": -7.4,
+        "2024": -0.7,
+        "2025": 8.17
+      },
+      "note": "按可比价格计算年度增速。"
+    },
+    {
+      "domain": 10,
+      "name": "运输与通信业企业部门实际增加值增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.10 · b_10_e.xlsx · D列 · 2021至2025年度行 · Domestic Business Sector Product",
+      "values": {
+        "2021": 13.89,
+        "2022": 12.23,
+        "2023": 2.18,
+        "2024": -4.95,
+        "2025": 3.89
+      },
+      "note": "年报企业部门按行业划分的实际产出，比上年变动。"
+    },
+    {
+      "domain": 11,
+      "name": "名义国内生产总值",
+      "unit": "十亿新谢克尔",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第7行 M:Q · Nominal GDP",
+      "values": {
+        "2021": 1581.94,
+        "2022": 1764.33,
+        "2023": 1882.81,
+        "2024": 2006.3,
+        "2025": 2108.34
+      },
+      "note": "采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 11,
+      "name": "实际国内生产总值增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第8行 M:Q · Real GDP growth",
+      "values": {
+        "2021": 9.34,
+        "2022": 6.36,
+        "2023": 2.06,
+        "2024": 0.95,
+        "2025": 2.93
+      },
+      "note": "采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 11,
+      "name": "名义人均国内生产总值",
+      "unit": "千新谢克尔",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第9行 M:Q · Per capita GDP",
+      "values": {
+        "2021": 166.89,
+        "2022": 182.74,
+        "2023": 191.24,
+        "2024": 201.2,
+        "2025": 208.61
+      },
+      "note": "采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 11,
+      "name": "居民消费价格年末同比增幅",
+      "unit": "%",
+      "period": "12月比上年12月",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第16行 M:Q · Inflation rate · December / December",
+      "values": {
+        "2021": 2.8,
+        "2022": 5.26,
+        "2023": 2.96,
+        "2024": 3.24,
+        "2025": 2.64
+      },
+      "note": "采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 11,
+      "name": "以色列银行年均利率",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第19行 M:Q · Bank of Israel interest rate",
+      "values": {
+        "2021": 0.1,
+        "2022": 1.25,
+        "2023": 4.5,
+        "2024": 4.5,
+        "2025": 4.48
+      },
+      "note": "采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 11,
+      "name": "公共支出占国内生产总值比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第22行 M:Q · Public expenditure",
+      "values": {
+        "2021": 42.08,
+        "2022": 39.23,
+        "2023": 41.59,
+        "2024": 44.83,
+        "2025": 45.04
+      },
+      "note": "采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 11,
+      "name": "税收占国内生产总值比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第23行 M:Q · Tax revenues",
+      "values": {
+        "2021": 32.21,
+        "2022": 32.6,
+        "2023": 29.37,
+        "2024": 30.43,
+        "2025": 32.92
+      },
+      "note": "采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 11,
+      "name": "广义政府财政余额占国内生产总值比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第24行 M:Q · Total deficit (−)",
+      "values": {
+        "2021": -5.14,
+        "2022": -1.8,
+        "2023": -7.08,
+        "2024": -8.99,
+        "2025": -6.54
+      },
+      "note": "正数为盈余，负数为赤字。采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 11,
+      "name": "公共债务总额占国内生产总值比重",
+      "unit": "%",
+      "period": "年末",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第25行 M:Q · Gross public debt",
+      "values": {
+        "2021": 67.81,
+        "2022": 60.47,
+        "2023": 61.32,
+        "2024": 67.61,
+        "2025": 68.46
+      },
+      "note": "采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 11,
+      "name": "公共消费实际增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.1 · b_1_e.xlsx · I列 · 2021至2025年度行 · Sources and Uses · volume change",
+      "values": {
+        "2021": 5.32,
+        "2022": 0.3,
+        "2023": 8.14,
+        "2024": 11.82,
+        "2025": 1.68
+      },
+      "note": "按可比价格计算年度增速。"
+    },
+    {
+      "domain": 11,
+      "name": "国内总投资实际增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.1 · b_1_e.xlsx · K列 · 2021至2025年度行 · Sources and Uses · volume change",
+      "values": {
+        "2021": 13.19,
+        "2022": 11.77,
+        "2023": -4.17,
+        "2024": -8.92,
+        "2025": 7.38
+      },
+      "note": "按可比价格计算年度增速。"
+    },
+    {
+      "domain": 11,
+      "name": "广义政府总收入占国内生产总值比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi6",
+      "locator": "表 6.A.1 (2) · f_1b_e.xlsx · B列 · 2021至2025年度行 · General Government Receipts",
+      "values": {
+        "2021": 36.94,
+        "2022": 37.43,
+        "2023": 34.51,
+        "2024": 35.84,
+        "2025": 38.5
+      },
+      "note": "政府部门收入统计。跨境转移收入与本国对外发展援助分列。"
+    },
+    {
+      "domain": 11,
+      "name": "广义政府投资占国内生产总值比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi6",
+      "locator": "表 6.A.2 (2) · f_2b_e.xlsx · I列 · 2021至2025年度行 · General Government Expenditure",
+      "values": {
+        "2021": 2.17,
+        "2022": 2.2,
+        "2023": 2.47,
+        "2024": 2.46,
+        "2025": 2.8
+      },
+      "note": "广义政府国内支出，按当年价格占比计算。"
+    },
+    {
+      "domain": 11,
+      "name": "政府国内名义利息支付占国内生产总值比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi6",
+      "locator": "表 6.A.2 (2) · f_2b_e.xlsx · M列 · 2021至2025年度行 · General Government Expenditure",
+      "values": {
+        "2021": 2.45,
+        "2022": 3.07,
+        "2023": 2.52,
+        "2024": 2.68,
+        "2025": 3.23
+      },
+      "note": "广义政府国内支出，按当年价格占比计算。"
+    },
+    {
+      "domain": 11,
+      "name": "政府国内直接补贴占国内生产总值比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi6",
+      "locator": "表 6.A.2 (2) · f_2b_e.xlsx · N列 · 2021至2025年度行 · General Government Expenditure",
+      "values": {
+        "2021": 2.96,
+        "2022": 0.99,
+        "2023": 1.09,
+        "2024": 1.13,
+        "2025": 1.1
+      },
+      "note": "广义政府国内支出，按当年价格占比计算。"
+    },
+    {
+      "domain": 11,
+      "name": "实际国内生产总值增速（CBS九月版）",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年册公布值",
+      "source": "c26",
+      "locator": "第23页 GDP",
+      "values": {
+        "2025": 3.5
+      },
+      "note": "单列统计局2026年9月年册的2025年数值，与央行3月版保留可识别的版本差异。"
+    },
+    {
+      "domain": 11,
+      "name": "名义国内生产总值（CBS九月版）",
+      "unit": "十亿新谢克尔",
+      "period": "自然年",
+      "kind": "年册公布值",
+      "source": "c26",
+      "locator": "第23页 GDP",
+      "values": {
+        "2025": 2128.3
+      },
+      "note": "单列统计局2026年9月年册的2025年数值，与央行3月版保留可识别的版本差异。"
+    },
+    {
+      "domain": 11,
+      "name": "广义政府财政余额占国内生产总值比重（CBS九月版）",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年册公布值",
+      "source": "c26",
+      "locator": "第40页 · 政府部门赤字取负号",
+      "values": {
+        "2025": -5.1
+      },
+      "note": "单列统计局2026年9月年册的2025年数值，与央行3月版保留可识别的版本差异。"
+    },
+    {
+      "domain": 11,
+      "name": "广义政府总收入占国内生产总值比重（CBS九月版）",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年册公布值",
+      "source": "c26",
+      "locator": "第39页 · 政府部门收入",
+      "values": {
+        "2025": 38.7
+      },
+      "note": "单列统计局2026年9月年册的2025年数值，与央行3月版保留可识别的版本差异。"
+    },
+    {
+      "domain": 11,
+      "name": "广义政府总支出占国内生产总值比重（CBS九月版）",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年册公布值",
+      "source": "c26",
+      "locator": "第39页 · 政府部门支出",
+      "values": {
+        "2025": 43.9
+      },
+      "note": "单列统计局2026年9月年册的2025年数值，与央行3月版保留可识别的版本差异。"
+    },
+    {
+      "domain": 12,
+      "name": "全国研发支出占国内生产总值比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "rd",
+      "locator": "第2页表א · תוצר מקומי גולמי",
+      "values": {
+        "2021": 6.4,
+        "2022": 6.8,
+        "2023": 7.1,
+        "2024": 7,
+        "2025": 6.6
+      },
+      "note": "使用2026年11月发布的最新修订组，政府部委含高等教育规划及预算委员会。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "全国研发支出实际增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "rd",
+      "locator": "第2页表א · שינוי שנתי במחירים קבועים",
+      "values": {
+        "2021": 11.9,
+        "2022": 11.5,
+        "2023": 2.8,
+        "2024": -2.4,
+        "2025": -3.3
+      },
+      "note": "使用2026年11月发布的最新修订组，政府部委含高等教育规划及预算委员会。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "政府部委研发支出",
+      "unit": "百万新谢克尔",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "rd",
+      "locator": "第5页表ב · 总额",
+      "values": {
+        "2021": 8818.5,
+        "2022": 9395.4,
+        "2023": 9868.6,
+        "2024": 10290.2,
+        "2025": 9848.6
+      },
+      "note": "使用2026年11月发布的最新修订组，政府部委含高等教育规划及预算委员会。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "部委研发支出中工业技术推广占比",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "rd",
+      "locator": "第5页表ב · קידום טכנולוגיה תעשייתית",
+      "values": {
+        "2021": 30.4,
+        "2022": 32.6,
+        "2023": 32.1,
+        "2024": 32.4,
+        "2025": 28
+      },
+      "note": "使用2026年11月发布的最新修订组，政府部委含高等教育规划及预算委员会。",
+      "refs": {
+        "2025": {
+          "kind": "初步估计"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "name": "20岁及以上人口互联网使用率",
+      "unit": "%",
+      "period": "调查年度",
+      "kind": "抽样估计",
+      "source": "c26",
+      "locator": "第29页 · ICT 使用情况",
+      "values": {
+        "2021": 90.3,
+        "2022": 91.9,
+        "2023": 87,
+        "2024": 88.2,
+        "2025": 89.1
+      },
+      "note": "社会调查自报。后期明确按访谈前3个月衡量，跨年度比较需考虑问卷和抽样变化。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第17章 · Use of ICT"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第17章 · Use of ICT"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第17章 · Use of ICT"
+        },
+        "2024": {
+          "source": "it",
+          "locator": "第30页 · 88.2%"
+        }
+      }
+    },
+    {
+      "domain": 13,
+      "name": "全国国防净消费占国内生产总值比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi6",
+      "locator": "表 6.A.10 · f_10_e.xlsx · I列 · 2021至2025年度行 · Total defense consumption (net)",
+      "values": {
+        "2021": 4.57,
+        "2022": 4.15,
+        "2023": 5.42,
+        "2024": 7.74,
+        "2025": 7.37
+      },
+      "note": "全国国民账户年度净消费指标，按当年价格计算。与预算授权、拨款及全部国防支出范围不同。"
+    },
+    {
+      "domain": 14,
+      "name": "失业率",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第10行 M:Q · Unemployment rate",
+      "values": {
+        "2021": 5,
+        "2022": 3.8,
+        "2023": 3.4,
+        "2024": 3,
+        "2025": 3
+      },
+      "note": "常规失业率，年度平均与事件期的广义失业率口径不同。采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 14,
+      "name": "每个雇员岗位月均名义工资",
+      "unit": "新谢克尔",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第11行 M:Q · Nominal wage per employee post",
+      "values": {
+        "2021": 11445.47,
+        "2022": 11764.7,
+        "2023": 12503.32,
+        "2024": 13211.37,
+        "2025": 13624.54
+      },
+      "note": "采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 14,
+      "name": "以色列雇员岗位实际工资增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第12行 M:Q · Real wage per employee post held by Israeli worker",
+      "values": {
+        "2021": 0.72,
+        "2022": -1.66,
+        "2023": 1.87,
+        "2024": 1.48,
+        "2025": 0.4
+      },
+      "note": "采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 14,
+      "name": "25至64岁人口就业率",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi1",
+      "locator": "表 1.A.1 · 第15行 M:Q · Employment rate, ages 25–64",
+      "values": {
+        "2021": 75.71,
+        "2022": 78.58,
+        "2023": 78.91,
+        "2024": 78.42,
+        "2025": 78.8
+      },
+      "note": "采用以色列银行2025年报同版时间序列，后续国民账户修订可能改变历史值。"
+    },
+    {
+      "domain": 14,
+      "name": "私人消费实际增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.1 · b_1_e.xlsx · H列 · 2021至2025年度行 · Sources and Uses · volume change",
+      "values": {
+        "2021": 11.12,
+        "2022": 7.27,
+        "2023": -0.62,
+        "2024": 3.86,
+        "2025": 2.58
+      },
+      "note": "按可比价格计算年度增速。"
+    },
+    {
+      "domain": 14,
+      "name": "建筑业企业部门实际增加值增速",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi2",
+      "locator": "表 2.A.10 · b_10_e.xlsx · E列 · 2021至2025年度行 · Domestic Business Sector Product",
+      "values": {
+        "2021": 9.99,
+        "2022": 8.15,
+        "2023": -6.84,
+        "2024": -12.43,
+        "2025": 10.37
+      },
+      "note": "年报企业部门按行业划分的实际产出，比上年变动。"
+    },
+    {
+      "domain": 14,
+      "name": "失业总人数",
+      "unit": "千人",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi5",
+      "locator": "表 5.A.9 · e_9_e.xlsx · B列 · 2021至2025年度行 · Number of unemployed",
+      "values": {
+        "2021": 206.3,
+        "2022": 163.4,
+        "2023": 153.2,
+        "2024": 134,
+        "2025": 134.3
+      },
+      "note": "劳动力调查的年度口径，数据分项有舍入。"
+    },
+    {
+      "domain": 14,
+      "name": "男性失业人数",
+      "unit": "千人",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi5",
+      "locator": "表 5.A.9 · e_9_e.xlsx · C列 · 2021至2025年度行 · Number of unemployed",
+      "values": {
+        "2021": 108.4,
+        "2022": 86.4,
+        "2023": 83.1,
+        "2024": 72.2,
+        "2025": 71.2
+      },
+      "note": "劳动力调查的年度口径，数据分项有舍入。"
+    },
+    {
+      "domain": 14,
+      "name": "女性失业人数",
+      "unit": "千人",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi5",
+      "locator": "表 5.A.9 · e_9_e.xlsx · D列 · 2021至2025年度行 · Number of unemployed",
+      "values": {
+        "2021": 97.9,
+        "2022": 77,
+        "2023": 70.1,
+        "2024": 61.8,
+        "2025": 63.1
+      },
+      "note": "劳动力调查的年度口径，数据分项有舍入。"
+    },
+    {
+      "domain": 14,
+      "name": "政府国内转移支付占国内生产总值比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi6",
+      "locator": "表 6.A.2 (2) · f_2b_e.xlsx · L列 · 2021至2025年度行 · General Government Expenditure",
+      "values": {
+        "2021": 9.99,
+        "2022": 9.68,
+        "2023": 10.57,
+        "2024": 10.96,
+        "2025": 10.62
+      },
+      "note": "广义政府国内支出，按当年价格占比计算。"
+    },
+    {
+      "domain": 14,
+      "name": "公共民用消费占国内生产总值比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi6",
+      "locator": "表 6.A.10 · f_10_e.xlsx · B列 · 2021至2025年度行 · Public civilian consumption",
+      "values": {
+        "2021": 17.62,
+        "2022": 16.81,
+        "2023": 17.17,
+        "2024": 17.47,
+        "2025": 17.6
+      },
+      "note": "民用公共消费的当年价格占比。"
+    },
+    {
+      "domain": 14,
+      "name": "民用公共服务就业占民用就业比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi6",
+      "locator": "表 6.A.10 · f_10_e.xlsx · E列 · 2021至2025年度行 · Employment in civilian public services",
+      "values": {
+        "2021": 37.59,
+        "2022": 36.74,
+        "2023": 36.94,
+        "2024": 37.85,
+        "2025": 38.48
+      },
+      "note": "分母为总民用就业。"
+    },
+    {
+      "domain": 14,
+      "name": "旅游酒店总住宿量",
+      "unit": "百万人夜",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第18章 · Person-nights",
+      "values": {
+        "2021": 15.5,
+        "2022": 23.1,
+        "2023": 26.1,
+        "2024": 22.5,
+        "2025": 21
+      },
+      "note": "2023年10月起含疏散居民住宿及其相关付款，旅游酒店数据同时反映接待安置需求。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第18章 · Person-nights"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第18章 · Person-nights"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第18章 · Person-nights"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第18章 · Person-nights"
+        }
+      }
+    },
+    {
+      "domain": 14,
+      "name": "旅游酒店客房入住率",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第18章 · Room occupancy",
+      "values": {
+        "2021": 39.2,
+        "2022": 60.1,
+        "2023": 63.8,
+        "2024": 60.1,
+        "2025": 53
+      },
+      "note": "2023年10月起含疏散居民住宿及其相关付款，旅游酒店数据同时反映接待安置需求。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第18章 · Room occupancy"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第18章 · Room occupancy"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第18章 · Room occupancy"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第18章 · Room occupancy"
+        }
+      }
+    },
+    {
+      "domain": 14,
+      "name": "旅游酒店营业收入",
+      "unit": "十亿新谢克尔",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第18章 · Revenue",
+      "values": {
+        "2021": 8.1,
+        "2022": 13.2,
+        "2023": 14.2,
+        "2024": 13.5,
+        "2025": 13.7
+      },
+      "note": "2023年10月起含疏散居民住宿及其相关付款，旅游酒店数据同时反映接待安置需求。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第18章 · Revenue"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第18章 · Revenue"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第18章 · Revenue"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第18章 · Revenue"
+        }
+      }
+    },
+    {
+      "domain": 14,
+      "name": "旅游酒店安置疏散居民住宿量",
+      "unit": "千人夜",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第30页 · לינות של מפונים",
+      "values": {
+        "2023": 4700,
+        "2024": 7500,
+        "2025": 731
+      },
+      "note": "2023年10月起列入旅游酒店资料。人夜数不等于疏散人数。",
+      "refs": {
+        "2023": {
+          "source": "c24",
+          "locator": "第18章 · Person-nights of evacuated residents"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第18章 · Nights of residents evacuated"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "广义政府外部收入占国内生产总值比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi6",
+      "locator": "表 6.A.1 (2) · f_1b_e.xlsx · J列 · 2021至2025年度行 · General Government Receipts",
+      "values": {
+        "2021": 1.02,
+        "2022": 1.15,
+        "2023": 1.29,
+        "2024": 1.54,
+        "2025": 1.5
+      },
+      "note": "政府部门收入统计。跨境转移收入与本国对外发展援助分列。"
+    },
+    {
+      "domain": 15,
+      "name": "来自境外的政府间转移收入占国内生产总值比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "年报统计",
+      "source": "boi6",
+      "locator": "表 6.A.1 (2) · f_1b_e.xlsx · L列 · 2021至2025年度行 · General Government Receipts",
+      "values": {
+        "2021": 0.71,
+        "2022": 0.84,
+        "2023": 0.9,
+        "2024": 1.19,
+        "2025": 1.16
+      },
+      "note": "政府部门收入统计。跨境转移收入与本国对外发展援助分列。"
+    },
+    {
+      "domain": 15,
+      "name": "入境游客及当日往返访客量",
+      "unit": "千人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第18章 · Arrivals of tourists and day visitors",
+      "values": {
+        "2021": 402.3,
+        "2022": 2900,
+        "2023": 3200,
+        "2024": 974.4,
+        "2025": 1300
+      },
+      "note": "按出入境次数，部分年份原值以百万人次取整至一位小数。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第18章 · Arrivals of tourists and day visitors"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第18章 · Arrivals of tourists and day visitors"
+        },
+        "2023": {
+          "source": "c24",
+          "locator": "第18章 · Arrivals of tourists and day visitors"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第18章 · Arrivals of tourists and day visitors"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "本国居民出境量",
+      "unit": "百万人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "c26",
+      "locator": "第18章 · Departures of Israelis abroad",
+      "values": {
+        "2021": 3,
+        "2022": 8.4,
+        "2023": 9.1,
+        "2024": 7.1,
+        "2025": 9.4
+      },
+      "note": "按出入境次数，部分年份原值以百万人次取整至一位小数。",
+      "refs": {
+        "2021": {
+          "source": "c22",
+          "locator": "第18章 · Departures of Israelis abroad"
+        },
+        "2022": {
+          "source": "c23",
+          "locator": "第18章 · Departures of Israelis abroad"
+        },
+        "2023": {
+          "source": "c25",
+          "locator": "第18章 · Departures of Israelis abroad"
+        },
+        "2024": {
+          "source": "c25",
+          "locator": "第18章 · Departures of Israelis abroad"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "对外官方发展援助总额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "oda",
+      "locator": "第1表 · Total ODA",
+      "values": {
+        "2021": 408.9,
+        "2022": 521,
+        "2023": 464.8,
+        "2024": 316.9,
+        "2025": 355.2
+      },
+      "note": "按以色列统计局官方口径，金额为当年价格，双边与多边合计有舍入差。2025年与OECD初值有差异。",
+      "refs": {
+        "2025": {
+          "source": "c26",
+          "locator": "第40页 · סיוע רשמי לפיתוח (ODA)",
+          "kind": "年册公布值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "双边官方发展援助",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "oda",
+      "locator": "第1表 · Bilateral",
+      "values": {
+        "2021": 319,
+        "2022": 473.9,
+        "2023": 422.2,
+        "2024": 283.4
+      },
+      "note": "以色列统计局按援助渠道划分，金额为当年价格。"
+    },
+    {
+      "domain": 15,
+      "name": "多边官方发展援助",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "oda",
+      "locator": "第1表 · Multilateral",
+      "values": {
+        "2021": 90,
+        "2022": 47,
+        "2023": 42.6,
+        "2024": 33.5
+      },
+      "note": "以色列统计局按援助渠道划分，金额为当年价格。"
+    },
+    {
+      "domain": 15,
+      "name": "官方发展援助占国民总收入比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "oda",
+      "locator": "第1表 · ODA / GNI",
+      "values": {
+        "2021": 0.084,
+        "2022": 0.1,
+        "2023": 0.092,
+        "2024": 0.059,
+        "2025": 0.06
+      },
+      "note": "按以色列统计局官方口径，金额为当年价格，双边与多边合计有舍入差。2025年与OECD初值有差异。",
+      "refs": {
+        "2025": {
+          "source": "c26",
+          "locator": "第40页 · סיוע רשמי לפיתוח (ODA)",
+          "kind": "年册公布值"
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "name": "旅游酒店承担临时安置",
+      "date": "2023年10月至2025年",
+      "text": "统计局自2023年10月起将酒店接待疏散居民的住宿和相关支付计入旅游酒店数据。该类住宿在2023年约470万人夜，2024年750万人夜，2025年约73.1万人夜。2025年客房入住率为53.0%，比2024年低7.1个百分点。",
+      "limit": "安置住宿与普通住宿的变化并不同步。统计没有按家庭追踪迁居、返家或独立租房。",
+      "sources": [
+        "c24",
+        "c25",
+        "c26"
+      ]
+    },
+    {
+      "name": "住房重新投入使用与就业恢复",
+      "date": "2025年1月至10月",
+      "text": "央行估计，年初至少有1.5万套住宅无法提供正常居住服务，到10月仍有约7,400套。年报另估算，受疏散影响地区的居民即使返家，劳动参与也未同步恢复，相比冲突前约少6,000名劳动者。",
+      "limit": "住房数字衡量有效住房存量，不能视为损毁住宅清单。就业差额为估计量，两个总量无法逐户对应。",
+      "sources": [
+        "report"
+      ]
+    },
+    {
+      "name": "短期停工与劳动市场恢复",
+      "date": "2025年5月至7月",
+      "text": "央行记录，2025年6月经济活动短期受阻，广义失业率升至9.2%。7月失业率、就业率和劳动参与率恢复至5月水平。信用卡支出也在不到一个月内超过冲击前的水平。",
+      "limit": "广义失业率涵盖的短期停工与常规年度失业率不同。支出恢复不能证明每个行业或家庭都已弥补损失。",
+      "sources": [
+        "report"
+      ]
+    }
+  ]
+}

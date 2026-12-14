@@ -1,0 +1,326 @@
+[
+  {
+    "id": "g21",
+    "org": "阿联酋财政部",
+    "title": "United Arab Emirates Government Finance Statistics (GFS) · 2021",
+    "released": "2022-10-25 文件版",
+    "url": "https://mof.gov.ae/wp-content/uploads/2022/10/GFS_Open-Data_English-2021_v4-2.pdf",
+    "sha256": "5392521780c8081fdbfd82684d7c6fb98b05236f4abc06958c39771703413ff4",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "g22",
+    "org": "阿联酋财政部",
+    "title": "United Arab Emirates Government Finance Statistics (GFS) · 2022",
+    "released": "2023-10-03 文件版",
+    "url": "https://mof.gov.ae/wp-content/uploads/2023/10/UAE_GFS-_2022-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-V1-english.pdf",
+    "sha256": "aff110903e690177df8640e257cf2d24247854d44f7cf81d528878a659dea7de",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "g23",
+    "org": "阿联酋财政部",
+    "title": "United Arab Emirates Government Finance Statistics (GFS) · 2023",
+    "released": "2024-12-04 文件版",
+    "url": "https://mof.gov.ae/wp-content/uploads/2024/12/GFS-2023-updated-Nov-English.pdf",
+    "sha256": "3228ae1ff8577c63f000f8b99ee73f36e2ed403957c8cb426dfe0b204d769267",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "g24",
+    "org": "阿联酋财政部",
+    "title": "United Arab Emirates Government Finance Statistics (GFS) · 2024",
+    "released": "2026-04-07 文件版",
+    "url": "https://mof.gov.ae/wp-content/uploads/2026/04/GFS-Data-2024-English-07.04.2026.xlsx",
+    "sha256": "3849fb191ad2a5f72065b648fc3f74bf46b1b79fe473a658739a1e88506672cd",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "g25",
+    "org": "阿联酋财政部",
+    "title": "United Arab Emirates Government Finance Statistics (GFS) · 2025",
+    "released": "2026-07-14 文件版",
+    "url": "https://mof.gov.ae/wp-content/uploads/2026/07/GFS-Data-2025-English-14.07.2026.xlsx",
+    "sha256": "867c605fafc13fb94920bca6ffeb8dff5252c978e803fb0df7e725f32b42cb70",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "g26",
+    "org": "阿联酋财政部",
+    "title": "United Arab Emirates Government Finance Statistics (GFS) · 2026",
+    "released": "2026-11-18 文件版",
+    "url": "https://mof.gov.ae/wp-content/uploads/2026/11/GFS-Data-2026-English-18.11.2026.xlsx",
+    "sha256": "e36391e9735595f7ad3ab6e43efc9de04ad8ee5e8b866698a771a4b17d563971",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "a21",
+    "org": "阿联酋财政部",
+    "title": "المجلد الإحصائي · 2021 · 联邦预算统计卷",
+    "released": "2024-09-03 归档版",
+    "url": "https://mof.gov.ae/wp-content/uploads/2024/09/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF-%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A-2021.pdf",
+    "sha256": "2c953ecce701dca1176f1bc440d8fca9a34052960b893a069626d3f30a7591e1",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "a22",
+    "org": "阿联酋财政部",
+    "title": "المجلد الإحصائي · 2022 · 联邦预算统计卷",
+    "released": "2024-09-03 归档版",
+    "url": "https://mof.gov.ae/wp-content/uploads/2024/09/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF-%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A-2022.pdf",
+    "sha256": "e7e470e7a13f5d2c97fac711226e79bc13117afd2209d9d97d72cc39c61baa3a",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "a23",
+    "org": "阿联酋财政部",
+    "title": "المجلد الإحصائي · 2023 · 联邦预算统计卷",
+    "released": "2024-09-03 归档版",
+    "url": "https://mof.gov.ae/wp-content/uploads/2024/09/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF-%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A-2023.pdf",
+    "sha256": "983542a0d25da920f16ddab30ec57280cb170dfbcd714d4cf4a90e180c5f4ec0",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "a24",
+    "org": "阿联酋财政部",
+    "title": "المجلد الإحصائي · 2024 · 联邦预算统计卷",
+    "released": "2024-09-03 归档版",
+    "url": "https://mof.gov.ae/wp-content/uploads/2024/09/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF-%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A-2024.pdf",
+    "sha256": "0a0579fb2feb6daf0ad31f5b7046f3fc472c17d4227bc6498f55c16c138b5b14",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "f26",
+    "org": "阿联酋财政部",
+    "title": "UAE Federal Budget Yearbook 2026",
+    "released": "2026-03-05 文件版",
+    "url": "https://mof.gov.ae/wp-content/uploads/2026/03/Annual-Budget-Report-2026-en.pdf",
+    "sha256": "5026d0bd5d75142779b297192e4be181c6f82a047e611266dfad0ff6ace6d990",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "cred",
+    "org": "阿联酋中央银行",
+    "title": "Monthly Statistical Bulletin · December 2024",
+    "released": "2025-04-10 文件版",
+    "url": "https://www.centralbank.ae/media/j4ijc3yj/statistical-bulletin-december-2024.pdf",
+    "sha256": "6eecdfcb7ab4865fc97b74d2c6d6f5a30c305ba3aad25f9409f7e2c2df7ca04e",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "bullet",
+    "org": "阿联酋中央银行",
+    "title": "Monthly Statistical Bulletin · October 2026",
+    "released": "2026-12-10 文件版",
+    "url": "https://centralbank.ae/media/qwhnevvo/statistical-bulletin-october-2026.xlsx",
+    "sha256": "129085abac29853c407d985fce1aaf63a82f60988fe843ecf5d29a3f0ff8c37e",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "bank",
+    "org": "阿联酋中央银行",
+    "title": "Monthly Banking Operations Statistics · 2019 to October 2026",
+    "released": "2026-12-10 文件版",
+    "url": "https://centralbank.ae/media/23jhht1v/monthly-banking-operations-statistics-2019-2026-october-2026.xlsx",
+    "sha256": "4c2b1cdf2b8812a8e433294c6deafa3f7756d7ac3f8babd4572f54dda0a26a06",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "sound",
+    "org": "阿联酋中央银行",
+    "title": "Core Financial Soundness Indicators · September 2026",
+    "released": "2026-11-11 文件版",
+    "url": "https://centralbank.ae/media/yyooquf0/core-financial-soundness-indicators-september-2026.xlsx",
+    "sha256": "54a13d07a77f3eb5e2e76f57ef8be70b2bbbb464b26f55ece0a887686bdf40f5",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "review",
+    "org": "阿联酋中央银行",
+    "title": "Quarterly Economic Review · September 2026",
+    "released": "2026-09-29 文件版",
+    "url": "https://centralbank.ae/media/stzjwyce/qer_sep_2026.pdf",
+    "sha256": "be6a4fb2702f2a0b70a061bf5e6734aac382413ff4bb9a47182e9f8097360897",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "rail26",
+    "org": "联邦铁路 · 阿联酋通讯社",
+    "title": "Etihad Rail transports 1.8 million tonnes of sulphur, prepares for phased passenger launch in 2026",
+    "released": "2026-05-04",
+    "url": "https://www.wam.ae/en/article/c01kg9s-etihad-rail-transports-18-million-tonnes-sulphur",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "air",
+    "org": "阿联酋民航总局 · 阿联酋通讯社",
+    "title": "Passenger traffic sees 10% growth, reaching 147.8 million in 2024",
+    "released": "2025-02-06",
+    "url": "https://www.wam.ae/en/article/bi2e9rr-passenger-traffic-sees-10-growth-reaching-1478",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "gdp",
+    "org": "联邦竞争力与统计中心 · 阿联酋通讯社",
+    "title": "UAE economy reaches AED961.9 billion in H1 2026, with non-oil GDP growing by 1.8%",
+    "released": "2026-10-09",
+    "url": "https://www.wam.ae/en/article/c2nmxd8-uae-economy-reaches-aed9619-billion-2026-with",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "solar",
+    "org": "阿联酋能源与基础设施部 · 阿联酋通讯社",
+    "title": "UAE renewable energy capacity grows more than 63-fold in 10 years",
+    "released": "2026-08-31",
+    "url": "https://www.wam.ae/en/article/c20f0m4-uae-renewable-energy-capacity-grows-more-than",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "water",
+    "org": "阿联酋能源与基础设施部 · 阿联酋通讯社",
+    "title": "UAE builds sustainable water system to address scarcity",
+    "released": "2026-12-07",
+    "url": "https://www.wam.ae/en/article/17k9y79-uae-builds-sustainable-water-system-address",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "air25",
+    "org": "联邦竞争力与统计中心 · 阿联酋通讯社",
+    "title": "156.8 مليون مسافر عبر مطارات الدولة في 2025 بنمو 6.1%",
+    "released": "2026-07-10",
+    "url": "https://www.wam.ae/a/c15g9lz",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "ship",
+    "org": "阿联酋能源与基础设施部",
+    "title": "UAE advances as global maritime power through system of legislation, investments",
+    "released": "2025-06-23",
+    "url": "https://www.moei.gov.ae/en/media-center/news/23/6/2025/uae-advances-as-global-maritime-power-through-system-of-legislation-investments",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "oecd",
+    "org": "经济合作与发展组织",
+    "title": "Development Co-operation Profiles · United Arab Emirates",
+    "released": "2026 版",
+    "url": "https://www.oecd.org/en/publications/development-co-operation-profiles_04b376d7-en/united-arab-emirates_f39888ef-en.html",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "road",
+    "org": "Carinsurance.ae 研究团队据阿联酋内政部和 UAE.Stat 汇编",
+    "title": "UAE road accident statistics 2025 by emirate",
+    "released": "2026-11 版",
+    "url": "https://carinsurance.ae/research/uae-traffic-statistics/",
+    "sha256": null,
+    "terms": "仅摘录全国事实。汇编所列内政部开放数据适用 CC BY 4.0，保留出处与链接。汇编原文、地方表与版式不分发。"
+  },
+  {
+    "id": "rail",
+    "org": "阿联酋联邦铁路",
+    "title": "Board of Directors Reviews Developments of the National Rail Network and Passenger Train Project",
+    "released": "2026-01-28",
+    "url": "https://corporate.etihadrail.ae/en/newsroom/press/etihad-rail-board-of-directors-reviews-developments-of-the-national-rail-network-and-passenger-train-project",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "rail21",
+    "org": "阿联酋联邦铁路",
+    "title": "Mohammed bin Rashid and Mohamed bin Zayed launch UAE Rail Program",
+    "released": "2021-12-05",
+    "url": "https://corporate.etihadrail.ae/en/newsroom/press/mohammed-bin-rashid-and-mohamed-bin-zayed-launch-uae-rail-program",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "gcc",
+    "org": "海湾阿拉伯国家合作委员会统计中心",
+    "title": "GCC Annual Statistical Yearbook 2025",
+    "released": "2025 年版",
+    "url": "https://gccstat.org/images/gccstat/docman/publications/GCC_YEAR_BOOK_2025.pdf",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "unified",
+    "org": "联邦竞争力与统计中心",
+    "title": "Unified UAE Numbers",
+    "released": "2025-12 英文版",
+    "url": "https://fcsc.gov.ae/wp-content/uploads/2025/12/UAE-Unified-Numbers-En.pdf",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "flood",
+    "org": "阿联酋内阁 · 迪拜礼宾局",
+    "title": "Cabinet allocates AED2 billion to stand by UAE citizens with rain-damaged homes",
+    "released": "2024-04-24",
+    "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/cabinet-allocates-aed2-billion-to-stand-by-uae-citizens-with-rain-damaged-homes/",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "cb24",
+    "org": "阿联酋中央银行",
+    "title": "Annual Report 2024",
+    "released": "2025-06-25 修订版",
+    "url": "https://centralbank.ae/media/tagjsl1q/cbuae-annual-report_2024_a4_en_june-25-2025-revised.pdf",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "ins21",
+    "org": "阿联酋中央银行",
+    "title": "Annual Statistical Report for the Insurance Sector of the UAE · 2021",
+    "released": "2023-02-21 文件版",
+    "url": "https://centralbank.ae/media/bdbdxejw/annual-statistics-report-for-the-insurance-sector-2021_en.pdf",
+    "sha256": "e2e28bec5deb49a2109f778adc79154052255432597a0f58a1773e4b76686967",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "ins22",
+    "org": "阿联酋中央银行",
+    "title": "Annual Statistical Report for the Insurance Sector of the UAE · 2022",
+    "released": "2023-12-26 文件版",
+    "url": "https://www.centralbank.ae/media/attgz5m1/annual-statistics-report-for-the-insurance-sector-of-the-uae-2022-en.pdf",
+    "sha256": "fa0ffe3b01f7b9c9c14ab5ec755d97ea4ae2cbed007ee34c30a454da4bc4e00d",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "ins23",
+    "org": "阿联酋中央银行",
+    "title": "Annual Statistical Report for the Insurance Sector of the UAE · 2023",
+    "released": "2024-09-27 文件版",
+    "url": "https://centralbank.ae/media/setngptl/annual-statistical-report-for-the-insurance-sector-of-the-uae-2023-ar.pdf",
+    "sha256": "a319497b2785cd63352b4f39a7c662e5217ecef4dd6e10f58e023c054a641a5f",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "ins24",
+    "org": "阿联酋中央银行",
+    "title": "Annual Statistical Report for the Insurance Sector of the UAE · 2024",
+    "released": "2025-09-09 文件版",
+    "url": "https://centralbank.ae/media/jubnwh13/annual-statistical-report-for-the-insurance-sector-2024-en.pdf",
+    "sha256": "c29e60dfe2a3e7941a6fe8113b3c372f18f0276c410a815831eab8a145ffb64b",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "ins25",
+    "org": "阿联酋中央银行",
+    "title": "Annual Statistical Report for the Insurance Sector of the UAE · 2025",
+    "released": "2026-08-31 文件版",
+    "url": "https://www.centralbank.ae/media/xnrb1h5v/annual-statistical-report-for-the-insurance-sector-2025-en.pdf",
+    "sha256": "0d1e4a617e0d5c4faf607412c7e8d92efecbffb5a2f48ec415eb12faf8bc03cb",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  }
+]

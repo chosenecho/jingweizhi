@@ -1,0 +1,74 @@
+[
+  {
+    "id": "nag",
+    "org": "孟加拉国统计局 BBS · 孟加拉银行",
+    "title": "National Summary Data Page · National Accounts · NAG_2015-16",
+    "released": "2026-09-13 版，2025/26 财年初值",
+    "url": "https://www.bb.org.bd/econdata/nsdp/browsefile/nag_bgd.xlsx",
+    "sha256": "f3038c8cf91476625e2698a7f4c8accb52c887540f870ee82d578426c8bbbb0a",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "et",
+    "org": "孟加拉银行及各表署名机构",
+    "title": "Economic Trends · November 2026",
+    "released": "2026-11-26 版",
+    "url": "https://www.bb.org.bd/pub/monthly/econtrds/etnov26.xlsx",
+    "sha256": "f4d62d1e83e182c5177fb7facb991f56b3bf41c4b7fc1642b1fa23fb8db1532b",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "pock",
+    "org": "孟加拉国统计局 BBS 及各表署名机构",
+    "title": "Statistical Pocketbook Bangladesh 2025",
+    "released": "2026-06 · ISBN 978-984-475-376-1",
+    "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bbs/2026/5/7ae37666-1a95-4407-aaeb-abbf742236d1.pdf",
+    "sha256": "304f8c3c87f648a0113764d6af6d62d36cea558bc7c06f6b7a3ade4b3ffbcf74",
+    "terms": "版权页允许标明出处后使用和发布数据，禁止出于商业目的复制原书或其部分。本专题仅摘取统计事实，表号与原机构见各条。"
+  },
+  {
+    "id": "train",
+    "org": "孟加拉国铁路局 Bangladesh Railway",
+    "title": "Information Book 2024",
+    "released": "2024 年版，政府档案 2026 年上传",
+    "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-railway/2026/5/f526722f-5331-425f-b5a6-e13b91b509a3.pdf",
+    "sha256": "4d8f1dfff6208176884a59ddd25240fd5b8849e40655b5bc441d5985238e5949",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "fy25",
+    "org": "孟加拉国财政部财政司",
+    "title": "Annual Report on Fiscal Position · Fiscal Year 2024-2025",
+    "released": "2025-11 版",
+    "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2025/11/31c72698-c39a-4199-a5b0-de8419dcbea5.pdf",
+    "sha256": "e5df756aa497c569791900e90a184cd6c5abe1b0d11071b390c3d8a20beb40a3",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "early",
+    "org": "孟加拉国财政部财政司",
+    "title": "Year-End Report on Fiscal Position · Fiscal Year 2022-2023",
+    "released": "截至 2023 年 6 月财年版",
+    "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2024/12/44dbc33d9f00413794ab51b4479d566d.pdf",
+    "sha256": "27424f1f053474723ea664cfa5fed70118be658945f48915cb9f86c98a212d52",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "fy24",
+    "org": "孟加拉国财政部财政司",
+    "title": "Year-End Report on Fiscal Position · Fiscal Year 2023-2024",
+    "released": "截至 2024 年 6 月财年版",
+    "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2024/12/31239b6d9d9f408485f07ad9528e2b59.pdf",
+    "sha256": "0bf810b27ff35a993a8779c7725c9f30849fd1a81da6a7db9d0cc9ef53a0d217",
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  },
+  {
+    "id": "un",
+    "org": "联合国儿童基金会 UNICEF",
+    "title": "Bangladesh Humanitarian Situation Report No. 71",
+    "released": "2025-03-31",
+    "url": "https://www.unicef.org/media/170491/file/Bangladesh-Humanitarian-SitRep-No-71%2C-31-March-2025.pdf.pdf",
+    "sha256": null,
+    "terms": "仅引用统计事实与独立计算值，注明机构和出处，原始工作簿、报告与报道不随项目分发。"
+  }
+]

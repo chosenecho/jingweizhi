@@ -1,0 +1,5005 @@
+{
+  "sources": [
+    {
+      "id": "an",
+      "title": "Anuario Estadístico SICT 2025",
+      "org": "Secretaría de Infraestructura, Comunicaciones y Transportes",
+      "url": "https://micrs.sct.gob.mx/images/DireccionesGrales/DGP/PDF/DEC-PDF/Anuario_SICT_2025.pdf",
+      "released": "2025 年鉴，2026 年发布",
+      "sha256": null,
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "pe",
+      "title": "Principales Estadísticas SICT 2025",
+      "org": "Secretaría de Infraestructura, Comunicaciones y Transportes",
+      "url": "https://micrs.sct.gob.mx/images/DireccionesGrales/DGP/estadistica/Principales-Estadisticas/PE_2025.pdf",
+      "released": "2025 统计简报，2026 年发布",
+      "sha256": null,
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "cim",
+      "title": "CIM-Septiembre 2026 · Movimiento mensual de pasajeros y carga por vía férrea",
+      "org": "Secretaría de Infraestructura, Comunicaciones y Transportes",
+      "url": "https://micrs.sct.gob.mx/images/DireccionesGrales/DGP/estadistica/Indicador-Mensual/INDI-2026/CIM-Septiembre_2026.pdf",
+      "released": "2026-09 期",
+      "sha256": null,
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "hist",
+      "title": "Anuario Estadístico del Movimiento Portuario 2024 · series históricas por tipo de carga",
+      "org": "Unidad de Puertos y Marina Mercante · Dirección General de Puertos",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1045017/NCNC08-24.pdf",
+      "released": "2024 年鉴，2025-12 版",
+      "sha256": "c0d25366ff2dc220858f8dc90a8549962d4341d43662e92d6dd0f44f6a00173c",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "dec",
+      "title": "Informe estadístico mensual · movimiento de carga, buques y pasajeros en los puertos de México · 2025-12",
+      "org": "Unidad de Puertos y Marina Mercante · Dirección General de Puertos",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1048960/12_DICIEMBRE_25.pdf",
+      "released": "2025-12 期",
+      "sha256": "9155e9237f0ed49d406cfac5036b74537da4d55ffa364d86af1c24f528c4530b",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "oct",
+      "title": "Informe estadístico mensual · movimiento de carga, buques y pasajeros en los puertos de México · 2026-10",
+      "org": "Unidad de Puertos y Marina Mercante · Dirección General de Puertos",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1116939/10_OCT_26.pdf",
+      "released": "2026-10 期",
+      "sha256": "25e7cdf3e761c3593f89a1c403e788f8cf18b3971803589139d3a016a3ba1061",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "t2021",
+      "title": "Balanza Comercial de Mercancías de México · información oportuna · 2021 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2022/balcom_o/balcom_o2022_01.pdf",
+      "released": "2022-01-27",
+      "sha256": "e90de004701e1116e8c81b17c31160329deaa6b66442f2f69102d10a948761b0",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "t2022",
+      "title": "Balanza Comercial de Mercancías de México · información oportuna · 2022 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2023/balcom_o/balcom_o2023_01.pdf",
+      "released": "2023-01-27",
+      "sha256": "4b627a59d200cdf24724b83460b37bc23b54031351328540c5d8b9bee58401f5",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "t2023",
+      "title": "Balanza Comercial de Mercancías de México · información oportuna · 2023 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/balcom_o/balcom_o2024_01.pdf",
+      "released": "2024-01-26",
+      "sha256": "f235e4dd359aaa9e67247afe3badfeddc2df8def3ee419bde76286b97175445a",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "t2024",
+      "title": "Balanza Comercial de Mercancías de México · información oportuna · 2024 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/comext_o/balcom_o2025_01.pdf",
+      "released": "2025-01-27",
+      "sha256": "7bc1025bf8c7a59e5d7c6033a5427d0e3ac2e9094e7f900ce4c3a4c4807fb57e",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "t2025",
+      "title": "Balanza Comercial de Mercancías de México · información oportuna · 2025 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/comext_o/balcom_o2026_01.pdf",
+      "released": "2026-01-27",
+      "sha256": "707d4d0dd2efff5f03fdb78dd73a76efd7b580c424e7ded74f0131bdca9515ea",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "t2026",
+      "title": "Balanza Comercial de Mercancías de México · información oportuna · 2026 年内数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/comext_o/balcom_o2026_11.pdf",
+      "released": "2026-11-27",
+      "sha256": "a2176a50843df638944122c5da0029e0e1f05f680e045d527d272a35a6d5110e",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "i2021",
+      "title": "Indicador Mensual de la Actividad Industrial · 2021 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2022/imai/imai2022_02.pdf",
+      "released": "2022-02-11",
+      "sha256": "e6f1a807823f50bf93c8ee72b6c4637b6b138c8fed3f3d0d8c6260c2df14ba85",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "i2022",
+      "title": "Indicador Mensual de la Actividad Industrial · 2022 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2023/imai/imai2022_02.pdf",
+      "released": "2023-02-10",
+      "sha256": "17faaed01af9acdcb21c036a9183e1a7f0b8ff5f9df2cefabf5b5f4082a68ac2",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "i2023",
+      "title": "Indicador Mensual de la Actividad Industrial · 2023 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/imai/imai2024_02.pdf",
+      "released": "2024-02-09",
+      "sha256": "66dc7f66b6fd207d7d3a8b0747b5e12f57035bd83ce5dc6f2b10e546343aa741",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "i2024",
+      "title": "Indicador Mensual de la Actividad Industrial · 2024 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/imai/imai2025_02.pdf",
+      "released": "2025-02-11",
+      "sha256": "552ac52fad65aa78f935748a9b3c99d988b75b614026af000b403a1f88287c7f",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "i2025",
+      "title": "Indicador Mensual de la Actividad Industrial · 2025 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/imai/imai2026_02.pdf",
+      "released": "2026-02-11",
+      "sha256": "a488ef390e3f9375e9d99cbfaa6ffeae2c46f1d252b2b819a9f0d64160a6ed52",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "i2026",
+      "title": "Indicador Mensual de la Actividad Industrial · 2026 年内数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/imai/imai2026_12.pdf",
+      "released": "2026-12-11",
+      "sha256": "33a31f3f64919f3e20786e1e622104ab32a1a2fcb96e2efb1a1272185dba5778",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "g2021",
+      "title": "Producto Interno Bruto Trimestral · precios constantes · 2021 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2022/pib_pconst/pib_pconst2022_02.pdf",
+      "released": "2022-02-25",
+      "sha256": "f5b2c5d2452fa17592a718a9ea8ff2ffc3e948eabb127764c5bbb86c37a1d48a",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "g2022",
+      "title": "Producto Interno Bruto Trimestral · precios constantes · 2022 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2023/pib_pconst/pib_pconst2023_02.pdf",
+      "released": "2023-02-24",
+      "sha256": "731b3d3c628e91201509afff5c9dc12b23c9b4b862046431c656835fcf39b295",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "g2023",
+      "title": "Producto Interno Bruto Trimestral · precios constantes · 2023 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/pib_pconst/pib_pconst2024_02.pdf",
+      "released": "2024-02-22",
+      "sha256": "96b717c6625e21522c80c4dfc136126e6ddc58f703e1edcc897e5b5d5f481b16",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "g2024",
+      "title": "Producto Interno Bruto Trimestral · precios constantes · 2024 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/pibt/pib_Pconst2025_02.pdf",
+      "released": "2025-02-21",
+      "sha256": "4474323e6f8b208ced41a77d879dc751147c0d330860a50b6fbf6ea2fc5bb6cf",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "g2025",
+      "title": "Producto Interno Bruto Trimestral · precios constantes · 2025 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/pibt/pib_Pconst2026_02.pdf",
+      "released": "2026-02-23",
+      "sha256": "12b3aa4d35578a72e1c2539dd3085f50ea0694f6d1d3445be5af341ec0c34fbf",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "g2026",
+      "title": "Producto Interno Bruto Trimestral · precios constantes · 2026 年内数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/pibt/pib_Pconst2026_11.pdf",
+      "released": "2026-11-23",
+      "sha256": "8ba02b658dd8ef132d0c0da7d4a62a13eba421514861402986012bf4a107b4f9",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "e2021",
+      "title": "Encuesta Nacional de Ocupación y Empleo · 2021 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2022/enoe_ie/enoe_ie2022_02.pdf",
+      "released": "2022-02-17",
+      "sha256": "f46420d84d86fda2f47af2d017ed914a870bc610bf4b2e3f1e71b34371de3402",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "e2022",
+      "title": "Encuesta Nacional de Ocupación y Empleo · 2022 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2023/enoent/enoent2023_02.pdf",
+      "released": "2023-02-20",
+      "sha256": "cc8c5a42aa3ec1d76ecf1f33861bd24d470e36a068f607bb93497dba642de6c9",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "e2023",
+      "title": "Encuesta Nacional de Ocupación y Empleo · 2023 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/enoe/enoe2024_02.pdf",
+      "released": "2024-02-26",
+      "sha256": "708cd8a6c79811f63af9c4f42ea59b988fb0f009574598ac8e06c41d25347c74",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "e2024",
+      "title": "Encuesta Nacional de Ocupación y Empleo · 2024 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/enoe/enoe2025_02.pdf",
+      "released": "2025-02-25",
+      "sha256": "bd0bf7058c28305e7d8e00ba029737a62ae350d3b21f41ca5aebe2f3b2833ad5",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "e2025",
+      "title": "Encuesta Nacional de Ocupación y Empleo · 2025 年度数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/enoe/enoe2026_02.pdf",
+      "released": "2026-02-24",
+      "sha256": "9d86d7cbbc2f625be287a9b20a666de30fc5d90a6a76ffdb734152f2d5d39327",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "e2026",
+      "title": "Encuesta Nacional de Ocupación y Empleo · 2026 年内数据",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/enoe/enoe2026_11.pdf",
+      "released": "2026-11-25",
+      "sha256": "8b2fbffac5ade784aed9b0b0262f5fa2ac31bfc3058d30578a7f306d8b2b448e",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "tech",
+      "title": "ENDUTIH 2025 · reporte de resultados",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/endutih/ENDUTIH_25_RR.pdf",
+      "released": "2026-06-16",
+      "sha256": "3b384802f781bd2037cc2043c2f2d04335b92d12ae34dfbe073b3314c6e04da1",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "tech4",
+      "title": "ENDUTIH 2024 · reporte de resultados",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/endutih/ENDUTIH_24_RR.pdf",
+      "released": "2025-05-06",
+      "sha256": "7ebe179680db95caa91c0fa0b91ebe4212710aea1e5a44e82ec7192d0d79e3a7",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "cen",
+      "title": "Programa Institucional del CENACE 2026–2030",
+      "org": "Centro Nacional de Control de Energía",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1072635/Programa_Institucional_del_CENACE_2026-2030.pdf",
+      "released": "2026 年版",
+      "sha256": "48f4fa3e01084b96cfbae8391c37da57bf4ffae3ff5280b496cb707d15422ccd",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "dry2021",
+      "title": "Monitor de Sequía de México · 20211231",
+      "org": "CONAGUA · Servicio Meteorológico Nacional",
+      "url": "https://smn.conagua.gob.mx/tools/DATA/Climatolog%C3%ADa/Sequ%C3%ADa/Monitor%20de%20sequ%C3%ADa%20en%20M%C3%A9xico/Seguimiento%20de%20Sequ%C3%ADa/MSM20211231.pdf",
+      "released": "2021-12-31 监测期",
+      "sha256": "8d484b9bafeee61d7664c4d576735369bf207c431c4a90b132cb8e68b328fad1",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "dry2022",
+      "title": "Monitor de Sequía de México · 20221231",
+      "org": "CONAGUA · Servicio Meteorológico Nacional",
+      "url": "https://smn.conagua.gob.mx/tools/DATA/Climatolog%C3%ADa/Sequ%C3%ADa/Monitor%20de%20sequ%C3%ADa%20en%20M%C3%A9xico/Seguimiento%20de%20Sequ%C3%ADa/MSM20221231.pdf",
+      "released": "2022-12-31 监测期",
+      "sha256": "67288415390bf418cd984ddea52be24e800a95848c09d26cd8ca81950ea49f9b",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "dry2023",
+      "title": "Monitor de Sequía de México · 20231231",
+      "org": "CONAGUA · Servicio Meteorológico Nacional",
+      "url": "https://smn.conagua.gob.mx/tools/DATA/Climatolog%C3%ADa/Sequ%C3%ADa/Monitor%20de%20sequ%C3%ADa%20en%20M%C3%A9xico/Seguimiento%20de%20Sequ%C3%ADa/MSM20231231.pdf",
+      "released": "2023-12-31 监测期",
+      "sha256": "6ab91a8332301deee4cb55a42d625ffb75c80a3a9628239870797861404b110e",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "dry2024",
+      "title": "Monitor de Sequía de México · 20241231",
+      "org": "CONAGUA · Servicio Meteorológico Nacional",
+      "url": "https://smn.conagua.gob.mx/tools/DATA/Climatolog%C3%ADa/Sequ%C3%ADa/Monitor%20de%20sequ%C3%ADa%20en%20M%C3%A9xico/Seguimiento%20de%20Sequ%C3%ADa/MSM20241231.pdf",
+      "released": "2024-12-31 监测期",
+      "sha256": "c1e489cdf271442fbaf3c942845423eda3c8618c5d5165b6e4e849e12654ba7e",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "dry2025",
+      "title": "Monitor de Sequía de México · 20251231",
+      "org": "CONAGUA · Servicio Meteorológico Nacional",
+      "url": "https://smn.conagua.gob.mx/tools/DATA/Climatolog%C3%ADa/Sequ%C3%ADa/Monitor%20de%20sequ%C3%ADa%20en%20M%C3%A9xico/Seguimiento%20de%20Sequ%C3%ADa/MSM20251231.pdf",
+      "released": "2025-12-31 监测期",
+      "sha256": "572b8ac77f97e29c43066b40d6181c1ca62caf8fe70b357ec0e28d750f290566",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "dry2026",
+      "title": "Monitor de Sequía de México · 20261130",
+      "org": "CONAGUA · Servicio Meteorológico Nacional",
+      "url": "https://smn.conagua.gob.mx/tools/DATA/Climatolog%C3%ADa/Sequ%C3%ADa/Monitor%20de%20sequ%C3%ADa%20en%20M%C3%A9xico/Seguimiento%20de%20Sequ%C3%ADa/MSM20261130.pdf",
+      "released": "2026-11-30 监测期",
+      "sha256": "ac46fd506ab236d12c2f762b8c46283ebc93923636331daad2d2efa8bc0105d9",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "nov",
+      "title": "Monitor de Sequía de México · 20251130",
+      "org": "CONAGUA · Servicio Meteorológico Nacional",
+      "url": "https://smn.conagua.gob.mx/tools/DATA/Climatolog%C3%ADa/Sequ%C3%ADa/Monitor%20de%20sequ%C3%ADa%20en%20M%C3%A9xico/Seguimiento%20de%20Sequ%C3%ADa/MSM20251130.pdf",
+      "released": "2025-11-30 监测期",
+      "sha256": "351f6ec67a1858ca30a8bd733d5e322240efdd392bd18487c655e2f6f4a847c2",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "fire",
+      "title": "Reporte semanal de incendios forestales · 01 de enero al 26 de noviembre del 2026",
+      "org": "Comisión Nacional Forestal",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1118419/Reporte_Semanal_de_Incendios_Forestales_del_01_de_enero_al_26_de_noviembre_del_2026.pdf",
+      "released": "2026-11-26 截止",
+      "sha256": null,
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "fin2022",
+      "title": "Gasto Programable Presupuestario · Clasificación funcional · IV trimestre 2022",
+      "org": "Secretaría de Hacienda y Crédito Público",
+      "url": "https://www.finanzaspublicas.hacienda.gob.mx/work/models/Finanzas_Publicas/docs/congreso/infotrim/2022/ivt/02aefp/itapfpdc_202204.pdf#page=6",
+      "released": "2022 年第四季度报告",
+      "sha256": null,
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "fin2023",
+      "title": "Gasto Programable Presupuestario · Clasificación funcional · IV trimestre 2023",
+      "org": "Secretaría de Hacienda y Crédito Público",
+      "url": "https://www.finanzaspublicas.hacienda.gob.mx/work/models/Finanzas_Publicas/docs/congreso/infotrim/2023/ivt/02aefp/itapfp06_202304.pdf",
+      "released": "2023 年第四季度报告",
+      "sha256": null,
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "fin2024",
+      "title": "Gasto Programable Presupuestario · Clasificación funcional · IV trimestre 2024",
+      "org": "Secretaría de Hacienda y Crédito Público",
+      "url": "https://www.finanzaspublicas.hacienda.gob.mx/work/models/Finanzas_Publicas/docs/congreso/infotrim/2024/ivt/02aefp/itapfp06_202404.pdf",
+      "released": "2024 年第四季度报告",
+      "sha256": null,
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "fin2025",
+      "title": "Gasto Programable Presupuestario · Clasificación funcional · IV trimestre 2025",
+      "org": "Secretaría de Hacienda y Crédito Público",
+      "url": "https://www.finanzaspublicas.hacienda.gob.mx/work/models/Finanzas_Publicas/docs/congreso/infotrim/2025/ivt/02aefp/itapfp06_202504.pdf",
+      "released": "2025 年第四季度报告",
+      "sha256": null,
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "cid",
+      "title": "Cuantificación de la cooperación mexicana para el desarrollo · 2023",
+      "org": "AMEXCID",
+      "url": "https://infoamexcid.sre.gob.mx/amexcid/ccid2023/index.html",
+      "released": "2023 年度版",
+      "sha256": "8c0a0f71fbf1a6b147f18c0ab7bae9a65c2d6b172b2f4ed31fea9eaa7846ac42",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "edu",
+      "title": "Boletín 73 · En Acapulco y Coyuca, regresan a clases 100% de escuelas afectadas por huracán Otis",
+      "org": "Secretaría de Educación Pública",
+      "url": "https://www.gob.mx/sep/articulos/boletin-73-en-acapulco-y-coyuca-regresan-a-clases-100-de-escuelas-afectadas-por-huracan-otis-leticia-ramirez?idiom=es",
+      "released": "2024-06-17",
+      "sha256": null,
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "gro",
+      "title": "Acapulco resurge con fuerza y se convierte en ejemplo de resiliencia y grandeza turística",
+      "org": "Gobierno del Estado de Guerrero",
+      "url": "https://www.guerrero.gob.mx/2025/10/acapulco-resurge-con-fuerza-y-se-convierte-en-ejemplo-de-resiliencia-y-grandeza-turistica/",
+      "released": "2025-10-24",
+      "sha256": null,
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "ag2021",
+      "title": "Cierre de la Producción Agrícola 2021",
+      "org": "DGSIAP · Secretaría de Agricultura y Desarrollo Rural",
+      "url": "https://nube.agricultura.gob.mx/index.php?view=10AE434F-A2158368-A120BC5A-EDF4AFAA&ANIO=2021",
+      "released": "2021 农业年度结算版",
+      "sha256": "1f03b2f405c18ea00b63766f9732c7ed2f944b589e815ba6492c723e9b2cb65b",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "ag2022",
+      "title": "Cierre de la Producción Agrícola 2022",
+      "org": "DGSIAP · Secretaría de Agricultura y Desarrollo Rural",
+      "url": "https://nube.agricultura.gob.mx/index.php?view=10AE434F-A2158368-A120BC5A-EDF4AFAA&ANIO=2022",
+      "released": "2022 农业年度结算版",
+      "sha256": "745f5189592446aa4348ffeba2780fd858f7071aef8dfd338414abbf2bc46162",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "ag2023",
+      "title": "Cierre de la Producción Agrícola 2023",
+      "org": "DGSIAP · Secretaría de Agricultura y Desarrollo Rural",
+      "url": "https://nube.agricultura.gob.mx/index.php?view=10AE434F-A2158368-A120BC5A-EDF4AFAA&ANIO=2023",
+      "released": "2023 农业年度结算版",
+      "sha256": "30b3e90714d646821a6320645681b18e8e8fdbba8b88f59d4b5904b23acf4bf6",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "ag2024",
+      "title": "Cierre de la Producción Agrícola 2024",
+      "org": "DGSIAP · Secretaría de Agricultura y Desarrollo Rural",
+      "url": "https://nube.agricultura.gob.mx/index.php?view=10AE434F-A2158368-A120BC5A-EDF4AFAA&ANIO=2024",
+      "released": "2024 农业年度结算版",
+      "sha256": "cffa7d638d74b4fc18966154c411ff207530d8be962abc9e311d2b08f3ffbb11",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "ag2025",
+      "title": "Cierre de la Producción Agrícola 2025",
+      "org": "DGSIAP · Secretaría de Agricultura y Desarrollo Rural",
+      "url": "https://nube.agricultura.gob.mx/index.php?view=10AE434F-A2158368-A120BC5A-EDF4AFAA&ANIO=2025",
+      "released": "2025 农业年度结算版",
+      "sha256": "1f72e2b0cde3aeb1cac40c205054ce662d65c5f4655831b997bf66c626650243",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    },
+    {
+      "id": "ena",
+      "title": "Encuesta Nacional Agropecuaria 2025 · comunicado 96/26",
+      "org": "INEGI · Instituto Nacional de Estadística y Geografía",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/ena/ENA2025_CP.pdf",
+      "released": "2026-10-07",
+      "sha256": "69fb43e92526d408cae4edb52b8d1728e7f9762eb217bfd7e899fec14f98375f",
+      "terms": "只摘录已公开的汇总统计与事实，原表、插图和报告不随包分发。"
+    }
+  ],
+  "series": [
+    {
+      "domain": 1,
+      "source": "dry2025",
+      "name": "年末异常干燥面积占比",
+      "unit": "%",
+      "locator": "第2页 · D0",
+      "values": {
+        "2021": 39.05,
+        "2022": 45.75,
+        "2023": 21.28,
+        "2024": 12.0,
+        "2025": 10.8
+      },
+      "note": "占国土面积的百分比。D0 与干旱区分计，D1 至 D4 为嵌套累计阈值。",
+      "period": "12月31日",
+      "kind": "监测值",
+      "refs": {
+        "2021": {
+          "source": "dry2021",
+          "locator": "第2页 · D0"
+        },
+        "2022": {
+          "source": "dry2022",
+          "locator": "第2页 · D0"
+        },
+        "2023": {
+          "source": "dry2023",
+          "locator": "第2页 · D0"
+        },
+        "2024": {
+          "source": "dry2024",
+          "locator": "第2页 · D0"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "source": "dry2025",
+      "name": "年末中度或更重干旱面积占比",
+      "unit": "%",
+      "locator": "第2页 · D1 至 D4",
+      "values": {
+        "2021": 12.67,
+        "2022": 18.89,
+        "2023": 54.84,
+        "2024": 38.1,
+        "2025": 9.3
+      },
+      "note": "占国土面积的百分比。D0 与干旱区分计，D1 至 D4 为嵌套累计阈值。",
+      "period": "12月31日",
+      "kind": "监测值",
+      "refs": {
+        "2021": {
+          "source": "dry2021",
+          "locator": "第2页 · D1 至 D4"
+        },
+        "2022": {
+          "source": "dry2022",
+          "locator": "第2页 · D1 至 D4"
+        },
+        "2023": {
+          "source": "dry2023",
+          "locator": "第2页 · D1 至 D4"
+        },
+        "2024": {
+          "source": "dry2024",
+          "locator": "第2页 · D1 至 D4"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "source": "dry2025",
+      "name": "年末重度或更重干旱面积占比",
+      "unit": "%",
+      "locator": "第2页 · D2 至 D4",
+      "values": {
+        "2021": 3.08,
+        "2022": 2.7,
+        "2023": 37.58,
+        "2024": 28.6,
+        "2025": 3.4
+      },
+      "note": "占国土面积的百分比。D0 与干旱区分计，D1 至 D4 为嵌套累计阈值。",
+      "period": "12月31日",
+      "kind": "监测值",
+      "refs": {
+        "2021": {
+          "source": "dry2021",
+          "locator": "第2页 · D2 至 D4"
+        },
+        "2022": {
+          "source": "dry2022",
+          "locator": "第2页 · D2 至 D4"
+        },
+        "2023": {
+          "source": "dry2023",
+          "locator": "第2页 · D2 至 D4"
+        },
+        "2024": {
+          "source": "dry2024",
+          "locator": "第2页 · D2 至 D4"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "source": "dry2025",
+      "name": "年末极端或更重干旱面积占比",
+      "unit": "%",
+      "locator": "第2页 · D3 至 D4",
+      "values": {
+        "2021": 0.21,
+        "2022": 0.15,
+        "2023": 20.81,
+        "2024": 14.9,
+        "2025": 0.3
+      },
+      "note": "占国土面积的百分比。D0 与干旱区分计，D1 至 D4 为嵌套累计阈值。",
+      "period": "12月31日",
+      "kind": "监测值",
+      "refs": {
+        "2021": {
+          "source": "dry2021",
+          "locator": "第2页 · D3 至 D4"
+        },
+        "2022": {
+          "source": "dry2022",
+          "locator": "第2页 · D3 至 D4"
+        },
+        "2023": {
+          "source": "dry2023",
+          "locator": "第2页 · D3 至 D4"
+        },
+        "2024": {
+          "source": "dry2024",
+          "locator": "第2页 · D3 至 D4"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "source": "dry2025",
+      "name": "年末特大干旱面积占比",
+      "unit": "%",
+      "locator": "第2页 · D4 至 D4",
+      "values": {
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 3.03,
+        "2024": 2.9,
+        "2025": 0.1
+      },
+      "note": "占国土面积的百分比。D0 与干旱区分计，D1 至 D4 为嵌套累计阈值。",
+      "period": "12月31日",
+      "kind": "监测值",
+      "refs": {
+        "2021": {
+          "source": "dry2021",
+          "locator": "第2页 · D4 至 D4"
+        },
+        "2022": {
+          "source": "dry2022",
+          "locator": "第2页 · D4 至 D4"
+        },
+        "2023": {
+          "source": "dry2023",
+          "locator": "第2页 · D4 至 D4"
+        },
+        "2024": {
+          "source": "dry2024",
+          "locator": "第2页 · D4 至 D4"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "source": "dry2026",
+      "name": "11月末中度或更重干旱面积占比",
+      "unit": "%",
+      "locator": "第3页 · D1 a D4",
+      "values": {
+        "2025": 10.6,
+        "2026": 6.8
+      },
+      "note": "国土面积中达到 D1 至 D4 的比例。",
+      "period": "11月30日",
+      "kind": "监测值",
+      "refs": {
+        "2025": {
+          "source": "nov",
+          "locator": "第2页 · D1 a D4"
+        }
+      }
+    },
+    {
+      "domain": 1,
+      "source": "fire",
+      "name": "林火过火面积",
+      "unit": "公顷",
+      "locator": "第8页 · Comparativo de datos acumulados al corte",
+      "values": {
+        "2021": 659561.41,
+        "2022": 734044.27,
+        "2023": 1047289.73,
+        "2024": 1660962.52,
+        "2025": 1217669.91,
+        "2026": 524858.07
+      },
+      "note": "CONAFOR 同期累计对比。过火面积并非全部为树木永久损失。",
+      "period": "1月1日至11月26日",
+      "kind": "周报累计"
+    },
+    {
+      "domain": 2,
+      "source": "e2025",
+      "name": "全国15岁及以上人口",
+      "unit": "人",
+      "locator": "第3页 · 15 años y más",
+      "values": {
+        "2021": 98484352,
+        "2022": 99515795,
+        "2023": 100839743,
+        "2024": 101936513,
+        "2025": 103482949
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第四季度",
+      "kind": "住户调查",
+      "refs": {
+        "2021": {
+          "source": "e2021",
+          "locator": "第6页 · 15 años y más"
+        },
+        "2022": {
+          "source": "e2022",
+          "locator": "第5页 · 15 años y más"
+        },
+        "2023": {
+          "source": "e2023",
+          "locator": "第5页 · 15 años y más"
+        },
+        "2024": {
+          "source": "e2024",
+          "locator": "第3页 · 15 años y más"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "source": "e2026",
+      "name": "第三季度全国15岁及以上人口",
+      "unit": "人",
+      "locator": "第3页 · 15 años y más",
+      "values": {
+        "2026": 104964026
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第三季度",
+      "kind": "住户调查"
+    },
+    {
+      "domain": 2,
+      "source": "e2025",
+      "name": "全国劳动人口",
+      "unit": "人",
+      "locator": "第3页 · PEA",
+      "values": {
+        "2021": 58761793,
+        "2022": 60145456,
+        "2023": 61042968,
+        "2024": 61055321,
+        "2025": 61348202
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第四季度",
+      "kind": "住户调查",
+      "refs": {
+        "2021": {
+          "source": "e2021",
+          "locator": "第6页 · PEA"
+        },
+        "2022": {
+          "source": "e2022",
+          "locator": "第5页 · PEA"
+        },
+        "2023": {
+          "source": "e2023",
+          "locator": "第5页 · PEA"
+        },
+        "2024": {
+          "source": "e2024",
+          "locator": "第3页 · PEA"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "source": "e2026",
+      "name": "第三季度全国劳动人口",
+      "unit": "人",
+      "locator": "第3页 · PEA",
+      "values": {
+        "2026": 61962522
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第三季度",
+      "kind": "住户调查"
+    },
+    {
+      "domain": 2,
+      "source": "e2025",
+      "name": "全国就业人口",
+      "unit": "人",
+      "locator": "第3页 · Ocupada",
+      "values": {
+        "2021": 56611211,
+        "2022": 58349353,
+        "2023": 59403947,
+        "2024": 59487546,
+        "2025": 59785854
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第四季度",
+      "kind": "住户调查",
+      "refs": {
+        "2021": {
+          "source": "e2021",
+          "locator": "第6页 · Ocupada"
+        },
+        "2022": {
+          "source": "e2022",
+          "locator": "第5页 · Ocupada"
+        },
+        "2023": {
+          "source": "e2023",
+          "locator": "第5页 · Ocupada"
+        },
+        "2024": {
+          "source": "e2024",
+          "locator": "第3页 · Ocupada"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "source": "e2026",
+      "name": "第三季度全国就业人口",
+      "unit": "人",
+      "locator": "第3页 · Ocupada",
+      "values": {
+        "2026": 60162442
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第三季度",
+      "kind": "住户调查"
+    },
+    {
+      "domain": 2,
+      "source": "e2025",
+      "name": "全国失业人口",
+      "unit": "人",
+      "locator": "第3页 · Desocupada",
+      "values": {
+        "2021": 2150582,
+        "2022": 1796103,
+        "2023": 1639021,
+        "2024": 1567775,
+        "2025": 1562348
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第四季度",
+      "kind": "住户调查",
+      "refs": {
+        "2021": {
+          "source": "e2021",
+          "locator": "第6页 · Desocupada"
+        },
+        "2022": {
+          "source": "e2022",
+          "locator": "第5页 · Desocupada"
+        },
+        "2023": {
+          "source": "e2023",
+          "locator": "第5页 · Desocupada"
+        },
+        "2024": {
+          "source": "e2024",
+          "locator": "第3页 · Desocupada"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "source": "e2026",
+      "name": "第三季度全国失业人口",
+      "unit": "人",
+      "locator": "第3页 · Desocupada",
+      "values": {
+        "2026": 1800080
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第三季度",
+      "kind": "住户调查"
+    },
+    {
+      "domain": 2,
+      "source": "e2025",
+      "name": "全国非劳动人口",
+      "unit": "人",
+      "locator": "第3页 · PNEA",
+      "values": {
+        "2021": 39722559,
+        "2022": 39370339,
+        "2023": 39796775,
+        "2024": 40881192,
+        "2025": 42134747
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第四季度",
+      "kind": "住户调查",
+      "refs": {
+        "2021": {
+          "source": "e2021",
+          "locator": "第6页 · PNEA"
+        },
+        "2022": {
+          "source": "e2022",
+          "locator": "第5页 · PNEA"
+        },
+        "2023": {
+          "source": "e2023",
+          "locator": "第5页 · PNEA"
+        },
+        "2024": {
+          "source": "e2024",
+          "locator": "第3页 · PNEA"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "source": "e2026",
+      "name": "第三季度全国非劳动人口",
+      "unit": "人",
+      "locator": "第3页 · PNEA",
+      "values": {
+        "2026": 43001504
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第三季度",
+      "kind": "住户调查"
+    },
+    {
+      "domain": 2,
+      "source": "e2025",
+      "name": "女性15岁及以上人口",
+      "unit": "人",
+      "locator": "第3页 · 15 años y más",
+      "values": {
+        "2021": 51944490,
+        "2022": 52761504,
+        "2023": 53558916,
+        "2024": 54286601,
+        "2025": 54947114
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第四季度",
+      "kind": "住户调查",
+      "refs": {
+        "2021": {
+          "source": "e2021",
+          "locator": "第6页 · 15 años y más"
+        },
+        "2022": {
+          "source": "e2022",
+          "locator": "第5页 · 15 años y más"
+        },
+        "2023": {
+          "source": "e2023",
+          "locator": "第5页 · 15 años y más"
+        },
+        "2024": {
+          "source": "e2024",
+          "locator": "第3页 · 15 años y más"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "source": "e2025",
+      "name": "女性劳动人口",
+      "unit": "人",
+      "locator": "第3页 · PEA",
+      "values": {
+        "2021": 23206103,
+        "2022": 24399816,
+        "2023": 24916140,
+        "2024": 25187773,
+        "2025": 25149317
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第四季度",
+      "kind": "住户调查",
+      "refs": {
+        "2021": {
+          "source": "e2021",
+          "locator": "第6页 · PEA"
+        },
+        "2022": {
+          "source": "e2022",
+          "locator": "第5页 · PEA"
+        },
+        "2023": {
+          "source": "e2023",
+          "locator": "第5页 · PEA"
+        },
+        "2024": {
+          "source": "e2024",
+          "locator": "第3页 · PEA"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "source": "e2025",
+      "name": "女性就业人口",
+      "unit": "人",
+      "locator": "第3页 · Ocupada",
+      "values": {
+        "2021": 22321951,
+        "2022": 23653813,
+        "2023": 24241480,
+        "2024": 24562760,
+        "2025": 24492454
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第四季度",
+      "kind": "住户调查",
+      "refs": {
+        "2021": {
+          "source": "e2021",
+          "locator": "第6页 · Ocupada"
+        },
+        "2022": {
+          "source": "e2022",
+          "locator": "第5页 · Ocupada"
+        },
+        "2023": {
+          "source": "e2023",
+          "locator": "第5页 · Ocupada"
+        },
+        "2024": {
+          "source": "e2024",
+          "locator": "第3页 · Ocupada"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "source": "e2025",
+      "name": "女性失业人口",
+      "unit": "人",
+      "locator": "第3页 · Desocupada",
+      "values": {
+        "2021": 884152,
+        "2022": 746003,
+        "2023": 674660,
+        "2024": 625013,
+        "2025": 656863
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第四季度",
+      "kind": "住户调查",
+      "refs": {
+        "2021": {
+          "source": "e2021",
+          "locator": "第6页 · Desocupada"
+        },
+        "2022": {
+          "source": "e2022",
+          "locator": "第5页 · Desocupada"
+        },
+        "2023": {
+          "source": "e2023",
+          "locator": "第5页 · Desocupada"
+        },
+        "2024": {
+          "source": "e2024",
+          "locator": "第3页 · Desocupada"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "source": "e2025",
+      "name": "女性非劳动人口",
+      "unit": "人",
+      "locator": "第3页 · PNEA",
+      "values": {
+        "2021": 28738387,
+        "2022": 28361688,
+        "2023": 28642776,
+        "2024": 29098828,
+        "2025": 29797797
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第四季度",
+      "kind": "住户调查",
+      "refs": {
+        "2021": {
+          "source": "e2021",
+          "locator": "第6页 · PNEA"
+        },
+        "2022": {
+          "source": "e2022",
+          "locator": "第5页 · PNEA"
+        },
+        "2023": {
+          "source": "e2023",
+          "locator": "第5页 · PNEA"
+        },
+        "2024": {
+          "source": "e2024",
+          "locator": "第3页 · PNEA"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "source": "e2025",
+      "name": "男性15岁及以上人口",
+      "unit": "人",
+      "locator": "第3页 · 15 años y más",
+      "values": {
+        "2021": 46539862,
+        "2022": 46754291,
+        "2023": 47280827,
+        "2024": 47649912,
+        "2025": 48535835
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第四季度",
+      "kind": "住户调查",
+      "refs": {
+        "2021": {
+          "source": "e2021",
+          "locator": "第6页 · 15 años y más"
+        },
+        "2022": {
+          "source": "e2022",
+          "locator": "第5页 · 15 años y más"
+        },
+        "2023": {
+          "source": "e2023",
+          "locator": "第5页 · 15 años y más"
+        },
+        "2024": {
+          "source": "e2024",
+          "locator": "第3页 · 15 años y más"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "source": "e2025",
+      "name": "男性劳动人口",
+      "unit": "人",
+      "locator": "第3页 · PEA",
+      "values": {
+        "2021": 35555690,
+        "2022": 35745640,
+        "2023": 36126828,
+        "2024": 35867548,
+        "2025": 36198885
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第四季度",
+      "kind": "住户调查",
+      "refs": {
+        "2021": {
+          "source": "e2021",
+          "locator": "第6页 · PEA"
+        },
+        "2022": {
+          "source": "e2022",
+          "locator": "第5页 · PEA"
+        },
+        "2023": {
+          "source": "e2023",
+          "locator": "第5页 · PEA"
+        },
+        "2024": {
+          "source": "e2024",
+          "locator": "第3页 · PEA"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "source": "e2025",
+      "name": "男性就业人口",
+      "unit": "人",
+      "locator": "第3页 · Ocupada",
+      "values": {
+        "2021": 34289260,
+        "2022": 34695540,
+        "2023": 35162467,
+        "2024": 34924786,
+        "2025": 35293400
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第四季度",
+      "kind": "住户调查",
+      "refs": {
+        "2021": {
+          "source": "e2021",
+          "locator": "第6页 · Ocupada"
+        },
+        "2022": {
+          "source": "e2022",
+          "locator": "第5页 · Ocupada"
+        },
+        "2023": {
+          "source": "e2023",
+          "locator": "第5页 · Ocupada"
+        },
+        "2024": {
+          "source": "e2024",
+          "locator": "第3页 · Ocupada"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "source": "e2025",
+      "name": "男性失业人口",
+      "unit": "人",
+      "locator": "第3页 · Desocupada",
+      "values": {
+        "2021": 1266430,
+        "2022": 1050100,
+        "2023": 964361,
+        "2024": 942762,
+        "2025": 905485
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第四季度",
+      "kind": "住户调查",
+      "refs": {
+        "2021": {
+          "source": "e2021",
+          "locator": "第6页 · Desocupada"
+        },
+        "2022": {
+          "source": "e2022",
+          "locator": "第5页 · Desocupada"
+        },
+        "2023": {
+          "source": "e2023",
+          "locator": "第5页 · Desocupada"
+        },
+        "2024": {
+          "source": "e2024",
+          "locator": "第3页 · Desocupada"
+        }
+      }
+    },
+    {
+      "domain": 2,
+      "source": "e2025",
+      "name": "男性非劳动人口",
+      "unit": "人",
+      "locator": "第3页 · PNEA",
+      "values": {
+        "2021": 10984172,
+        "2022": 11008651,
+        "2023": 11153999,
+        "2024": 11782364,
+        "2025": 12336950
+      },
+      "note": "ENOE 就业调查，15 岁及以上人口。2021、2022 年为新版调查 ENOEN。",
+      "period": "第四季度",
+      "kind": "住户调查",
+      "refs": {
+        "2021": {
+          "source": "e2021",
+          "locator": "第6页 · PNEA"
+        },
+        "2022": {
+          "source": "e2022",
+          "locator": "第5页 · PNEA"
+        },
+        "2023": {
+          "source": "e2023",
+          "locator": "第5页 · PNEA"
+        },
+        "2024": {
+          "source": "e2024",
+          "locator": "第3页 · PNEA"
+        }
+      }
+    },
+    {
+      "domain": 3,
+      "source": "an",
+      "name": "铁路客运量",
+      "unit": "千人次",
+      "locator": "第82页 · 表2.2.8",
+      "values": {
+        "2021": 30357,
+        "2022": 41010,
+        "2023": 45839,
+        "2024": 51529,
+        "2025": 55074
+      },
+      "note": "国家铁路系统，含市郊铁路。2024 年含修订，2025 年旅客周转量以年鉴为准。客车数包括使用中与检修中的车辆。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 3,
+      "source": "an",
+      "name": "铁路旅客周转量",
+      "unit": "百万人公里",
+      "locator": "第82页 · 表2.2.8",
+      "values": {
+        "2021": 466,
+        "2022": 823,
+        "2023": 1015,
+        "2024": 1222,
+        "2025": 1374
+      },
+      "note": "国家铁路系统，含市郊铁路。2024 年含修订，2025 年旅客周转量以年鉴为准。客车数包括使用中与检修中的车辆。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 3,
+      "source": "an",
+      "name": "铁路旅客平均运距",
+      "unit": "公里",
+      "locator": "第82页 · 表2.2.8",
+      "values": {
+        "2021": 15,
+        "2022": 20,
+        "2023": 22,
+        "2024": 24,
+        "2025": 25
+      },
+      "note": "国家铁路系统，含市郊铁路。2024 年含修订，2025 年旅客周转量以年鉴为准。客车数包括使用中与检修中的车辆。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 3,
+      "source": "an",
+      "name": "铁路客车车厢数",
+      "unit": "辆",
+      "locator": "第82页 · 表2.2.8",
+      "values": {
+        "2021": 148,
+        "2022": 148,
+        "2023": 165,
+        "2024": 334,
+        "2025": 425
+      },
+      "note": "国家铁路系统，含市郊铁路。2024 年含修订，2025 年旅客周转量以年鉴为准。客车数包括使用中与检修中的车辆。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 3,
+      "source": "an",
+      "name": "铁路净货运量",
+      "unit": "千吨",
+      "locator": "第84页 · 表2.2.11",
+      "values": {
+        "2021": 129889,
+        "2022": 128455,
+        "2023": 131476,
+        "2024": 132776,
+        "2025": 128936
+      },
+      "note": "国家铁路系统，2024 年含修订。货物周转量含联运。货车包括在用及检修车辆。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 3,
+      "source": "an",
+      "name": "铁路货物周转量",
+      "unit": "百万吨公里",
+      "locator": "第84页 · 表2.2.11",
+      "values": {
+        "2021": 92437,
+        "2022": 87071,
+        "2023": 92132,
+        "2024": 95770,
+        "2025": 94112
+      },
+      "note": "国家铁路系统，2024 年含修订。货物周转量含联运。货车包括在用及检修车辆。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 3,
+      "source": "an",
+      "name": "铁路货物平均运距",
+      "unit": "公里",
+      "locator": "第84页 · 表2.2.11",
+      "values": {
+        "2021": 712,
+        "2022": 678,
+        "2023": 701,
+        "2024": 721,
+        "2025": 730
+      },
+      "note": "国家铁路系统，2024 年含修订。货物周转量含联运。货车包括在用及检修车辆。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 3,
+      "source": "an",
+      "name": "铁路货车车厢数",
+      "unit": "辆",
+      "locator": "第84页 · 表2.2.11",
+      "values": {
+        "2021": 30237,
+        "2022": 30310,
+        "2023": 30586,
+        "2024": 32349,
+        "2025": 32691
+      },
+      "note": "国家铁路系统，2024 年含修订。货物周转量含联运。货车包括在用及检修车辆。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 3,
+      "source": "cim",
+      "name": "前三季度铁路客运量",
+      "unit": "百万人次",
+      "locator": "第53页 · 表27",
+      "values": {
+        "2026": 51
+      },
+      "note": "月报公布的当年累计人次，按月公布的数值有舍入。",
+      "period": "1至9月",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 3,
+      "source": "cim",
+      "name": "前三季度铁路货运量",
+      "unit": "百万吨",
+      "locator": "第53页 · 表27",
+      "values": {
+        "2026": 99.5
+      },
+      "note": "月报公布的当年累计吨，按月公布的数值有舍入。",
+      "period": "1至9月",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 3,
+      "source": "an",
+      "name": "铁路轨道总长",
+      "unit": "公里",
+      "locator": "第79页 · Vías férreas existentes",
+      "values": {
+        "2021": 26914,
+        "2022": 26914,
+        "2023": 27732,
+        "2024": 28864,
+        "2025": 29042
+      },
+      "note": "含主要、次要与专用轨道。各项分别取整，未按复线去重。",
+      "period": "年度统计",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 4,
+      "source": "an",
+      "name": "全国公路网总长",
+      "unit": "公里",
+      "locator": "第25页 · Red Carretera Nacional",
+      "values": {
+        "2025": 405091.9
+      },
+      "note": "全国公路网 RCN 按路网类别划分。简易道路对应 Brechas。",
+      "period": "年度统计",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 4,
+      "source": "an",
+      "name": "联邦公路总长",
+      "unit": "公里",
+      "locator": "第25页 · Red Carretera Nacional",
+      "values": {
+        "2025": 52126.1
+      },
+      "note": "全国公路网 RCN 按路网类别划分。简易道路对应 Brechas。",
+      "period": "年度统计",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 4,
+      "source": "an",
+      "name": "联邦收费公路里程",
+      "unit": "公里",
+      "locator": "第25页 · Red Carretera Nacional",
+      "values": {
+        "2025": 11561.4
+      },
+      "note": "全国公路网 RCN 按路网类别划分。简易道路对应 Brechas。",
+      "period": "年度统计",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 4,
+      "source": "an",
+      "name": "联邦免费公路里程",
+      "unit": "公里",
+      "locator": "第25页 · Red Carretera Nacional",
+      "values": {
+        "2025": 40564.7
+      },
+      "note": "全国公路网 RCN 按路网类别划分。简易道路对应 Brechas。",
+      "period": "年度统计",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 4,
+      "source": "an",
+      "name": "公路支线里程",
+      "unit": "公里",
+      "locator": "第25页 · Red Carretera Nacional",
+      "values": {
+        "2025": 138202.9
+      },
+      "note": "全国公路网 RCN 按路网类别划分。简易道路对应 Brechas。",
+      "period": "年度统计",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 4,
+      "source": "an",
+      "name": "简易道路里程",
+      "unit": "公里",
+      "locator": "第25页 · Red Carretera Nacional",
+      "values": {
+        "2025": 56780.2
+      },
+      "note": "全国公路网 RCN 按路网类别划分。简易道路对应 Brechas。",
+      "period": "年度统计",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 4,
+      "source": "an",
+      "name": "全国公路网铺装率",
+      "unit": "%",
+      "locator": "第31页 · 图6",
+      "values": {
+        "2021": 44,
+        "2022": 43.9,
+        "2023": 45.4,
+        "2024": 45.6,
+        "2025": 45.9
+      },
+      "note": "铺装路里程占全国公路网里程。",
+      "period": "年度统计",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 4,
+      "source": "an",
+      "name": "农村公路总里程",
+      "unit": "公里",
+      "locator": "第34页 · 表1.1.10",
+      "values": {
+        "2021": 161178.5,
+        "2022": 161053.9,
+        "2023": 159175.5,
+        "2024": 157486.1,
+        "2025": 157982.7
+      },
+      "note": "仅 Red Rural 子网。砂石路面对应 Revestida，土路对应 Terracería。",
+      "period": "年度统计",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 4,
+      "source": "an",
+      "name": "农村公路铺装里程",
+      "unit": "公里",
+      "locator": "第34页 · 表1.1.10",
+      "values": {
+        "2021": 3445.1,
+        "2022": 3659,
+        "2023": 4007.5,
+        "2024": 4306.1,
+        "2025": 5554.2
+      },
+      "note": "仅 Red Rural 子网。砂石路面对应 Revestida，土路对应 Terracería。",
+      "period": "年度统计",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 4,
+      "source": "an",
+      "name": "农村公路砂石路面里程",
+      "unit": "公里",
+      "locator": "第34页 · 表1.1.10",
+      "values": {
+        "2021": 122576.2,
+        "2022": 122139.2,
+        "2023": 120076.9,
+        "2024": 118293.7,
+        "2025": 116639
+      },
+      "note": "仅 Red Rural 子网。砂石路面对应 Revestida，土路对应 Terracería。",
+      "period": "年度统计",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 4,
+      "source": "an",
+      "name": "农村公路土路里程",
+      "unit": "公里",
+      "locator": "第34页 · 表1.1.10",
+      "values": {
+        "2021": 35157.2,
+        "2022": 35255.7,
+        "2023": 35091.1,
+        "2024": 34886.3,
+        "2025": 35789.5
+      },
+      "note": "仅 Red Rural 子网。砂石路面对应 Revestida，土路对应 Terracería。",
+      "period": "年度统计",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 4,
+      "source": "pe",
+      "name": "联邦公路运输登记客车合计",
+      "unit": "辆",
+      "locator": "第27页 · 表3.1.1",
+      "values": {
+        "2021": 160633,
+        "2022": 167359,
+        "2023": 176251,
+        "2024": 186064,
+        "2025": 193041
+      },
+      "note": "联邦公路运输登记车辆，货运合计包含工业起重车。",
+      "period": "12月",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 4,
+      "source": "pe",
+      "name": "联邦公路运输登记普通客车",
+      "unit": "辆",
+      "locator": "第27页 · 表3.1.1",
+      "values": {
+        "2021": 69330,
+        "2022": 70056,
+        "2023": 71562,
+        "2024": 73453,
+        "2025": 74390
+      },
+      "note": "联邦公路运输登记车辆，货运合计包含工业起重车。",
+      "period": "12月",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 4,
+      "source": "pe",
+      "name": "联邦公路运输登记旅游客车",
+      "unit": "辆",
+      "locator": "第27页 · 表3.1.1",
+      "values": {
+        "2021": 91303,
+        "2022": 97303,
+        "2023": 104689,
+        "2024": 112611,
+        "2025": 118651
+      },
+      "note": "联邦公路运输登记车辆，货运合计包含工业起重车。",
+      "period": "12月",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 4,
+      "source": "pe",
+      "name": "联邦公路运输登记货运车辆合计",
+      "unit": "辆",
+      "locator": "第27页 · 表3.1.1",
+      "values": {
+        "2021": 1201053,
+        "2022": 1253020,
+        "2023": 1331921,
+        "2024": 1435884,
+        "2025": 1514223
+      },
+      "note": "联邦公路运输登记车辆，货运合计包含工业起重车。",
+      "period": "12月",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 4,
+      "source": "pe",
+      "name": "联邦公路运输登记货运动力车辆",
+      "unit": "辆",
+      "locator": "第27页 · 表3.1.1",
+      "values": {
+        "2021": 606090,
+        "2022": 632252,
+        "2023": 671002,
+        "2024": 723462,
+        "2025": 762821
+      },
+      "note": "联邦公路运输登记车辆，货运合计包含工业起重车。",
+      "period": "12月",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 4,
+      "source": "pe",
+      "name": "联邦公路运输登记货运拖挂车辆",
+      "unit": "辆",
+      "locator": "第27页 · 表3.1.1",
+      "values": {
+        "2021": 594443,
+        "2022": 620240,
+        "2023": 660365,
+        "2024": 711776,
+        "2025": 750663
+      },
+      "note": "联邦公路运输登记车辆，货运合计包含工业起重车。",
+      "period": "12月",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 4,
+      "source": "pe",
+      "name": "联邦公路运输登记工业起重车",
+      "unit": "辆",
+      "locator": "第27页 · 表3.1.1",
+      "values": {
+        "2021": 520,
+        "2022": 528,
+        "2023": 554,
+        "2024": 646,
+        "2025": 739
+      },
+      "note": "联邦公路运输登记车辆，货运合计包含工业起重车。",
+      "period": "12月",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 4,
+      "source": "pe",
+      "name": "联邦公路运输客运量",
+      "unit": "百万人次",
+      "locator": "第27页 · 表3.1.2",
+      "values": {
+        "2021": 3147,
+        "2022": 3674,
+        "2023": 3785,
+        "2024": 3824,
+        "2025": 4001
+      },
+      "note": "特指 Autotransporte Federal 统计范围。",
+      "period": "自然年",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 4,
+      "source": "pe",
+      "name": "联邦公路运输旅客周转量",
+      "unit": "百万人公里",
+      "locator": "第27页 · 表3.1.2",
+      "values": {
+        "2021": 450376,
+        "2022": 523962,
+        "2023": 540437,
+        "2024": 546138,
+        "2025": 571505
+      },
+      "note": "特指 Autotransporte Federal 统计范围。",
+      "period": "自然年",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 4,
+      "source": "pe",
+      "name": "联邦公路运输货运量",
+      "unit": "千吨",
+      "locator": "第27页 · 表3.1.2",
+      "values": {
+        "2021": 534469,
+        "2022": 548159,
+        "2023": 565727,
+        "2024": 572028,
+        "2025": 577315
+      },
+      "note": "特指 Autotransporte Federal 统计范围。",
+      "period": "自然年",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 4,
+      "source": "pe",
+      "name": "联邦公路运输货物周转量",
+      "unit": "百万吨公里",
+      "locator": "第27页 · 表3.1.2",
+      "values": {
+        "2021": 250350,
+        "2022": 256388,
+        "2023": 264850,
+        "2024": 267754,
+        "2025": 270377
+      },
+      "note": "特指 Autotransporte Federal 统计范围。",
+      "period": "自然年",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 5,
+      "source": "hist",
+      "name": "全国港口货物吞吐量",
+      "unit": "吨",
+      "locator": "第2页 · TOTAL",
+      "values": {
+        "2021": 286802011,
+        "2022": 287690869,
+        "2023": 295329671,
+        "2024": 273442620,
+        "2025": 248665294
+      },
+      "note": "按港口装卸记吨数，沿海内贸可能在两端登记。2021 至 2024 年沿用 2024 年鉴，2025 年取当年 12 月月报累计。",
+      "period": "自然年",
+      "kind": "官方统计",
+      "refs": {
+        "2025": {
+          "source": "dec",
+          "locator": "第4页 · TOTAL",
+          "kind": "月报初值"
+        }
+      }
+    },
+    {
+      "domain": 5,
+      "source": "hist",
+      "name": "全国港口远洋货物吞吐量",
+      "unit": "吨",
+      "locator": "第2页 · ALTURA",
+      "values": {
+        "2021": 234740109,
+        "2022": 233434474,
+        "2023": 239446437,
+        "2024": 223475547,
+        "2025": 196764592
+      },
+      "note": "按港口装卸记吨数，沿海内贸可能在两端登记。2021 至 2024 年沿用 2024 年鉴，2025 年取当年 12 月月报累计。",
+      "period": "自然年",
+      "kind": "官方统计",
+      "refs": {
+        "2025": {
+          "source": "dec",
+          "locator": "第4页 · ALTURA",
+          "kind": "月报初值"
+        }
+      }
+    },
+    {
+      "domain": 5,
+      "source": "hist",
+      "name": "全国港口沿海内贸货物吞吐量",
+      "unit": "吨",
+      "locator": "第2页 · CABOTAJE",
+      "values": {
+        "2021": 52061902,
+        "2022": 54256395,
+        "2023": 55883234,
+        "2024": 49967073,
+        "2025": 51900702
+      },
+      "note": "按港口装卸记吨数，沿海内贸可能在两端登记。2021 至 2024 年沿用 2024 年鉴，2025 年取当年 12 月月报累计。",
+      "period": "自然年",
+      "kind": "官方统计",
+      "refs": {
+        "2025": {
+          "source": "dec",
+          "locator": "第4页 · CABOTAJE",
+          "kind": "月报初值"
+        }
+      }
+    },
+    {
+      "domain": 5,
+      "source": "oct",
+      "name": "前十个月港口货物吞吐量",
+      "unit": "吨",
+      "locator": "第4页 · TOTAL",
+      "values": {
+        "2025": 209048769,
+        "2026": 206202883
+      },
+      "note": "使用同一份月报的本期和上年同期数。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 5,
+      "source": "oct",
+      "name": "前十个月港口远洋货物吞吐量",
+      "unit": "吨",
+      "locator": "第4页 · ALTURA",
+      "values": {
+        "2025": 165617668,
+        "2026": 160424448
+      },
+      "note": "使用同一份月报的本期和上年同期数。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 5,
+      "source": "oct",
+      "name": "前十个月港口沿海内贸货物吞吐量",
+      "unit": "吨",
+      "locator": "第4页 · CABOTAJE",
+      "values": {
+        "2025": 43431101,
+        "2026": 45778435
+      },
+      "note": "使用同一份月报的本期和上年同期数。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 5,
+      "source": "oct",
+      "name": "前十个月港口普通杂货吞吐量",
+      "unit": "吨",
+      "locator": "第4页 · CARGA GENERAL",
+      "values": {
+        "2025": 25163600,
+        "2026": 24776389
+      },
+      "note": "使用同一份月报的本期和上年同期数。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 5,
+      "source": "oct",
+      "name": "前十个月港口集装箱货物吞吐量",
+      "unit": "吨",
+      "locator": "第4页 · CARGA CONTENERIZADA",
+      "values": {
+        "2025": 48967620,
+        "2026": 50426120
+      },
+      "note": "使用同一份月报的本期和上年同期数。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 5,
+      "source": "oct",
+      "name": "前十个月港口农业散货吞吐量",
+      "unit": "吨",
+      "locator": "第4页 · GRANEL AGRICOLA",
+      "values": {
+        "2025": 15716966,
+        "2026": 16221854
+      },
+      "note": "使用同一份月报的本期和上年同期数。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 5,
+      "source": "oct",
+      "name": "前十个月港口矿物散货吞吐量",
+      "unit": "吨",
+      "locator": "第4页 · GRANEL MINERAL",
+      "values": {
+        "2025": 35396083,
+        "2026": 37477407
+      },
+      "note": "使用同一份月报的本期和上年同期数。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 5,
+      "source": "oct",
+      "name": "前十个月港口石油及衍生品吞吐量",
+      "unit": "吨",
+      "locator": "第4页 · PETROLEO Y DERIVADOS",
+      "values": {
+        "2025": 74600797,
+        "2026": 68692750
+      },
+      "note": "使用同一份月报的本期和上年同期数。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 5,
+      "source": "oct",
+      "name": "前十个月港口其他液体吞吐量",
+      "unit": "吨",
+      "locator": "第4页 · OTROS FLUIDOS",
+      "values": {
+        "2025": 9203703,
+        "2026": 8608363
+      },
+      "note": "使用同一份月报的本期和上年同期数。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 6,
+      "source": "pe",
+      "name": "定期航班旅客量",
+      "unit": "千人次",
+      "locator": "第31页 · 表3.3.4",
+      "values": {
+        "2021": 80003.3,
+        "2022": 106855.6,
+        "2023": 118364.1,
+        "2024": 119507.2,
+        "2025": 122444.7
+      },
+      "note": "AFAC 定期航空业务，按航空公司承运量统计，2022 年货运含修订。",
+      "period": "自然年",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 6,
+      "source": "pe",
+      "name": "定期航班国内旅客量",
+      "unit": "千人次",
+      "locator": "第31页 · 表3.3.4",
+      "values": {
+        "2021": 44362.5,
+        "2022": 57163.4,
+        "2023": 63626.6,
+        "2024": 61533.8,
+        "2025": 63534.5
+      },
+      "note": "AFAC 定期航空业务，按航空公司承运量统计，2022 年货运含修订。",
+      "period": "自然年",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 6,
+      "source": "pe",
+      "name": "定期航班国际旅客量",
+      "unit": "千人次",
+      "locator": "第31页 · 表3.3.4",
+      "values": {
+        "2021": 35640.8,
+        "2022": 49692.2,
+        "2023": 54737.4,
+        "2024": 57973.4,
+        "2025": 58910.2
+      },
+      "note": "AFAC 定期航空业务，按航空公司承运量统计，2022 年货运含修订。",
+      "period": "自然年",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 6,
+      "source": "pe",
+      "name": "定期航班货运量",
+      "unit": "千吨",
+      "locator": "第31页 · 表3.3.4",
+      "values": {
+        "2021": 798.1,
+        "2022": 808.5,
+        "2023": 792.9,
+        "2024": 785.2,
+        "2025": 785.8
+      },
+      "note": "AFAC 定期航空业务，按航空公司承运量统计，2022 年货运含修订。",
+      "period": "自然年",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 6,
+      "source": "pe",
+      "name": "定期航班国内货运量",
+      "unit": "千吨",
+      "locator": "第31页 · 表3.3.4",
+      "values": {
+        "2021": 113.8,
+        "2022": 127.7,
+        "2023": 122,
+        "2024": 122.6,
+        "2025": 124.3
+      },
+      "note": "AFAC 定期航空业务，按航空公司承运量统计，2022 年货运含修订。",
+      "period": "自然年",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 6,
+      "source": "pe",
+      "name": "定期航班国际货运量",
+      "unit": "千吨",
+      "locator": "第31页 · 表3.3.4",
+      "values": {
+        "2021": 684.3,
+        "2022": 680.9,
+        "2023": 670.9,
+        "2024": 662.7,
+        "2025": 661.4
+      },
+      "note": "AFAC 定期航空业务，按航空公司承运量统计，2022 年货运含修订。",
+      "period": "自然年",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 6,
+      "source": "pe",
+      "name": "全国机场旅客吞吐量",
+      "unit": "千人次",
+      "locator": "第33页 · 表3.3.7 Total",
+      "values": {
+        "2021": 127836.4,
+        "2022": 167213.1,
+        "2023": 186603.4,
+        "2024": 186460.1,
+        "2025": 191245.3
+      },
+      "note": "机场端统计，国内旅程可能在两端分别计数。2022、2023 年含修订。",
+      "period": "自然年",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 6,
+      "source": "pe",
+      "name": "全国机场起降架次",
+      "unit": "架次",
+      "locator": "第33页 · 表3.3.8 Total",
+      "values": {
+        "2021": 1672523,
+        "2022": 1877743,
+        "2023": 1919644,
+        "2024": 1874026,
+        "2025": 1909223
+      },
+      "note": "机场端运营总量，2022、2023 年含修订。",
+      "period": "自然年",
+      "kind": "2025 年初值"
+    },
+    {
+      "domain": 7,
+      "source": "cen",
+      "name": "联邦电力委员会净上网电量",
+      "unit": "吉瓦时",
+      "locator": "第31至32页 · Generación neta inyectada al SEN · CFE",
+      "values": {
+        "2021": 127961,
+        "2022": 137178,
+        "2023": 145220,
+        "2024": 192800,
+        "2025": 202532
+      },
+      "note": "扣除厂用电。CFE 为发电主体，2024 年起含新增收购资产。清洁能源按技术分类，两者有重叠。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "cen",
+      "name": "清洁能源净上网电量",
+      "unit": "吉瓦时",
+      "locator": "第31至32页 · Generación neta inyectada al SEN · Energía limpia",
+      "values": {
+        "2021": 93125,
+        "2022": 91836,
+        "2023": 80363,
+        "2024": 82426,
+        "2025": 86730
+      },
+      "note": "扣除厂用电。CFE 为发电主体，2024 年起含新增收购资产。清洁能源按技术分类，两者有重叠。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 7,
+      "source": "cen",
+      "name": "光伏净上网电量",
+      "unit": "吉瓦时",
+      "locator": "第32页 · centrales fotovoltaicas",
+      "values": {
+        "2025": 19238
+      },
+      "note": "全国电力系统记录的净上网电量。",
+      "period": "自然年",
+      "kind": "官方统计"
+    },
+    {
+      "domain": 8,
+      "source": "i2025",
+      "name": "制造业总体生产增速",
+      "unit": "%",
+      "locator": "第4页 · 31-33",
+      "values": {
+        "2021": 8.6,
+        "2022": 5.2,
+        "2023": 0.9,
+        "2024": 0.3,
+        "2025": -0.5
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "i2021",
+          "locator": "第7页 · 31-33"
+        },
+        "2022": {
+          "source": "i2022",
+          "locator": "第6页 · 31-33"
+        },
+        "2023": {
+          "source": "i2023",
+          "locator": "第6页 · 31-33"
+        },
+        "2024": {
+          "source": "i2024",
+          "locator": "第4页 · 31-33"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "source": "i2026",
+      "name": "前十个月制造业总体生产增速",
+      "unit": "%",
+      "locator": "第4页 · 31-33",
+      "values": {
+        "2026": 0.1
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 8,
+      "source": "i2025",
+      "name": "食品制造生产增速",
+      "unit": "%",
+      "locator": "第4页 · 311",
+      "values": {
+        "2021": 1.8,
+        "2022": 1.7,
+        "2023": -1.0,
+        "2024": -0.3,
+        "2025": 0.8
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "i2021",
+          "locator": "第7页 · 311"
+        },
+        "2022": {
+          "source": "i2022",
+          "locator": "第6页 · 311"
+        },
+        "2023": {
+          "source": "i2023",
+          "locator": "第6页 · 311"
+        },
+        "2024": {
+          "source": "i2024",
+          "locator": "第4页 · 311"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "source": "i2026",
+      "name": "前十个月食品制造生产增速",
+      "unit": "%",
+      "locator": "第4页 · 311",
+      "values": {
+        "2026": -0.2
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 8,
+      "source": "i2025",
+      "name": "饮料和烟草生产增速",
+      "unit": "%",
+      "locator": "第4页 · 312",
+      "values": {
+        "2021": 9.8,
+        "2022": 6.3,
+        "2023": -3.8,
+        "2024": 1.0,
+        "2025": -1.1
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "i2021",
+          "locator": "第7页 · 312"
+        },
+        "2022": {
+          "source": "i2022",
+          "locator": "第6页 · 312"
+        },
+        "2023": {
+          "source": "i2023",
+          "locator": "第6页 · 312"
+        },
+        "2024": {
+          "source": "i2024",
+          "locator": "第4页 · 312"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "source": "i2026",
+      "name": "前十个月饮料和烟草生产增速",
+      "unit": "%",
+      "locator": "第4页 · 312",
+      "values": {
+        "2026": -0.4
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 8,
+      "source": "i2025",
+      "name": "服装制造生产增速",
+      "unit": "%",
+      "locator": "第4页 · 315",
+      "values": {
+        "2021": 24.6,
+        "2022": 5.7,
+        "2023": -9.6,
+        "2024": -9.3,
+        "2025": -6.6
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "i2021",
+          "locator": "第7页 · 315"
+        },
+        "2022": {
+          "source": "i2022",
+          "locator": "第6页 · 315"
+        },
+        "2023": {
+          "source": "i2023",
+          "locator": "第6页 · 315"
+        },
+        "2024": {
+          "source": "i2024",
+          "locator": "第4页 · 315"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "source": "i2026",
+      "name": "前十个月服装制造生产增速",
+      "unit": "%",
+      "locator": "第4页 · 315",
+      "values": {
+        "2026": -4.4
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 8,
+      "source": "i2025",
+      "name": "纸业生产增速",
+      "unit": "%",
+      "locator": "第4页 · 322",
+      "values": {
+        "2021": 9.6,
+        "2022": 2.0,
+        "2023": -5.4,
+        "2024": -2.7,
+        "2025": -1.2
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "i2021",
+          "locator": "第7页 · 322"
+        },
+        "2022": {
+          "source": "i2022",
+          "locator": "第6页 · 322"
+        },
+        "2023": {
+          "source": "i2023",
+          "locator": "第6页 · 322"
+        },
+        "2024": {
+          "source": "i2024",
+          "locator": "第4页 · 322"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "source": "i2026",
+      "name": "前十个月纸业生产增速",
+      "unit": "%",
+      "locator": "第4页 · 322",
+      "values": {
+        "2026": -2.3
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 8,
+      "source": "i2025",
+      "name": "化学工业生产增速",
+      "unit": "%",
+      "locator": "第4页 · 325",
+      "values": {
+        "2021": 0.6,
+        "2022": 1.4,
+        "2023": -3.2,
+        "2024": 2.3,
+        "2025": -2.6
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "i2021",
+          "locator": "第7页 · 325"
+        },
+        "2022": {
+          "source": "i2022",
+          "locator": "第6页 · 325"
+        },
+        "2023": {
+          "source": "i2023",
+          "locator": "第6页 · 325"
+        },
+        "2024": {
+          "source": "i2024",
+          "locator": "第4页 · 325"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "source": "i2026",
+      "name": "前十个月化学工业生产增速",
+      "unit": "%",
+      "locator": "第4页 · 325",
+      "values": {
+        "2026": 0.6
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 8,
+      "source": "i2025",
+      "name": "塑料与橡胶生产增速",
+      "unit": "%",
+      "locator": "第4页 · 326",
+      "values": {
+        "2021": 16.7,
+        "2022": 4.3,
+        "2023": -2.9,
+        "2024": 0.1,
+        "2025": -0.5
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "i2021",
+          "locator": "第7页 · 326"
+        },
+        "2022": {
+          "source": "i2022",
+          "locator": "第6页 · 326"
+        },
+        "2023": {
+          "source": "i2023",
+          "locator": "第6页 · 326"
+        },
+        "2024": {
+          "source": "i2024",
+          "locator": "第4页 · 326"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "source": "i2026",
+      "name": "前十个月塑料与橡胶生产增速",
+      "unit": "%",
+      "locator": "第4页 · 326",
+      "values": {
+        "2026": -2.6
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 8,
+      "source": "i2025",
+      "name": "基本金属生产增速",
+      "unit": "%",
+      "locator": "第4页 · 331",
+      "values": {
+        "2021": 10.0,
+        "2022": 3.0,
+        "2023": -0.4,
+        "2024": -5.2,
+        "2025": -1.2
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "i2021",
+          "locator": "第7页 · 331"
+        },
+        "2022": {
+          "source": "i2022",
+          "locator": "第6页 · 331"
+        },
+        "2023": {
+          "source": "i2023",
+          "locator": "第6页 · 331"
+        },
+        "2024": {
+          "source": "i2024",
+          "locator": "第4页 · 331"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "source": "i2026",
+      "name": "前十个月基本金属生产增速",
+      "unit": "%",
+      "locator": "第4页 · 331",
+      "values": {
+        "2026": -1.9
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 8,
+      "source": "i2025",
+      "name": "金属制品生产增速",
+      "unit": "%",
+      "locator": "第4页 · 332",
+      "values": {
+        "2021": 17.0,
+        "2022": 1.2,
+        "2023": 2.2,
+        "2024": -2.1,
+        "2025": -3.6
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "i2021",
+          "locator": "第7页 · 332"
+        },
+        "2022": {
+          "source": "i2022",
+          "locator": "第6页 · 332"
+        },
+        "2023": {
+          "source": "i2023",
+          "locator": "第6页 · 332"
+        },
+        "2024": {
+          "source": "i2024",
+          "locator": "第4页 · 332"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "source": "i2026",
+      "name": "前十个月金属制品生产增速",
+      "unit": "%",
+      "locator": "第4页 · 332",
+      "values": {
+        "2026": -2.2
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 8,
+      "source": "i2025",
+      "name": "机械设备生产增速",
+      "unit": "%",
+      "locator": "第4页 · 333",
+      "values": {
+        "2021": 16.8,
+        "2022": 3.4,
+        "2023": 0.9,
+        "2024": -4.7,
+        "2025": -0.5
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "i2021",
+          "locator": "第7页 · 333"
+        },
+        "2022": {
+          "source": "i2022",
+          "locator": "第6页 · 333"
+        },
+        "2023": {
+          "source": "i2023",
+          "locator": "第6页 · 333"
+        },
+        "2024": {
+          "source": "i2024",
+          "locator": "第4页 · 333"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "source": "i2026",
+      "name": "前十个月机械设备生产增速",
+      "unit": "%",
+      "locator": "第4页 · 333",
+      "values": {
+        "2026": 3.9
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 8,
+      "source": "i2025",
+      "name": "计算机及电子产品生产增速",
+      "unit": "%",
+      "locator": "第4页 · 334",
+      "values": {
+        "2021": 9.8,
+        "2022": 16.7,
+        "2023": 1.2,
+        "2024": -1.1,
+        "2025": 2.8
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "i2021",
+          "locator": "第7页 · 334"
+        },
+        "2022": {
+          "source": "i2022",
+          "locator": "第6页 · 334"
+        },
+        "2023": {
+          "source": "i2023",
+          "locator": "第6页 · 334"
+        },
+        "2024": {
+          "source": "i2024",
+          "locator": "第4页 · 334"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "source": "i2026",
+      "name": "前十个月计算机及电子产品生产增速",
+      "unit": "%",
+      "locator": "第4页 · 334",
+      "values": {
+        "2026": 4.4
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 8,
+      "source": "i2025",
+      "name": "电气设备生产增速",
+      "unit": "%",
+      "locator": "第4页 · 335",
+      "values": {
+        "2021": 16.2,
+        "2022": 4.1,
+        "2023": 0.7,
+        "2024": 0.8,
+        "2025": 0.8
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "i2021",
+          "locator": "第7页 · 335"
+        },
+        "2022": {
+          "source": "i2022",
+          "locator": "第6页 · 335"
+        },
+        "2023": {
+          "source": "i2023",
+          "locator": "第6页 · 335"
+        },
+        "2024": {
+          "source": "i2024",
+          "locator": "第4页 · 335"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "source": "i2026",
+      "name": "前十个月电气设备生产增速",
+      "unit": "%",
+      "locator": "第4页 · 335",
+      "values": {
+        "2026": -4.7
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 8,
+      "source": "i2025",
+      "name": "运输设备生产增速",
+      "unit": "%",
+      "locator": "第4页 · 336",
+      "values": {
+        "2021": 8.9,
+        "2022": 9.4,
+        "2023": 8.6,
+        "2024": 1.3,
+        "2025": -5.6
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "i2021",
+          "locator": "第7页 · 336"
+        },
+        "2022": {
+          "source": "i2022",
+          "locator": "第6页 · 336"
+        },
+        "2023": {
+          "source": "i2023",
+          "locator": "第6页 · 336"
+        },
+        "2024": {
+          "source": "i2024",
+          "locator": "第4页 · 336"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "source": "i2026",
+      "name": "前十个月运输设备生产增速",
+      "unit": "%",
+      "locator": "第4页 · 336",
+      "values": {
+        "2026": -1.5
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 8,
+      "source": "i2025",
+      "name": "家具生产增速",
+      "unit": "%",
+      "locator": "第4页 · 337",
+      "values": {
+        "2021": 26.0,
+        "2022": -1.9,
+        "2023": -8.3,
+        "2024": -3.0,
+        "2025": -4.3
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "i2021",
+          "locator": "第7页 · 337"
+        },
+        "2022": {
+          "source": "i2022",
+          "locator": "第6页 · 337"
+        },
+        "2023": {
+          "source": "i2023",
+          "locator": "第6页 · 337"
+        },
+        "2024": {
+          "source": "i2024",
+          "locator": "第4页 · 337"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "source": "i2026",
+      "name": "前十个月家具生产增速",
+      "unit": "%",
+      "locator": "第4页 · 337",
+      "values": {
+        "2026": -7.7
+      },
+      "note": "工业活动指数原序列的年内累计实际同比。各期取初次完整披露，历史报告基年和分类可能修订。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 8,
+      "source": "g2025",
+      "name": "实际第二产业增速",
+      "unit": "%",
+      "locator": "第4页 · Actividades secundarias",
+      "values": {
+        "2021": 6.5,
+        "2022": 3.3,
+        "2023": 3.5,
+        "2024": 0.2,
+        "2025": -1.3
+      },
+      "note": "未季调实际同比，年度数取次年 2 月第四季度公报，后续修订另记。",
+      "period": "自然年",
+      "kind": "第四季度报告版",
+      "refs": {
+        "2021": {
+          "source": "g2021",
+          "locator": "第7页 · Actividades secundarias"
+        },
+        "2022": {
+          "source": "g2022",
+          "locator": "第7页 · Actividades secundarias"
+        },
+        "2023": {
+          "source": "g2023",
+          "locator": "第6页 · Actividades secundarias"
+        },
+        "2024": {
+          "source": "g2024",
+          "locator": "第4页 · Actividades secundarias"
+        }
+      }
+    },
+    {
+      "domain": 8,
+      "source": "g2026",
+      "name": "前三季度实际第二产业增速",
+      "unit": "%",
+      "locator": "第4页 · Actividades secundarias",
+      "values": {
+        "2026": 1.1
+      },
+      "note": "取未季调前三季度累计值的同比增幅。",
+      "period": "1至9月",
+      "kind": "季度公报"
+    },
+    {
+      "domain": 9,
+      "source": "g2025",
+      "name": "实际第一产业增速",
+      "unit": "%",
+      "locator": "第4页 · Actividades primarias",
+      "values": {
+        "2021": 2.9,
+        "2022": 2.8,
+        "2023": 1.9,
+        "2024": -2.3,
+        "2025": 4.2
+      },
+      "note": "未季调实际同比，年度数取次年 2 月第四季度公报，后续修订另记。",
+      "period": "自然年",
+      "kind": "第四季度报告版",
+      "refs": {
+        "2021": {
+          "source": "g2021",
+          "locator": "第7页 · Actividades primarias"
+        },
+        "2022": {
+          "source": "g2022",
+          "locator": "第7页 · Actividades primarias"
+        },
+        "2023": {
+          "source": "g2023",
+          "locator": "第6页 · Actividades primarias"
+        },
+        "2024": {
+          "source": "g2024",
+          "locator": "第4页 · Actividades primarias"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "g2026",
+      "name": "前三季度实际第一产业增速",
+      "unit": "%",
+      "locator": "第4页 · Actividades primarias",
+      "values": {
+        "2026": -0.7
+      },
+      "note": "取未季调前三季度累计值的同比增幅。",
+      "period": "1至9月",
+      "kind": "季度公报"
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "籽粒玉米收获面积",
+      "unit": "公顷",
+      "locator": "Maíz grano · Cosechada",
+      "values": {
+        "2021": 7139620.92,
+        "2022": 6809131.96,
+        "2023": 6436119.72,
+        "2024": 6568035.7,
+        "2025": 6662685.49
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "雨养籽粒玉米收获面积",
+      "unit": "公顷",
+      "locator": "Maíz grano · Cosechada · Temporal",
+      "values": {
+        "2021": 5666163.84,
+        "2022": 5380833.06,
+        "2023": 4885403.34,
+        "2024": 5392373.5,
+        "2025": 5496763.06
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "灌溉籽粒玉米收获面积",
+      "unit": "公顷",
+      "locator": "Maíz grano · Cosechada · Riego",
+      "values": {
+        "2021": 1473457.08,
+        "2022": 1428298.9,
+        "2023": 1550716.38,
+        "2024": 1175662.2,
+        "2025": 1165922.43
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "籽粒玉米产量",
+      "unit": "吨",
+      "locator": "Maíz grano · Volumenproduccion",
+      "values": {
+        "2021": 27503477.82,
+        "2022": 26553239.3,
+        "2023": 27549917.53,
+        "2024": 24326508.24,
+        "2025": 24417383.88
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "雨养籽粒玉米产量",
+      "unit": "吨",
+      "locator": "Maíz grano · Volumenproduccion · Temporal",
+      "values": {
+        "2021": 14333889.67,
+        "2022": 13788824.03,
+        "2023": 13123205.61,
+        "2024": 14215159.34,
+        "2025": 15000921.95
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "灌溉籽粒玉米产量",
+      "unit": "吨",
+      "locator": "Maíz grano · Volumenproduccion · Riego",
+      "values": {
+        "2021": 13169588.15,
+        "2022": 12764415.27,
+        "2023": 14426711.92,
+        "2024": 10111348.9,
+        "2025": 9416461.93
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "籽粒小麦收获面积",
+      "unit": "公顷",
+      "locator": "Trigo grano · Cosechada",
+      "values": {
+        "2021": 547779.4,
+        "2022": 595823.16,
+        "2023": 560369.23,
+        "2024": 468035.77,
+        "2025": 308375.99
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "雨养籽粒小麦收获面积",
+      "unit": "公顷",
+      "locator": "Trigo grano · Cosechada · Temporal",
+      "values": {
+        "2021": 71893.92,
+        "2022": 72386.22,
+        "2023": 71797.64,
+        "2024": 64497.83,
+        "2025": 52550.45
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "灌溉籽粒小麦收获面积",
+      "unit": "公顷",
+      "locator": "Trigo grano · Cosechada · Riego",
+      "values": {
+        "2021": 475885.48,
+        "2022": 523436.94,
+        "2023": 488571.59,
+        "2024": 403537.94,
+        "2025": 255825.54
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "籽粒小麦产量",
+      "unit": "吨",
+      "locator": "Trigo grano · Volumenproduccion",
+      "values": {
+        "2021": 3283613.73,
+        "2022": 3610847.35,
+        "2023": 3476026.8,
+        "2024": 2648377.74,
+        "2025": 1718731.65
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "雨养籽粒小麦产量",
+      "unit": "吨",
+      "locator": "Trigo grano · Volumenproduccion · Temporal",
+      "values": {
+        "2021": 138548.18,
+        "2022": 131625.03,
+        "2023": 131879.86,
+        "2024": 124422.88,
+        "2025": 99949.4
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "灌溉籽粒小麦产量",
+      "unit": "吨",
+      "locator": "Trigo grano · Volumenproduccion · Riego",
+      "values": {
+        "2021": 3145065.55,
+        "2022": 3479222.32,
+        "2023": 3344146.94,
+        "2024": 2523954.86,
+        "2025": 1618782.25
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "籽粒高粱收获面积",
+      "unit": "公顷",
+      "locator": "Sorgo grano · Cosechada",
+      "values": {
+        "2021": 1297538.42,
+        "2022": 1350511.96,
+        "2023": 1319904.36,
+        "2024": 1286644.54,
+        "2025": 1225322.88
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "籽粒高粱产量",
+      "unit": "吨",
+      "locator": "Sorgo grano · Volumenproduccion",
+      "values": {
+        "2021": 4370063.85,
+        "2022": 4762961.75,
+        "2023": 4815930.91,
+        "2024": 4525322.34,
+        "2025": 4067035.28
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "菜豆收获面积",
+      "unit": "公顷",
+      "locator": "Frijol · Cosechada",
+      "values": {
+        "2021": 1669502.24,
+        "2022": 1448901.57,
+        "2023": 761316.72,
+        "2024": 1365673.45,
+        "2025": 1526523.09
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "菜豆产量",
+      "unit": "吨",
+      "locator": "Frijol · Volumenproduccion",
+      "values": {
+        "2021": 1288806.47,
+        "2022": 965370.65,
+        "2023": 723642.32,
+        "2024": 996392.77,
+        "2025": 1368093.25
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "稻谷收获面积",
+      "unit": "公顷",
+      "locator": "Arroz palay · Cosechada",
+      "values": {
+        "2021": 40280.11,
+        "2022": 37894.56,
+        "2023": 36693.0,
+        "2024": 31346.36,
+        "2025": 39995.82
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "稻谷产量",
+      "unit": "吨",
+      "locator": "Arroz palay · Volumenproduccion",
+      "values": {
+        "2021": 257041.44,
+        "2022": 246317.45,
+        "2023": 252099.88,
+        "2024": 219587.87,
+        "2025": 257480.69
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "籽粒大麦收获面积",
+      "unit": "公顷",
+      "locator": "Cebada grano · Cosechada",
+      "values": {
+        "2021": 342870.72,
+        "2022": 345909.77,
+        "2023": 297444.51,
+        "2024": 300558.13,
+        "2025": 292759.39
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ag2025",
+      "name": "籽粒大麦产量",
+      "unit": "吨",
+      "locator": "Cebada grano · Volumenproduccion",
+      "values": {
+        "2021": 1032812.06,
+        "2022": 1023969.25,
+        "2023": 832037.28,
+        "2024": 827490.98,
+        "2025": 899127.7
+      },
+      "note": "按 DGSIAP 作物名汇总全国各地区和农季，面积按收获口径，不作土地去重。分项区分灌溉和雨养。",
+      "period": "农业年度",
+      "kind": "全国汇总",
+      "refs": {
+        "2021": {
+          "source": "ag2021"
+        },
+        "2022": {
+          "source": "ag2022"
+        },
+        "2023": {
+          "source": "ag2023"
+        },
+        "2024": {
+          "source": "ag2024"
+        }
+      }
+    },
+    {
+      "domain": 9,
+      "source": "ena",
+      "name": "农业调查灌溉农业面积",
+      "unit": "公顷",
+      "locator": "第1页 · superficie agrícola",
+      "values": {
+        "2025": 6393123
+      },
+      "note": "全国调查的农业用地面积，区别于各作物年内收获面积。",
+      "period": "2025 年调查",
+      "kind": "调查估计"
+    },
+    {
+      "domain": 9,
+      "source": "ena",
+      "name": "农业调查雨养农业面积",
+      "unit": "公顷",
+      "locator": "第1页 · superficie agrícola",
+      "values": {
+        "2025": 16529668
+      },
+      "note": "全国调查的农业用地面积，区别于各作物年内收获面积。",
+      "period": "2025 年调查",
+      "kind": "调查估计"
+    },
+    {
+      "domain": 10,
+      "source": "t2025",
+      "name": "商品出口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Exportaciones totales",
+      "values": {
+        "2021": 494224.5,
+        "2022": 578193.4,
+        "2023": 593011.6,
+        "2024": 617099.6,
+        "2025": 664837.2
+      },
+      "note": "墨西哥商品贸易初报，金额为当期美元。各年取当年 12 月初报累计，后续会修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "t2021",
+          "locator": "第2页 · Exportaciones totales"
+        },
+        "2022": {
+          "source": "t2022",
+          "locator": "第2页 · Exportaciones totales"
+        },
+        "2023": {
+          "source": "t2023",
+          "locator": "第2页 · Exportaciones totales"
+        },
+        "2024": {
+          "source": "t2024",
+          "locator": "第1页 · Exportaciones totales"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "前十个月商品出口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Exportaciones totales",
+      "values": {
+        "2026": 713203.0
+      },
+      "note": "按初报年内累计值。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 10,
+      "source": "t2025",
+      "name": "石油类商品出口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Petroleras",
+      "values": {
+        "2021": 28925.6,
+        "2022": 39212.2,
+        "2023": 33218.6,
+        "2024": 28426.1,
+        "2025": 21245.5
+      },
+      "note": "墨西哥商品贸易初报，金额为当期美元。各年取当年 12 月初报累计，后续会修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "t2021",
+          "locator": "第2页 · Petroleras"
+        },
+        "2022": {
+          "source": "t2022",
+          "locator": "第2页 · Petroleras"
+        },
+        "2023": {
+          "source": "t2023",
+          "locator": "第2页 · Petroleras"
+        },
+        "2024": {
+          "source": "t2024",
+          "locator": "第1页 · Petroleras"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "前十个月石油类商品出口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Petroleras",
+      "values": {
+        "2026": 18089.4
+      },
+      "note": "按初报年内累计值。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 10,
+      "source": "t2025",
+      "name": "非石油商品出口额",
+      "unit": "百万美元",
+      "locator": "第1页 · No petroleras",
+      "values": {
+        "2021": 465298.9,
+        "2022": 538981.2,
+        "2023": 559793.1,
+        "2024": 588673.5,
+        "2025": 643591.6
+      },
+      "note": "墨西哥商品贸易初报，金额为当期美元。各年取当年 12 月初报累计，后续会修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "t2021",
+          "locator": "第2页 · No petroleras"
+        },
+        "2022": {
+          "source": "t2022",
+          "locator": "第2页 · No petroleras"
+        },
+        "2023": {
+          "source": "t2023",
+          "locator": "第2页 · No petroleras"
+        },
+        "2024": {
+          "source": "t2024",
+          "locator": "第1页 · No petroleras"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "前十个月非石油商品出口额",
+      "unit": "百万美元",
+      "locator": "第1页 · No petroleras",
+      "values": {
+        "2026": 695113.6
+      },
+      "note": "按初报年内累计值。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 10,
+      "source": "t2025",
+      "name": "农牧产品出口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Agropecuarias",
+      "values": {
+        "2021": 19668.2,
+        "2022": 21397.7,
+        "2023": 21784.3,
+        "2024": 23355.4,
+        "2025": 20969.5
+      },
+      "note": "墨西哥商品贸易初报，金额为当期美元。各年取当年 12 月初报累计，后续会修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "t2021",
+          "locator": "第2页 · Agropecuarias"
+        },
+        "2022": {
+          "source": "t2022",
+          "locator": "第2页 · Agropecuarias"
+        },
+        "2023": {
+          "source": "t2023",
+          "locator": "第2页 · Agropecuarias"
+        },
+        "2024": {
+          "source": "t2024",
+          "locator": "第1页 · Agropecuarias"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "前十个月农牧产品出口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Agropecuarias",
+      "values": {
+        "2026": 17065.8
+      },
+      "note": "按初报年内累计值。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 10,
+      "source": "t2025",
+      "name": "采掘产品出口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Extractivas",
+      "values": {
+        "2021": 9554.8,
+        "2022": 9149.9,
+        "2023": 9171.1,
+        "2024": 10874.5,
+        "2025": 13803.7
+      },
+      "note": "墨西哥商品贸易初报，金额为当期美元。各年取当年 12 月初报累计，后续会修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "t2021",
+          "locator": "第2页 · Extractivas"
+        },
+        "2022": {
+          "source": "t2022",
+          "locator": "第2页 · Extractivas"
+        },
+        "2023": {
+          "source": "t2023",
+          "locator": "第2页 · Extractivas"
+        },
+        "2024": {
+          "source": "t2024",
+          "locator": "第1页 · Extractivas"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "前十个月采掘产品出口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Extractivas",
+      "values": {
+        "2026": 18208.1
+      },
+      "note": "按初报年内累计值。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 10,
+      "source": "t2025",
+      "name": "制造品出口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Manufactureras",
+      "values": {
+        "2021": 436075.9,
+        "2022": 508433.7,
+        "2023": 528837.7,
+        "2024": 554443.6,
+        "2025": 608818.5
+      },
+      "note": "墨西哥商品贸易初报，金额为当期美元。各年取当年 12 月初报累计，后续会修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "t2021",
+          "locator": "第2页 · Manufactureras"
+        },
+        "2022": {
+          "source": "t2022",
+          "locator": "第2页 · Manufactureras"
+        },
+        "2023": {
+          "source": "t2023",
+          "locator": "第2页 · Manufactureras"
+        },
+        "2024": {
+          "source": "t2024",
+          "locator": "第1页 · Manufactureras"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "前十个月制造品出口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Manufactureras",
+      "values": {
+        "2026": 659839.7
+      },
+      "note": "按初报年内累计值。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 10,
+      "source": "t2025",
+      "name": "汽车类产品出口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Automotr",
+      "values": {
+        "2021": 139841.6,
+        "2022": 165231.8,
+        "2023": 188903.3,
+        "2024": 193907.2,
+        "2025": 185791.4
+      },
+      "note": "墨西哥商品贸易初报，金额为当期美元。各年取当年 12 月初报累计，后续会修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "t2021",
+          "locator": "第2页 · Automotr"
+        },
+        "2022": {
+          "source": "t2022",
+          "locator": "第2页 · Automotr"
+        },
+        "2023": {
+          "source": "t2023",
+          "locator": "第2页 · Automotr"
+        },
+        "2024": {
+          "source": "t2024",
+          "locator": "第1页 · Automotr"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "前十个月汽车类产品出口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Automotr",
+      "values": {
+        "2026": 159204.9
+      },
+      "note": "按初报年内累计值。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 10,
+      "source": "t2025",
+      "name": "商品进口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Importaciones totales",
+      "values": {
+        "2021": 505715.6,
+        "2022": 604614.6,
+        "2023": 598475.4,
+        "2024": 625311.8,
+        "2025": 664066.2
+      },
+      "note": "墨西哥商品贸易初报，金额为当期美元。各年取当年 12 月初报累计，后续会修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "t2021",
+          "locator": "第2页 · Importaciones totales"
+        },
+        "2022": {
+          "source": "t2022",
+          "locator": "第2页 · Importaciones totales"
+        },
+        "2023": {
+          "source": "t2023",
+          "locator": "第2页 · Importaciones totales"
+        },
+        "2024": {
+          "source": "t2024",
+          "locator": "第1页 · Importaciones totales"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "前十个月商品进口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Importaciones totales",
+      "values": {
+        "2026": 703650.5
+      },
+      "note": "按初报年内累计值。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 10,
+      "source": "t2025",
+      "name": "消费品进口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Bienes de consumo",
+      "values": {
+        "2021": 62017.6,
+        "2022": 80267.2,
+        "2023": 87733.2,
+        "2024": 90908.3,
+        "2025": 98021.0
+      },
+      "note": "墨西哥商品贸易初报，金额为当期美元。各年取当年 12 月初报累计，后续会修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "t2021",
+          "locator": "第2页 · Bienes de consumo"
+        },
+        "2022": {
+          "source": "t2022",
+          "locator": "第2页 · Bienes de consumo"
+        },
+        "2023": {
+          "source": "t2023",
+          "locator": "第2页 · Bienes de consumo"
+        },
+        "2024": {
+          "source": "t2024",
+          "locator": "第1页 · Bienes de consumo"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "前十个月消费品进口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Bienes de consumo",
+      "values": {
+        "2026": 87424.0
+      },
+      "note": "按初报年内累计值。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 10,
+      "source": "t2025",
+      "name": "中间品进口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Bienes intermedios",
+      "values": {
+        "2021": 403163.7,
+        "2022": 476144.8,
+        "2023": 452890.6,
+        "2024": 472828.2,
+        "2025": 509800.6
+      },
+      "note": "墨西哥商品贸易初报，金额为当期美元。各年取当年 12 月初报累计，后续会修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "t2021",
+          "locator": "第2页 · Bienes intermedios"
+        },
+        "2022": {
+          "source": "t2022",
+          "locator": "第2页 · Bienes intermedios"
+        },
+        "2023": {
+          "source": "t2023",
+          "locator": "第2页 · Bienes intermedios"
+        },
+        "2024": {
+          "source": "t2024",
+          "locator": "第1页 · Bienes intermedios"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "前十个月中间品进口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Bienes intermedios",
+      "values": {
+        "2026": 566954.3
+      },
+      "note": "按初报年内累计值。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 10,
+      "source": "t2025",
+      "name": "资本品进口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Bienes de capital",
+      "values": {
+        "2021": 40534.3,
+        "2022": 48202.6,
+        "2023": 57851.5,
+        "2024": 61575.4,
+        "2025": 56244.7
+      },
+      "note": "墨西哥商品贸易初报，金额为当期美元。各年取当年 12 月初报累计，后续会修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "t2021",
+          "locator": "第2页 · Bienes de capital"
+        },
+        "2022": {
+          "source": "t2022",
+          "locator": "第2页 · Bienes de capital"
+        },
+        "2023": {
+          "source": "t2023",
+          "locator": "第2页 · Bienes de capital"
+        },
+        "2024": {
+          "source": "t2024",
+          "locator": "第1页 · Bienes de capital"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "前十个月资本品进口额",
+      "unit": "百万美元",
+      "locator": "第1页 · Bienes de capital",
+      "values": {
+        "2026": 49272.2
+      },
+      "note": "按初报年内累计值。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 10,
+      "source": "t2025",
+      "name": "商品贸易差额",
+      "unit": "百万美元",
+      "locator": "第1页 · Saldo de la balanza comercial",
+      "values": {
+        "2021": -11491.1,
+        "2022": -26421.2,
+        "2023": -5463.7,
+        "2024": -8212.2,
+        "2025": 770.9
+      },
+      "note": "墨西哥商品贸易初报，金额为当期美元。各年取当年 12 月初报累计，后续会修订。",
+      "period": "自然年",
+      "kind": "年度首次发布",
+      "refs": {
+        "2021": {
+          "source": "t2021",
+          "locator": "第2页 · Saldo de la balanza comercial"
+        },
+        "2022": {
+          "source": "t2022",
+          "locator": "第2页 · Saldo de la balanza comercial"
+        },
+        "2023": {
+          "source": "t2023",
+          "locator": "第2页 · Saldo de la balanza comercial"
+        },
+        "2024": {
+          "source": "t2024",
+          "locator": "第1页 · Saldo de la balanza comercial"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "前十个月商品贸易差额",
+      "unit": "百万美元",
+      "locator": "第1页 · Saldo de la balanza comercial",
+      "values": {
+        "2026": 9552.5
+      },
+      "note": "按初报年内累计值。",
+      "period": "1至10月",
+      "kind": "月报初值"
+    },
+    {
+      "domain": 10,
+      "source": "g2025",
+      "name": "实际运输邮政仓储业增速",
+      "unit": "%",
+      "locator": "第4页 · 48-49",
+      "values": {
+        "2021": 15.0,
+        "2022": 11.4,
+        "2023": 3.8,
+        "2024": 4.0,
+        "2025": 0.7
+      },
+      "note": "未季调实际同比，年度数取次年 2 月第四季度公报，后续修订另记。",
+      "period": "自然年",
+      "kind": "第四季度报告版",
+      "refs": {
+        "2021": {
+          "source": "g2021",
+          "locator": "第7页 · 48-49"
+        },
+        "2022": {
+          "source": "g2022",
+          "locator": "第7页 · 48-49"
+        },
+        "2023": {
+          "source": "g2023",
+          "locator": "第6页 · 48-49"
+        },
+        "2024": {
+          "source": "g2024",
+          "locator": "第4页 · 48-49"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "g2026",
+      "name": "前三季度实际运输邮政仓储业增速",
+      "unit": "%",
+      "locator": "第4页 · 48-49",
+      "values": {
+        "2026": 1.2
+      },
+      "note": "取未季调前三季度累计值的同比增幅。",
+      "period": "1至9月",
+      "kind": "季度公报"
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "后续公报所列商品出口额",
+      "unit": "百万美元",
+      "locator": "第2页 · Exportaciones totales",
+      "values": {
+        "2021": 494949,
+        "2022": 577735,
+        "2023": 593001,
+        "2024": 617771,
+        "2025": 664267
+      },
+      "note": "取后续公报列示的往年修订值，以百万美元独立取整。2021 至 2022 用 2024 年 1 月版，2023 用 2026 年 1 月版，其余用 2026 年 11 月版。",
+      "period": "自然年",
+      "kind": "后续版本",
+      "refs": {
+        "2021": {
+          "source": "t2023",
+          "locator": "第4页 · Exportaciones totales"
+        },
+        "2022": {
+          "source": "t2023",
+          "locator": "第4页 · Exportaciones totales"
+        },
+        "2023": {
+          "source": "t2025",
+          "locator": "第2页 · Exportaciones totales"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "后续公报所列商品进口额",
+      "unit": "百万美元",
+      "locator": "第2页 · Importaciones totales",
+      "values": {
+        "2021": 505703,
+        "2022": 604615,
+        "2023": 605280,
+        "2024": 636218,
+        "2025": 664057
+      },
+      "note": "取后续公报列示的往年修订值，以百万美元独立取整。2021 至 2022 用 2024 年 1 月版，2023 用 2026 年 1 月版，其余用 2026 年 11 月版。",
+      "period": "自然年",
+      "kind": "后续版本",
+      "refs": {
+        "2021": {
+          "source": "t2023",
+          "locator": "第4页 · Importaciones totales"
+        },
+        "2022": {
+          "source": "t2023",
+          "locator": "第4页 · Importaciones totales"
+        },
+        "2023": {
+          "source": "t2025",
+          "locator": "第2页 · Importaciones totales"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "后续公报所列商品贸易差额",
+      "unit": "百万美元",
+      "locator": "第2页 · Balanza comercial total",
+      "values": {
+        "2021": -10754,
+        "2022": -26879,
+        "2023": -12279,
+        "2024": -18447,
+        "2025": 209
+      },
+      "note": "取后续公报列示的往年修订值，以百万美元独立取整。2021 至 2022 用 2024 年 1 月版，2023 用 2026 年 1 月版，其余用 2026 年 11 月版。",
+      "period": "自然年",
+      "kind": "后续版本",
+      "refs": {
+        "2021": {
+          "source": "t2023",
+          "locator": "第4页 · Balanza comercial total"
+        },
+        "2022": {
+          "source": "t2023",
+          "locator": "第4页 · Balanza comercial total"
+        },
+        "2023": {
+          "source": "t2025",
+          "locator": "第2页 · Balanza comercial total"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "后续公报所列石油类商品贸易差额",
+      "unit": "百万美元",
+      "locator": "第2页 · Petrolera",
+      "values": {
+        "2021": -24461,
+        "2022": -35142,
+        "2023": -25369,
+        "2024": -21133,
+        "2025": -25553
+      },
+      "note": "取后续公报列示的往年修订值，以百万美元独立取整。2021 至 2022 用 2024 年 1 月版，2023 用 2026 年 1 月版，其余用 2026 年 11 月版。",
+      "period": "自然年",
+      "kind": "后续版本",
+      "refs": {
+        "2021": {
+          "source": "t2023",
+          "locator": "第4页 · Petrolera"
+        },
+        "2022": {
+          "source": "t2023",
+          "locator": "第4页 · Petrolera"
+        },
+        "2023": {
+          "source": "t2025",
+          "locator": "第2页 · Petrolera"
+        }
+      }
+    },
+    {
+      "domain": 10,
+      "source": "t2026",
+      "name": "后续公报所列非石油商品贸易差额",
+      "unit": "百万美元",
+      "locator": "第2页 · No petrolera",
+      "values": {
+        "2021": 13707,
+        "2022": 8263,
+        "2023": 13091,
+        "2024": 2686,
+        "2025": 25762
+      },
+      "note": "取后续公报列示的往年修订值，以百万美元独立取整。2021 至 2022 用 2024 年 1 月版，2023 用 2026 年 1 月版，其余用 2026 年 11 月版。",
+      "period": "自然年",
+      "kind": "后续版本",
+      "refs": {
+        "2021": {
+          "source": "t2023",
+          "locator": "第4页 · No petrolera"
+        },
+        "2022": {
+          "source": "t2023",
+          "locator": "第4页 · No petrolera"
+        },
+        "2023": {
+          "source": "t2025",
+          "locator": "第2页 · No petrolera"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "source": "g2025",
+      "name": "实际国内生产总值增速",
+      "unit": "%",
+      "locator": "第4页 · precios de mercado",
+      "values": {
+        "2021": 4.8,
+        "2022": 3.1,
+        "2023": 3.2,
+        "2024": 1.5,
+        "2025": 0.6
+      },
+      "note": "未季调实际同比，年度数取次年 2 月第四季度公报，后续修订另记。",
+      "period": "自然年",
+      "kind": "第四季度报告版",
+      "refs": {
+        "2021": {
+          "source": "g2021",
+          "locator": "第7页 · precios de mercado"
+        },
+        "2022": {
+          "source": "g2022",
+          "locator": "第7页 · precios de mercado"
+        },
+        "2023": {
+          "source": "g2023",
+          "locator": "第6页 · precios de mercado"
+        },
+        "2024": {
+          "source": "g2024",
+          "locator": "第4页 · precios de mercado"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "source": "g2026",
+      "name": "前三季度实际国内生产总值增速",
+      "unit": "%",
+      "locator": "第4页 · precios de mercado",
+      "values": {
+        "2026": 1.9
+      },
+      "note": "取未季调前三季度累计值的同比增幅。",
+      "period": "1至9月",
+      "kind": "季度公报"
+    },
+    {
+      "domain": 11,
+      "source": "g2025",
+      "name": "实际第三产业增速",
+      "unit": "%",
+      "locator": "第4页 · Actividades terciarias",
+      "values": {
+        "2021": 4.1,
+        "2022": 2.8,
+        "2023": 3.1,
+        "2024": 2.3,
+        "2025": 1.3
+      },
+      "note": "未季调实际同比，年度数取次年 2 月第四季度公报，后续修订另记。",
+      "period": "自然年",
+      "kind": "第四季度报告版",
+      "refs": {
+        "2021": {
+          "source": "g2021",
+          "locator": "第7页 · Actividades terciarias"
+        },
+        "2022": {
+          "source": "g2022",
+          "locator": "第7页 · Actividades terciarias"
+        },
+        "2023": {
+          "source": "g2023",
+          "locator": "第6页 · Actividades terciarias"
+        },
+        "2024": {
+          "source": "g2024",
+          "locator": "第4页 · Actividades terciarias"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "source": "g2026",
+      "name": "前三季度实际第三产业增速",
+      "unit": "%",
+      "locator": "第4页 · Actividades terciarias",
+      "values": {
+        "2026": 2.5
+      },
+      "note": "取未季调前三季度累计值的同比增幅。",
+      "period": "1至9月",
+      "kind": "季度公报"
+    },
+    {
+      "domain": 11,
+      "source": "g2025",
+      "name": "实际建筑业增速",
+      "unit": "%",
+      "locator": "第4页 · 23 Construcción",
+      "values": {
+        "2021": 7.2,
+        "2022": 0.4,
+        "2023": 15.6,
+        "2024": 2.7,
+        "2025": -1.0
+      },
+      "note": "未季调实际同比，年度数取次年 2 月第四季度公报，后续修订另记。",
+      "period": "自然年",
+      "kind": "第四季度报告版",
+      "refs": {
+        "2021": {
+          "source": "g2021",
+          "locator": "第7页 · 23 Construcción"
+        },
+        "2022": {
+          "source": "g2022",
+          "locator": "第7页 · 23 Construcción"
+        },
+        "2023": {
+          "source": "g2023",
+          "locator": "第6页 · 23 Construcción"
+        },
+        "2024": {
+          "source": "g2024",
+          "locator": "第4页 · 23 Construcción"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "source": "g2026",
+      "name": "前三季度实际建筑业增速",
+      "unit": "%",
+      "locator": "第4页 · 23 Construcción",
+      "values": {
+        "2026": 3.8
+      },
+      "note": "取未季调前三季度累计值的同比增幅。",
+      "period": "1至9月",
+      "kind": "季度公报"
+    },
+    {
+      "domain": 11,
+      "source": "g2025",
+      "name": "实际批发业增速",
+      "unit": "%",
+      "locator": "第4页 · 43 Comercio",
+      "values": {
+        "2021": 10.7,
+        "2022": 6.9,
+        "2023": 3.9,
+        "2024": 1.3,
+        "2025": -4.5
+      },
+      "note": "未季调实际同比，年度数取次年 2 月第四季度公报，后续修订另记。",
+      "period": "自然年",
+      "kind": "第四季度报告版",
+      "refs": {
+        "2021": {
+          "source": "g2021",
+          "locator": "第7页 · 43 Comercio"
+        },
+        "2022": {
+          "source": "g2022",
+          "locator": "第7页 · 43 Comercio"
+        },
+        "2023": {
+          "source": "g2023",
+          "locator": "第6页 · 43 Comercio"
+        },
+        "2024": {
+          "source": "g2024",
+          "locator": "第4页 · 43 Comercio"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "source": "g2026",
+      "name": "前三季度实际批发业增速",
+      "unit": "%",
+      "locator": "第4页 · 43 Comercio",
+      "values": {
+        "2026": 9.0
+      },
+      "note": "取未季调前三季度累计值的同比增幅。",
+      "period": "1至9月",
+      "kind": "季度公报"
+    },
+    {
+      "domain": 11,
+      "source": "g2025",
+      "name": "实际零售业增速",
+      "unit": "%",
+      "locator": "第4页 · 46 Comercio",
+      "values": {
+        "2021": 9.9,
+        "2022": 4.1,
+        "2023": 4.1,
+        "2024": 2.6,
+        "2025": 4.3
+      },
+      "note": "未季调实际同比，年度数取次年 2 月第四季度公报，后续修订另记。",
+      "period": "自然年",
+      "kind": "第四季度报告版",
+      "refs": {
+        "2021": {
+          "source": "g2021",
+          "locator": "第7页 · 46 Comercio"
+        },
+        "2022": {
+          "source": "g2022",
+          "locator": "第7页 · 46 Comercio"
+        },
+        "2023": {
+          "source": "g2023",
+          "locator": "第6页 · 46 Comercio"
+        },
+        "2024": {
+          "source": "g2024",
+          "locator": "第4页 · 46 Comercio"
+        }
+      }
+    },
+    {
+      "domain": 11,
+      "source": "g2026",
+      "name": "前三季度实际零售业增速",
+      "unit": "%",
+      "locator": "第4页 · 46 Comercio",
+      "values": {
+        "2026": 1.5
+      },
+      "note": "取未季调前三季度累计值的同比增幅。",
+      "period": "1至9月",
+      "kind": "季度公报"
+    },
+    {
+      "domain": 11,
+      "source": "g2026",
+      "name": "第三季度公报回列上年实际GDP增速",
+      "unit": "%",
+      "locator": "第4页 · PIB total · Anual",
+      "values": {
+        "2025": 0.7
+      },
+      "note": "2026 年 11 月季度公报对 2025 年实际增速的回列值，已不同于 2026 年 2 月版本。",
+      "period": "自然年",
+      "kind": "后续版本"
+    },
+    {
+      "domain": 11,
+      "source": "fin2025",
+      "name": "预算内可规划支出合计",
+      "unit": "百万墨西哥比索",
+      "locator": "第1页 · Total",
+      "values": {
+        "2021": 5125610.2,
+        "2022": 5673323.1,
+        "2023": 5903441.7,
+        "2024": 6730580.6,
+        "2025": 6907332.5
+      },
+      "note": "全国公共部门预算的 Gasto Programable，全年名义金额。按资金职能分类。2021 至 2024 年取次年同季表内往年值。",
+      "period": "自然年",
+      "kind": "2025 年初值",
+      "refs": {
+        "2021": {
+          "source": "fin2022",
+          "locator": "第6页 · Total",
+          "kind": "后续版本"
+        },
+        "2022": {
+          "source": "fin2023",
+          "locator": "第1页 · Total",
+          "kind": "后续版本"
+        },
+        "2023": {
+          "source": "fin2024",
+          "locator": "第1页 · Total",
+          "kind": "后续版本"
+        },
+        "2024": {
+          "source": "fin2025",
+          "locator": "第1页 · Total",
+          "kind": "后续版本"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "source": "g2025",
+      "name": "实际大众信息业增速",
+      "unit": "%",
+      "locator": "第4页 · 51 Información",
+      "values": {
+        "2021": 3.2,
+        "2022": 12.6,
+        "2023": 5.9,
+        "2024": 2.3,
+        "2025": 2.3
+      },
+      "note": "未季调实际同比，年度数取次年 2 月第四季度公报，后续修订另记。",
+      "period": "自然年",
+      "kind": "第四季度报告版",
+      "refs": {
+        "2021": {
+          "source": "g2021",
+          "locator": "第7页 · 51 Información"
+        },
+        "2022": {
+          "source": "g2022",
+          "locator": "第7页 · 51 Información"
+        },
+        "2023": {
+          "source": "g2023",
+          "locator": "第6页 · 51 Información"
+        },
+        "2024": {
+          "source": "g2024",
+          "locator": "第4页 · 51 Información"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "source": "g2026",
+      "name": "前三季度实际大众信息业增速",
+      "unit": "%",
+      "locator": "第4页 · 51 Información",
+      "values": {
+        "2026": 1.4
+      },
+      "note": "取未季调前三季度累计值的同比增幅。",
+      "period": "1至9月",
+      "kind": "季度公报"
+    },
+    {
+      "domain": 12,
+      "source": "tech",
+      "name": "全国互联网用户数",
+      "unit": "百万人",
+      "locator": "第3页 · 图1",
+      "values": {
+        "2021": 88.6,
+        "2022": 93.1,
+        "2023": 97,
+        "2024": 100.2,
+        "2025": 104.9
+      },
+      "note": "ENDUTIH 调查，按各组 6 岁及以上人口统计。",
+      "period": "年度调查",
+      "kind": "调查估计",
+      "refs": {
+        "2021": {
+          "source": "tech4"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "source": "tech",
+      "name": "全国互联网使用率",
+      "unit": "%",
+      "locator": "第3页 · 图1",
+      "values": {
+        "2021": 75.6,
+        "2022": 78.6,
+        "2023": 81.2,
+        "2024": 83.1,
+        "2025": 86.1
+      },
+      "note": "ENDUTIH 调查，按各组 6 岁及以上人口统计。",
+      "period": "年度调查",
+      "kind": "调查估计",
+      "refs": {
+        "2021": {
+          "source": "tech4"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "source": "tech",
+      "name": "城镇互联网使用率",
+      "unit": "%",
+      "locator": "第4页 · 图2",
+      "values": {
+        "2021": 81.6,
+        "2022": 83.8,
+        "2023": 85.5,
+        "2024": 86.9,
+        "2025": 88.9
+      },
+      "note": "ENDUTIH 调查，按各组 6 岁及以上人口统计。",
+      "period": "年度调查",
+      "kind": "调查估计"
+    },
+    {
+      "domain": 12,
+      "source": "tech",
+      "name": "农村互联网使用率",
+      "unit": "%",
+      "locator": "第4页 · 图2",
+      "values": {
+        "2021": 56.5,
+        "2022": 62.3,
+        "2023": 66,
+        "2024": 68.5,
+        "2025": 75.2
+      },
+      "note": "ENDUTIH 调查，按各组 6 岁及以上人口统计。",
+      "period": "年度调查",
+      "kind": "调查估计"
+    },
+    {
+      "domain": 12,
+      "source": "tech",
+      "name": "女性互联网使用率",
+      "unit": "%",
+      "locator": "第4页 · 图3",
+      "values": {
+        "2021": 74.8,
+        "2022": 78.1,
+        "2023": 81.4,
+        "2024": 82.3,
+        "2025": 85.6
+      },
+      "note": "ENDUTIH 调查，按各组 6 岁及以上人口统计。",
+      "period": "年度调查",
+      "kind": "调查估计"
+    },
+    {
+      "domain": 12,
+      "source": "tech",
+      "name": "男性互联网使用率",
+      "unit": "%",
+      "locator": "第4页 · 图3",
+      "values": {
+        "2021": 76.5,
+        "2022": 79.3,
+        "2023": 81,
+        "2024": 84.1,
+        "2025": 86.6
+      },
+      "note": "ENDUTIH 调查，按各组 6 岁及以上人口统计。",
+      "period": "年度调查",
+      "kind": "调查估计"
+    },
+    {
+      "domain": 12,
+      "source": "tech",
+      "name": "家庭接入互联网比例",
+      "unit": "%",
+      "locator": "第12页 · 图10",
+      "values": {
+        "2021": 66.4,
+        "2022": 68.5,
+        "2023": 71.7,
+        "2024": 73.6,
+        "2025": 78.3
+      },
+      "note": "ENDUTIH 家庭接入调查。",
+      "period": "年度调查",
+      "kind": "调查估计",
+      "refs": {
+        "2021": {
+          "source": "tech4"
+        }
+      }
+    },
+    {
+      "domain": 12,
+      "source": "tech",
+      "name": "接入互联网家庭数",
+      "unit": "百万户",
+      "locator": "第12页 · 图10",
+      "values": {
+        "2021": 24.3,
+        "2022": 25.8,
+        "2023": 27.7,
+        "2024": 28.8,
+        "2025": 31.1
+      },
+      "note": "ENDUTIH 家庭接入调查。",
+      "period": "年度调查",
+      "kind": "调查估计",
+      "refs": {
+        "2021": {
+          "source": "tech4"
+        }
+      }
+    },
+    {
+      "domain": 13,
+      "source": "fin2025",
+      "name": "国家安全职能可规划支出",
+      "unit": "百万墨西哥比索",
+      "locator": "第1页 · Seguridad Nacional",
+      "values": {
+        "2021": 166539.8,
+        "2022": 160916.2,
+        "2023": 151194.0,
+        "2024": 216712.7,
+        "2025": 172126.1
+      },
+      "note": "全国公共部门预算的 Gasto Programable，全年名义金额。按资金职能分类。2021 至 2024 年取次年同季表内往年值。",
+      "period": "自然年",
+      "kind": "2025 年初值",
+      "refs": {
+        "2021": {
+          "source": "fin2022",
+          "locator": "第6页 · Seguridad Nacional",
+          "kind": "后续版本"
+        },
+        "2022": {
+          "source": "fin2023",
+          "locator": "第1页 · Seguridad Nacional",
+          "kind": "后续版本"
+        },
+        "2023": {
+          "source": "fin2024",
+          "locator": "第1页 · Seguridad Nacional",
+          "kind": "后续版本"
+        },
+        "2024": {
+          "source": "fin2025",
+          "locator": "第1页 · Seguridad Nacional",
+          "kind": "后续版本"
+        }
+      }
+    },
+    {
+      "domain": 14,
+      "source": "fire",
+      "name": "林火报告数量",
+      "unit": "起",
+      "locator": "第8页 · Comparativo de datos acumulados al corte",
+      "values": {
+        "2021": 7272,
+        "2022": 6644,
+        "2023": 7591,
+        "2024": 7864,
+        "2025": 6912,
+        "2026": 5525
+      },
+      "note": "CONAFOR 同期累计对比。过火面积并非全部为树木永久损失。",
+      "period": "1月1日至11月26日",
+      "kind": "周报累计"
+    },
+    {
+      "domain": 15,
+      "source": "fin2025",
+      "name": "对外关系职能可规划支出",
+      "unit": "百万墨西哥比索",
+      "locator": "第1页 · Relaciones Exteriores",
+      "values": {
+        "2021": 14906.4,
+        "2022": 12454.4,
+        "2023": 13084.7,
+        "2024": 13562.6,
+        "2025": 13954.1
+      },
+      "note": "全国公共部门预算的 Gasto Programable，全年名义金额。按资金职能分类。2021 至 2024 年取次年同季表内往年值。",
+      "period": "自然年",
+      "kind": "2025 年初值",
+      "refs": {
+        "2021": {
+          "source": "fin2022",
+          "locator": "第6页 · Relaciones Exteriores",
+          "kind": "后续版本"
+        },
+        "2022": {
+          "source": "fin2023",
+          "locator": "第1页 · Relaciones Exteriores",
+          "kind": "后续版本"
+        },
+        "2023": {
+          "source": "fin2024",
+          "locator": "第1页 · Relaciones Exteriores",
+          "kind": "后续版本"
+        },
+        "2024": {
+          "source": "fin2025",
+          "locator": "第1页 · Relaciones Exteriores",
+          "kind": "后续版本"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "source": "cid",
+      "name": "墨西哥提供的国际发展合作金额",
+      "unit": "百万美元",
+      "locator": "Cuantificación 2023 · serie histórica 和说明",
+      "values": {
+        "2021": 224,
+        "2022": 130.4,
+        "2023": 208.7
+      },
+      "note": "2021 年取图示整数。其余年份取报告说明的小数。含合作项目和估算成本等。",
+      "period": "自然年",
+      "kind": "官方统计"
+    }
+  ]
+}

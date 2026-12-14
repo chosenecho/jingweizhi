@@ -1,0 +1,317 @@
+[
+  {
+    "id": "gdpdata",
+    "org": "新西兰统计局（Stats NZ）",
+    "title": "Gross domestic product: June 2026 quarter · CSV",
+    "released": "2026-09-17",
+    "terms": "This work is based on Stats NZ’s data which are licensed by Stats NZ for reuse under the Creative Commons Attribution 4.0 International licence. 选列、翻译或汇总。",
+    "url": "https://www.stats.govt.nz/assets/Uploads/Gross-domestic-product/Gross-domestic-product-June-2026-quarter/Download-data/gross-domestic-product-june-2026-quarter.csv",
+    "extract": true
+  },
+  {
+    "id": "vehicles",
+    "org": "新西兰统计局（Stats NZ）",
+    "title": "Transport vehicle registrations: October 2026 · CSV",
+    "released": "2026-11-23",
+    "terms": "This work is based on Stats NZ’s data which are licensed by Stats NZ for reuse under the Creative Commons Attribution 4.0 International licence. 选列、翻译或汇总。",
+    "url": "https://www.stats.govt.nz/assets/Uploads/Transport-vehicle-registrations/Transport-vehicle-registrations-October-2026/Download-data/transport-vehicle-registrations-october-2026.zip",
+    "extract": true
+  },
+  {
+    "id": "local",
+    "org": "新西兰统计局（Stats NZ）",
+    "title": "Subnational population estimates: At 30 June 2026",
+    "released": "2026-10-29，11月27日更正",
+    "terms": "This work is based on Stats NZ’s data which are licensed by Stats NZ for reuse under the Creative Commons Attribution 4.0 International licence. 选列、翻译或汇总。",
+    "url": "https://www.stats.govt.nz/assets/Uploads/Subnational-population-estimates/Subnational-population-estimates-At-30-June-2026/Download-data/subnational-population-estimates-at-30-june-2026-provisional-corrected-27-november-2026.xlsx",
+    "extract": true
+  },
+  {
+    "id": "nat25",
+    "org": "新西兰统计局（Stats NZ）",
+    "title": "Subnational population estimates: At 30 June 2025",
+    "released": "2025-10-29",
+    "terms": "This work is based on Stats NZ’s data which are licensed by Stats NZ for reuse under the Creative Commons Attribution 4.0 International licence. 选列、翻译或汇总。",
+    "url": "https://www.stats.govt.nz/assets/Uploads/Subnational-population-estimates/Subnational-population-estimates-At-30-June-2025/Download-data/subnational-population-estimates-at-30-june-2025-provisional.xlsx",
+    "extract": true
+  },
+  {
+    "id": "agri",
+    "org": "新西兰统计局（Stats NZ）",
+    "title": "Agricultural production statistics: Year to June 2025",
+    "released": "2026-04-16",
+    "terms": "This work is based on Stats NZ’s data which are licensed by Stats NZ for reuse under the Creative Commons Attribution 4.0 International licence. 选列、翻译或汇总。",
+    "url": "https://www.stats.govt.nz/assets/Uploads/Agricultural-production-statistics/Agricultural-production-statistics-Year-to-June-2025/Download-data/agricultural-production-statistics-year-to-june-2025.xlsx",
+    "extract": true
+  },
+  {
+    "id": "mwb",
+    "org": "新西兰统计局（Stats NZ）",
+    "title": "International migration: June 2026",
+    "released": "2026-08-14",
+    "terms": "This work is based on Stats NZ’s data which are licensed by Stats NZ for reuse under the Creative Commons Attribution 4.0 International licence. 选列、翻译或汇总。",
+    "url": "https://www.stats.govt.nz/assets/Uploads/International-migration/International-migration-June-2026/Download-data/international-migration-june-2026.xlsx",
+    "extract": true
+  },
+  {
+    "id": "emission",
+    "org": "新西兰统计局（Stats NZ）",
+    "title": "Greenhouse gas emissions (industry and household): June 2026 quarter · CSV",
+    "released": "2026-10-21",
+    "terms": "This work is based on Stats NZ’s data which are licensed by Stats NZ for reuse under the Creative Commons Attribution 4.0 International licence. 选列、翻译或汇总。",
+    "url": "https://www.stats.govt.nz/assets/Uploads/Greenhouse-gas-emissions-industry-and-household/Greenhouse-gas-emissions-industry-and-household-June-2026-quarter/Download-data/greenhouse-gas-emissions-industry-and-household-june-2026-quarter.csv",
+    "extract": true
+  },
+  {
+    "id": "pop",
+    "org": "新西兰统计局（Stats NZ）",
+    "title": "National population estimates: At 30 September 2026",
+    "released": "2026-11-17",
+    "terms": "This work is based on Stats NZ’s data which are licensed by Stats NZ for reuse under the Creative Commons Attribution 4.0 International licence. 选列、翻译或汇总。",
+    "url": "https://www.stats.govt.nz/information-releases/national-population-estimates-at-30-september-2026/",
+    "extract": false
+  },
+  {
+    "id": "history",
+    "org": "新西兰财政部",
+    "title": "Data – Fiscal Time Series Historical Fiscal Indicators 1972–2026",
+    "released": "2026-11-11",
+    "terms": "© Crown copyright，网站通常按CC BY 4.0开放，特别声明及第三方除外。本专题选列、翻译或计算。",
+    "url": "https://www.treasury.govt.nz/sites/default/files/2026-11/fiscaltimeseries1972-2026-year-end26.xlsx",
+    "extract": true
+  },
+  {
+    "id": "sopix",
+    "org": "新西兰初级产业部（MPI）",
+    "title": "Situation and Outlook for Primary Industries · SOPI data December 2026",
+    "released": "2026年12月版，贸易数据截至2026年9月",
+    "terms": "This work is based on MPI data which is licensed by Ministry for Primary Industries (MPI) for re-use under the Creative Commons Attribution 4.0 International licence. 选列及翻译。",
+    "url": "https://www.mpi.govt.nz/dmsdocument/37077/direct",
+    "extract": true
+  },
+  {
+    "id": "air21",
+    "org": "新西兰海关",
+    "title": "Arriving and Departing Air Passenger Movement Numbers in NZ · 2021",
+    "released": "2022-01-10",
+    "terms": "© Crown copyright，网站通常按CC BY 4.0开放，特别声明及第三方除外。本专题选列、翻译或计算。",
+    "url": "https://www.customs.govt.nz/media/ociim2fy/air-pax-arrivals-and-departures-from-01-jan-2021-to-31-jan-2021.pdf",
+    "extract": true
+  },
+  {
+    "id": "cl21",
+    "org": "新西兰国家水与大气研究所（NIWA）",
+    "title": "Annual Climate Summary 2021",
+    "released": "2022-01-11",
+    "terms": "仅引用公开年度事实，原文和第三方材料按原机构权利说明使用。",
+    "url": "https://niwa.co.nz/climate-and-weather/annual/annual-climate-summary-2021",
+    "extract": true
+  },
+  {
+    "id": "air22",
+    "org": "新西兰海关",
+    "title": "Arriving and Departing Air Passenger Movement Numbers in NZ · 2022",
+    "released": "2022全年版，封面日期早于观察期结束",
+    "terms": "© Crown copyright，网站通常按CC BY 4.0开放，特别声明及第三方除外。本专题选列、翻译或计算。",
+    "url": "https://www.customs.govt.nz/media/2r1h5np1/air-pax-arrivals-and-departures-from-01-jan-2-22-to-31-jan-2022.pdf",
+    "extract": true
+  },
+  {
+    "id": "cl22",
+    "org": "新西兰国家水与大气研究所（NIWA）",
+    "title": "Annual Climate Summary 2022",
+    "released": "2023-01-11",
+    "terms": "仅引用公开年度事实，原文和第三方材料按原机构权利说明使用。",
+    "url": "https://niwa.co.nz/climate-and-weather/annual/annual-climate-summary-2022",
+    "extract": true
+  },
+  {
+    "id": "air23",
+    "org": "新西兰海关",
+    "title": "Arriving and Departing Air Passenger Movement Numbers in NZ · 2023",
+    "released": "2024-01-11",
+    "terms": "© Crown copyright，网站通常按CC BY 4.0开放，特别声明及第三方除外。本专题选列、翻译或计算。",
+    "url": "https://www.customs.govt.nz/media/yr2fvy00/air-pax-movements-between-1-jan-until-31-dec-2023.pdf",
+    "extract": true
+  },
+  {
+    "id": "cl23",
+    "org": "新西兰国家水与大气研究所（NIWA）",
+    "title": "Annual Climate Summary 2023",
+    "released": "2024-01-10",
+    "terms": "仅引用公开年度事实，原文和第三方材料按原机构权利说明使用。",
+    "url": "https://niwa.co.nz/climate-and-weather/annual/annual-climate-summary-2023",
+    "extract": true
+  },
+  {
+    "id": "air24",
+    "org": "新西兰海关",
+    "title": "Arriving and Departing Air Passenger Movement Numbers in NZ · 2024",
+    "released": "2025-01-13",
+    "terms": "© Crown copyright，网站通常按CC BY 4.0开放，特别声明及第三方除外。本专题选列、翻译或计算。",
+    "url": "https://www.customs.govt.nz/media/av0hdlm5/oia-response-air-pax-movements-between-1-jan-until-31-dec-2024.pdf",
+    "extract": true
+  },
+  {
+    "id": "cl24",
+    "org": "新西兰国家水与大气研究所（NIWA）",
+    "title": "Annual Climate Summary 2024",
+    "released": "2025-01-08",
+    "terms": "仅引用公开年度事实，原文和第三方材料按原机构权利说明使用。",
+    "url": "https://niwa.co.nz/climate-and-weather/annual/annual-climate-summary-2024",
+    "extract": true
+  },
+  {
+    "id": "air25",
+    "org": "新西兰海关",
+    "title": "Arriving and Departing Air Passenger Movement Numbers in NZ · 2025",
+    "released": "2026-01-13",
+    "terms": "© Crown copyright，网站通常按CC BY 4.0开放，特别声明及第三方除外。本专题选列、翻译或计算。",
+    "url": "https://www.customs.govt.nz/media/fkfffxlj/oia-response-air-pax-movements-between-1-jan-until-31-dec-2025.pdf",
+    "extract": true
+  },
+  {
+    "id": "climate",
+    "org": "新西兰地球科学研究院（ESNZ）",
+    "title": "Annual Climate Summary 2025",
+    "released": "2026-01-08",
+    "terms": "仅引用公开年度事实，原文和第三方材料按原机构权利说明使用。",
+    "url": "https://niwa.co.nz/climate-and-weather/annual/annual-climate-summary-2025",
+    "extract": true
+  },
+  {
+    "id": "haz22",
+    "org": "新西兰地震委员会（EQC）",
+    "title": "Toka Tū Ake EQC Annual Report 2021–2022",
+    "released": "2021–22财年年报",
+    "terms": "仅引用公开年度事实，原文和第三方材料按原机构权利说明使用。",
+    "url": "https://www.naturalhazards.govt.nz/assets/Publications-Resources/AnnualReport2022.pdf",
+    "extract": true
+  },
+  {
+    "id": "haz24",
+    "org": "新西兰自然灾害委员会（NHC）",
+    "title": "Natural Hazards Commission Toka Tū Ake Annual Report 2023/2024",
+    "released": "2023–24财年年报",
+    "terms": "仅引用公开年度事实，原文和第三方材料按原机构权利说明使用。",
+    "url": "https://www.naturalhazards.govt.nz/assets/Publications-Resources/Natural-Hazards-Commission-Toka-Tu-Ake-Annual-Report-2023-2024.pdf",
+    "extract": true
+  },
+  {
+    "id": "hazard",
+    "org": "新西兰自然灾害委员会（NHC）",
+    "title": "Natural Hazards Commission Toka Tū Ake Annual Report 2025/26",
+    "released": "2026年10月版",
+    "terms": "仅引用公开年度事实，原文和第三方材料按原机构权利说明使用。",
+    "url": "https://www.naturalhazards.govt.nz/assets/Publications-Resources/Natural-Hazards-Commission-Toka-Tu-Ake-Annual-Report-2026.pdf",
+    "extract": true
+  },
+  {
+    "id": "itf",
+    "org": "国际交通论坛（ITF／OECD）",
+    "title": "Annual transport trends · New Zealand · DSD_TRENDS 1.0",
+    "released": "2026-12-14检索",
+    "terms": "OECD (2026), OECD Data Explorer，2026-12-14检索。按OECD数据条款保留数据来源和后续署名义务。",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ITF,DSD_TRENDS@DF_TRENDS,/NZL.A.....?startPeriod=2021&endPeriod=2025&format=csvfilewithlabels",
+    "extract": true
+  },
+  {
+    "id": "dac",
+    "org": "经合组织发展援助委员会（OECD DAC）",
+    "title": "DAC1 · Flows by provider, New Zealand",
+    "released": "2026-12-14检索",
+    "terms": "OECD (2026), OECD Data Explorer，2026-12-14检索。按OECD数据条款保留数据来源和后续署名义务。",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1,/NZL......?startPeriod=2021&endPeriod=2025&format=csvfilewithlabels",
+    "extract": true
+  },
+  {
+    "id": "public",
+    "org": "新西兰交通局（NZTA）",
+    "title": "Public Transport Data: September 2026 release",
+    "released": "2026年9月版",
+    "terms": "仅引三种公共交通的全国年度客流事实。NZTA网站一般条款为CC BY-NC 4.0，未收入原工作簿。",
+    "url": "https://www.nzta.govt.nz/assets/resources/public-transport-monthly-data-update/public-transport-monthly-data-release-202609.xlsx",
+    "extract": true
+  },
+  {
+    "id": "public25",
+    "org": "新西兰交通局（NZTA）",
+    "title": "Public Transport Data: June 2025 release",
+    "released": "2025年6月版",
+    "terms": "仅引三种公共交通的全国年度客流事实。NZTA网站一般条款为CC BY-NC 4.0，未收入原工作簿。",
+    "url": "https://www.nzta.govt.nz/assets/resources/public-transport-monthly-data-update/public-transport-monthly-data-release-202506.xlsx",
+    "extract": true
+  },
+  {
+    "id": "mot",
+    "org": "新西兰交通主管部门",
+    "title": "Transport Network Performance Report April 2026",
+    "released": "2026年4月版",
+    "terms": "仅引用公开年度事实，原文和第三方材料按原机构权利说明使用。",
+    "url": "https://www.transport.govt.nz/assets/Uploads/Transport-Network-Performance-Report-April-2026.pdf",
+    "extract": false
+  },
+  {
+    "id": "mbie",
+    "org": "新西兰商业、创新和就业部（MBIE）",
+    "title": "Energy in New Zealand 2026 · Electricity",
+    "released": "2026年版，2025自然年",
+    "terms": "© Crown copyright，网站通常按CC BY 4.0开放，特别声明及第三方除外。本专题选列、翻译或计算。",
+    "url": "https://www.mbie.govt.nz/building-and-energy/energy-and-natural-resources/energy-statistics-and-modelling/energy-publications-and-technical-papers/energy-in-new-zealand/energy-in-new-zealand-2026/electricity",
+    "extract": false
+  },
+  {
+    "id": "oecd",
+    "org": "经济合作与发展组织",
+    "title": "Development Co-operation Profiles · New Zealand",
+    "released": "2026年版，含2025年初值",
+    "terms": "仅引用公开年度事实，原文和第三方材料按原机构权利说明使用。",
+    "url": "https://www.oecd.org/en/publications/development-co-operation-profiles_04b376d7-en/new-zealand_31b7d07e-en.html",
+    "extract": false
+  },
+  {
+    "id": "auckland",
+    "org": "奥克兰市议会",
+    "title": "2023 Storm Recovery Office enters final phase",
+    "released": "2026-02-23",
+    "terms": "仅引用公开年度事实，原文和第三方材料按原机构权利说明使用。",
+    "url": "https://ourauckland.aucklandcouncil.govt.nz/news/2026/02/2023-storm-recovery-office-enters-final-phase/",
+    "extract": false
+  },
+  {
+    "id": "hastings",
+    "org": "黑斯廷斯区议会",
+    "title": "Annual Report 2025–2026 · Cyclone Gabrielle – Recovery",
+    "released": "2026年10月版",
+    "terms": "仅引用公开年度事实，原文和第三方材料按原机构权利说明使用。",
+    "url": "https://www.hastingsdc.govt.nz/assets/Document-Library/Reports/Annual-Report/2025-2026-Annual-Report-Full-Document-Web.pdf#page=27",
+    "extract": false
+  },
+  {
+    "id": "rd",
+    "org": "新西兰统计局（Stats NZ）",
+    "title": "Research and development survey: 2025",
+    "released": "2026-04-23",
+    "terms": "This work is based on Stats NZ’s data which are licensed by Stats NZ for reuse under the Creative Commons Attribution 4.0 International licence. 选列、翻译或汇总。",
+    "url": "https://www.stats.govt.nz/assets/Uploads/Research-and-development-survey/Research-and-development-survey-2025/Download-data/research-and-development-survey-2025.xlsx",
+    "extract": true
+  },
+  {
+    "id": "rain",
+    "org": "新西兰统计局（Stats NZ）",
+    "title": "Rainfall: Data to 2025",
+    "released": "2026-10-02",
+    "terms": "This work is based on Stats NZ’s data which are licensed by Stats NZ for reuse under the Creative Commons Attribution 4.0 International licence. 选列、翻译或汇总。",
+    "url": "https://www.stats.govt.nz/indicators/rainfall-data-to-2025/",
+    "extract": false
+  },
+  {
+    "id": "fbo",
+    "org": "新西兰财政部",
+    "title": "Financial Statements of the Government of New Zealand for the Year Ended 30 June 2026",
+    "released": "2026-10-08",
+    "terms": "© Crown copyright，网站通常按CC BY 4.0开放，特别声明及第三方除外。本专题选列、翻译或计算。",
+    "url": "https://www.treasury.govt.nz/publications/year-end/financial-statements-2026",
+    "extract": false
+  }
+]

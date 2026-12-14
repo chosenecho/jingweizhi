@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>资料库 · 经纬志</title>
+<link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="guide.css"></head>
+<body><div class="hero"><div class="container">
+<div class="eyebrow">资料库　/　2026.12.14</div><h1>查数据，也查出处</h1>
+<p>下载数据表，查看每项指标在哪些年份有值，或从一则恢复案例回到原始报告。离线包可直接浏览和导出，访问发布机构的网站需要联网。</p>
+<div class="controls" id="quick"></div>
+</div></div>
+<main id="main">
+<nav class="chapters" aria-label="本页目录"><a href="#files">文件下载</a><a href="#coverage">覆盖范围</a><a href="#metrics">指标词典</a><a href="#gis">地理图层</a><a href="#japan">日本口径</a><a href="#cases">历史案例</a><a href="#version">版本核查</a><a href="#terms">署名许可</a></nav>
+<section id="files"><div class="caption"><h2>文件下载</h2><span id="resultCount" class="note" role="status"></span></div>
+<div class="controls"><input type="search" placeholder="输入“铁路”“人口”或文件名" class="grow" id="findFile" aria-label="搜索文件"><select id="fileType" aria-label="文件分类"></select><select id="format" aria-label="文件格式"></select></div>
+<div id="fileTable" class="table view" tabindex="0" role="region" aria-label="下载文件列表"></div>
+<p class="note">离线解压后，所有文件也在页面同级目录。CSV 使用带 BOM 的 UTF-8 编码。用表格软件导入时将行政区代码、来源编号与原表单元格设为文本，以保留前导零。<a href="SHA256SUMS.txt" download>全站 SHA-256 清单 ↓</a></p></section>
+<section id="coverage"><h2>覆盖到哪一步</h2><div class="metrics" id="summary"></div>
+<div class="duo"><article class="card"><h3>跨国统一统计</h3><p id="extent"></p>
+<div id="yearCount"></div><p class="note">同一指标、同一年份才能直接比较。空格代表未收录，图线不跨越缺失年份。初值、估计或中断等标记见原表脚注。</p>
+<a href="compare.html">用共同年份比较 →</a></article>
+<article class="card"><h3>本国专题</h3><p id="countryScope"></p>
+<div id="countryLinks"></div><p class="note">日本全国表在专题汇总中只计一次。季度、财年、普查时点和预算条目保留原期别，2026 年数据单列。各国的调查密度和统计时滞不同。</p>
+<a href="profile.html#browse">浏览全部档案 →</a></article></div>
+<details class="card"><summary>逐国专题的观测数与完整五年数</summary><div class="table" id="topicStats"></div></details>
+<p>研究范围排除中国及港澳台独立条目和图层。国际机构发布的全国总额沿用原口径，未重新扣减双边贸易等组成项。地理分区、行政名称和统计分组沿用来源，仅作索引。国防领域限于全国政策与预算，危机案例关注民生和公共服务的变化。</p>
+</section>
+<section id="metrics"><div class="caption"><h2>跨国指标词典</h2><span class="note" id="metricCount" role="status"></span></div>
+<p>点指标名查看定义、原始提供方、版本、条款和校验码。各年数字为有观测的国家和地区数。</p>
+<div class="controls"><input id="findMetric" class="grow" type="search" aria-label="检索指标" placeholder="名称、机构或指标代码"><select id="whichDomain" aria-label="指标领域"></select><select id="whichSource" aria-label="发布来源"></select></div>
+<div class="table view" tabindex="0" role="region" aria-label="指标覆盖表" id="glossary"></div>
+<details class="card"><summary id="excludedCount"></summary><p>排除项保留定义和理由，不参与图表、综合评价或数值下载。</p><div class="table" id="excluded"></div></details></section>
+<section id="gis"><h2>地理图层</h2>
+<p>在 QGIS 中打开 <a href="resilience.gpkg" download>resilience.gpkg</a> 即可选择矢量图层。GeoJSON 和 GeoTIFF 按单层分发，坐标系为 WGS 84，GeoJSON 坐标顺序为经度、纬度。地球和世界地图共用简化陆地轮廓。</p>
+<p><a href="districts.html">打开地区地图 →</a>　次国家图层 <code>subnational</code> 用 <code>uid</code> 对应制图单元。按国家和年份连接 <code>district_coverage</code> 可查看 WorldPop 的匹配率。官方分区通过 <code>subregion_links</code> 连接，统计量取自 <code>official_region</code>，组合分区只算一次。</p>
+<div id="layers" class="table view" tabindex="0" role="region" aria-label="图层字典"></div>
+<div class="duo"><article class="card"><h3>道路和铁路的两种读法</h3><p>Natural Earth 1∶1000 万级图线用于地理概览，覆盖与年代不均。底图段数和测地长度会受到制图取舍、海岸线简化及国界裁切影响。判断运输规模请引用统计机构发布的运营里程、客货量和周转量。</p>
+<p id="splitNote" class="note"></p><p>用 <code>country_indicators.entity</code> 与统计表的 <code>entity</code> 连接。图层内含人口、不变价人均 GDP、城镇人口比重和互联网使用率的五年度列。</p></article>
+<article class="card"><h3>栅格分辨率</h3>
+<p>全球陆地高程由 ETOPO 2022 聚合到 7.5 角分。日本地形采用 60 角秒高程，坡度由相邻网格近似计算。三维地球上的垂直夸张和高纬配色仅用于读图。</p>
+<p>日本人口格网保留 WorldPop 2025 年 1 公里模型值。土地利用采用 2021 年 L03-a 主要面积类别，编码 1 至 5 依次为农用地、森林、建筑与交通、内陆水域、其他陆地，0 表示无数据。<a href="#files" id="showTif">下载栅格 ↑</a></p></article></div>
+</section>
+<section id="japan"><h2>读懂日本的统计口径</h2>
+<p><a href="japan.html#month">月度运输和经济活动 →</a>　铁路、公路和内航保留原快报，优先显示可用月报。航空运输来自日方航司快报。另从<a href="https://www.mlit.go.jp/statistics/details/geturei_.html">国土交通月例经济</a>选列运输、旅游、仓储和建设指标，沿用各期样本边界。国土交通省及 e-Stat 为来源，经节选、翻译和单位换算。<a href="jp_month_source.csv" download>逐期出处和校验码 ↓</a></p>
+<p>公路月报以百万人公里或百万吨公里表示的周转量乘以 1,000 后，才与快报的千单位比较。同期“与 2019 年比”不列为同比。2023 年 11 月的内航 Excel 表内为 10 月，改用同期报告 PDF 第 8 页。2024 年 12 月公路旅客量一行时间编码异常，跳过该行，采用次年 12 月刊的同月记录。</p>
+<div class="duo"><article class="card"><h3>三个 2025 年人口数字</h3><div id="population"></div>
+<p>普查以指定时点登记，跨国序列按其统一方法发布，人口格网则是空间模型估计。三者采用各自的基准和修订版本，平台没有把格网强行缩放到普查总量。</p></article>
+<article class="card"><h3>行政边界和历年线路</h3>
+<p>47 个都道府县，1,892 个普查单元。政令指定都市采用分区口径，汇总时排除重复市级总数。将 2025 年普查连接到 2026 年 N03 边界。2000 年旧名用于索引。</p>
+<p>N02 各年车站几何取中点进行归属计算，2021 年缺少后续年份中的部分编码。未匹配项保留空值。图线和名称变化可能来自重绘或编码调整。高速公路使用 2025 年 N06 单期记录。</p></article></div>
+<p>制造业的年中就业与上一自然年经营金额分列。财政年度与自然年按来源显示。地方统计中的横线、保密值和不详项没有补零。历史地震在日本轮廓附近约 100 公里范围内筛选，保留 USGS 记录的震级类型和 UTC 时间。</p>
+<p><a href="japan.html">日本研究 →</a>　<a href="regions.html">市区町村地图 →</a>　<a href="flows.html">交通与贸易 →</a></p>
+</section>
+<section id="cases"><div class="caption"><h2>历史与恢复案例</h2><span class="note" id="caseCount" role="status"></span></div>
+<p>从临时安置、家庭补助、交通恢复等具体事项查看证据。宣布预算、批准申请、实际拨款和恢复服务是不同阶段。每例列出公开资料的观察时段和推断边界。</p>
+<div class="controls"><select id="caseEntity" aria-label="筛选案例国家"></select><input id="caseSearch" class="grow" type="search" placeholder="洪水、地震、住房、客运…" aria-label="搜索案例"><button id="casesExport">当前案例 CSV ↓</button></div>
+<div class="cards" id="caseCards"></div><div class="caption" id="pager"></div>
+</section>
+<section id="version"><h2>从表格追到原件</h2>
+<div class="duo"><div class="card"><h3>逐条核对</h3>
+<p>跨国表用 <code>metric</code> 连接指标词典。各国专题用 <code>entity + source</code> 连接出处表的 <code>entity + id</code>。同名表会修订，先核对版本，再看 <code>period</code>、<code>kind</code>、<code>locator</code> 和页码。</p>
+<p id="sourceStats"></p><p><a href="inputs.csv" download>原件清单 ↓</a>　<a href="national_source.csv" download>专题出处表 ↓</a></p></div>
+<div class="card"><h3>变动记录</h3><p id="delta"></p><p>比较范围为跨国观测、全国专题和日本都道府县概览。空间图层另在版本摘要中记录整文件指纹。原表更新时先保存候选版本，核对方法及口径后重新构建。</p>
+<p><a href="changes.csv" download>观测变动表 ↓</a>　<a href="snapshot.json" download>版本摘要 ↓</a></p></div></div>
+<details class="card"><summary>SQLite 查询示例</summary>
+<p>查找日本铁路领域中完整覆盖五年的本国指标，并检查各年度原表。</p>
+<pre><code>WITH complete AS (
+  SELECT name FROM national_detail
+  WHERE entity='JPN' AND domain=3 AND year BETWEEN 2021 AND 2025
+  GROUP BY name HAVING COUNT(DISTINCT year)=5
+)
+SELECT name, year, value, unit, period, document, locator, url
+FROM national_detail JOIN complete USING(name)
+WHERE entity='JPN' AND domain=3
+ORDER BY name, year;</code></pre>
+<p>查看韩国最近一期人口和对应的制图单元数，按每条官方记录汇总，避免跨区重复。</p>
+<pre><code>SELECT o.name, o.as_of, o.population, COUNT(*) AS shapes
+FROM official_region o JOIN subregion_links l
+  USING (entity, code, year)
+WHERE o.entity='KOR' AND o.year=2026
+GROUP BY o.entity, o.code, o.year
+ORDER BY o.name;</code></pre>
+<a href="schema.csv" download>完整字段清单 ↓</a></details>
+</section>
+<section id="terms"><h2>来源、署名与再利用</h2>
+<div class="card terms">
+<h3>程序与研究资料</h3>
+<p>经纬志自有代码采用 MIT 许可。页面摘编、翻译、计算和制图由经纬志完成。第三方资料和软件保留各自条款，引用请同时保留机构、资料名、版本、原始链接、加工说明与相关许可。各来源机构未为本项目背书。资料仅供研究，不适用于导航或应急现场决策。</p>
+<p><a href="national_source.csv" download>各国逐表归属与使用说明 ↓</a>　<a href="metadata.csv" download>跨国指标来源与许可 ↓</a>　<a href="jp_source.csv" download>日本来源对照 ↓</a></p>
+<h3>跨国数据</h3>
+<p>World Bank, World Development Indicators。按序列核对 <a href="https://www.worldbank.org/ext/en/legal/terms-conditions/datasets">世界银行条款</a>，收录标为 CC BY 4.0 的序列，原始生产者见指标详情。交通数据还包括 <a href="https://www.oecd.org/en/about/terms-conditions.html">OECD / International Transport Forum</a> 和 <a href="https://ec.europa.eu/eurostat/help/copyright-notice">Eurostat，© European Union</a> 的统计。各表经筛选、转置与中文注释，Eurostat 数据按收录范围保留欧盟和 EFTA 来源。</p>
+<h3>地理资料</h3>
+<p><a href="https://www.naturalearthdata.com/about/terms-of-use/">Made with Natural Earth</a>，公共领域。NOAA National Centers for Environmental Information (2022), <a href="https://doi.org/10.25921/fd45-gt74">ETOPO 2022 15 Arc-Second Global Relief Model</a>，本项目使用其 60 角秒产品，另作聚合、坡度和显示着色。震源目录来自 <a href="https://earthquake.usgs.gov/earthquakes/search/">USGS Earthquake Hazards Program</a>。</p>
+<p id="worldpop"></p>
+<p>地区模型按 Natural Earth 第一行政层边界汇总，保留各年单独的格网文件名与校验码。不同来源的行政区层级和时点可能不同。美国 Census Bureau、韩国行政安全部、以色列中央统计局、日本总务省统计局和菲律宾统计局的官方数按表项说明使用。菲律宾 2024 年普查按当次公告读取总数，后续苏禄行政变更及内格罗斯岛区的设立分别见 <a href="https://pco.gov.ph/wp-content/uploads/2025/08/20250730-EO-91-FRM.pdf">第 91 号行政令</a>、<a href="https://www.lawphil.net/statutes/repacts/ra2024/ra_12000_2024.html">第 12000 号共和国法</a>。原件及摘录信息见 <a href="district_source.csv" download>地区出处表 ↓</a>。</p>
+<h3>日本</h3>
+<p>出典为总务省统计局《令和7年国勢調査》、日本统计年鉴、e-Stat、财务省贸易统计、农林水产省、气象厅、外务省、复兴厅及其他各表主管机构。参见 <a href="https://www.digital.go.jp/resources/open_data/public_data_license_v1.0">公共データ利用規約 第1.0版</a> 和各原表声明。</p>
+<p>出典「国土数値情報」国土交通省。<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2025.html">铁路 N02</a>、<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N06-2025.html">高速公路 N06</a>、<a href="https://nlftp.mlit.go.jp/ksj/">行政区域 N03、土地利用 L03-a</a>。经纬志对图形进行转换、简化或中心点提取，对格网进行分类汇总。年度、原件链接和校验码见输入清单。遵循各数据项标明的许可及<a href="https://nlftp.mlit.go.jp/ksj/other/agreement_01.html">国土数値情報使用条件</a>。</p>
+<h3>国家专题</h3><div id="countryNotices"></div>
+<p>其他统计机构、地方政府、年度报告及第三方提供者分别列在专题的来源抽屉和逐表出处中。部分原始报告或网页有单独限制，不能将程序许可用于其图版、全文或数据库。再利用前请核对具体条款。</p>
+<h3>软件和名称数据</h3><p>地图采用 <a href="D3-LICENSE.txt">D3</a> 和 <a href="THREE-LICENSE.txt">Three.js</a>。部分名称基于 <a href="BABEL-LICENSE.txt">Babel</a> 与 <a href="UNICODE-LICENSE.txt">Unicode CLDR</a>，含中文校订。<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 许可</a>。</p>
+</div></section>
+</main>
+<script src="common.js"></script><script src="profiles.js"></script><script src="nations.js"></script><script src="aliases.js"></script><script src="catalog.js"></script><script src="layer-index.js"></script><script src="library-data.js"></script><script src="guide.js"></script>
+</body></html>

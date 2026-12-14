@@ -1,0 +1,2921 @@
+{
+  "id": "KOR",
+  "title": "韩国",
+  "local": "대한민국",
+  "lead": "2021至2025年，韩国干线铁路客运量增长68.4%，铁路货物周转量下降28.4%。2025年港口集装箱增量主要来自转运，国内进出口箱量反而减少。山火后的住房安置与工程复建记录，展示了两种不同的恢复进度。",
+  "sources": [
+    {
+      "id": "k2728",
+      "org": "韩国国土交通部",
+      "title": "e-나라지표 · 행정구역별 국토면적",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=2728&period=N&stts_cd=272801",
+      "released": "2026-04-01",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "03f8b80d34708f7d0dce5fcfe091782320a488e1c3ed8b3b3d499d9ed5297fee"
+    },
+    {
+      "id": "k1400",
+      "org": "韩国气象厅",
+      "title": "e-나라지표 · 기온 추이",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1400&period=N&stts_cd=140001",
+      "released": "2026-07-30",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "a986a861fcd4c3b537671ce82c0ed2677c2cca478e3f9e525de77956c8d9c5cd"
+    },
+    {
+      "id": "k1401",
+      "org": "韩国气象厅",
+      "title": "e-나라지표 · 강수량 추이",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1401&period=N&stts_cd=140101",
+      "released": "2026-07-30",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "90803726fcc40f3dbaa043233a39348a891646a6a12650a31679b0db895403b4"
+    },
+    {
+      "id": "k1402",
+      "org": "韩国气象厅",
+      "title": "e-나라지표 · 일조시간 추이",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1402&period=N&stts_cd=140201",
+      "released": "2026-07-30",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "31b935323ad9ee4e20092b67d7a7ce3ce0b3b900f81f16087abf0df200f78eeb"
+    },
+    {
+      "id": "k104102",
+      "org": "韩国行政安全部",
+      "title": "e-나라지표 · 시도별 인구 변동 현황",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1041&period=N&stts_cd=104102",
+      "released": "2026-10-06",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "d63240acf7edb7874281c6ade8d023bb1ee5277c23131c010eec61eeb03e59bb"
+    },
+    {
+      "id": "k1200",
+      "org": "韩国国土交通部、韩国国土信息公社",
+      "title": "e-나라지표 · 도시지역 인구현황",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1200&period=N&stts_cd=120001",
+      "released": "2026-08-20",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "c02244535052bcca86c5e265fd788fe1b232bc6cb5cd0f75e176154cb5b4aa66"
+    },
+    {
+      "id": "k1011",
+      "org": "韩国国家数据处",
+      "title": "e-나라지표 · 출생, 사망 추이",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1011&period=N&stts_cd=101101",
+      "released": "2026-12-09",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "91638f94a3d3370fa635f0c9967629b2c7bbdcd47137f66b2888ad9b31b3fa69"
+    },
+    {
+      "id": "k1249",
+      "org": "韩国铁道公社、SR",
+      "title": "e-나라지표 · 철도 여객수송 추이",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1249&period=N&stts_cd=124901",
+      "released": "2026-02-11",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "8019fc86c19bb6af84cff1374ecb3f2c9854ee4f528a4c1ecb9fb92fd4a30505"
+    },
+    {
+      "id": "k1259",
+      "org": "韩国国土交通部及城市轨道运营机构",
+      "title": "e-나라지표 · 연도별 도시철도 수송실적 현황",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1259&period=N&stts_cd=125901",
+      "released": "2026-09-01",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "4e10065f5cb7202e63f42f54b5d1eb0fc97b2c4699451702ddd039719b43da65"
+    },
+    {
+      "id": "k1250",
+      "org": "韩国铁道公社",
+      "title": "e-나라지표 · 철도 화물수송 추이",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1250&period=N&stts_cd=125001",
+      "released": "2026-06-26",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "04887b9d45db4925ca15c7cf9b6b94ca50801fde569fbd3ee0cee0980965c040"
+    },
+    {
+      "id": "k125003",
+      "org": "韩国铁道公社",
+      "title": "e-나라지표 · 품목별 화물수송량 세부 통계",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1250&period=N&stts_cd=125003",
+      "released": "2026-06-26",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "a01a70d06638f96d48581ba7bf8d51bac386ecd5737274715b73875d97c2d653"
+    },
+    {
+      "id": "k1206",
+      "org": "韩国国土交通部",
+      "title": "e-나라지표 · 도로현황",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1206&period=N&stts_cd=120601",
+      "released": "2026-05-29",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "9d7990767e427f460c0bd2e8ddaaac12ac1cbc021e0a0402924f2f589257e5b3"
+    },
+    {
+      "id": "k1212",
+      "org": "韩国国土交通部",
+      "title": "e-나라지표 · 도로종류별 평균 일교통량",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1212&period=N&stts_cd=121201",
+      "released": "2026-05-13",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "6dd123ac9caa19cbdbeff8a084afd2cf43eaa399f63a2dcebef3ef8b99d3f0b8"
+    },
+    {
+      "id": "k121202",
+      "org": "韩国国土交通部",
+      "title": "e-나라지표 · 도로종류별 차종별 평균 일 교통량",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1212&period=N&stts_cd=121202",
+      "released": "2026-05-13",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "ba07f26e15b02a258d99dfadcd3b6c7d8ef8b8ebe760da3b0b10710c7af4203b"
+    },
+    {
+      "id": "k1213",
+      "org": "韩国国土交通部",
+      "title": "e-나라지표 · 도로 교량 및 터널 현황",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1213&period=N&stts_cd=121301",
+      "released": "2026-05-29",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "5b446915889a230606503e8a5d21af40f730fe88412248ee45625d3d289763f2"
+    },
+    {
+      "id": "k1614",
+      "org": "韩国警察厅",
+      "title": "e-나라지표 · 교통사고 현황",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1614&period=N&stts_cd=161401",
+      "released": "2026-11-26",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "e482c4bdd9fea254c039e87258cb669c593cdf4fba57b61c7eefe15669d2417f"
+    },
+    {
+      "id": "k1265",
+      "org": "韩国海洋水产部 PORT-MIS",
+      "title": "e-나라지표 · 전국항만 물동량 처리 현황",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1265&period=N&stts_cd=126501",
+      "released": "2026-04-27",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "23701858016277a0cfea9eac5687903a7fffa7b0e33926bd49c723feb519bfea"
+    },
+    {
+      "id": "k1267",
+      "org": "韩国海洋水产部 PORT-MIS",
+      "title": "e-나라지표 · 컨테이너 화물 처리현황",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1267&period=N&stts_cd=126701",
+      "released": "2026-10-20",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "62bb8f78a52ba8276cb9c56a5edaabc4e57403ca06159c0572d3b887510155f7"
+    },
+    {
+      "id": "k1264",
+      "org": "韩国海洋水产部、韩国海洋交通安全公团",
+      "title": "e-나라지표 · 국내여객 수송실적",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1264&period=N&stts_cd=126401",
+      "released": "2026-03-18",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "d39b695a8f2fdea5f4e4134e0ea79ffb800d9fdc9dfd260b05aa57d4651054d8"
+    },
+    {
+      "id": "k1255",
+      "org": "韩国国土交通部",
+      "title": "e-나라지표 · 연도별 항공여객 수송실적",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1255&period=N&stts_cd=125501",
+      "released": "2026-01-14",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "316e5e735b3dfd8ca8fd1c2b2a4399d9c4b4c4a8895f7cc5b0647a2633880081"
+    },
+    {
+      "id": "k1256",
+      "org": "韩国国土交通部",
+      "title": "e-나라지표 · 연도별 항공화물 수송실적",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1256&period=N&stts_cd=125601",
+      "released": "2026-01-14",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "2a8c9477c247bb2eb1ef399e3c70a779e0f5e6a9cefa26510d53d3e559b61901"
+    },
+    {
+      "id": "k1339",
+      "org": "韩国电力公社、气候能源环境部",
+      "title": "e-나라지표 · 에너지원별 발전량 현황",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1339&period=N&stts_cd=133901",
+      "released": "2026-03-31",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "092eabcc963d9ae7d5de38b92210d9ab02bd79fe79792e24d4083d023087e404"
+    },
+    {
+      "id": "k1163",
+      "org": "韩国电力交易所",
+      "title": "e-나라지표 · 전력수급 동향",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1163&period=N&stts_cd=116301",
+      "released": "2026-05-18",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "dba53e3d5421b8ae40c0d79214522662dce29a695c8055d1861a91eb346995bf"
+    },
+    {
+      "id": "k1150",
+      "org": "韩国产业通商部、汽车产业协会、贸易协会",
+      "title": "e-나라지표 · 자동차산업 동향",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1150&period=N&stts_cd=115001",
+      "released": "2026-08-03",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "82ed18d4e53c7e9d244872c2883d5556e497dd46349644d2fc13433887a2edd8"
+    },
+    {
+      "id": "k1152",
+      "org": "韩国产业通商部、钢铁协会",
+      "title": "e-나라지표 · 철강산업 동향",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1152&period=N&stts_cd=115201",
+      "released": "2026-10-08",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "1f937500f4ce836bac48afb56b5a9b96fcfeedc2403d9d5c66f14ee2418364b5"
+    },
+    {
+      "id": "k1151",
+      "org": "韩国产业通商部、贸易协会",
+      "title": "e-나라지표 · 조선산업 동향-한국의 선박 수출입 동향",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1151&period=N&stts_cd=115101",
+      "released": "2026-11-16",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "e9cbc30aa05d671618f05492a891b090f096d1a75ce0698610ef76f8a7b1d5af"
+    },
+    {
+      "id": "k1287",
+      "org": "韩国国家数据处、韩国农村公社",
+      "title": "e-나라지표 · 경지면적 추이",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1287&period=N&stts_cd=128701",
+      "released": "2026-10-16",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "275a3bc62addf5d8a39bdaff9f2d64342eab1ae0e0ab46fc8d265ae4e9f03ed8"
+    },
+    {
+      "id": "k1297",
+      "org": "韩国农林畜产食品部、气候能源环境部",
+      "title": "e-나라지표 · 농촌지역 생활 인프라 보급률",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1297&period=N&stts_cd=129701",
+      "released": "2026-03-31",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "1d7300c00b14aaacea9383d53f512e9d6e53f5161e90855c3b99781dbcd18e7e"
+    },
+    {
+      "id": "k2455",
+      "org": "韩国关税厅",
+      "title": "e-나라지표 · 10대 수출품목",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=2455&period=N&stts_cd=245501",
+      "released": "2026-11-26",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "4a6be12b4ad921708c802423a74242a6fc5d8c4039a86695ecd68422be9f2234"
+    },
+    {
+      "id": "k245502",
+      "org": "韩国关税厅",
+      "title": "e-나라지표 · 10대 수입품목",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=2455&period=N&stts_cd=245502",
+      "released": "2026-11-26",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "85f52ad2d7b25c1bb31cc5e033ba4e5d0a11539dff3527a0e2876605afdcbf62"
+    },
+    {
+      "id": "k274304",
+      "org": "韩国农水产食品流通公社 KATI",
+      "title": "e-나라지표 · 농림축산식품 수출입 동향",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=2743&period=N&stts_cd=274304",
+      "released": "2026-03-11",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "9d28021d0ce8856686babd82762724cfb7b3e9cfc630734ed4e772f4e62488a8"
+    },
+    {
+      "id": "k1106",
+      "org": "韩国企划预算处",
+      "title": "e-나라지표 · 국가채무 추이",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1106&period=N&stts_cd=110601",
+      "released": "2026-09-14",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "61e470e266b4c4e96a321bf57c310eac0fc7ad8890110cfb7ca7dca5f1bff402"
+    },
+    {
+      "id": "k1326",
+      "org": "韩国科学技术信息通信部、韩国科学技术企划评价院",
+      "title": "e-나라지표 · 기관별 연구개발비",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1326&period=N&stts_cd=132601",
+      "released": "2026-07-24",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "847582286961090f99031cc7a925ba3494c7473e62e1558dcf3fad9a3b17edfe"
+    },
+    {
+      "id": "k1348",
+      "org": "韩国科学技术信息通信部",
+      "title": "e-나라지표 · 초고속인터넷 가입자",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1348&period=N&stts_cd=134801",
+      "released": "2026-04-03",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "5489c66cfa8a505b7ea3a77fef73bbc046d0c623e52fd57c516257d2bc28d783"
+    },
+    {
+      "id": "k275504",
+      "org": "韩国科学技术信息通信部",
+      "title": "e-나라지표 · 시내 · 이동전화 가입 현황",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=2755&period=N&stts_cd=275504",
+      "released": "2026-11-13",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "047bbf516ed832aecfaeaf70476e8d7250afc167a52dd2bb548d1c56216868a3"
+    },
+    {
+      "id": "k1699",
+      "org": "韩国国防部、企划财政部",
+      "title": "e-나라지표 · 국방예산추이",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1699&period=N&stts_cd=169901",
+      "released": "2026-03-19",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "d018b8db0027fa1cc2bd70290b51bb7e8a97daee274e98704e77b2c59bf2decb"
+    },
+    {
+      "id": "k1628",
+      "org": "韩国行政安全部",
+      "title": "e-나라지표 · 자연재난 발생현황",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1628&period=N&stts_cd=162801",
+      "released": "2026-10-14",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "3de8748cceb87069eac1e86f1f73f8b96cd6a04f9bade4627bf2c8c5aba6935b"
+    },
+    {
+      "id": "k1629",
+      "org": "韩国行政安全部",
+      "title": "e-나라지표 · 자연재난 복구비 현황",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1629&period=N&stts_cd=162901",
+      "released": "2026-10-14",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "b90cff34458f00ee590de1a739aaa29597153a763b95695b7bb6f2922fe4e456"
+    },
+    {
+      "id": "k1309",
+      "org": "韩国山林厅",
+      "title": "e-나라지표 · 산불피해 현황",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1309&period=N&stts_cd=130901",
+      "released": "2026-06-02",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "7e671e963d72867999552165f0df9f7ee3530af6a1826164c3ef88a8dc8c4862"
+    },
+    {
+      "id": "k1687",
+      "org": "韩国外交部、OECD",
+      "title": "e-나라지표 · ODA 원조규모",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1687&period=N&stts_cd=168701",
+      "released": "2026-07-28",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "eafdc7b67e8b8cb3708af381dee510fcc1b773c51e908cb708f5f4893b3a72b7"
+    },
+    {
+      "id": "k1686",
+      "org": "韩国外交部、联合国秘书处",
+      "title": "e-나라지표 · 유엔분담금 규모 및 우리나라의 기여 현황",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1686&period=N&stts_cd=168601",
+      "released": "2026-03-04",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": "505d34cc9211d99efea7ac4619a322c72d4abe60370848012c8cdee588c1f466"
+    },
+    {
+      "id": "mnd",
+      "org": "韩国国防部",
+      "title": "국방예산 추이 · 연도별 국방비 배분 추이 [본예산 기준]",
+      "url": "https://www.mnd.go.kr/mnd/193/subview.do",
+      "released": "含2026本预算的历年表，2026-12-14查阅",
+      "terms": "仅引公开事实并注明出处，网页、附件和第三方资料仍适用原权利条件。",
+      "sha256": "f5c19950393d1c232479fd1bb57efdb8a12f9d76c67d142501778391fde33678"
+    },
+    {
+      "id": "airbook",
+      "org": "韩国国土交通部",
+      "title": "2023 항공안전백서 · 표 1-2, 표 1-9",
+      "url": "https://www.airportal.go.kr/file/htmlOpen/upload/library/2023%20%ED%95%AD%EA%B3%B5%EC%95%88%EC%A0%84%EB%B0%B1%EC%84%9C.pdf#page=21",
+      "released": "2023年版，表1-9采用2024-04航空统计",
+      "terms": "仅引公开事实并注明出处，网页、附件和第三方资料仍适用原权利条件。",
+      "sha256": null
+    },
+    {
+      "id": "rice",
+      "org": "韩国国家数据处",
+      "title": "2026년 쌀 생산량조사 결과",
+      "url": "https://mods.go.kr/boardDownload.es?bid=228&list_no=447924&seq=1#page=8",
+      "released": "2026-11-13",
+      "terms": "国家数据处公报页面标注公共开放许可 KOGL 第1类。摘录第4页全国数据，表头和说明译为中文。",
+      "sha256": "f62452a7b7b2b31f6f3f8bd7ad8cfef9bc6f0e084a40fb88b80aa491b5094e8a"
+    },
+    {
+      "id": "kita",
+      "org": "韩国贸易协会",
+      "title": "K-stat 무역통계 · 수출입 총괄",
+      "url": "https://stat.kita.net/stat/kts/ktsMain.screen",
+      "released": "含2026年1至10月的版本，仅取完整年度，2026-12-14查阅",
+      "terms": "仅引公开事实并注明出处，网页、附件和第三方资料仍适用原权利条件。",
+      "sha256": "f8b71ddd060050c18a8c34555c751c3372730a20e9547ef5c908c6288e69d35d"
+    },
+    {
+      "id": "itf",
+      "org": "OECD / 国际运输论坛",
+      "title": "Annual transport trends · Korea (DSD_TRENDS@DF_TRENDS 1.0)",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ITF,DSD_TRENDS@DF_TRENDS,/KOR.A.....?startPeriod=2021&endPeriod=2025&format=csvfilewithlabels",
+      "released": "2026-12-14检索，年度表2021至2025",
+      "terms": "OECD (2026), Annual transport trends, ITF, OECD Data Explorer，访问日期2026-12-14。按OECD数据条款署名并保留后续署名要求，第三方限制另计。",
+      "sha256": "550d9a08ea0fe2324042412c190276061e864ba5acd3664ebf2e15b4bc4d252e"
+    },
+    {
+      "id": "dac",
+      "org": "经济合作与发展组织（OECD）",
+      "title": "Development Co-operation Profiles · Korea",
+      "url": "https://www.oecd.org/en/publications/development-co-operation-profiles_04b376d7-en/korea_d358baed-en.html",
+      "released": "2026年版，含2025年初值",
+      "terms": "仅引公开事实并注明出处，网页、附件和第三方资料仍适用原权利条件。",
+      "sha256": null
+    },
+    {
+      "id": "rain23",
+      "org": "韩国铁道公社 KORAIL",
+      "title": "8일부터 수해로 중단된 영동선 전 구간 열차 운행 재개",
+      "url": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=20743",
+      "released": "2024-01-05",
+      "terms": "仅引公开事实并注明出处，网页、附件和第三方资料仍适用原权利条件。",
+      "sha256": null
+    },
+    {
+      "id": "homes",
+      "org": "韩国行政安全部／大韩民国政策简报",
+      "title": "경북·경남·울산 산불 1년…“1조 8800억 원 규모 복구 집행 중”",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148960951",
+      "released": "2026-03-17",
+      "terms": "仅引公开事实并注明出处，网页、附件和第三方资料仍适用原权利条件。",
+      "sha256": null
+    },
+    {
+      "id": "april",
+      "org": "韩国行政安全部",
+      "title": "여름철 우기 대비 재해복구사업 추진상황 점검",
+      "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=125701",
+      "released": "2026-05-04",
+      "terms": "仅引公开事实并注明出处，网页、附件和第三方资料仍适用原权利条件。",
+      "sha256": null
+    },
+    {
+      "id": "june",
+      "org": "韩国行政安全部",
+      "title": "부처 장벽 허물고 현장 유공자 포상, 3개 부처 합동 수여식 개최",
+      "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=128432",
+      "released": "2026-08-04",
+      "terms": "仅引公开事实并注明出处，网页、附件和第三方资料仍适用原权利条件。",
+      "sha256": null
+    },
+    {
+      "id": "shelter",
+      "org": "韩国行政安全部",
+      "title": "추석 앞두고 경북 산불 피해지역 이재민 주거 안전 챙긴다",
+      "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=129646",
+      "released": "2026-09-21",
+      "terms": "仅引公开事实并注明出处，网页、附件和第三方资料仍适用原权利条件。",
+      "sha256": null
+    },
+    {
+      "id": "raildef",
+      "org": "韩国国土交通部",
+      "title": "철도 여객수송 추이 · 지표설명",
+      "url": "https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=1249",
+      "released": "2026-02-11",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": null
+    },
+    {
+      "id": "safetydef",
+      "org": "韩国警察厅",
+      "title": "교통사고 현황 · 지표설명",
+      "url": "https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=1614",
+      "released": "2026-11-26",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": null
+    },
+    {
+      "id": "roaddef",
+      "org": "韩国国土交通部",
+      "title": "도로현황 · 지표설명",
+      "url": "https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=1206",
+      "released": "2026-05-29",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": null
+    },
+    {
+      "id": "trafficdef",
+      "org": "韩国国土交通部",
+      "title": "도로종류별 평균 일교통량 · 지표설명",
+      "url": "https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=1212",
+      "released": "2026-05-13",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": null
+    },
+    {
+      "id": "mobile",
+      "org": "韩国科学技术信息通信部",
+      "title": "사업자별 이동전화 가입현황",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=2755&period=N&stts_cd=275502",
+      "released": "2026-11-13",
+      "terms": "韩国国家数据处 지표누리（index.go.kr），仅摘取注明来源的统计事实。原表与第三方资料按各自权利声明使用。",
+      "sha256": null
+    }
+  ],
+  "sections": [
+    {
+      "domain": 1,
+      "text": "2025年全国平均气温13.7℃，比2024年低0.8℃，但夏季平均气温从25.6℃升至25.7℃。同期降水分布也有变化。2023年6至8月降水占全年58.3%，2025年为46.7%。年均气温和年降水量会掩盖季节差异。",
+      "limit": "全国气温和降水是62个长期观测站的汇总。五年仅反映近期波动，不能用来判定长期气候趋势或地方极端值。",
+      "sources": [
+        "k2728",
+        "k1400",
+        "k1401",
+        "k1402"
+      ]
+    },
+    {
+      "domain": 2,
+      "text": "2021至2025年，全国居民登记人口减少52.1万。同期首尔减少20.9万，仁川与京畿道合计增加26.9万，三地合计占全国的比例由约50.4%升至51.0%。2025年出生人数连续第二年回升，但死亡仍比出生多108,627人。即使同一年，按规划用途和按行政区划统计的城市人口占比也相差0.6个百分点。",
+      "limit": "登记人口与人口普查的覆盖范围不同。死亡与出生之差只反映自然变动，不能解释迁移或登记调整。",
+      "sources": [
+        "k104102",
+        "k1200",
+        "k1011"
+      ]
+    },
+    {
+      "domain": 3,
+      "text": "2021至2025年干线铁路客运量增长68.4%，铁路货物周转量下降28.4%。水泥减少9.40亿吨公里，约占铁路货运净降幅的49%。集装箱周转量也有所减少，但在铁路货物周转量中的份额由45.0%升至55.8%。客运总量在2024年出现落差，主要见于广域电铁，干线仍在增长。",
+      "limit": "广域电铁只含韩国铁道公社运营部分，2024年落差的原因未核实。城市轨道按上车统计，分开列示。ITF的轨道总长与电气化里程口径不同，未据此推算电气化率。",
+      "sources": [
+        "k1249",
+        "raildef",
+        "k1259",
+        "k1250",
+        "k125003",
+        "itf"
+      ]
+    },
+    {
+      "domain": 4,
+      "text": "2021至2025年高速国道里程增长16.6%，但按路段长度加权的日均交通量只增加3.7%。2025年比上年少504辆次，分项中小客车减少637辆次，巴士减少6辆次，货车增加139辆次。同期公路交通事故死亡人数从2,521人升至2,549人，受伤人数继续下降。",
+      "limit": "日均交通量的调查路段会变化。2021年高速国道分车型之和比合计少90辆次，保留原表差异。铺装率仅以已通车里程为分母。缺少行驶总里程时，不推断单位里程事故风险。",
+      "sources": [
+        "k1206",
+        "roaddef",
+        "k1212",
+        "trafficdef",
+        "k121202",
+        "k1213",
+        "k1614",
+        "safetydef",
+        "itf"
+      ]
+    },
+    {
+      "domain": 5,
+      "text": "2025年贸易港货物吞吐量按计费吨同比下降约0.7%，集装箱吞吐量却增加37.6万标准箱。转运箱增加52.6万，足以抵消进出口箱减少的15.3万。转运占总箱量约44.9%，港口箱量增长与本国进出口货量可以出现不同方向。",
+      "limit": "计费吨按重量或体积折算取高，TEU按箱型折算，吨公里还包含运输距离。三者不相加。分项与合计保留原表取整差。",
+      "sources": [
+        "k1265",
+        "k1267",
+        "k1264",
+        "itf"
+      ]
+    },
+    {
+      "domain": 6,
+      "text": "2025年国际航线旅客量达9,454.8万人次，比2024年增加约562.1万人次。国内航线则从2022年的3,632.8万人次降至2025年的3,024.5万人次，连续三年下滑。同期国内航空总货运量也从229,355吨降到196,741吨。",
+      "limit": "国际航线统计出发与到达，国内航线统计出发。总货运含行李与邮件，随客流变化。2023年国内货运量采用白皮书表1-9的212,436吨，保留来源差异说明。",
+      "sources": [
+        "k1255",
+        "k1256",
+        "airbook"
+      ]
+    },
+    {
+      "domain": 7,
+      "text": "2021至2025年营业用设施发电量增长3.3%。其中核能发电占比由27.4%升至31.0%，新能源与可再生能源合计由7.5%升至11.4%。煤电五年内总体减少，但2025年比上年回升3,668吉瓦时。",
+      "limit": "按营业用设施的发电量计算，不含自用设施。韩国新能源与可再生能源合并统计。最高负荷日装机容量与全年发电量属于不同维度。",
+      "sources": [
+        "k1339",
+        "k1163"
+      ]
+    },
+    {
+      "domain": 8,
+      "text": "2025年汽车整车产量比2023年减少14.2万辆，同期汽车出口额却由708.6亿升至719.7亿美元。钢材表观消费量从2021年的5,600万吨降至2025年的4,360万吨，降幅22.1%，大于钢材产量的14.2%。钢材出口量同期增加110万吨。",
+      "limit": "汽车出口额按MTI 741统计，不能从金额变化推断车辆出口数量或单价。钢材与粗钢口径不能互换，船舶类出口额含相关结构物及零部件。",
+      "sources": [
+        "k1150",
+        "k1152",
+        "k1151"
+      ]
+    },
+    {
+      "domain": 9,
+      "text": "稻作面积从2021年的73.25万公顷降到2025年的67.75万公顷，2026年又降至67.00万公顷。2026年水田稻单产略升，全国稻米产量仍降至350.8万吨。水资源保障也有不同观察尺度，2021至2024年农村面级地区自来水普及率提高2.9个百分点，同期有灌溉设施保障的水田面积减少3.7万公顷。",
+      "limit": "自来水普及率衡量生活供水，不能代表农田灌溉。稻米总产量含旱稻，单产只指水田稻。耕地面积调查和设施统计各有调查基础。",
+      "sources": [
+        "k1287",
+        "k1297",
+        "rice"
+      ]
+    },
+    {
+      "domain": 10,
+      "text": "2025年货物出口总额比2024年增加257.21亿美元，半导体出口额同期增加314.86亿美元，意味着其他商品合计减少约57.65亿美元。半导体也占进口重要位置，2025年进口额757.87亿美元，略高于原油的753.05亿美元。",
+      "limit": "金额按当期美元统计。半导体进出可以处于不同加工阶段，差额不能代表本国增加值。商品分项只取关税厅前十商品表可核对的2023至2025年。",
+      "sources": [
+        "kita",
+        "k2455",
+        "k245502",
+        "k274304"
+      ]
+    },
+    {
+      "domain": 11,
+      "text": "2025年国家债务决算为1,305.2万亿韩元，比2024年增加130.2万亿。其中央政府债务增加126.9万亿。2024年债务余额上升而占GDP比重下降，2025年比重又从45.8%升至48.8%，说明仅看余额增量无法判断比重的方向。",
+      "limit": "采用中央债务加地方净债务的国家口径。分项独立取整，GDP修订会影响比率。未把2026年追加预算和后续预测作为决算。",
+      "sources": [
+        "k1106"
+      ]
+    },
+    {
+      "domain": 12,
+      "text": "2024年企业执行的研发经费占全国约81.4%。相较2023年，企业执行额增加12.402万亿韩元，全国增加11.9722万亿，公共研究机构执行额下降抵消了部分增量。2021至2025年高速互联网订户增长9.9%，固定本地电话线路减少20.6%。",
+      "limit": "研发按执行机构划分，未区分资金最终来源。通信线路可一人多线。移动通信采用固移合表，2024年为8,922.3万线，运营商分表为8,460.2万线，差异原因未核实。",
+      "sources": [
+        "k1326",
+        "k1348",
+        "k275504",
+        "mobile"
+      ]
+    },
+    {
+      "domain": 13,
+      "text": "按年初本预算，2026年韩国国防预算总额为65.8642万亿韩元，比2025年增加4.6173万亿，增幅约7.5%。同期占政府一般会计财政规模的比重从12.9%升至13.0%，仍低于2021年的13.9%。",
+      "limit": "只比较全国名义本预算。一般会计分母与GDP、全口径财政支出不同，追加预算和实际支出另计。",
+      "sources": [
+        "mnd",
+        "k1699"
+      ]
+    },
+    {
+      "domain": 14,
+      "text": "2024年自然灾害财产损失为9,107亿韩元，恢复费用为12,379亿。其中7,810亿来自国库支持，2,479亿为地方配套，另有2,090亿用于地方自行恢复。山林厅另行统计的林火在2025年共459起，少于2022年的756起，过火面积却超过后者四倍。灾害次数不足以衡量恢复工作量。",
+      "limit": "自然灾害年报可核对至2024年，2023年起死亡及失踪人数纳入寒潮影响。林火金额只含立木损失，不能与行政安全部财产损失直接合并。恢复费用也不等于工程完成率。",
+      "sources": [
+        "k1628",
+        "k1629",
+        "k1309",
+        "homes",
+        "april",
+        "june",
+        "shelter"
+      ]
+    },
+    {
+      "domain": 15,
+      "text": "韩国2025年官方发展援助暂定为38.75亿美元，比2024年减少1.56亿美元。双边援助增加0.22亿美元，多边援助减少1.78亿美元，后者解释了总额下行。OECD按不变价格计算的降幅为2.3%，与当期美元约3.9%的降幅有别。",
+      "limit": "2018年后援助按赠款等值计算，2025年为初值。联合国经常预算分摊是另一套口径，既不直接代表缴付，也不与发展援助相加。",
+      "sources": [
+        "k1687",
+        "k1686",
+        "dac"
+      ]
+    }
+  ],
+  "series": [
+    {
+      "domain": 1,
+      "name": "地籍登记国土面积",
+      "unit": "平方公里",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "k2728",
+      "locator": "272801 · 계",
+      "values": {
+        "2021": 100431.8,
+        "2022": 100443.6,
+        "2023": 100449.4,
+        "2024": 100459.9,
+        "2025": 100472.4
+      },
+      "note": "行政区地籍统计，不能据增量直接推断自然岸线变化。"
+    },
+    {
+      "domain": 1,
+      "name": "全国平均气温",
+      "unit": "℃",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1400",
+      "locator": "140001 · 년 평균",
+      "values": {
+        "2021": 13.3,
+        "2022": 12.9,
+        "2023": 13.7,
+        "2024": 14.5,
+        "2025": 13.7
+      },
+      "note": "气象厅以长期连续观测的62站计算全国值。"
+    },
+    {
+      "domain": 1,
+      "name": "夏季平均气温",
+      "unit": "℃",
+      "period": "6至8月",
+      "kind": "公布值",
+      "source": "k1400",
+      "locator": "140001 · 여름",
+      "values": {
+        "2021": 24.2,
+        "2022": 24.5,
+        "2023": 24.7,
+        "2024": 25.6,
+        "2025": 25.7
+      },
+      "note": "62站的全国夏季平均气温。"
+    },
+    {
+      "domain": 1,
+      "name": "全国平均年降水量",
+      "unit": "毫米",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1401",
+      "locator": "140101 · 년 합계",
+      "values": {
+        "2021": 1244.5,
+        "2022": 1150.4,
+        "2023": 1746.0,
+        "2024": 1416.4,
+        "2025": 1325.6
+      },
+      "note": "全国62站，包含固态降水的液态当量。"
+    },
+    {
+      "domain": 1,
+      "name": "夏季平均降水量",
+      "unit": "毫米",
+      "period": "6至8月",
+      "kind": "公布值",
+      "source": "k1401",
+      "locator": "140101 · 여름",
+      "values": {
+        "2021": 612.8,
+        "2022": 672.8,
+        "2023": 1018.5,
+        "2024": 604.3,
+        "2025": 619.7
+      },
+      "note": "夏季累计量的全国平均值。"
+    },
+    {
+      "domain": 1,
+      "name": "全国平均日照时数",
+      "unit": "小时",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1402",
+      "locator": "140201 · 년 합계",
+      "values": {
+        "2021": 2478.3,
+        "2022": 2501.1,
+        "2023": 2282.8,
+        "2024": 2342.1,
+        "2025": 2419.4
+      },
+      "note": "气象厅29个长期观测站年累计日照时数的平均值。"
+    },
+    {
+      "domain": 2,
+      "name": "全国居民登记人口",
+      "unit": "千人",
+      "period": "12月31日",
+      "kind": "公布值",
+      "source": "k104102",
+      "locator": "104102 · 계",
+      "values": {
+        "2021": 51638,
+        "2022": 51439,
+        "2023": 51325,
+        "2024": 51217,
+        "2025": 51117
+      },
+      "note": "行政安全部居民登记统计，原表以千人列示。"
+    },
+    {
+      "domain": 2,
+      "name": "首尔居民登记人口",
+      "unit": "千人",
+      "period": "12月31日",
+      "kind": "公布值",
+      "source": "k104102",
+      "locator": "104102 · 서울",
+      "values": {
+        "2021": 9509,
+        "2022": 9428,
+        "2023": 9386,
+        "2024": 9332,
+        "2025": 9300
+      },
+      "note": "首尔特别市行政区。"
+    },
+    {
+      "domain": 2,
+      "name": "仁川居民登记人口",
+      "unit": "千人",
+      "period": "12月31日",
+      "kind": "公布值",
+      "source": "k104102",
+      "locator": "104102 · 인천",
+      "values": {
+        "2021": 2948,
+        "2022": 2967,
+        "2023": 2997,
+        "2024": 3021,
+        "2025": 3052
+      },
+      "note": "仁川广域市行政区。"
+    },
+    {
+      "domain": 2,
+      "name": "京畿道居民登记人口",
+      "unit": "千人",
+      "period": "12月31日",
+      "kind": "公布值",
+      "source": "k104102",
+      "locator": "104102 · 경기",
+      "values": {
+        "2021": 13565,
+        "2022": 13589,
+        "2023": 13631,
+        "2024": 13695,
+        "2025": 13730
+      },
+      "note": "京畿道行政区。"
+    },
+    {
+      "domain": 2,
+      "name": "规划城市地区人口",
+      "unit": "千人",
+      "period": "年度调查",
+      "kind": "公布值",
+      "source": "k1200",
+      "locator": "120001 · 도시지역기준 / 도시지역인구",
+      "values": {
+        "2021": 47403,
+        "2022": 47294,
+        "2023": 47275,
+        "2024": 47146,
+        "2025": 47057
+      },
+      "note": "按土地用途区划分类，分母取居民登记人口。"
+    },
+    {
+      "domain": 2,
+      "name": "规划城市地区人口占比",
+      "unit": "%",
+      "period": "年度调查",
+      "kind": "公布值",
+      "source": "k1200",
+      "locator": "120001 · 도시지역 인구비율(%) / 도시지역기준도시지역인구비율",
+      "values": {
+        "2021": 91.8,
+        "2022": 91.9,
+        "2023": 92.1,
+        "2024": 92.1,
+        "2025": 92.1
+      },
+      "note": "按土地用途中的城市地区划分。"
+    },
+    {
+      "domain": 2,
+      "name": "行政口径城市人口占比",
+      "unit": "%",
+      "period": "年度调查",
+      "kind": "公布值",
+      "source": "k1200",
+      "locator": "120001 · 도시지역 인구비율(%) / 행정구역기준도시지역인구비율",
+      "values": {
+        "2021": 91.4,
+        "2022": 91.5,
+        "2023": 91.3,
+        "2024": 91.4,
+        "2025": 91.5
+      },
+      "note": "按行政区划划分城乡。"
+    },
+    {
+      "domain": 2,
+      "name": "出生人数",
+      "unit": "人",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1011",
+      "locator": "101101 · 출생 / 출생아수(명)",
+      "values": {
+        "2021": 260562,
+        "2022": 249186,
+        "2023": 230028,
+        "2024": 238317,
+        "2025": 254341
+      },
+      "note": "人口动态调查。"
+    },
+    {
+      "domain": 2,
+      "name": "死亡人数",
+      "unit": "人",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1011",
+      "locator": "101101 · 사망 / 사망자수(명)",
+      "values": {
+        "2021": 317680,
+        "2022": 372939,
+        "2023": 352511,
+        "2024": 358569,
+        "2025": 362968
+      },
+      "note": "人口动态调查。"
+    },
+    {
+      "domain": 2,
+      "name": "总和生育率",
+      "unit": "每名女性子女数",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1011",
+      "locator": "101101 · 출생 / 합계출산율 (가임여성1명당 명)",
+      "values": {
+        "2021": 0.808,
+        "2022": 0.778,
+        "2023": 0.721,
+        "2024": 0.748,
+        "2025": 0.799
+      },
+      "note": "按当年分年龄生育率折算，采用12月更新的综合表。"
+    },
+    {
+      "domain": 2,
+      "name": "出生时预期寿命",
+      "unit": "岁",
+      "period": "年度生命表",
+      "kind": "公布值",
+      "source": "k1011",
+      "locator": "101101 · 기대수명 / 전체(년)",
+      "values": {
+        "2021": 83.6,
+        "2022": 82.7,
+        "2023": 83.5,
+        "2024": 83.7,
+        "2025": 84.0
+      },
+      "note": "男女合计，基于当期死亡水平。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路客运量合计",
+      "unit": "千人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1249",
+      "locator": "124901 · 여객 수송량",
+      "values": {
+        "2021": 1170748,
+        "2022": 1386129,
+        "2023": 1551979,
+        "2024": 1290941,
+        "2025": 1313932
+      },
+      "note": "韩国铁道公社和SR资料，口径为干线与广域电铁之和。"
+    },
+    {
+      "domain": 3,
+      "name": "干线铁路客运量",
+      "unit": "千人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1249",
+      "locator": "124901 · 간선철도 수송량",
+      "values": {
+        "2021": 113098,
+        "2022": 145508,
+        "2023": 163105,
+        "2024": 171495,
+        "2025": 190491
+      },
+      "note": "含高速列车及其他跨地区干线列车。"
+    },
+    {
+      "domain": 3,
+      "name": "广域电铁客运量",
+      "unit": "千人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1249",
+      "locator": "124901 · 광역전철 수송량",
+      "values": {
+        "2021": 1057650,
+        "2022": 1240621,
+        "2023": 1388874,
+        "2024": 1119446,
+        "2025": 1123441
+      },
+      "note": "仅韩国铁道公社运营部分，2021年起含ITX青春列车。2024年出现较大跨年差异，原因待核。"
+    },
+    {
+      "domain": 3,
+      "name": "城市轨道交通上车人次",
+      "unit": "百万人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1259",
+      "locator": "125901 · 합계",
+      "values": {
+        "2021": 1966,
+        "2022": 2211,
+        "2023": 2412,
+        "2024": 2492,
+        "2025": 2532
+      },
+      "note": "城市轨道运营机构按上车计数，另表列示，不与广域电铁相加。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路货物周转量",
+      "unit": "百万吨公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1250",
+      "locator": "125001 · 화물 수송량(백만 ton×km)",
+      "values": {
+        "2021": 6757,
+        "2022": 6054,
+        "2023": 5528,
+        "2024": 5284,
+        "2025": 4835
+      },
+      "note": "韩国铁道公社，重量与运输距离乘积。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路集装箱货物周转量",
+      "unit": "百万吨公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k125003",
+      "locator": "125003 · 컨테이너",
+      "values": {
+        "2021": 3040,
+        "2022": 2775,
+        "2023": 2527,
+        "2024": 2752,
+        "2025": 2696
+      },
+      "note": "铁路货物周转量的品类分项。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路水泥周转量",
+      "unit": "百万吨公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k125003",
+      "locator": "125003 · 양회",
+      "values": {
+        "2021": 1917,
+        "2022": 1687,
+        "2023": 1409,
+        "2024": 1093,
+        "2025": 977
+      },
+      "note": "品类原名为양회。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路煤炭周转量",
+      "unit": "百万吨公里",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k125003",
+      "locator": "125003 · 석탄",
+      "values": {
+        "2021": 265,
+        "2022": 273,
+        "2023": 234,
+        "2024": 231,
+        "2025": 173
+      },
+      "note": "铁路货物周转量的品类分项。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路轨道总长",
+      "unit": "公里",
+      "source": "itf",
+      "locator": "KOR.A · RAIL · INFRASTRUCTURE · KM · TRACKS",
+      "period": "自然年",
+      "kind": "公布值",
+      "values": {
+        "2021": 9874,
+        "2022": 9912,
+        "2023": 9959,
+        "2024": 10390
+      },
+      "note": "ITF的Rail tracks指标。多股轨道可分开计长，不当作线路营业里程。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路电气化里程",
+      "unit": "公里",
+      "source": "itf",
+      "locator": "KOR.A · RAIL · INFRASTRUCTURE · KM · ELEC",
+      "period": "自然年",
+      "kind": "公布值",
+      "values": {
+        "2021": 3273.7,
+        "2022": 3292,
+        "2023": 3385,
+        "2024": 3385
+      },
+      "note": "ITF的Electrified指标。分母口径未统一，不以轨道总长相除。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路集装箱运输重量",
+      "unit": "千吨",
+      "source": "itf",
+      "locator": "KOR.A · RAIL · CONTAINER · T",
+      "period": "自然年",
+      "kind": "公布值",
+      "values": {
+        "2021": 9373,
+        "2022": 8429,
+        "2023": 7835,
+        "2024": 8470
+      },
+      "note": "货物重量，区别于集装箱数或货物周转量。"
+    },
+    {
+      "domain": 3,
+      "name": "铁路旅客周转量",
+      "unit": "百万人公里",
+      "source": "itf",
+      "locator": "KOR.A · RAIL · PASSENGER · PASKM · RAIL",
+      "period": "自然年",
+      "kind": "公布值",
+      "values": {
+        "2021": 70335,
+        "2022": 82900,
+        "2023": 93530
+      },
+      "note": "ITF旅客周转口径，与韩国国内干线客运表机构范围可能不同。"
+    },
+    {
+      "domain": 4,
+      "name": "法定公路总里程",
+      "unit": "公里",
+      "period": "12月31日",
+      "kind": "公布值",
+      "source": "k1206",
+      "locator": "120601 · 합계 / 연장",
+      "values": {
+        "2021": 113405.0,
+        "2022": 114314.0,
+        "2023": 115878.0,
+        "2024": 116012.0,
+        "2025": 116775.0
+      },
+      "note": "公路法所列各等级道路里程，含尚未通车路段。"
+    },
+    {
+      "domain": 4,
+      "name": "高速国道里程",
+      "unit": "公里",
+      "period": "12月31日",
+      "kind": "公布值",
+      "source": "k1206",
+      "locator": "120601 · 고속국도 / 연장",
+      "values": {
+        "2021": 4866,
+        "2022": 4939,
+        "2023": 4973,
+        "2024": 5151,
+        "2025": 5673
+      },
+      "note": "道路现况调查的高速公路类别。"
+    },
+    {
+      "domain": 4,
+      "name": "普通国道里程",
+      "unit": "公里",
+      "period": "12月31日",
+      "kind": "公布值",
+      "source": "k1206",
+      "locator": "120601 · 일반국도 / 연장",
+      "values": {
+        "2021": 14175,
+        "2022": 14200,
+        "2023": 14220,
+        "2024": 14259,
+        "2025": 14389
+      },
+      "note": "一般国道。"
+    },
+    {
+      "domain": 4,
+      "name": "地方道里程",
+      "unit": "公里",
+      "period": "12月31日",
+      "kind": "公布值",
+      "source": "k1206",
+      "locator": "120601 · 지방도 / 연장",
+      "values": {
+        "2021": 18286,
+        "2022": 18316,
+        "2023": 18349,
+        "2024": 18365,
+        "2025": 18265
+      },
+      "note": "地方道类别，不含市郡道。"
+    },
+    {
+      "domain": 4,
+      "name": "已通车公路铺装率",
+      "unit": "%",
+      "period": "12月31日",
+      "kind": "公布值",
+      "source": "k1206",
+      "locator": "120601 · 합계 / 포장율",
+      "values": {
+        "2021": 94.8,
+        "2022": 95.2,
+        "2023": 95.4,
+        "2024": 95.7,
+        "2025": 95.9
+      },
+      "note": "铺装道路里程占已通车道路里程的比例。"
+    },
+    {
+      "domain": 4,
+      "name": "高速国道平均日交通量",
+      "unit": "辆次/日",
+      "period": "年度调查",
+      "kind": "公布值",
+      "source": "k1212",
+      "locator": "121201 · 고속국도",
+      "values": {
+        "2021": 51004,
+        "2022": 52116,
+        "2023": 52544,
+        "2024": 53392,
+        "2025": 52888
+      },
+      "note": "以调查路段长度加权，非全国出行总数。"
+    },
+    {
+      "domain": 4,
+      "name": "普通国道平均日交通量",
+      "unit": "辆次/日",
+      "period": "年度调查",
+      "kind": "公布值",
+      "source": "k1212",
+      "locator": "121201 · 일반국도",
+      "values": {
+        "2021": 13173,
+        "2022": 13262,
+        "2023": 13179,
+        "2024": 13136,
+        "2025": 13071
+      },
+      "note": "同类调查路段按长度加权。"
+    },
+    {
+      "domain": 4,
+      "name": "地方道平均日交通量",
+      "unit": "辆次/日",
+      "period": "年度调查",
+      "kind": "公布值",
+      "source": "k1212",
+      "locator": "121201 · 지방도",
+      "values": {
+        "2021": 6216,
+        "2022": 5993,
+        "2023": 5872,
+        "2024": 5872,
+        "2025": 5910
+      },
+      "note": "按调查路段长度加权。2025年取表中绝对值，说明文字的变化方向与表不一致。"
+    },
+    {
+      "domain": 4,
+      "name": "高速国道小客车平均日交通量",
+      "unit": "辆次/日",
+      "period": "年度调查",
+      "kind": "公布值",
+      "source": "k121202",
+      "locator": "121202 · 고속국도 / 승용차 / 교통량(대/일)",
+      "values": {
+        "2021": 35340,
+        "2022": 36217,
+        "2023": 36530,
+        "2024": 37475,
+        "2025": 36838
+      },
+      "note": "按路段长度加权。"
+    },
+    {
+      "domain": 4,
+      "name": "高速国道巴士平均日交通量",
+      "unit": "辆次/日",
+      "period": "年度调查",
+      "kind": "公布值",
+      "source": "k121202",
+      "locator": "121202 · 고속국도 / 버스 / 교통량(대/일)",
+      "values": {
+        "2021": 738,
+        "2022": 1068,
+        "2023": 1126,
+        "2024": 1105,
+        "2025": 1099
+      },
+      "note": "按路段长度加权。"
+    },
+    {
+      "domain": 4,
+      "name": "高速国道货车平均日交通量",
+      "unit": "辆次/日",
+      "period": "年度调查",
+      "kind": "公布值",
+      "source": "k121202",
+      "locator": "121202 · 고속국도 / 트럭 / 교통량(대/일)",
+      "values": {
+        "2021": 14836,
+        "2022": 14831,
+        "2023": 14888,
+        "2024": 14812,
+        "2025": 14951
+      },
+      "note": "按路段长度加权。"
+    },
+    {
+      "domain": 4,
+      "name": "公路桥梁数量",
+      "unit": "座",
+      "period": "12月31日",
+      "kind": "公布值",
+      "source": "k1213",
+      "locator": "121301 · 교량개소",
+      "values": {
+        "2021": 37078.0,
+        "2022": 38598.0,
+        "2023": 39457.0,
+        "2024": 40006.0,
+        "2025": 40597.0
+      },
+      "note": "主管部门全国汇总。"
+    },
+    {
+      "domain": 4,
+      "name": "公路桥梁总长",
+      "unit": "公里",
+      "period": "12月31日",
+      "kind": "公布值",
+      "source": "k1213",
+      "locator": "121301 · 교량연장",
+      "values": {
+        "2021": 3795.1,
+        "2022": 3930.6,
+        "2023": 4026.2,
+        "2024": 4061.4,
+        "2025": 4134.8
+      },
+      "note": "桥梁长度属于道路里程的一部分。"
+    },
+    {
+      "domain": 4,
+      "name": "公路隧道数量",
+      "unit": "处",
+      "period": "12月31日",
+      "kind": "公布值",
+      "source": "k1213",
+      "locator": "121301 · 터널개소",
+      "values": {
+        "2021": 3645.0,
+        "2022": 3720.0,
+        "2023": 3809.0,
+        "2024": 3924.0,
+        "2025": 4003.0
+      },
+      "note": "主管部门全国汇总。"
+    },
+    {
+      "domain": 4,
+      "name": "公路隧道总长",
+      "unit": "公里",
+      "period": "12月31日",
+      "kind": "公布值",
+      "source": "k1213",
+      "locator": "121301 · 터널연장",
+      "values": {
+        "2021": 2451.7,
+        "2022": 2498.8,
+        "2023": 2541.3,
+        "2024": 2685.7,
+        "2025": 2754.0
+      },
+      "note": "隧道长度属于道路里程的一部分。"
+    },
+    {
+      "domain": 4,
+      "name": "有人身伤害的道路交通事故",
+      "unit": "起",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1614",
+      "locator": "161401 · 사고",
+      "values": {
+        "2021": 203130,
+        "2022": 196836,
+        "2023": 198296,
+        "2024": 196349,
+        "2025": 193889
+      },
+      "note": "仅限警察受理且造成人身伤害的道路交通事故。"
+    },
+    {
+      "domain": 4,
+      "name": "道路交通事故死亡人数",
+      "unit": "人",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1614",
+      "locator": "161401 · 사망",
+      "values": {
+        "2021": 2916,
+        "2022": 2735,
+        "2023": 2551,
+        "2024": 2521,
+        "2025": 2549
+      },
+      "note": "警察厅登记事故，死亡取事故发生后30天以内。"
+    },
+    {
+      "domain": 4,
+      "name": "道路交通事故受伤人数",
+      "unit": "人",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1614",
+      "locator": "161401 · 부상",
+      "values": {
+        "2021": 291608,
+        "2022": 281803,
+        "2023": 283799,
+        "2024": 278482,
+        "2025": 271751
+      },
+      "note": "警察厅登记事故。"
+    },
+    {
+      "domain": 4,
+      "name": "道路交通死亡者中行人占比",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1614",
+      "locator": "161401 · 보행자 교통사고 사망자 구성비(%)",
+      "values": {
+        "2021": 34.9,
+        "2022": 34.1,
+        "2023": 34.7,
+        "2024": 36.5,
+        "2025": 36.3
+      },
+      "note": "分母为全部道路交通事故死亡人数。"
+    },
+    {
+      "domain": 4,
+      "name": "公路货物周转量",
+      "unit": "百万吨公里",
+      "source": "itf",
+      "locator": "KOR.A · ROAD · FREIGHT · TKM",
+      "period": "自然年",
+      "kind": "公布值",
+      "values": {
+        "2021": 139933,
+        "2022": 135192,
+        "2023": 135610,
+        "2024": 134205
+      },
+      "note": "ITF按公路方式统计。"
+    },
+    {
+      "domain": 4,
+      "name": "公路旅客周转量",
+      "unit": "百万人公里",
+      "source": "itf",
+      "locator": "KOR.A · ROAD · PASSENGER · PASKM · ROAD",
+      "period": "自然年",
+      "kind": "公布值",
+      "values": {
+        "2021": 356652,
+        "2022": 372447,
+        "2023": 381416
+      },
+      "note": "ITF公路客运，含小汽车和巴士。"
+    },
+    {
+      "domain": 4,
+      "name": "公路巴士旅客周转量",
+      "unit": "百万人公里",
+      "source": "itf",
+      "locator": "KOR.A · ROAD · PASSENGER · PASKM · BUSES",
+      "period": "自然年",
+      "kind": "公布值",
+      "values": {
+        "2021": 47139,
+        "2022": 53833,
+        "2023": 57726
+      },
+      "note": "公路旅客周转量中的巴士部分。"
+    },
+    {
+      "domain": 5,
+      "name": "贸易港货物总吞吐量",
+      "unit": "千计费吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1265",
+      "locator": "126501 · 합계",
+      "values": {
+        "2021": 1582826,
+        "2022": 1551707,
+        "2023": 1551133,
+        "2024": 1585647,
+        "2025": 1574834
+      },
+      "note": "PORT-MIS申报量，计费吨R/T按重量或体积折算取高。"
+    },
+    {
+      "domain": 5,
+      "name": "贸易港进出口货物吞吐量",
+      "unit": "千计费吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1265",
+      "locator": "126501 · 수출입",
+      "values": {
+        "2021": 1030489,
+        "2022": 1010803,
+        "2023": 1004669,
+        "2024": 1022708,
+        "2025": 1018358
+      },
+      "note": "进出口合计，不含转运。"
+    },
+    {
+      "domain": 5,
+      "name": "贸易港转运货物吞吐量",
+      "unit": "千计费吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1265",
+      "locator": "126501 · 환적",
+      "values": {
+        "2021": 322086,
+        "2022": 296839,
+        "2023": 315473,
+        "2024": 328312,
+        "2025": 324970
+      },
+      "note": "PORT-MIS转运申报量。"
+    },
+    {
+      "domain": 5,
+      "name": "贸易港沿海货物吞吐量",
+      "unit": "千计费吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1265",
+      "locator": "126501 · 연안",
+      "values": {
+        "2021": 230250,
+        "2022": 244064,
+        "2023": 230992,
+        "2024": 234628,
+        "2025": 231506
+      },
+      "note": "PORT-MIS沿海运输申报量。"
+    },
+    {
+      "domain": 5,
+      "name": "港口集装箱总吞吐量",
+      "unit": "千TEU",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1267",
+      "locator": "126701 · 전체(A+B+C+D)",
+      "values": {
+        "2021": 30038,
+        "2022": 28822,
+        "2023": 30147,
+        "2024": 31735,
+        "2025": 32111
+      },
+      "note": "按20英尺标准箱计，含进出口、转运和沿海运输。"
+    },
+    {
+      "domain": 5,
+      "name": "港口进出口集装箱吞吐量",
+      "unit": "千TEU",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1267",
+      "locator": "126701 · 수출입",
+      "values": {
+        "2021": 17167,
+        "2022": 16445,
+        "2023": 17242,
+        "2024": 17685,
+        "2025": 17532
+      },
+      "note": "进出口箱量合计。"
+    },
+    {
+      "domain": 5,
+      "name": "港口转运集装箱吞吐量",
+      "unit": "千TEU",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1267",
+      "locator": "126701 · 환적(C)",
+      "values": {
+        "2021": 12690,
+        "2022": 12157,
+        "2023": 12739,
+        "2024": 13889,
+        "2025": 14415
+      },
+      "note": "转运箱量。"
+    },
+    {
+      "domain": 5,
+      "name": "港口沿海集装箱吞吐量",
+      "unit": "千TEU",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1267",
+      "locator": "126701 · 연안화물(D)",
+      "values": {
+        "2021": 181,
+        "2022": 221,
+        "2023": 167,
+        "2024": 162,
+        "2025": 164
+      },
+      "note": "沿海运输箱量。"
+    },
+    {
+      "domain": 5,
+      "name": "国内海上客运量",
+      "unit": "千人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1264",
+      "locator": "126401 · 수송실적",
+      "values": {
+        "2021": 11464,
+        "2022": 13991,
+        "2023": 13268,
+        "2024": 12633,
+        "2025": 12604
+      },
+      "note": "含一般航线和补贴航线。"
+    },
+    {
+      "domain": 5,
+      "name": "国内海运补贴航线客运量",
+      "unit": "千人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1264",
+      "locator": "126401 · - 보조항로",
+      "values": {
+        "2021": 461,
+        "2022": 497,
+        "2023": 519,
+        "2024": 538,
+        "2025": 535
+      },
+      "note": "包含于国内海上客运量。"
+    },
+    {
+      "domain": 5,
+      "name": "沿海水运货物周转量",
+      "unit": "百万吨公里",
+      "source": "itf",
+      "locator": "KOR.A · COASTAL · FREIGHT · TKM",
+      "period": "自然年",
+      "kind": "公布值",
+      "values": {
+        "2021": 29770,
+        "2022": 31556,
+        "2023": 29865,
+        "2024": 30335
+      },
+      "note": "沿海航运周转量，勿与港口装卸量混算。"
+    },
+    {
+      "domain": 5,
+      "name": "海运集装箱运输重量",
+      "unit": "千吨",
+      "source": "itf",
+      "locator": "KOR.A · MAR · CONTAINER · T",
+      "period": "自然年",
+      "kind": "公布值",
+      "values": {
+        "2021": 531709,
+        "2022": 503354,
+        "2023": 517327,
+        "2024": 552024,
+        "2025": 552901
+      },
+      "note": "ITF以吨计的海运集装箱运输量，与计费吨和标准箱量分别列示。"
+    },
+    {
+      "domain": 6,
+      "name": "国际航线旅客量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1255",
+      "locator": "125501 · 국제선 여객수",
+      "values": {
+        "2021": 3209364,
+        "2022": 19500059,
+        "2023": 68319015,
+        "2024": 88926621,
+        "2025": 94548031
+      },
+      "note": "韩国机场国际航线出发及到达，含中转旅客。"
+    },
+    {
+      "domain": 6,
+      "name": "国内航线旅客量",
+      "unit": "人次",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1255",
+      "locator": "125501 · 국내선 여객수",
+      "values": {
+        "2021": 33146646,
+        "2022": 36328296,
+        "2023": 32189676,
+        "2024": 31131750,
+        "2025": 30245051
+      },
+      "note": "按国内航线出发统计。"
+    },
+    {
+      "domain": 6,
+      "name": "国际航线货运量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1256",
+      "locator": "125601 · 국제선 화물량",
+      "values": {
+        "2021": 3420247,
+        "2022": 3320436,
+        "2023": 3741482,
+        "2024": 4191505,
+        "2025": 4272011
+      },
+      "note": "航空统计的总货物口径，含行李和邮件。"
+    },
+    {
+      "domain": 6,
+      "name": "国内航线货运量",
+      "unit": "吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1256",
+      "locator": "125601 · 국내선 화물량",
+      "values": {
+        "2021": 204585,
+        "2022": 229355,
+        "2023": 212436,
+        "2024": 203801,
+        "2025": 196741
+      },
+      "note": "含行李和邮件。2023年汇总页仅列212，改取航空安全白皮书表1-9。",
+      "refs": {
+        "2023": {
+          "source": "airbook",
+          "locator": "表1-9 · 화물 / 국내，2023列",
+          "kind": "白皮书值"
+        }
+      }
+    },
+    {
+      "domain": 7,
+      "name": "营业用设施发电量",
+      "unit": "GWh",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1339",
+      "locator": "133901 · 발전량 / 계",
+      "values": {
+        "2021": 576810,
+        "2022": 594400,
+        "2023": 588047,
+        "2024": 595568,
+        "2025": 595649
+      },
+      "note": "按燃料来源分类，不含自用发电设施。"
+    },
+    {
+      "domain": 7,
+      "name": "核能发电量",
+      "unit": "GWh",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1339",
+      "locator": "133901 · 발전량 / 원자력",
+      "values": {
+        "2021": 158015,
+        "2022": 176054,
+        "2023": 180494,
+        "2024": 188754,
+        "2025": 184693
+      },
+      "note": "营业用设施口径。"
+    },
+    {
+      "domain": 7,
+      "name": "煤炭发电量",
+      "unit": "GWh",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1339",
+      "locator": "133901 · 발전량 / 석탄",
+      "values": {
+        "2021": 197966,
+        "2022": 193231,
+        "2023": 184927,
+        "2024": 167160,
+        "2025": 170828
+      },
+      "note": "营业用设施口径。"
+    },
+    {
+      "domain": 7,
+      "name": "液化天然气发电量",
+      "unit": "GWh",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1339",
+      "locator": "133901 · 발전량 / LNG",
+      "values": {
+        "2021": 168378,
+        "2022": 163575,
+        "2023": 157749,
+        "2024": 167205,
+        "2025": 163111
+      },
+      "note": "营业用设施口径。"
+    },
+    {
+      "domain": 7,
+      "name": "新能源与可再生能源发电量",
+      "unit": "GWh",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1339",
+      "locator": "133901 · 발전량 / 신재생",
+      "values": {
+        "2021": 43096,
+        "2022": 53182,
+        "2023": 56562,
+        "2024": 63155,
+        "2025": 68118
+      },
+      "note": "韩国신재생合并类别，不能直接作为国际可再生能源分类。"
+    },
+    {
+      "domain": 7,
+      "name": "年度最高电力需求",
+      "unit": "万千瓦",
+      "period": "年内最高负荷日",
+      "kind": "公布值",
+      "source": "k1163",
+      "locator": "116301 · 최대전력수요",
+      "values": {
+        "2021": 9114,
+        "2022": 9451,
+        "2023": 9362,
+        "2024": 9712,
+        "2025": 9595
+      },
+      "note": "全国最大需求功率。"
+    },
+    {
+      "domain": 7,
+      "name": "最高负荷日装机容量",
+      "unit": "万千瓦",
+      "period": "年内最高负荷日",
+      "kind": "公布值",
+      "source": "k1163",
+      "locator": "116301 · 설비용량",
+      "values": {
+        "2021": 13133,
+        "2022": 13794,
+        "2023": 14257,
+        "2024": 14818,
+        "2025": 15539
+      },
+      "note": "与年末装机容量的观测日不同。"
+    },
+    {
+      "domain": 8,
+      "name": "汽车整车产量",
+      "unit": "千辆",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1150",
+      "locator": "115001 · 생산(천대)",
+      "values": {
+        "2021": 3462,
+        "2022": 3757,
+        "2023": 4244,
+        "2024": 4128,
+        "2025": 4102
+      },
+      "note": "整车数量。"
+    },
+    {
+      "domain": 8,
+      "name": "汽车国内销量",
+      "unit": "千辆",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1150",
+      "locator": "115001 · 내수(천대)",
+      "values": {
+        "2021": 1726,
+        "2022": 1684,
+        "2023": 1739,
+        "2024": 1626,
+        "2025": 1680
+      },
+      "note": "国内市场整车销售。"
+    },
+    {
+      "domain": 8,
+      "name": "汽车出口额",
+      "unit": "亿美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1150",
+      "locator": "115001 · 수출(억불)",
+      "values": {
+        "2021": 464.7,
+        "2022": 540.7,
+        "2023": 708.6,
+        "2024": 707.8,
+        "2025": 719.7
+      },
+      "note": "韩国MTI 741分类，现价美元。"
+    },
+    {
+      "domain": 8,
+      "name": "钢材产量",
+      "unit": "百万吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1152",
+      "locator": "115201 · 생산",
+      "values": {
+        "2021": 73.7,
+        "2022": 67.9,
+        "2023": 69.9,
+        "2024": 66.6,
+        "2025": 63.2
+      },
+      "note": "钢材口径，区别于粗钢。"
+    },
+    {
+      "domain": 8,
+      "name": "钢材表观消费量",
+      "unit": "百万吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1152",
+      "locator": "115201 · 명목소비",
+      "values": {
+        "2021": 56.0,
+        "2022": 51.3,
+        "2023": 52.4,
+        "2024": 47.9,
+        "2025": 43.6
+      },
+      "note": "采用韩国钢铁协会公布的国内表观消费量。"
+    },
+    {
+      "domain": 8,
+      "name": "钢材出口量",
+      "unit": "百万吨",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1152",
+      "locator": "115201 · 수출",
+      "values": {
+        "2021": 27.1,
+        "2022": 25.7,
+        "2023": 27.3,
+        "2024": 28.4,
+        "2025": 28.2
+      },
+      "note": "韩国钢铁协会钢材统计。"
+    },
+    {
+      "domain": 8,
+      "name": "船舶及海洋结构物和零件出口额",
+      "unit": "亿美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1151",
+      "locator": "115101 · 수출",
+      "values": {
+        "2021": 229.9,
+        "2022": 181.8,
+        "2023": 218.4,
+        "2024": 256.4,
+        "2025": 318.0
+      },
+      "note": "韩国MTI 746分类，含零件。"
+    },
+    {
+      "domain": 9,
+      "name": "耕地面积",
+      "unit": "千公顷",
+      "period": "年度调查",
+      "kind": "公布值",
+      "source": "k1287",
+      "locator": "128701 · □ 경지면적",
+      "values": {
+        "2021": 1546,
+        "2022": 1528,
+        "2023": 1512,
+        "2024": 1505,
+        "2025": 1500
+      },
+      "note": "农业面积调查，实际可耕种土地。"
+    },
+    {
+      "domain": 9,
+      "name": "水田面积",
+      "unit": "千公顷",
+      "period": "年度调查",
+      "kind": "公布值",
+      "source": "k1287",
+      "locator": "128701 · · 논",
+      "values": {
+        "2021": 780,
+        "2022": 776,
+        "2023": 764,
+        "2024": 761,
+        "2025": 756
+      },
+      "note": "土地类别，不等同于当年种稻面积。"
+    },
+    {
+      "domain": 9,
+      "name": "旱地面积",
+      "unit": "千公顷",
+      "period": "年度调查",
+      "kind": "公布值",
+      "source": "k1287",
+      "locator": "128701 · · 밭",
+      "values": {
+        "2021": 766,
+        "2022": 753,
+        "2023": 748,
+        "2024": 744,
+        "2025": 744
+      },
+      "note": "含旱作物、蔬菜及果树等种植用地。"
+    },
+    {
+      "domain": 9,
+      "name": "有灌溉设施保障的水田面积",
+      "unit": "千公顷",
+      "period": "年度统计",
+      "kind": "公布值",
+      "source": "k1287",
+      "locator": "128701 · □ 수리답면적",
+      "values": {
+        "2021": 685,
+        "2022": 654,
+        "2023": 653,
+        "2024": 648,
+        "2025": 651
+      },
+      "note": "韩国农村公社农田基础设施年报，避免与面积调查的水田数直接相除。"
+    },
+    {
+      "domain": 9,
+      "name": "农村面级地区自来水普及率",
+      "unit": "%",
+      "period": "年度统计",
+      "kind": "公布值",
+      "source": "k1297",
+      "locator": "129701 · 상수도보급률(면지역)",
+      "values": {
+        "2021": 81.6,
+        "2022": 82.8,
+        "2023": 83.5,
+        "2024": 84.5
+      },
+      "note": "限韩国行政区划中的面，不覆盖所有非城市地区。"
+    },
+    {
+      "domain": 9,
+      "name": "水稻种植面积",
+      "unit": "公顷",
+      "source": "rice",
+      "locator": "印刷页4 · 表1 가 · 재배면적",
+      "period": "收获年度",
+      "kind": "调查值",
+      "values": {
+        "2021": 732477,
+        "2022": 727054,
+        "2023": 708012,
+        "2024": 697713,
+        "2025": 677514,
+        "2026": 670047
+      },
+      "note": "稻作种植面积，包含水田稻和旱稻。"
+    },
+    {
+      "domain": 9,
+      "name": "稻米产量",
+      "unit": "千吨",
+      "source": "rice",
+      "locator": "印刷页4 · 表1 가 · 생산량",
+      "period": "收获年度",
+      "kind": "调查值",
+      "values": {
+        "2021": 3882,
+        "2022": 3764,
+        "2023": 3702,
+        "2024": 3585,
+        "2025": 3539,
+        "2026": 3508
+      },
+      "note": "抽样估计，按糙米加工为白米的重量比92.9%折算，含水田稻和旱稻。"
+    },
+    {
+      "domain": 9,
+      "name": "水田稻单位面积稻米产量",
+      "unit": "公斤/10公亩",
+      "source": "rice",
+      "locator": "印刷页4 · 表1 가 · 10a당 생산량",
+      "period": "收获年度",
+      "kind": "调查值",
+      "values": {
+        "2021": 530,
+        "2022": 518,
+        "2023": 523,
+        "2024": 514,
+        "2025": 522,
+        "2026": 524
+      },
+      "note": "表下注明单产仅为水田稻，10公亩等于0.1公顷。按92.9%加工率折算。"
+    },
+    {
+      "domain": 10,
+      "name": "半导体出口额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k2455",
+      "locator": "245501 · 반도체",
+      "values": {
+        "2023": 98630,
+        "2024": 141920,
+        "2025": 173406
+      },
+      "note": "海关出口前十商品表，按商品名取值。"
+    },
+    {
+      "domain": 10,
+      "name": "半导体进口额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k245502",
+      "locator": "245502 · 반도체",
+      "values": {
+        "2023": 62371,
+        "2024": 72216,
+        "2025": 75787
+      },
+      "note": "海关进口前十商品表，跨年排名可变。"
+    },
+    {
+      "domain": 10,
+      "name": "原油进口额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k245502",
+      "locator": "245502 · 원유",
+      "values": {
+        "2023": 86158,
+        "2024": 85334,
+        "2025": 75305
+      },
+      "note": "海关进口前十商品表，按商品名取值。"
+    },
+    {
+      "domain": 10,
+      "name": "天然气进口额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k245502",
+      "locator": "245502 · 천연가스",
+      "values": {
+        "2023": 36049,
+        "2024": 29272,
+        "2025": 26016
+      },
+      "note": "海关进口前十商品表，按商品名取值。"
+    },
+    {
+      "domain": 10,
+      "name": "农林畜产品和食品出口额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k274304",
+      "locator": "274304 · 수출 / 소계",
+      "values": {
+        "2021": 8560,
+        "2022": 8825,
+        "2023": 9022,
+        "2024": 9826,
+        "2025": 10244
+      },
+      "note": "韩国农水产食品流通公社KATI的农林畜食品合计。"
+    },
+    {
+      "domain": 10,
+      "name": "农林畜产品和食品进口额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k274304",
+      "locator": "274304 · 수입 / 소계",
+      "values": {
+        "2021": 41905,
+        "2022": 48571,
+        "2023": 43816,
+        "2024": 42854,
+        "2025": 42920
+      },
+      "note": "与出口同分类，金额受价格与数量共同影响。"
+    },
+    {
+      "domain": 10,
+      "name": "货物出口总额",
+      "unit": "百万美元",
+      "source": "kita",
+      "locator": "수출입 총괄 · 수출액",
+      "period": "自然年",
+      "kind": "公布值",
+      "values": {
+        "2021": 644400,
+        "2022": 683585,
+        "2023": 632226,
+        "2024": 683609,
+        "2025": 709330
+      },
+      "note": "K-stat货物贸易汇总，现价美元，不含服务。取更新后的完整年份。"
+    },
+    {
+      "domain": 10,
+      "name": "货物进口总额",
+      "unit": "百万美元",
+      "source": "kita",
+      "locator": "수출입 총괄 · 수입액",
+      "period": "自然年",
+      "kind": "公布值",
+      "values": {
+        "2021": 615093,
+        "2022": 731370,
+        "2023": 642572,
+        "2024": 631767,
+        "2025": 631895
+      },
+      "note": "K-stat货物贸易汇总，现价美元，不含服务。取更新后的完整年份。"
+    },
+    {
+      "domain": 11,
+      "name": "国家债务总额",
+      "unit": "万亿韩元",
+      "period": "年末决算",
+      "kind": "决算",
+      "source": "k1106",
+      "locator": "110601 · 국가채무(1+2)",
+      "values": {
+        "2021": 970.7,
+        "2022": 1067.4,
+        "2023": 1126.8,
+        "2024": 1175.0,
+        "2025": 1305.2
+      },
+      "note": "中央政府债务与地方政府净债务之和，分项存在取整。"
+    },
+    {
+      "domain": 11,
+      "name": "国家债务占GDP比重",
+      "unit": "%",
+      "period": "年度决算",
+      "kind": "决算",
+      "source": "k1106",
+      "locator": "110601 · (GDP대비, %)",
+      "values": {
+        "2021": 43.7,
+        "2022": 45.8,
+        "2023": 46.8,
+        "2024": 45.8,
+        "2025": 48.8
+      },
+      "note": "按本表发布时GDP口径，分母可能修订。"
+    },
+    {
+      "domain": 11,
+      "name": "中央政府债务",
+      "unit": "万亿韩元",
+      "period": "年末决算",
+      "kind": "决算",
+      "source": "k1106",
+      "locator": "110601 · 중앙정부 / 계(1)",
+      "values": {
+        "2021": 939.1,
+        "2022": 1033.4,
+        "2023": 1092.5,
+        "2024": 1141.2,
+        "2025": 1268.1
+      },
+      "note": "国家债务的中央部分。"
+    },
+    {
+      "domain": 11,
+      "name": "地方政府净债务",
+      "unit": "万亿韩元",
+      "period": "年末决算",
+      "kind": "决算",
+      "source": "k1106",
+      "locator": "110601 · 지방정부 순채무 / 계(2)",
+      "values": {
+        "2021": 31.5,
+        "2022": 33.9,
+        "2023": 34.3,
+        "2024": 33.9,
+        "2025": 37.1
+      },
+      "note": "扣除对中央政府的债务，避免政府内部重复计数。"
+    },
+    {
+      "domain": 12,
+      "name": "研究与试验发展经费",
+      "unit": "亿韩元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1326",
+      "locator": "132601 · 총연구개발비",
+      "values": {
+        "2021": 1021352,
+        "2022": 1126460,
+        "2023": 1190740,
+        "2024": 1310462
+      },
+      "note": "按研发活动执行机构统计，现价韩元。"
+    },
+    {
+      "domain": 12,
+      "name": "企业执行的研发经费",
+      "unit": "亿韩元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1326",
+      "locator": "132601 · 기업체",
+      "values": {
+        "2021": 808076,
+        "2022": 894213,
+        "2023": 942968,
+        "2024": 1066988
+      },
+      "note": "企业作为研发执行者，资金可能来自其他部门。"
+    },
+    {
+      "domain": 12,
+      "name": "大学执行的研发经费",
+      "unit": "亿韩元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1326",
+      "locator": "132601 · 대학",
+      "values": {
+        "2021": 93306,
+        "2022": 103061,
+        "2023": 108935,
+        "2024": 110538
+      },
+      "note": "按研发执行机构归类。"
+    },
+    {
+      "domain": 12,
+      "name": "公共研究机构执行的研发经费",
+      "unit": "亿韩元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1326",
+      "locator": "132601 · 공공연구기관",
+      "values": {
+        "2021": 119970,
+        "2022": 129186,
+        "2023": 138837,
+        "2024": 132936
+      },
+      "note": "按研发执行机构归类。"
+    },
+    {
+      "domain": 12,
+      "name": "高速互联网订户",
+      "unit": "千户",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "k1348",
+      "locator": "134801 · 가입자수",
+      "values": {
+        "2021": 22944,
+        "2022": 23537,
+        "2023": 24098,
+        "2024": 24722,
+        "2025": 25224
+      },
+      "note": "按运营商报送的订用关系计，不可视作独立家庭数。"
+    },
+    {
+      "domain": 12,
+      "name": "固定本地电话线路",
+      "unit": "千线",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "k275504",
+      "locator": "275504 · 유선 가입(시내전화)",
+      "values": {
+        "2021": 12212,
+        "2022": 11621,
+        "2023": 10974,
+        "2024": 10325,
+        "2025": 9692
+      },
+      "note": "市内电话订用线路。"
+    },
+    {
+      "domain": 12,
+      "name": "移动通信订用线路",
+      "unit": "千线",
+      "period": "年末",
+      "kind": "公布值",
+      "source": "k275504",
+      "locator": "275504 · 무선 가입(이동전화)",
+      "values": {
+        "2021": 72855,
+        "2022": 76992,
+        "2023": 83892,
+        "2024": 89223,
+        "2025": 93373
+      },
+      "note": "以固移合表为准，排除WiBro。2024年与同页运营商分表有差异。"
+    },
+    {
+      "domain": 13,
+      "name": "国防本预算总额",
+      "unit": "亿韩元",
+      "period": "预算年度",
+      "kind": "本预算",
+      "source": "k1699",
+      "locator": "169901 · 국방비 / 총액",
+      "values": {
+        "2021": 528401,
+        "2022": 546112,
+        "2023": 570143,
+        "2024": 594244,
+        "2025": 612469,
+        "2026": 658642
+      },
+      "note": "仅年初本预算。早年按国防部历年表补齐，未采用追加预算或执行额。",
+      "refs": {
+        "2021": {
+          "source": "mnd",
+          "locator": "首表 본예산 기준 · 국방비"
+        },
+        "2022": {
+          "source": "mnd",
+          "locator": "首表 본예산 기준 · 국방비"
+        },
+        "2023": {
+          "source": "mnd",
+          "locator": "首表 본예산 기준 · 국방비"
+        },
+        "2024": {
+          "source": "mnd",
+          "locator": "首表 본예산 기준 · 국방비"
+        }
+      }
+    },
+    {
+      "domain": 13,
+      "name": "国防本预算占政府财政比重",
+      "unit": "%",
+      "period": "预算年度",
+      "kind": "本预算",
+      "source": "k1699",
+      "locator": "169901 · 정부재정 / (재정대비국방비,%)",
+      "values": {
+        "2021": 13.9,
+        "2022": 13.0,
+        "2023": 12.8,
+        "2024": 13.2,
+        "2025": 12.9,
+        "2026": 13.0
+      },
+      "note": "采用国防部一般会计口径，分母区别于GDP或全部公共支出。",
+      "refs": {
+        "2021": {
+          "source": "mnd",
+          "locator": "首表 본예산 기준 · 정부재정대비"
+        },
+        "2022": {
+          "source": "mnd",
+          "locator": "首表 본예산 기준 · 정부재정대비"
+        },
+        "2023": {
+          "source": "mnd",
+          "locator": "首表 본예산 기준 · 정부재정대비"
+        },
+        "2024": {
+          "source": "mnd",
+          "locator": "首表 본예산 기준 · 정부재정대비"
+        }
+      }
+    },
+    {
+      "domain": 14,
+      "name": "自然灾害死亡及失踪人数",
+      "unit": "人",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1628",
+      "locator": "162801 · 인명피해",
+      "values": {
+        "2021": 42,
+        "2022": 64,
+        "2023": 140,
+        "2024": 121
+      },
+      "note": "2018年起纳入酷暑，2023年起增加寒潮死亡及失踪。"
+    },
+    {
+      "domain": 14,
+      "name": "自然灾害财产损失",
+      "unit": "亿韩元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1628",
+      "locator": "162801 · 재산피해",
+      "values": {
+        "2021": 660,
+        "2022": 5927,
+        "2023": 9582,
+        "2024": 9107
+      },
+      "note": "行政安全部灾害年报，当年价格。"
+    },
+    {
+      "domain": 14,
+      "name": "自然灾害恢复费用",
+      "unit": "亿韩元",
+      "period": "灾害发生年度",
+      "kind": "公布值",
+      "source": "k1629",
+      "locator": "162901 · 총 복구액",
+      "values": {
+        "2021": 2973,
+        "2022": 16636,
+        "2023": 20649,
+        "2024": 12379
+      },
+      "note": "行政安全部年报，当年价格。包括受支持恢复及地方自行恢复。"
+    },
+    {
+      "domain": 14,
+      "name": "恢复费用中的国库支持",
+      "unit": "亿韩元",
+      "period": "灾害发生年度",
+      "kind": "公布值",
+      "source": "k1629",
+      "locator": "162901 · 지원복구 / 국고",
+      "values": {
+        "2021": 1475,
+        "2022": 10743,
+        "2023": 12097,
+        "2024": 7810
+      },
+      "note": "恢复项目的中央财政支持。"
+    },
+    {
+      "domain": 14,
+      "name": "恢复费用中的地方配套",
+      "unit": "亿韩元",
+      "period": "灾害发生年度",
+      "kind": "公布值",
+      "source": "k1629",
+      "locator": "162901 · 지원복구 / 지방비",
+      "values": {
+        "2021": 564,
+        "2022": 3518,
+        "2023": 3895,
+        "2024": 2479
+      },
+      "note": "受支持项目中的地方财政部分。"
+    },
+    {
+      "domain": 14,
+      "name": "地方自行恢复费用",
+      "unit": "亿韩元",
+      "period": "灾害发生年度",
+      "kind": "公布值",
+      "source": "k1629",
+      "locator": "162901 · 자력복구",
+      "values": {
+        "2021": 934,
+        "2022": 2375,
+        "2023": 4657,
+        "2024": 2090
+      },
+      "note": "中央支持范围以外的地方恢复费用。"
+    },
+    {
+      "domain": 14,
+      "name": "山林火灾次数",
+      "unit": "起",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1309",
+      "locator": "130901 · 건수",
+      "values": {
+        "2021": 349,
+        "2022": 756,
+        "2023": 596,
+        "2024": 279,
+        "2025": 459
+      },
+      "note": "山林厅年报的独立统计口径。"
+    },
+    {
+      "domain": 14,
+      "name": "林火过火面积",
+      "unit": "公顷",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1309",
+      "locator": "130901 · 면적",
+      "values": {
+        "2021": 766,
+        "2022": 24797,
+        "2023": 4992,
+        "2024": 132,
+        "2025": 105099
+      },
+      "note": "火实际蔓延经过的面积。"
+    },
+    {
+      "domain": 14,
+      "name": "林火立木损失金额",
+      "unit": "百万韩元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1309",
+      "locator": "130901 · 피해액",
+      "values": {
+        "2021": 36125,
+        "2022": 1346276,
+        "2023": 285429,
+        "2024": 9244,
+        "2025": 6722916
+      },
+      "note": "仅立木损失，不含住房等其他损害。"
+    },
+    {
+      "domain": 15,
+      "name": "官方发展援助总额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1687",
+      "locator": "168701 · 공적개발원조(ODA)",
+      "values": {
+        "2021": 2873,
+        "2022": 2810,
+        "2023": 3160,
+        "2024": 4031,
+        "2025": 3875
+      },
+      "note": "赠款等值法，按当期美元计。合计与分项独立取整。",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "官方发展援助占国民总收入比重",
+      "unit": "%",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1687",
+      "locator": "168701 · (ODA/GNI,%)",
+      "values": {
+        "2021": 0.16,
+        "2022": 0.17,
+        "2023": 0.17,
+        "2024": 0.21,
+        "2025": 0.2
+      },
+      "note": "援助按赠款等值法计算。",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "双边官方发展援助",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1687",
+      "locator": "168701 · 양자 ODA",
+      "values": {
+        "2021": 2168,
+        "2022": 2221,
+        "2023": 2325,
+        "2024": 3188,
+        "2025": 3210
+      },
+      "note": "赠款等值法。",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "双边无偿援助",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1687",
+      "locator": "168701 · - 무상원조",
+      "values": {
+        "2021": 1384,
+        "2022": 1530,
+        "2023": 1598,
+        "2024": 2226,
+        "2025": 2200
+      },
+      "note": "双边援助中无偿部分。",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "双边有偿援助的赠款等值额",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1687",
+      "locator": "168701 · - 유상원조",
+      "values": {
+        "2021": 784,
+        "2022": 691,
+        "2023": 727,
+        "2024": 962,
+        "2025": 1010
+      },
+      "note": "优惠资金按赠款等值计入，区别于贷款面值。",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "多边官方发展援助",
+      "unit": "百万美元",
+      "period": "自然年",
+      "kind": "公布值",
+      "source": "k1687",
+      "locator": "168701 · 다자 ODA",
+      "values": {
+        "2021": 704,
+        "2022": 589,
+        "2023": 835,
+        "2024": 842,
+        "2025": 664
+      },
+      "note": "赠款等值法。",
+      "refs": {
+        "2025": {
+          "kind": "暂定值"
+        }
+      }
+    },
+    {
+      "domain": 15,
+      "name": "联合国经常预算分摊额",
+      "unit": "万美元",
+      "period": "预算年度",
+      "kind": "预算分摊",
+      "source": "k1686",
+      "locator": "168601 · 유엔정규분담금 / 우리나라 분담금 (만불)",
+      "values": {
+        "2025": 7985,
+        "2026": 6818
+      },
+      "note": "韩国应分摊数，未核实缴款时点，不与发展援助相加。"
+    },
+    {
+      "domain": 15,
+      "name": "联合国经常预算分摊比例",
+      "unit": "%",
+      "period": "预算年度",
+      "kind": "预算分摊",
+      "source": "k1686",
+      "locator": "168601 · 유엔정규분담금 / 분담률 (%)",
+      "values": {
+        "2025": 2.349,
+        "2026": 2.349
+      },
+      "note": "按联合国秘书处公布的会费分摊比例。"
+    }
+  ],
+  "cases": [
+    {
+      "name": "暴雨后铁路修复与复运公告",
+      "date": "2023年7月至2024年1月",
+      "text": "2023年7月暴雨后，韩国铁道公社与国家铁道公团共同修复受损的岭东线民用铁路。公社于2024年1月5日宣布已完成设施修复、试运行与最终安全检查，计划1月8日恢复全线服务。工程检查完成和对外公布的复运日期相隔三天。",
+      "limit": "公告发布于预定复运日前，可确认修复和检查进度。未用公告推定首日实际客流、准点率或其他线路的恢复时间。",
+      "sources": [
+        "rain23"
+      ]
+    },
+    {
+      "name": "山火后安置住房与长期居住",
+      "date": "2025年3月至2026年8月",
+      "text": "2025年3月大规模山火使庆北、庆南及蔚山3,358户失去住房。至次年3月通报，2,531户曾获临时组合住房，其中295户因新建、购买或租赁等搬出，仍住临时住房的有2,236户。同期1,031项公共设施恢复工程完成440项，4月底增至561项。",
+      "limit": "工程数与安置户数的分母不同。8月底另有庆北五市郡1,898户仍住临时住房的记录，范围较窄，不能与三地3月总数直接相减。",
+      "sources": [
+        "homes",
+        "april",
+        "shelter"
+      ]
+    },
+    {
+      "name": "同一批灾后工程的两次进度检查",
+      "date": "2026年4月至6月",
+      "text": "4月底行政安全部把2025年山火和暴雨灾后工程合并统计，共10,135项，完成6,781项。单看其中9,104项暴雨相关工程，4月底完成6,220项，6月底同规模统计为8,534项，新增2,314项，完成比例由68.3%升至93.7%。",
+      "limit": "6月底通报涵盖暴雨、台风等，未把1,031项山火工程计入这组分母。比较依据是同一主管部门的汇总数，未逐笔核对项目清单，不能推出住房恢复或投资支付比例。",
+      "sources": [
+        "april",
+        "june"
+      ]
+    }
+  ]
+}
