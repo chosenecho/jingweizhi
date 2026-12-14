@@ -1,0 +1,987 @@
+{
+  "NE.IMP.GNFS.CD": {
+    "domain": "economy",
+    "topic": "贸易与国际收支",
+    "core": false
+  },
+  "FI.RES.TOTL.CD": {
+    "domain": "economy",
+    "topic": "金融与投资",
+    "core": false
+  },
+  "FS.AST.PRVT.GD.ZS": {
+    "domain": "economy",
+    "topic": "金融与投资",
+    "core": false
+  },
+  "SE.XPD.TOTL.GD.ZS": {
+    "domain": "science",
+    "topic": "教育",
+    "core": false
+  },
+  "SE.TER.ENRR": {
+    "domain": "science",
+    "topic": "教育",
+    "core": false
+  },
+  "AG.LND.TOTL.K2": {
+    "domain": "energy",
+    "topic": "土地、森林与水资源",
+    "core": false
+  },
+  "IT.NET.BBND.P2": {
+    "domain": "infrastructure",
+    "topic": "通信",
+    "core": false
+  },
+  "SP.POP.TOTL": {
+    "domain": "population",
+    "topic": "人口结构与增长",
+    "core": true
+  },
+  "SP.POP.1564.TO.ZS": {
+    "domain": "population",
+    "topic": "人口结构与增长",
+    "core": true
+  },
+  "SP.POP.65UP.TO.ZS": {
+    "domain": "population",
+    "topic": "人口结构与增长",
+    "core": true
+  },
+  "SP.URB.TOTL.IN.ZS": {
+    "domain": "population",
+    "topic": "人口结构与增长",
+    "core": true
+  },
+  "NY.GDP.MKTP.CD": {
+    "domain": "economy",
+    "topic": "收入与经济结构",
+    "core": true
+  },
+  "NY.GDP.MKTP.PP.CD": {
+    "domain": "economy",
+    "topic": "收入与经济结构",
+    "core": true
+  },
+  "NY.GDP.PCAP.CD": {
+    "domain": "economy",
+    "topic": "收入与经济结构",
+    "core": true
+  },
+  "NE.EXP.GNFS.CD": {
+    "domain": "economy",
+    "topic": "贸易与国际收支",
+    "core": false
+  },
+  "NV.IND.MANF.CD": {
+    "domain": "industry",
+    "topic": "增加值与增长",
+    "core": true
+  },
+  "NV.IND.MANF.ZS": {
+    "domain": "industry",
+    "topic": "增加值与增长",
+    "core": true
+  },
+  "GB.XPD.RSDV.GD.ZS": {
+    "domain": "science",
+    "topic": "创新成果",
+    "core": true
+  },
+  "SP.POP.SCIE.RD.P6": {
+    "domain": "science",
+    "topic": "创新成果",
+    "core": true
+  },
+  "IP.PAT.RESD": {
+    "domain": "science",
+    "topic": "创新成果",
+    "core": true
+  },
+  "ESTAT.COFOG2": {
+    "domain": "military",
+    "topic": "政府支出",
+    "core": true
+  },
+  "EG.USE.PCAP.KG.OE": {
+    "domain": "energy",
+    "topic": "能源生产与消费",
+    "core": true
+  },
+  "EG.IMP.CONS.ZS": {
+    "domain": "energy",
+    "topic": "能源与矿产贸易",
+    "core": true
+  },
+  "NY.GDP.TOTL.RT.ZS": {
+    "domain": "energy",
+    "topic": "土地、森林与水资源",
+    "core": false
+  },
+  "EMBER.GEN.TWH": {
+    "domain": "energy",
+    "topic": "电力结构",
+    "core": true
+  },
+  "EIA.OIL.PROD": {
+    "domain": "energy",
+    "topic": "能源生产与消费",
+    "core": true
+  },
+  "EIA.GAS.PROD": {
+    "domain": "energy",
+    "topic": "能源生产与消费",
+    "core": false
+  },
+  "EIA.COAL.PROD": {
+    "domain": "energy",
+    "topic": "能源生产与消费",
+    "core": false
+  },
+  "AG.LND.ARBL.ZS": {
+    "domain": "agriculture",
+    "topic": "土地与投入",
+    "core": true
+  },
+  "AG.PRD.CREL.MT": {
+    "domain": "agriculture",
+    "topic": "生产与供应",
+    "core": true
+  },
+  "NV.AGR.TOTL.ZS": {
+    "domain": "agriculture",
+    "topic": "产值与生产率",
+    "core": true
+  },
+  "SL.AGR.EMPL.ZS": {
+    "domain": "agriculture",
+    "topic": "生产与供应",
+    "core": true
+  },
+  "IS.RRS.TOTL.KM": {
+    "domain": "infrastructure",
+    "topic": "道路与铁路",
+    "core": true
+  },
+  "EG.ELC.ACCS.ZS": {
+    "domain": "infrastructure",
+    "topic": "基本服务",
+    "core": true
+  },
+  "IT.NET.USER.ZS": {
+    "domain": "infrastructure",
+    "topic": "航运与其他运输",
+    "core": true
+  },
+  "SP.POP.GROW": {
+    "domain": "population",
+    "topic": "人口结构与增长",
+    "core": false
+  },
+  "EN.POP.DNST": {
+    "domain": "population",
+    "topic": "人口结构与增长",
+    "core": false
+  },
+  "SP.POP.0014.TO.ZS": {
+    "domain": "population",
+    "topic": "人口结构与增长",
+    "core": false
+  },
+  "SP.POP.DPND": {
+    "domain": "population",
+    "topic": "人口结构与增长",
+    "core": false
+  },
+  "SP.DYN.LE00.IN": {
+    "domain": "population",
+    "topic": "健康",
+    "core": false
+  },
+  "SP.DYN.TFRT.IN": {
+    "domain": "population",
+    "topic": "人口结构与增长",
+    "core": false
+  },
+  "SM.POP.NETM": {
+    "domain": "population",
+    "topic": "迁移与就业",
+    "core": false
+  },
+  "SL.TLF.TOTL.IN": {
+    "domain": "population",
+    "topic": "迁移与就业",
+    "core": false
+  },
+  "SL.UEM.TOTL.ZS": {
+    "domain": "population",
+    "topic": "迁移与就业",
+    "core": false
+  },
+  "SM.POP.TOTL": {
+    "domain": "population",
+    "topic": "迁移与就业",
+    "core": false
+  },
+  "SH.MED.PHYS.ZS": {
+    "domain": "population",
+    "topic": "健康",
+    "core": false
+  },
+  "SH.MED.BEDS.ZS": {
+    "domain": "population",
+    "topic": "健康",
+    "core": false
+  },
+  "SH.XPD.CHEX.GD.ZS": {
+    "domain": "population",
+    "topic": "健康",
+    "core": false
+  },
+  "TX.VAL.MRCH.CD.WT": {
+    "domain": "economy",
+    "topic": "贸易与国际收支",
+    "core": false
+  },
+  "TM.VAL.MRCH.CD.WT": {
+    "domain": "economy",
+    "topic": "贸易与国际收支",
+    "core": false
+  },
+  "NE.TRD.GNFS.ZS": {
+    "domain": "economy",
+    "topic": "贸易与国际收支",
+    "core": false
+  },
+  "BN.CAB.XOKA.GD.ZS": {
+    "domain": "economy",
+    "topic": "贸易与国际收支",
+    "core": false
+  },
+  "NY.GDP.MKTP.KD.ZG": {
+    "domain": "economy",
+    "topic": "收入与经济结构",
+    "core": true
+  },
+  "NY.GDP.PCAP.PP.KD": {
+    "domain": "economy",
+    "topic": "收入与经济结构",
+    "core": false
+  },
+  "FP.CPI.TOTL.ZG": {
+    "domain": "economy",
+    "topic": "收入与经济结构",
+    "core": false
+  },
+  "NE.GDI.FTOT.ZS": {
+    "domain": "economy",
+    "topic": "收入与经济结构",
+    "core": false
+  },
+  "NY.GNS.ICTR.ZS": {
+    "domain": "economy",
+    "topic": "金融与投资",
+    "core": false
+  },
+  "GC.TAX.TOTL.GD.ZS": {
+    "domain": "economy",
+    "topic": "收入与经济结构",
+    "core": false
+  },
+  "GC.DOD.TOTL.GD.ZS": {
+    "domain": "economy",
+    "topic": "金融与投资",
+    "core": false
+  },
+  "FI.RES.TOTL.MO": {
+    "domain": "economy",
+    "topic": "贸易与国际收支",
+    "core": false
+  },
+  "BX.KLT.DINV.WD.GD.ZS": {
+    "domain": "economy",
+    "topic": "金融与投资",
+    "core": false
+  },
+  "DC.ODA.TOTL.CD": {
+    "domain": "economy",
+    "topic": "贸易与国际收支",
+    "core": false
+  },
+  "DT.ODA.ODAT.CD": {
+    "domain": "economy",
+    "topic": "贸易与国际收支",
+    "core": false
+  },
+  "CM.MKT.LCAP.GD.ZS": {
+    "domain": "economy",
+    "topic": "金融与投资",
+    "core": false
+  },
+  "NV.IND.TOTL.ZS": {
+    "domain": "industry",
+    "topic": "增加值与增长",
+    "core": false
+  },
+  "NV.IND.MANF.KD.ZG": {
+    "domain": "industry",
+    "topic": "增加值与增长",
+    "core": false
+  },
+  "SL.IND.EMPL.ZS": {
+    "domain": "industry",
+    "topic": "增加值与增长",
+    "core": true
+  },
+  "NV.MNF.TECH.ZS.UN": {
+    "domain": "industry",
+    "topic": "制造业结构",
+    "core": false
+  },
+  "TX.VAL.MANF.ZS.UN": {
+    "domain": "industry",
+    "topic": "制造业结构",
+    "core": false
+  },
+  "TX.VAL.TECH.MF.ZS": {
+    "domain": "industry",
+    "topic": "制造业结构",
+    "core": false
+  },
+  "NV.IND.EMPL.KD": {
+    "domain": "industry",
+    "topic": "增加值与增长",
+    "core": false
+  },
+  "IP.PAT.NRES": {
+    "domain": "science",
+    "topic": "创新成果",
+    "core": false
+  },
+  "IP.JRN.ARTC.SC": {
+    "domain": "science",
+    "topic": "创新成果",
+    "core": false
+  },
+  "IP.IDS.RSCT": {
+    "domain": "science",
+    "topic": "创新成果",
+    "core": false
+  },
+  "IP.IDS.NRCT": {
+    "domain": "science",
+    "topic": "创新成果",
+    "core": false
+  },
+  "TX.VAL.ICTG.ZS.UN": {
+    "domain": "science",
+    "topic": "技术贸易",
+    "core": false
+  },
+  "BX.GSR.CCIS.ZS": {
+    "domain": "science",
+    "topic": "技术贸易",
+    "core": false
+  },
+  "SE.SEC.ENRR": {
+    "domain": "science",
+    "topic": "教育",
+    "core": false
+  },
+  "AG.SRF.TOTL.K2": {
+    "domain": "energy",
+    "topic": "土地、森林与水资源",
+    "core": false
+  },
+  "AG.LND.FRST.K2": {
+    "domain": "energy",
+    "topic": "土地、森林与水资源",
+    "core": false
+  },
+  "EG.USE.ELEC.KH.PC": {
+    "domain": "energy",
+    "topic": "电力结构",
+    "core": false
+  },
+  "EG.FEC.RNEW.ZS": {
+    "domain": "energy",
+    "topic": "能源生产与消费",
+    "core": false
+  },
+  "EG.EGY.PRIM.PP.KD": {
+    "domain": "energy",
+    "topic": "能源生产与消费",
+    "core": false
+  },
+  "ER.H2O.INTR.K3": {
+    "domain": "energy",
+    "topic": "土地、森林与水资源",
+    "core": false
+  },
+  "ER.H2O.INTR.PC": {
+    "domain": "energy",
+    "topic": "土地、森林与水资源",
+    "core": false
+  },
+  "ER.H2O.FWTL.K3": {
+    "domain": "energy",
+    "topic": "土地、森林与水资源",
+    "core": false
+  },
+  "ER.H2O.FWST.ZS": {
+    "domain": "energy",
+    "topic": "土地、森林与水资源",
+    "core": false
+  },
+  "TX.VAL.FUEL.ZS.UN": {
+    "domain": "energy",
+    "topic": "能源与矿产贸易",
+    "core": false
+  },
+  "TM.VAL.FUEL.ZS.UN": {
+    "domain": "energy",
+    "topic": "能源与矿产贸易",
+    "core": false
+  },
+  "TX.VAL.MMTL.ZS.UN": {
+    "domain": "energy",
+    "topic": "能源与矿产贸易",
+    "core": false
+  },
+  "TM.VAL.MMTL.ZS.UN": {
+    "domain": "energy",
+    "topic": "能源与矿产贸易",
+    "core": false
+  },
+  "EN.GHG.ALL.MT.CE.AR5": {
+    "domain": "energy",
+    "topic": "排放",
+    "core": false
+  },
+  "AG.LND.ARBL.HA.PC": {
+    "domain": "agriculture",
+    "topic": "土地与投入",
+    "core": false
+  },
+  "AG.LND.AGRI.ZS": {
+    "domain": "agriculture",
+    "topic": "土地与投入",
+    "core": false
+  },
+  "AG.YLD.CREL.KG": {
+    "domain": "agriculture",
+    "topic": "产值与生产率",
+    "core": false
+  },
+  "AG.PRD.FOOD.XD": {
+    "domain": "agriculture",
+    "topic": "生产与供应",
+    "core": false
+  },
+  "AG.PRD.CROP.XD": {
+    "domain": "agriculture",
+    "topic": "生产与供应",
+    "core": false
+  },
+  "AG.PRD.LVSK.XD": {
+    "domain": "agriculture",
+    "topic": "生产与供应",
+    "core": false
+  },
+  "ER.FSH.PROD.MT": {
+    "domain": "agriculture",
+    "topic": "生产与供应",
+    "core": false
+  },
+  "ER.FSH.AQUA.MT": {
+    "domain": "agriculture",
+    "topic": "生产与供应",
+    "core": false
+  },
+  "ER.FSH.CAPT.MT": {
+    "domain": "agriculture",
+    "topic": "生产与供应",
+    "core": false
+  },
+  "AG.LND.IRIG.AG.ZS": {
+    "domain": "agriculture",
+    "topic": "土地与投入",
+    "core": false
+  },
+  "NV.AGR.EMPL.KD": {
+    "domain": "agriculture",
+    "topic": "产值与生产率",
+    "core": false
+  },
+  "ER.H2O.FWAG.ZS": {
+    "domain": "agriculture",
+    "topic": "土地与投入",
+    "core": false
+  },
+  "TM.VAL.FOOD.ZS.UN": {
+    "domain": "agriculture",
+    "topic": "生产与供应",
+    "core": false
+  },
+  "TX.VAL.FOOD.ZS.UN": {
+    "domain": "agriculture",
+    "topic": "生产与供应",
+    "core": false
+  },
+  "IS.RRS.GOOD.MT.K6": {
+    "domain": "infrastructure",
+    "topic": "道路与铁路",
+    "core": false
+  },
+  "IS.RRS.PASG.KM": {
+    "domain": "infrastructure",
+    "topic": "道路与铁路",
+    "core": false
+  },
+  "IS.SHP.GOOD.TU": {
+    "domain": "infrastructure",
+    "topic": "航运与其他运输",
+    "core": false
+  },
+  "IS.SHP.GCNW.XQ": {
+    "domain": "infrastructure",
+    "topic": "航运与其他运输",
+    "core": false
+  },
+  "IS.AIR.PSGR": {
+    "domain": "infrastructure",
+    "topic": "航运与其他运输",
+    "core": false
+  },
+  "IS.AIR.GOOD.MT.K1": {
+    "domain": "infrastructure",
+    "topic": "航运与其他运输",
+    "core": false
+  },
+  "IS.AIR.DPRT": {
+    "domain": "infrastructure",
+    "topic": "航运与其他运输",
+    "core": false
+  },
+  "IT.CEL.SETS.P2": {
+    "domain": "infrastructure",
+    "topic": "通信",
+    "core": false
+  },
+  "IT.MLT.MAIN.P2": {
+    "domain": "infrastructure",
+    "topic": "通信",
+    "core": false
+  },
+  "EG.ELC.LOSS.ZS": {
+    "domain": "infrastructure",
+    "topic": "基本服务",
+    "core": false
+  },
+  "SH.H2O.BASW.ZS": {
+    "domain": "infrastructure",
+    "topic": "基本服务",
+    "core": false
+  },
+  "SH.H2O.SMDW.ZS": {
+    "domain": "infrastructure",
+    "topic": "基本服务",
+    "core": false
+  },
+  "SH.STA.BASS.ZS": {
+    "domain": "infrastructure",
+    "topic": "基本服务",
+    "core": false
+  },
+  "SH.STA.SMSS.ZS": {
+    "domain": "infrastructure",
+    "topic": "基本服务",
+    "core": false
+  },
+  "ITF.INFRASTRUCTURE.KM.ROAD.ROAD": {
+    "domain": "infrastructure",
+    "topic": "道路与铁路",
+    "core": false
+  },
+  "ITF.INFRASTRUCTURE.KM.ROAD.MOTORWAYS": {
+    "domain": "infrastructure",
+    "topic": "道路与铁路",
+    "core": false
+  },
+  "ITF.INFRASTRUCTURE.KM.RAIL.ELEC": {
+    "domain": "infrastructure",
+    "topic": "道路与铁路",
+    "core": false
+  },
+  "ITF.INFRASTRUCTURE.KM.IWW.IWW": {
+    "domain": "infrastructure",
+    "topic": "航运与其他运输",
+    "core": false
+  },
+  "ITF.FREIGHT.TKM.ROAD": {
+    "domain": "infrastructure",
+    "topic": "道路与铁路",
+    "core": false
+  },
+  "ITF.FREIGHT.TKM.PIPE": {
+    "domain": "infrastructure",
+    "topic": "航运与其他运输",
+    "core": false
+  },
+  "ITF.FREIGHT.TKM.IWW": {
+    "domain": "infrastructure",
+    "topic": "航运与其他运输",
+    "core": false
+  },
+  "ESTAT.PORT": {
+    "domain": "infrastructure",
+    "topic": "航运与其他运输",
+    "core": false
+  },
+  "ESTAT.AIRPASS": {
+    "domain": "infrastructure",
+    "topic": "航运与其他运输",
+    "core": false
+  },
+  "ESTAT.AIRGO": {
+    "domain": "infrastructure",
+    "topic": "航运与其他运输",
+    "core": false
+  },
+  "NV.IND.TOTL.CD": {
+    "domain": "industry",
+    "topic": "增加值与增长",
+    "core": false
+  },
+  "TX.VAL.TECH.CD": {
+    "domain": "science",
+    "topic": "技术贸易",
+    "core": false
+  },
+  "NE.GDI.TOTL.CD": {
+    "domain": "economy",
+    "topic": "收入与经济结构",
+    "core": false
+  },
+  "NY.GNS.ICTR.CD": {
+    "domain": "economy",
+    "topic": "金融与投资",
+    "core": false
+  },
+  "BX.KLT.DINV.CD.WD": {
+    "domain": "economy",
+    "topic": "金融与投资",
+    "core": false
+  },
+  "BM.KLT.DINV.CD.WD": {
+    "domain": "economy",
+    "topic": "金融与投资",
+    "core": false
+  },
+  "AG.LND.ARBL.HA": {
+    "domain": "agriculture",
+    "topic": "土地与投入",
+    "core": false
+  },
+  "NV.AGR.TOTL.CD": {
+    "domain": "agriculture",
+    "topic": "产值与生产率",
+    "core": false
+  },
+  "NV.SRV.TOTL.CD": {
+    "domain": "economy",
+    "topic": "收入与经济结构",
+    "core": false
+  },
+  "EMBER.GEN.SOLAR": {
+    "domain": "energy",
+    "topic": "电力结构",
+    "core": false
+  },
+  "EMBER.GEN.WIND": {
+    "domain": "energy",
+    "topic": "电力结构",
+    "core": false
+  },
+  "EMBER.GEN.HYDRO": {
+    "domain": "energy",
+    "topic": "电力结构",
+    "core": false
+  },
+  "EMBER.GEN.NUCLEAR": {
+    "domain": "energy",
+    "topic": "电力结构",
+    "core": false
+  },
+  "EMBER.GEN.COAL": {
+    "domain": "energy",
+    "topic": "电力结构",
+    "core": false
+  },
+  "EMBER.GEN.GAS": {
+    "domain": "energy",
+    "topic": "电力结构",
+    "core": false
+  },
+  "EMBER.GEN.BIOENERGY": {
+    "domain": "energy",
+    "topic": "电力结构",
+    "core": false
+  },
+  "EIA.COAL.CONS": {
+    "domain": "energy",
+    "topic": "能源生产与消费",
+    "core": false
+  },
+  "EIA.COAL.IMP": {
+    "domain": "energy",
+    "topic": "能源与矿产贸易",
+    "core": false
+  },
+  "EIA.COAL.EXP": {
+    "domain": "energy",
+    "topic": "能源与矿产贸易",
+    "core": false
+  },
+  "EIA.COAL.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "EIA.GAS.CONS": {
+    "domain": "energy",
+    "topic": "能源生产与消费",
+    "core": false
+  },
+  "EIA.GAS.IMP": {
+    "domain": "energy",
+    "topic": "能源与矿产贸易",
+    "core": false
+  },
+  "EIA.GAS.EXP": {
+    "domain": "energy",
+    "topic": "能源与矿产贸易",
+    "core": false
+  },
+  "EIA.ENERGY.PROD": {
+    "domain": "energy",
+    "topic": "能源生产与消费",
+    "core": false
+  },
+  "EIA.ENERGY.CONS": {
+    "domain": "energy",
+    "topic": "能源生产与消费",
+    "core": false
+  },
+  "EIA.ELEC.IMP": {
+    "domain": "energy",
+    "topic": "能源与矿产贸易",
+    "core": false
+  },
+  "EIA.ELEC.EXP": {
+    "domain": "energy",
+    "topic": "能源与矿产贸易",
+    "core": false
+  },
+  "USGS.AL.SMELT": {
+    "domain": "industry",
+    "topic": "冶炼与产品",
+    "core": false
+  },
+  "USGS.AL.CAP": {
+    "domain": "industry",
+    "topic": "产能",
+    "core": false
+  },
+  "USGS.SB.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.SB.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "USGS.CEMENT.PROD": {
+    "domain": "industry",
+    "topic": "冶炼与产品",
+    "core": false
+  },
+  "USGS.CEMENT.CLINKER.CAP": {
+    "domain": "industry",
+    "topic": "产能",
+    "core": false
+  },
+  "USGS.CR.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.CO.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.CO.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "USGS.CU.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.CU.REFINE": {
+    "domain": "industry",
+    "topic": "冶炼与产品",
+    "core": false
+  },
+  "USGS.CU.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "USGS.AU.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.AU.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "USGS.GRAPHITE.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.GRAPHITE.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "USGS.PB.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.PB.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "USGS.LI.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.LI.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "USGS.MO.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.NI.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.NI.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "USGS.REE.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.REE.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "USGS.AG.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.AG.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "USGS.TA.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.TA.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "USGS.SN.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.SN.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "USGS.W.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.W.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "USGS.V.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.V.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "USGS.ZN.MINE": {
+    "domain": "energy",
+    "topic": "矿产产量",
+    "core": false
+  },
+  "USGS.ZN.RES": {
+    "domain": "energy",
+    "topic": "储量",
+    "core": false
+  },
+  "ESTAT.GF02.EUR": {
+    "domain": "military",
+    "topic": "政府支出",
+    "core": true
+  },
+  "ESTAT.MOTORWAY": {
+    "domain": "infrastructure",
+    "topic": "道路与铁路",
+    "core": false
+  },
+  "ESTAT.OTHERROADS": {
+    "domain": "infrastructure",
+    "topic": "道路与铁路",
+    "core": false
+  }
+}

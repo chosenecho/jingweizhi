@@ -1,0 +1,4 @@
+[tool.jingweizhi]
+python = "3.12"
+source-root = "src/jingweizhi"
+entrypoint = "manage.py"

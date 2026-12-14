@@ -1,0 +1,455 @@
+{
+  "schema_version": "1.0",
+  "estimates": [
+    {
+      "schema_version": "1.0",
+      "id": "airport-haneda-2026-11-27",
+      "target_id": "airport-haneda",
+      "name": "东京多摩川与城区",
+      "country": "JPN",
+      "observed_at": "2026-11-27T01:30:11.025000Z",
+      "item_id": "S2C_MSIL2A_20261127T013011_R074_T54SUE_20261127T043902",
+      "catalog_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261127T013011_R074_T54SUE_20261127T043902",
+      "requested_bbox": [
+        139.68,
+        35.54,
+        139.71,
+        35.56
+      ],
+      "measured_bbox": [
+        139.67966074821834,
+        35.53963049347198,
+        139.71032387718424,
+        35.560331085996445
+      ],
+      "footprint_covers_requested_bbox": true,
+      "fetched_at": "2026-12-14T05:49:05.977421+00:00",
+      "stac_file": "batch/airport-haneda-2026-11-27.stac.json",
+      "stac_sha256": "a662ee9797f293998d709b769b112899c6bfa4e725c1eeb16f09f7c459fe701b",
+      "product_metadata_file": "batch/airport-haneda-2026-11-27.xml",
+      "product_metadata_sha256": "2e69d31abde4a2a570aac8f02ce7db3992329e33172f917c8cfeffd3f9559dfd",
+      "product_metadata_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/54/S/UE/2026/11/27/S2C_MSIL2A_20261127T013011_N0513_R074_T54SUE_20261127T043902.SAFE/MTD_MSIL2A.xml",
+      "scene_cloud_cover_pct": 0.003796,
+      "assets": [
+        {
+          "band": "B03",
+          "window": [
+            8034,
+            6407,
+            275,
+            226
+          ],
+          "crs": "EPSG:32654",
+          "native_resolution_m": 10,
+          "native_transform": [
+            10.0,
+            0.0,
+            380340.0,
+            0.0,
+            -10.0,
+            3935950.0
+          ],
+          "native_sha256": "585e14a6543fbc438d75f3fd7434b88e1e692f9907e7f9862fc2554659fd5c29",
+          "native_dtype": "<u2",
+          "calibration_source": "STAC raster:bands and product XML",
+          "unsigned_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/54/S/UE/2026/11/27/S2C_MSIL2A_20261127T013011_N0513_R074_T54SUE_20261127T043902.SAFE/GRANULE/L2A_T54SUE_A011627_20261127T013154/IMG_DATA/R10m/T54SUE_20261127T013011_B03_10m.tif",
+          "scale": 0.0001,
+          "offset": -0.1,
+          "nodata": 0
+        },
+        {
+          "band": "B08",
+          "window": [
+            8034,
+            6407,
+            275,
+            226
+          ],
+          "crs": "EPSG:32654",
+          "native_resolution_m": 10,
+          "native_transform": [
+            10.0,
+            0.0,
+            380340.0,
+            0.0,
+            -10.0,
+            3935950.0
+          ],
+          "native_sha256": "a87a58e7b7a5be932dce9150ed6947a9b9d91359a8a8ff4fb4873623887a4a6a",
+          "native_dtype": "<u2",
+          "calibration_source": "STAC raster:bands and product XML",
+          "unsigned_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/54/S/UE/2026/11/27/S2C_MSIL2A_20261127T013011_N0513_R074_T54SUE_20261127T043902.SAFE/GRANULE/L2A_T54SUE_A011627_20261127T013154/IMG_DATA/R10m/T54SUE_20261127T013011_B08_10m.tif",
+          "scale": 0.0001,
+          "offset": -0.1,
+          "nodata": 0
+        },
+        {
+          "band": "SCL",
+          "window": [
+            4017,
+            3203,
+            138,
+            114
+          ],
+          "crs": "EPSG:32654",
+          "native_resolution_m": 20,
+          "native_transform": [
+            20.0,
+            0.0,
+            380340.0,
+            0.0,
+            -20.0,
+            3935960.0
+          ],
+          "native_sha256": "57d15eb29278da311410db7572b5da96b433370564f9fba030f1310a80e496a0",
+          "native_dtype": "|u1",
+          "calibration_source": "STAC raster:bands and product XML",
+          "unsigned_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/54/S/UE/2026/11/27/S2C_MSIL2A_20261127T013011_N0513_R074_T54SUE_20261127T043902.SAFE/GRANULE/L2A_T54SUE_A011627_20261127T013154/IMG_DATA/R20m/T54SUE_20261127T013011_SCL_20m.tif",
+          "scale": 1,
+          "offset": 0,
+          "nodata": 0
+        }
+      ],
+      "crs": "EPSG:32654",
+      "transform": [
+        10.0,
+        0.0,
+        380340.0,
+        0.0,
+        -10.0,
+        3935950.0
+      ],
+      "quality": {
+        "valid_pct": 100.0,
+        "scl_counts": {
+          "4": 8324,
+          "5": 47838,
+          "6": 5988
+        }
+      },
+      "pixel_file": "batch/airport-haneda-2026-11-27.tif",
+      "pixel_sha256": "1f255c4c9f00de468d0698a8c00fb8c164522b056ed2c3c0d62443d61bc191c8",
+      "result": {
+        "width_px": 275,
+        "height_px": 226,
+        "pixel_area_m2": 100.0,
+        "total_pixels": 62150,
+        "valid_pixels": 62150,
+        "excluded_pixels": 0,
+        "water_candidate_pixels": 7470,
+        "valid_area_km2": 6.215,
+        "water_candidate_area_km2": 0.747,
+        "water_candidate_pct": 12.019,
+        "threshold_sensitivity_pct": {
+          "-0.1": 29.998,
+          "0": 12.019,
+          "0.1": 6.687
+        }
+      },
+      "method": "B03、B08 按 DN×0.0001−0.1 换算反射率。保留两波段 DN 非零、反射率之和为正及 SCL 属于 4、5、6、7 的像元。NDWI=(绿光−近红外)/(绿光+近红外)>0 为水体候选。负反射率可参与计算，仅要求分母为正。，占比以有效像元为分母。",
+      "confidence": "未校准",
+      "review_status": "待人工复核",
+      "limitation": "固定民用测区，未沿设施边界裁剪。阴影、建筑、浑水和混合像元可能误分。SCL 7 为未分类像元，纳入有效像元会增加混淆风险。测区仅为目标附近任意城区/河段，不代表机场或能源设施本体。无法据此判断设施面积、运行状态或能力。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "port-rotterdam-2026-11-05",
+      "target_id": "port-rotterdam",
+      "name": "鹿特丹河道与城区",
+      "country": "NLD",
+      "observed_at": "2026-11-05T10:52:21.025000Z",
+      "item_id": "S2C_MSIL2A_20261105T105221_R051_T31UFT_20261105T143306",
+      "catalog_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261105T105221_R051_T31UFT_20261105T143306",
+      "requested_bbox": [
+        4.6,
+        51.89,
+        4.64,
+        51.92
+      ],
+      "measured_bbox": [
+        4.598887723488418,
+        51.88941691834762,
+        4.641110336911656,
+        51.92063042611793
+      ],
+      "footprint_covers_requested_bbox": true,
+      "fetched_at": "2026-12-14T05:49:45.280506+00:00",
+      "stac_file": "batch/port-rotterdam-2026-11-05.stac.json",
+      "stac_sha256": "cdd926b9d188fcebee0355b4701c9d7b9fc512faa9f362441b968e8357fddd9e",
+      "product_metadata_file": "batch/port-rotterdam-2026-11-05.xml",
+      "product_metadata_sha256": "95f24e41a2579dd39bd60be96c9eb70080c8433aaa45c372981ec383a92675c5",
+      "product_metadata_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/31/U/FT/2026/11/05/S2C_MSIL2A_20261105T105221_N0513_R051_T31UFT_20261105T143306.SAFE/MTD_MSIL2A.xml",
+      "scene_cloud_cover_pct": 0.005282,
+      "assets": [
+        {
+          "band": "B03",
+          "window": [
+            1003,
+            4660,
+            283,
+            341
+          ],
+          "crs": "EPSG:32631",
+          "native_resolution_m": 10,
+          "native_transform": [
+            10.0,
+            0.0,
+            610030.0,
+            0.0,
+            -10.0,
+            5753420.0
+          ],
+          "native_sha256": "795caf5b0cd27307589bf07a79f252f46c7377edb7cbff93a71cec7e59886e26",
+          "native_dtype": "<u2",
+          "calibration_source": "product XML",
+          "unsigned_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/31/U/FT/2026/11/05/S2C_MSIL2A_20261105T105221_N0513_R051_T31UFT_20261105T143306.SAFE/GRANULE/L2A_T31UFT_A011318_20261105T105426/IMG_DATA/R10m/T31UFT_20261105T105221_B03_10m.tif",
+          "scale": 0.0001,
+          "offset": -0.1,
+          "nodata": 0
+        },
+        {
+          "band": "B08",
+          "window": [
+            1003,
+            4660,
+            283,
+            341
+          ],
+          "crs": "EPSG:32631",
+          "native_resolution_m": 10,
+          "native_transform": [
+            10.0,
+            0.0,
+            610030.0,
+            0.0,
+            -10.0,
+            5753420.0
+          ],
+          "native_sha256": "d3e48d7bd5d96751166fc4c47a5cda0bddc5278f1cb3736d5b570ffce4bc6937",
+          "native_dtype": "<u2",
+          "calibration_source": "product XML",
+          "unsigned_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/31/U/FT/2026/11/05/S2C_MSIL2A_20261105T105221_N0513_R051_T31UFT_20261105T143306.SAFE/GRANULE/L2A_T31UFT_A011318_20261105T105426/IMG_DATA/R10m/T31UFT_20261105T105221_B08_10m.tif",
+          "scale": 0.0001,
+          "offset": -0.1,
+          "nodata": 0
+        },
+        {
+          "band": "SCL",
+          "window": [
+            501,
+            2330,
+            142,
+            171
+          ],
+          "crs": "EPSG:32631",
+          "native_resolution_m": 20,
+          "native_transform": [
+            20.0,
+            0.0,
+            610020.0,
+            0.0,
+            -20.0,
+            5753420.0
+          ],
+          "native_sha256": "f3a0ede0606d918cb5e2c1425ec2729fd48d15160c76f38c9f32e766b0508bcd",
+          "native_dtype": "|u1",
+          "calibration_source": "product XML",
+          "unsigned_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/31/U/FT/2026/11/05/S2C_MSIL2A_20261105T105221_N0513_R051_T31UFT_20261105T143306.SAFE/GRANULE/L2A_T31UFT_A011318_20261105T105426/IMG_DATA/R20m/T31UFT_20261105T105221_SCL_20m.tif",
+          "scale": 0.0001,
+          "offset": -0.1,
+          "nodata": 0
+        }
+      ],
+      "crs": "EPSG:32631",
+      "transform": [
+        10.0,
+        0.0,
+        610030.0,
+        0.0,
+        -10.0,
+        5753420.0
+      ],
+      "quality": {
+        "valid_pct": 100.0,
+        "scl_counts": {
+          "4": 59517,
+          "5": 27716,
+          "6": 9270
+        }
+      },
+      "pixel_file": "batch/port-rotterdam-2026-11-05.tif",
+      "pixel_sha256": "a966b65cb3a3788fc265b6f2bf1fdb91592d3ec3c8b3461096e07233678ff36a",
+      "result": {
+        "width_px": 283,
+        "height_px": 341,
+        "pixel_area_m2": 100.0,
+        "total_pixels": 96503,
+        "valid_pixels": 96503,
+        "excluded_pixels": 0,
+        "water_candidate_pixels": 8700,
+        "valid_area_km2": 9.6503,
+        "water_candidate_area_km2": 0.87,
+        "water_candidate_pct": 9.015,
+        "threshold_sensitivity_pct": {
+          "-0.1": 10.249,
+          "0": 9.015,
+          "0.1": 8.448
+        }
+      },
+      "method": "B03、B08 按 DN×0.0001−0.1 换算反射率。保留两波段 DN 非零、反射率之和为正及 SCL 属于 4、5、6、7 的像元。NDWI=(绿光−近红外)/(绿光+近红外)>0 为水体候选。负反射率可参与计算，仅要求分母为正。，占比以有效像元为分母。",
+      "confidence": "未校准",
+      "review_status": "待人工复核",
+      "limitation": "固定民用测区，未沿设施边界裁剪。阴影、建筑、浑水和混合像元可能误分。SCL 7 为未分类像元，纳入有效像元会增加混淆风险。测区仅为目标附近任意城区/河段，不代表机场或能源设施本体。无法据此判断设施面积、运行状态或能力。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "energy-phoenix-2026-11-24",
+      "target_id": "energy-phoenix",
+      "name": "菲尼克斯都会区坦佩镇湖与城区",
+      "country": "USA",
+      "observed_at": "2026-11-24T18:07:01.025000Z",
+      "item_id": "S2C_MSIL2A_20261124T180701_R041_T12SVC_20261124T211206",
+      "catalog_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20261124T180701_R041_T12SVC_20261124T211206",
+      "requested_bbox": [
+        -111.96,
+        33.425,
+        -111.93,
+        33.44
+      ],
+      "measured_bbox": [
+        -111.96018208562435,
+        33.42476560065664,
+        -111.92979211272348,
+        33.44023720121095
+      ],
+      "footprint_covers_requested_bbox": true,
+      "fetched_at": "2026-12-14T05:50:04.210957+00:00",
+      "stac_file": "batch/energy-phoenix-2026-11-24.stac.json",
+      "stac_sha256": "22da90310793c64d220fdcd63c75bc3da6b411c8e6d22dc1a09645608a72ff51",
+      "product_metadata_file": "batch/energy-phoenix-2026-11-24.xml",
+      "product_metadata_sha256": "7887be2b4333cf1174d63ad94cad7f31e9cb132cbab78f9665b72ecffa4c5ceb",
+      "product_metadata_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/12/S/VC/2026/11/24/S2C_MSIL2A_20261124T180701_N0513_R041_T12SVC_20261124T211206.SAFE/MTD_MSIL2A.xml",
+      "scene_cloud_cover_pct": 0.002945,
+      "assets": [
+        {
+          "band": "B03",
+          "window": [
+            1079,
+            9956,
+            281,
+            169
+          ],
+          "crs": "EPSG:32612",
+          "native_resolution_m": 10,
+          "native_transform": [
+            10.0,
+            0.0,
+            410750.0,
+            0.0,
+            -10.0,
+            3700480.0
+          ],
+          "native_sha256": "976655dacafb82f771a2d7391495e0b259ace6e77109101274f2bc4248c1fb74",
+          "native_dtype": "<u2",
+          "calibration_source": "STAC raster:bands and product XML",
+          "unsigned_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/12/S/VC/2026/11/24/S2C_MSIL2A_20261124T180701_N0513_R041_T12SVC_20261124T211206.SAFE/GRANULE/L2A_T12SVC_A011594_20261124T180913/IMG_DATA/R10m/T12SVC_20261124T180701_B03_10m.tif",
+          "scale": 0.0001,
+          "offset": -0.1,
+          "nodata": 0
+        },
+        {
+          "band": "B08",
+          "window": [
+            1079,
+            9956,
+            281,
+            169
+          ],
+          "crs": "EPSG:32612",
+          "native_resolution_m": 10,
+          "native_transform": [
+            10.0,
+            0.0,
+            410750.0,
+            0.0,
+            -10.0,
+            3700480.0
+          ],
+          "native_sha256": "bf820e3c606c7e8cc72e18e7a4a729ef8cee1d473a23bb24c187024b7a89c639",
+          "native_dtype": "<u2",
+          "calibration_source": "STAC raster:bands and product XML",
+          "unsigned_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/12/S/VC/2026/11/24/S2C_MSIL2A_20261124T180701_N0513_R041_T12SVC_20261124T211206.SAFE/GRANULE/L2A_T12SVC_A011594_20261124T180913/IMG_DATA/R10m/T12SVC_20261124T180701_B08_10m.tif",
+          "scale": 0.0001,
+          "offset": -0.1,
+          "nodata": 0
+        },
+        {
+          "band": "SCL",
+          "window": [
+            539,
+            4978,
+            141,
+            85
+          ],
+          "crs": "EPSG:32612",
+          "native_resolution_m": 20,
+          "native_transform": [
+            20.0,
+            0.0,
+            410740.0,
+            0.0,
+            -20.0,
+            3700480.0
+          ],
+          "native_sha256": "2f3154d123428e88eb49ec5a51bcde3f41cd95ce450ed90f6072277fc5aeb0e2",
+          "native_dtype": "|u1",
+          "calibration_source": "STAC raster:bands and product XML",
+          "unsigned_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/12/S/VC/2026/11/24/S2C_MSIL2A_20261124T180701_N0513_R041_T12SVC_20261124T211206.SAFE/GRANULE/L2A_T12SVC_A011594_20261124T180913/IMG_DATA/R20m/T12SVC_20261124T180701_SCL_20m.tif",
+          "scale": 1,
+          "offset": 0,
+          "nodata": 0
+        }
+      ],
+      "crs": "EPSG:32612",
+      "transform": [
+        10.0,
+        0.0,
+        410750.0,
+        0.0,
+        -10.0,
+        3700480.0
+      ],
+      "quality": {
+        "valid_pct": 99.996,
+        "scl_counts": {
+          "4": 1758,
+          "5": 41035,
+          "6": 4696
+        }
+      },
+      "pixel_file": "batch/energy-phoenix-2026-11-24.tif",
+      "pixel_sha256": "e4b0984491d18e007a04d8e2bf996c7c1bac234b1edcc4d39b056fb805c017b2",
+      "result": {
+        "width_px": 281,
+        "height_px": 169,
+        "pixel_area_m2": 100.0,
+        "total_pixels": 47489,
+        "valid_pixels": 47487,
+        "excluded_pixels": 2,
+        "water_candidate_pixels": 5264,
+        "valid_area_km2": 4.7487,
+        "water_candidate_area_km2": 0.5264,
+        "water_candidate_pct": 11.085,
+        "threshold_sensitivity_pct": {
+          "-0.1": 20.132,
+          "0": 11.085,
+          "0.1": 8.805
+        }
+      },
+      "method": "B03、B08 按 DN×0.0001−0.1 换算反射率。保留两波段 DN 非零、反射率之和为正及 SCL 属于 4、5、6、7 的像元。NDWI=(绿光−近红外)/(绿光+近红外)>0 为水体候选。负反射率可参与计算，仅要求分母为正。，占比以有效像元为分母。",
+      "confidence": "未校准",
+      "review_status": "待人工复核",
+      "limitation": "固定民用测区，未沿设施边界裁剪。阴影、建筑、浑水和混合像元可能误分。SCL 7 为未分类像元，纳入有效像元会增加混淆风险。测区仅为目标附近任意城区/河段，不代表机场或能源设施本体。无法据此判断设施面积、运行状态或能力。"
+    }
+  ]
+}

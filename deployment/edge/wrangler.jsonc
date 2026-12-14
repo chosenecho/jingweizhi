@@ -1,0 +1,13 @@
+{
+  "name": "jingweizhi-pages-edge",
+  "main": "index.js",
+  "compatibility_date": "2026-12-14",
+  "account_id": "d04b802998edb84eaa3d83a2feac85a3",
+  "routes": [
+    {
+      "pattern": "chosenecho.dpdns.org/*",
+      "zone_name": "chosenecho.dpdns.org"
+    }
+  ],
+  "workers_dev": false
+}

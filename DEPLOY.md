@@ -77,3 +77,14 @@ Get-Content -LiteralPath .\SHA256SUMS.txt -Encoding utf8 | ForEach-Object {
     if ($actual -ne $expected) { throw "Hash mismatch $name" }
 }
 ```
+
+## 八领域新版检查
+
+新版使用 strength.py 在构建阶段生成 strength-data.js 和 strength-audit.csv。完整 rebuild 已包含该步骤。仅修改网页时可从匹配的新版快照 assemble，修改指标规则时应先重新生成这两项产物，再更新清单。check 会拒绝过期产物。
+
+```powershell
+python -X utf8 strength.py candidate-strength-v1
+python -X utf8 manage.py check candidate-strength-v1 --browser
+```
+
+默认根目录 atlas 在本次开发开始时为不完整旧构建，不能直接用来证明完整重建成功。本轮候选输入来自 checks/integrate-final/atlas，见 IMPLEMENTATION_STATUS.md。使用正式交付的 source.zip 可从其配套 snapshot 离线组装。

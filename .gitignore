@@ -26,3 +26,20 @@
 .env
 .env.*
 
+
+/dist/
+/.cloudflare/
+/.wrangler/
+
+# Historical builds, investigation notes and machine-local tooling.
+/archive/
+/deliverables/
+/publication/
+/rebuilt-final/
+/release-*/
+/remote-sensing-release*/
+/remote-sensing-verified*/
+/checks/
+/notes/
+/tools/
+node_modules/

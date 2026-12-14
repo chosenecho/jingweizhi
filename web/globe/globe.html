@@ -1,0 +1,31 @@
+<!doctype html><html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三维地球 · 经纬志</title>
+<link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="world.css"><link rel="stylesheet" href="globe.css">
+<link rel="stylesheet" href="research-system.css"></head><body>
+<main id="main" class="world-page">
+<section class="map-spread">
+<div id="globeStage" class="map-primary">
+<div class="map-top"><div><div class="eyebrow">全球地形　/　ETOPO 2022</div><h1>三维地球</h1></div>
+<div class="flex"><button id="physical" aria-pressed="true" class="inverted">地形</button><button id="thematic" aria-pressed="false" class="inverted">统计着色</button><button id="chooseMetric" class="inverted">切换指标</button></div></div>
+<div class="globe-space" id="space">
+<canvas id="earth" tabindex="0" role="img" aria-label="可旋转的地球。方向键旋转，加减键缩放，Home 键复位。"></canvas>
+<div id="earthTag"></div><div id="loading" role="status">正在读取离线地形…</div>
+<div class="map-buttons">
+<button aria-label="放大" id="plus">＋</button><button aria-label="缩小" id="minus">−</button>
+<button aria-label="回到初始视角" id="reset" title="初始视角">⟲</button></div>
+</div>
+<div class="map-bottom">
+<div class="map-line"><span id="engine" role="status"></span><span id="centerPoint" class="num"></span><span>拖动旋转 · 滚轮缩放 · 点击国家</span></div>
+<div class="globe-bar">
+<label>高程放大　<input id="exaggeration" type="range" aria-label="高程放大倍数" min="1" max="55" step="1" value="24"> <output id="factor" for="exaggeration">24×</output></label>
+<label><input type="checkbox" id="gridShow" checked>经纬网</label>
+<button class="inverted" id="spin" aria-pressed="false">自动旋转</button>
+<button class="inverted" id="terrainInfo">图例与数据</button></div>
+<div class="time-row"><div id="yearBar" role="group" aria-label="统计年份"></div><button id="metricInfo" class="on-map-link"></button></div>
+</div>
+</div>
+<aside id="selection"><div id="globeSearch"></div><div id="selectionBody" aria-live="polite"></div></aside></section>
+<div class="map-attrib"><span>地形 NOAA NCEI ETOPO 2022　·　陆地范围 Natural Earth　·　仅地形模式使用海拔颜色</span><a href="guide.html#gis">下载高程 GeoTIFF →</a></div>
+</main>
+<script src="d3.js"></script><script src="common.js"></script><script src="profiles.js"></script><script src="nations.js"></script><script src="aliases.js"></script><script src="catalog.js"></script><script src="world.js"></script><script src="earth.js"></script><script src="three.js"></script><script src="globe-ui.js"></script></body></html>

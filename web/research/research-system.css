@@ -1,0 +1,76 @@
+/* The masthead is shared with the map and local topics. Keep their original page palettes. */
+:root {
+  --research-navy:#203d60;
+  --research-accent:#285c8a;
+  --research-muted:#536171;
+  --research-rule:#dce1e6;
+  --research-surface:#f4f6f8;
+  --research-focus:#a15711;
+  --research-gap:12px;
+  --research-small:0.875rem;
+  --research-target:44px;
+}
+.mast{background:white;color:var(--research-navy);border-bottom:1px solid var(--research-rule)}
+.mast a,.mast .mark{color:var(--research-muted)}
+.mast .brand{color:var(--research-navy);letter-spacing:.06em}
+.mast .brand svg{color:var(--research-accent)}
+.mast .mark b{background:var(--research-accent)}
+.mast nav a:hover,.mast nav [aria-current=page]{color:var(--research-navy);border-bottom-color:var(--research-accent)}
+.mast .menu{color:var(--research-navy);border-color:#758497;min-height:var(--research-target)}
+.mast :focus-visible,:is(.country-page,.research-page) :focus-visible{outline:3px solid var(--research-focus);outline-offset:3px}
+.mast nav a:focus-visible{outline-offset:-3px}
+@media(max-width:840px){
+  .mast nav.open{background:white;max-height:calc(100dvh - var(--nav));overflow-y:auto}
+  .mast nav [aria-current=page]{background:var(--research-surface)}
+}
+/* Let a long statistical field name shrink inside its grid cell. */
+.mapmain .filters .tool-label{grid-template-columns:minmax(0,1fr)}
+.mapmain .filters :is(input,select){width:100%;min-width:0;text-overflow:ellipsis;min-height:var(--research-target)}
+@media(max-width:360px){
+  .mapmain .filters{grid-template-columns:minmax(0,1fr)}
+  .mapmain .filters .tool-label:nth-last-child(-n+2){grid-column:auto}
+}
+@media screen {
+  :is(.country-page,.research-page){
+    --ink:#202c3a;--deep:var(--research-navy);--jade:var(--research-accent);--dark:var(--deep);
+    --muted:var(--research-muted);--paper:white;--rule:var(--research-rule);--tint:#edf2f7;--warm:#90400e;
+    font-size:1rem;
+  }
+  :where(.country-page,.research-page) :is(main,.container){width:min(100% - 80px,1260px)}
+  :where(.country-page,.research-page) .hero{background:var(--research-surface);color:var(--ink);border-bottom:1px solid var(--rule)}
+  :where(.country-page,.research-page) .hero .container{padding:34px 0 28px}
+  :where(.country-page,.research-page) h1{font:650 clamp(2.25rem,4.8vw,3.375rem)/1.3 var(--serif);letter-spacing:.04em}
+  :where(.country-page,.research-page) h2{font:600 clamp(1.4rem,3vw,1.6875rem)/1.3 var(--serif)}
+  :where(.country-page,.research-page) .hero :is(.eyebrow,p,.note,small){color:var(--muted)}
+  :where(.country-page,.research-page) .hero .stat{color:var(--ink)}
+  :where(.country-page,.research-page) .hero a:not(.btn){color:var(--jade)}
+  :is(.country-page,.research-page) :is(.btn,button:not(.link),select,input[type=search]){border-radius:4px;border-color:#758497;min-height:var(--research-target)}
+  :is(.country-page,.research-page) .hero .btn{background:white;color:var(--jade)}
+  :is(.country-page,.research-page) .hero :is(.primary,.btn:hover){background:var(--jade);border-color:var(--jade);color:white}
+  :where(.country-page,.research-page) .controls{gap:var(--research-gap)}
+  :where(.country-page,.research-page) .controls>*{min-width:0;max-width:100%}
+  :where(.country-page,.research-page) .table{border-radius:4px;min-width:0}
+  :where(.country-page,.research-page) .table :is(td,th){border-color:var(--rule);font-size:var(--research-small)}
+  :where(.country-page,.research-page) thead th{background:var(--research-surface);color:var(--muted)}
+  :where(.country-page,.research-page) tbody tr:hover>*{background:var(--tint)}
+  .research-page tbody tr.focus>*{background:#e2edf8;font-weight:600}
+  .research-page tbody tr.focus>:first-child{box-shadow:inset 4px 0 var(--jade)}
+  :where(.country-page,.research-page) .empty{padding:20px;background:var(--tint);text-align:left;white-space:normal}
+  :where(.country-page,.research-page) .site{background:var(--research-surface)}
+  .research-page main>section+section{border-top:1px solid var(--rule);padding-top:24px}
+  .research-page :is(.table,#compareSearch,#dirMap){margin-top:16px}
+  .research-page :is(#chosen button,#reset){min-height:var(--research-target)}
+  .research-page #reset{margin-top:10px}
+  .research-page [role=status]{font-size:var(--research-small);color:var(--deep)}
+  @media(max-width:1100px){
+    :where(.country-page,.research-page) :is(main,.container){width:calc(100% - 48px)}
+  }
+  @media(max-width:840px){
+    :where(.country-page,.research-page) :is(main,.container){width:calc(100% - 32px)}
+    :where(.country-page,.research-page) .hero .container{padding:24px 0}
+    .research-page .table :is(a,.link){display:inline-flex;align-items:center;min-height:var(--research-target)}
+  }
+  @media(max-width:540px){
+    .research-page .controls :is(select,input[type=search]){width:100%}
+  }
+}

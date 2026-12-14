@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国家档案 · 经纬志</title>
+<link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="research.css">
+<link rel="stylesheet" href="strength.css"></head><body class="country-page">
+<div class="hero country-heading"><div class="container">
+<div class="chooser"><div><div class="eyebrow" id="profileTop">国家档案</div><h1 id="countryName"></h1></div><div id="searchCountry"></div></div>
+<p id="lead"></p><div id="profileStats" class="metrics"></div>
+<div id="profileNav" class="controls"></div><p id="notice" class="note"></p>
+</div></div>
+<main id="main">
+<label class="country-jump">跳转章节<select id="countryJump" aria-label="跳转国家档案章节"></select></label>
+<div id="countryOverview"></div>
+<div class="country-layout"><aside id="countryContents" aria-label="国家档案目录"></aside><div class="country-content">
+<section id="explore"><div class="caption"><h2 id="edition"></h2><div class="chip-nav" id="editions"></div></div>
+<p class="note" id="scope" style="margin-top:10px"></p><div id="explorer"></div></section>
+<section id="eventPane" hidden><h2>历史与恢复记录</h2><div id="events" class="timeline" style="margin-top:16px"></div></section>
+<section id="countryConnections"></section>
+<details class="secondary-material"><summary>交通底图覆盖与下载</summary><section id="publicMap"></section></details>
+</div></div><details class="secondary-material country-directory"><summary>浏览全部国家和地区</summary><section id="browse">
+<div class="caption"><h2>国家和地区目录</h2><span class="note" id="directoryCount" role="status"></span></div>
+<div class="controls"><input type="search" class="grow" id="filterDirectory" placeholder="中英文、当地名、别名或代码" aria-label="筛选目录">
+<select id="category" aria-label="档案类型"><option value="all">全部条目</option><option value="studied">本国专题</option><option value="stats">有跨国数据</option><option value="map">仅有地理资料</option></select>
+<button id="exportDir">目录 CSV ↓</button></div>
+<div id="directory" class="directory"></div></section>
+</details></main>
+<script src="common.js"></script><script src="profiles.js"></script><script src="nations.js"></script><script src="aliases.js"></script><script src="strength-data.js"></script><script src="catalog.js"></script><script src="strength-ui.js"></script><script src="research.js"></script><script src="area-network.js"></script><script src="directory-summary.js"></script><script src="remote-sensing-summary.js"></script><script src="directory-ui.js"></script><script src="profile-ui.js"></script>
+</body></html>
+

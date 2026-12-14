@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>国家比较 · 经纬志</title>
+<link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="compare.css">
+<link rel="stylesheet" href="strength.css"><link rel="stylesheet" href="research-system.css"></head><body class="research-page">
+<div class="hero"><div class="container"><h1>国家比较</h1><p>按同一指标和同一年份比较关键数据。默认选择所选国家均有数据的最近年份。</p></div></div>
+<main id="main"><section><h2>选择比较对象</h2><div id="compareSearch"></div><div id="chosen" class="controls"></div><p id="selectionNote" role="status"></p><button id="reset">恢复初始选择</button></section>
+<section><div class="controls"><button id="changeMetric">选择指标</button><select id="compareMetric" aria-label="比较指标"></select><select id="year" aria-label="比较年份"></select><button id="definition">口径与来源</button><button id="exportCompare">导出当前比较 CSV</button></div><p id="barNote" role="status"></p><div tabindex="0" role="region" aria-label="国家比较结果" id="strengthCompareResult" class="table"></div></section>
+</main><script src="d3.js"></script><script src="common.js"></script><script src="profiles.js"></script><script src="nations.js"></script><script src="aliases.js"></script><script src="strength-data.js"></script><script src="catalog.js"></script><script src="strength-ui.js"></script><script src="strength-compare.js"></script></body></html>
