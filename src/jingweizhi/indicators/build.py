@@ -11,6 +11,11 @@ COUNTRIES=set('AFG ALB DZA AND AGO ATG ARG ARM AUS AUT AZE BHS BHR BGD BRB BLR B
 CANDIDATES=json.loads((ROOT/'config/indicator-candidates.json').read_text('utf8'))
 EXCLUDED=re.compile(r'forecast|projection|budget|预测|预算|计划值',re.I)
 def parse(path):return json.loads(path.read_text(encoding='utf-8-sig').split('=',1)[1].strip().rstrip(';'))
+
+def _require(condition,message):
+    """Keep formal-input validation active when Python runs with -O."""
+    if not condition:raise ValueError(message)
+
 def select_points(series,flags,year=None):
     points=[(int(y),v) for y,v in series.items() if (year is None or int(y)==int(year)) and isinstance(v,(int,float)) and not isinstance(v,bool) and math.isfinite(v) and not EXCLUDED.search(flags.get(str(y),''))]
     return max(points,default=None)
@@ -30,13 +35,16 @@ def build(root):
     result['extra'].extend(m for _,m in eu if m['id']!='ESTAT.MOTORWAY')
     for item in result['extra']:
         key=item['id'];counts={};seen=set()
-        assert re.fullmatch('[a-f0-9]{64}',item['sha'])
-        assert any(item is m for _,m in eu) or (item['source']=='USGS' and item['terms']=='Public Domain' and item['url']=='https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf') or (item['source']=='EIA' and item['terms']=='Public Domain' and item['url'] in ('https://api.eia.gov/bulk/INTL.zip','https://www.eia.gov/opendata/bulk/INTL.zip')) or (item['source'] in ('WDI','Ember') and item['terms']=='CC BY-4.0')
-        assert item['source'] in ('WDI','Ember','EIA','USGS','Eurostat') and item['url'].startswith('https://')
-        if item['source']=='WDI':assert item['sha']==world['metrics']['NY.GDP.MKTP.CD']['sha']
-        assert key not in world['metrics']
+        _require(isinstance(item.get('sha'),str) and re.fullmatch('[a-f0-9]{64}',item['sha']) is not None,f'{key}: invalid source SHA256')
+        _require(any(item is m for _,m in eu) or (item.get('source')=='USGS' and item.get('terms')=='Public Domain' and item.get('url')=='https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf') or (item.get('source')=='EIA' and item.get('terms')=='Public Domain' and item.get('url') in ('https://api.eia.gov/bulk/INTL.zip','https://www.eia.gov/opendata/bulk/INTL.zip')) or (item.get('source') in ('WDI','Ember') and item.get('terms')=='CC BY-4.0'),f'{key}: source license is not approved')
+        _require(item.get('source') in ('WDI','Ember','EIA','USGS','Eurostat') and isinstance(item.get('url'),str) and item['url'].startswith('https://'),f'{key}: invalid source or URL')
+        if item['source']=='WDI':_require(item['sha']==world['metrics']['NY.GDP.MKTP.CD']['sha'],f'{key}: WDI source hash mismatch')
+        _require(key not in world['metrics'],f'{key}: extension conflicts with an existing metric')
         for iso,y,v,note in item['values']:
-            assert iso in world['ent'] and 2021<=y<=2025 and (iso,y) not in seen and math.isfinite(v)
+            _require(iso in world['ent'],f'{key}: unknown entity {iso}')
+            _require(2021<=y<=2025,f'{key}: year out of range {y}')
+            _require((iso,y) not in seen,f'{key}: duplicate observation {iso}/{y}')
+            _require(isinstance(v,(int,float)) and not isinstance(v,bool) and math.isfinite(v),f'{key}: non-finite or non-numeric value for {iso}/{y}')
             seen.add((iso,y));counts[str(y)]=counts.get(str(y),0)+1
             world['obs'].setdefault(iso,{}).setdefault(key,{})[str(y)]=v
             world['flags'].setdefault(iso,{}).setdefault(key,{})[str(y)]=note
@@ -79,12 +87,12 @@ def build(root):
 
 def validate(root):
     root=Path(root);stored=parse(root/'strength-data.js');actual=build_in_memory(root)
-    assert stored==actual,'strength data is stale'
-    assert set(range(8))=={m['domain'] for m in stored['metrics'].values()}
+    _require(stored==actual,'strength data is stale')
+    _require(set(range(8))=={m['domain'] for m in stored['metrics'].values()},'strength domains are incomplete')
     import tempfile,shutil
     with tempfile.TemporaryDirectory() as td:
         dest=Path(td);shutil.copyfile(root/'nations.js',dest/'nations.js');build(dest)
-        assert (root/'strength-audit.csv').read_bytes()==(dest/'strength-audit.csv').read_bytes(),'strength audit is stale'
+        _require((root/'strength-audit.csv').read_bytes()==(dest/'strength-audit.csv').read_bytes(),'strength audit is stale')
 
 def build_in_memory(root):
     # Build in an isolated directory so verification cannot repair stale published files.

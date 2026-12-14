@@ -50,7 +50,7 @@ function renderLoadedDirectory(reset=true){
  const pageSize=100,totalPages=Math.max(1,Math.ceil(rows.length/pageSize));directoryPage=Math.min(directoryPage,totalPages-1);
  $('dirPage').textContent=`第 ${directoryPage+1} / ${totalPages} 页，每页最多 ${pageSize} 条。导出包含全部筛选结果。`;
  $('dirPrev').disabled=directoryPage===0;$('dirNext').disabled=directoryPage===totalPages-1;
- $('dirPrev').onclick=()=>{directoryPage--;renderDirectory(false)};$('dirNext').onclick=()=>{directoryPage++;renderDirectory(false)};
+ $('dirPrev').onclick=()=>{directoryPage--;renderLoadedDirectory(false)};$('dirNext').onclick=()=>{directoryPage++;renderLoadedDirectory(false)};
  const state={section,id:selected,kind,q:dirQuery.value,source:sourceFilter.value,relation:relationFilter.value,page:directoryPage+1};
  const url=new URL(location.href);url.search='';for(const [k,v] of Object.entries(state))if(v&&!(k==='page'&&v===1)&&!(k==='relation'&&v==='related'))url.searchParams.set(k,v);
  if(url.href!==location.href)history.replaceState(null,'',url.href);
@@ -60,8 +60,11 @@ function renderLoadedDirectory(reset=true){
  $('dirSave').disabled=!rows.length;
  $('dirSave').onclick=()=>saveCsv('directory.csv',[...headers,'网址','使用国代码','核对日期','范围'],rows.map(([type,name,id,area,detail,source,url,user,date,key])=>[type,name,ent[id][0],area,detail,source,date||'2026-12-14 官方选例',url,user||'','2026-12-14',key?DIRECTORY_DATA.sources[key].note:'官方选例']));
 }
-countryFilter.onchange=kindFilter.onchange=sourceFilter.onchange=relationFilter.onchange=()=>renderDirectory();dirQuery.oninput=()=>renderDirectory();
-kindFilter.onchange=()=>{if(kindFilter.value)section=sectionOf(kindFilter.value);renderDirectory()};
+countryFilter.onchange=sourceFilter.onchange=()=>renderDirectory();
+kindFilter.onchange=relationFilter.onchange=()=>renderLoadedDirectory();
+let directorySearchTimer;
+dirQuery.oninput=()=>{clearTimeout(directorySearchTimer);directorySearchTimer=setTimeout(()=>renderLoadedDirectory(),120)};
+kindFilter.onchange=()=>{if(kindFilter.value)section=sectionOf(kindFilter.value);renderLoadedDirectory()};
 $('dirClear').onclick=()=>{section='';countryFilter.value=kindFilter.value=dirQuery.value=sourceFilter.value='';relationFilter.value='related';renderDirectory()};
 function restoreDirectory(){
  const p=new URLSearchParams(location.search);

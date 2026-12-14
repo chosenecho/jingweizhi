@@ -15,7 +15,7 @@ def enrolled():
  return ids
 def sources(docs=True):
  support={p.relative_to(ROOT).as_posix() for folder in ('src','config','data/curated','tests') for p in (ROOT/folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts and p.suffix in ('.py','.json','.md')}
- support.update({'pyproject.toml','AGENTS.md','docs/history/artifact-index.json','docs/workflows/handoff.md','docs/frontend-contracts.json','docs/modules.json','docs/architecture.md','docs/workflows/maintenance.md','docs/AI_MAINTENANCE_REFACTOR_PLAN.md','docs/REFACTOR_STATUS.md','docs/history/README-before-refactor.md','docs/CLOUDFLARE_DEPLOYMENT.md'})
+ support.update({'pyproject.toml','AGENTS.md','docs/history/artifact-index.json','docs/workflows/handoff.md','docs/frontend-contracts.json','docs/modules.json','docs/architecture.md','docs/workflows/maintenance.md','docs/AI_MAINTENANCE_REFACTOR_PLAN.md','docs/REFACTOR_STATUS.md','docs/ENGINEERING_GOVERNANCE_PLAN.md','docs/ENGINEERING_GOVERNANCE_RESULTS.md','docs/history/README-before-refactor.md','docs/CLOUDFLARE_DEPLOYMENT.md'})
  for pattern in SUPPORT:
   matches=[p for p in ROOT.glob(pattern) if p.is_file()]
   if not matches:raise FileNotFoundError(pattern)

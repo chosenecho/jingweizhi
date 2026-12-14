@@ -10,6 +10,8 @@
 - [当前架构](docs/architecture.md) 说明正式输入、模块和生成产物。
 - [维护流程](docs/workflows/maintenance.md) 提供构建、数据接入和测试命令。
 - [重构进度](docs/REFACTOR_STATUS.md) 区分已验证工作与剩余迁移。
+- [工程治理与性能改进计划](docs/ENGINEERING_GOVERNANCE_PLAN.md) 定义一次性性能、简化和正确性治理的范围与验收条件。
+- [工程治理实施记录](docs/ENGINEERING_GOVERNANCE_RESULTS.md) 汇总本轮代码改进、历史缺陷审计、验证证据与剩余风险。
 - [数据方法](METHOD.md) 与 [国家专题规范](COUNTRY_SPEC.md) 说明研究口径。
 - [Cloudflare 部署](docs/CLOUDFLARE_DEPLOYMENT.md) 说明现有线上入口。
 
