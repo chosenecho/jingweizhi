@@ -6,6 +6,12 @@
 
 用户此次提供的 chosenehco.dpdns 与已管理域名拼写不同，且未包含 .org。本次沿用账号中实际存在、此前已配置的 chosenecho.dpdns.org，没有注册新域名。
 
+## atlas 域名入口
+
+2026-12-14 增加 https://atlas.chosenecho.dpdns.org ，作为同站点的独立入口。DNS-only CNAME 指向 cf.090227.xyz，TTL 300，Worker 路由指向 jingweizhi-pages-edge。证书已覆盖 *.chosenecho.dpdns.org。公共 Cloudflare DNS 返回 CNAME 和两个入口 IP，指定解析 IP 的 HTTPS 请求通过证书校验，首页哈希与当前产物一致。本机曾缓存新域名不存在的结果，普通请求暂有握手失败，公共解析已生效。原根域入口保持不变。
+
+本机 cf CLI 的独立 OAuth 凭据具备 DNS 权限，可执行域名维护。Cloudflare 连接和 Wrangler 默认凭据的权限不足不能代表 cf CLI 的权限。部署时使用 deployment/edge/wrangler.jsonc，已同步保留根域与 atlas 两条路由。
+
 ## 网络配置
 
 参考 https://2x.nz/blog/cf-fastip/ 的 Worker 路由方案，沿用 DNS-only CNAME 到 cf.090227.xyz，入口 Worker jingweizhi-pages-edge 固定回源 jingweizhi.pages.dev。没有修改其他域名、TLS 模式、邮件或代理服务。当前 OAuth 不具备 DNS 记录读取写入权限，本次未改 DNS，已通过正式 HTTPS 域名验证 Worker 回源响应。第三方优选域名会变化，需要持续关注可用性。

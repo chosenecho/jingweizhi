@@ -7,6 +7,10 @@
     {
       "pattern": "chosenecho.dpdns.org/*",
       "zone_name": "chosenecho.dpdns.org"
+    },
+    {
+      "pattern": "atlas.chosenecho.dpdns.org/*",
+      "zone_name": "chosenecho.dpdns.org"
     }
   ],
   "workers_dev": false
