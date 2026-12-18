@@ -2,8 +2,87 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>国家比较 · 经纬志</title>
 <link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="compare.css">
-<link rel="stylesheet" href="strength.css"><link rel="stylesheet" href="research-system.css"></head><body class="research-page">
-<div class="hero"><div class="container"><h1>国家比较</h1><p>按同一指标和同一年份比较关键数据。默认选择所选国家均有数据的最近年份。</p></div></div>
-<main id="main"><section><h2>选择比较对象</h2><div id="compareSearch"></div><div id="chosen" class="controls"></div><p id="selectionNote" role="status"></p><button id="reset">恢复初始选择</button></section>
-<section><div class="controls"><button id="changeMetric">选择指标</button><select id="compareMetric" aria-label="比较指标"></select><select id="year" aria-label="比较年份"></select><button id="definition">口径与来源</button><button id="exportCompare">导出当前比较 CSV</button></div><p id="barNote" role="status"></p><div tabindex="0" role="region" aria-label="国家比较结果" id="strengthCompareResult" class="table"></div></section>
-</main><script src="d3.js"></script><script src="common.js"></script><script src="profiles.js"></script><script src="nations.js"></script><script src="aliases.js"></script><script src="strength-data.js"></script><script src="catalog.js"></script><script src="strength-ui.js"></script><script src="strength-compare.js"></script></body></html>
+<link rel="stylesheet" href="strength.css"><link rel="stylesheet" href="research-system.css"><link rel="stylesheet" href="joint.css"><link rel="stylesheet" href="panel.css"><link rel="stylesheet" href="notebook.css"></head><body class="research-page">
+<div class="hero"><div class="container"><h1>国家比较</h1><p>先选对象、主指标和年份，再添加其他指标，查看同一年有完整数据的对象。</p></div></div>
+<main id="main" aria-busy="true" inert><section><h2>选择比较对象</h2><div id="compareSearch"></div><div id="chosen" class="controls"></div><p id="selectionNote" role="status"></p><button id="reset">恢复初始选择</button></section>
+<section><h2>主指标与年份</h2><div class="controls"><button id="changeMetric">选择指标</button><select id="compareMetric" aria-label="比较指标"></select><select id="year" disabled aria-label="比较年份"></select><button id="definition" disabled>口径与来源</button><button id="exportCompare" disabled>导出单项 CSV</button></div><p id="barNote" role="status">正在读取本地数据…</p><div tabindex="0" role="region" aria-label="国家比较结果" id="strengthCompareResult" class="table"></div></section>
+<section id="jointPanel" aria-labelledby="jointTitle">
+ <h2 id="jointTitle">多指标联合比较</h2>
+ <p>沿用上方对象和年份，最多添加 4 项。共同样本仅表示各项同年都有有效值，零值也计入。请展开脚注核对覆盖范围、暂定值、估算和统计口径差异。</p>
+ <div class="controls"><select id="jointMetric" aria-label="附加指标"></select><button id="jointAdd">添加指标</button>
+ </div>
+ <div class="controls" id="jointExamples">
+  <button id="jointExample">示例 · GDP、互联网与研发（WDI）</button>
+  <button id="jointUisExample" hidden>示例 · GDP、互联网与研发（UIS）</button>
+  <button id="jointUrban" hidden>城市人口、占比与增长</button>
+  <button id="jointElectric" hidden>城乡电力可及率</button>
+  <button id="jointPopulation" hidden>出生、死亡与移民存量</button>
+  <a id="jointUrbanLink" hidden>打开城市化观察 →</a>
+ </div>
+ <p id="jointUrbanHint" class="note" role="status" hidden></p>
+ <p id="jointSourceNote" class="note" hidden>两个示例的 GDP 和互联网使用率均来自 WDI。研发支出占比按所选来源单独计算，缺测时不从另一来源补值。</p>
+ <div id="jointChosen" class="controls" aria-label="附加指标列表"></div>
+ <p id="jointSummary" role="status"></p>
+ <div class="controls"><button id="jointRecent" hidden></button><button id="jointExport" disabled>导出联合 CSV</button><button id="jointClear" hidden>清空附加指标</button></div>
+ <div id="jointResult" class="table" role="region" tabindex="0" aria-label="联合比较结果" hidden></div>
+</section>
+<section id="cohortPanel" aria-labelledby="cohortTitle" hidden>
+ <h2 id="cohortTitle">跨年固定样本</h2>
+ <p>按上方联合指标核对全部排名国家，不限于已选对象。某国在同一年各项都有有效值，才计入当年可用组。所选期间每年都可用的国家组成固定组。</p>
+ <div class="controls">
+  <label>起始年<select id="cohortStart"></select></label>
+  <label>结束年<select id="cohortEnd"></select></label>
+  <label>均值展示指标<select id="cohortFocus"></select></label>
+ </div>
+ <p id="cohortSummary" role="status"></p>
+  <fieldset id="uisReview" hidden>
+   <legend>研究样本复核 · UIS 研发支出</legend>
+   <p>从全期固定组中排除任一年有下列 UIS 脚注的国家。保留原组作对照，年度进出不变。未标注的记录仍可能有统计限制。</p>
+   <div id="uisChoices"></div>
+   <p id="uisSummary" role="status"></p>
+   <details id="uisDetails" hidden><summary>查看排除国家、年份和原始脚注</summary><ul id="uisRemoved"></ul></details>
+  </fieldset>
+ <div class="controls">
+  <button type="button" id="cohortEnable" aria-pressed="false">将跨年条件加入查询</button>
+  <button type="button" id="cohortExport" disabled>导出全部国家面板 CSV</button>
+ </div>
+ <p id="cohortHint" class="note"></p>
+ <details id="cohortNotices" hidden></details>
+ <div class="table" id="cohortTable" role="region" aria-label="跨年样本与简单均值" tabindex="0"></div>
+ <p class="note">均值按国家等权计算，零值计入，缺测和按口径排除的值不补零。空组以“—”表示。当年可用组的均值会受成员变化影响。固定组也可能存在口径变化、估算或暂定值，请核对来源和脚注。</p>
+ <div id="cohortSources" class="controls"></div>
+ <h3>逐年新增与退出</h3>
+ <p class="note">新增和退出仅指样本资格变化。新增列出上年不可用的原因，退出列出当年不可用的原因。</p>
+ <div id="cohortChanges"></div>
+ <details id="cohortRoster"><summary>全期固定国家名单</summary><div id="cohortMembers"></div></details>
+</section>
+<section><h2>重开当前比较</h2>
+<div class="controls"><a id="compareLink">当前查询链接</a><button id="copyCompare" type="button">复制查询链接</button></div>
+<input id="compareUrl" aria-label="当前查询地址" readonly style="width:100%;box-sizing:border-box">
+<p id="copyStatus" role="status" class="note"></p></section>
+<section id="studyPanel" aria-labelledby="studyTitle">
+ <h2 id="studyTitle">个人研究工作台</h2>
+ <p id="studyStorage"></p>
+ <p class="note">保存当前对象、年份、指标顺序和来源版本。重新打开时按本站现有数据计算，不保存历史数值。更换浏览器、目录或访问地址前，请先备份。</p>
+ <p id="studyQuery"></p>
+ <p id="studyWarning" role="alert" hidden></p>
+ <label for="studyName">研究名称</label>
+ <input id="studyName" maxlength="120" autocomplete="off" placeholder="例如，加拿大与美国的研发投入">
+ <label for="studyNotes">备注（可选）</label>
+ <textarea id="studyNotes" rows="3" maxlength="10000" placeholder="记录研究问题、口径差异或后续计划"></textarea>
+ <div class="controls">
+  <button id="studySave" disabled>保存为新研究</button>
+  <button id="studyUpdate" disabled>更新当前研究</button>
+  <button id="studyNew">清空编辑框</button>
+ </div>
+ <p id="studyStatus" role="status"></p>
+ <h3>已保存的研究</h3>
+ <div class="controls">
+  <button id="studyExport" disabled>导出 JSON 备份</button>
+  <label for="studyImport">导入 JSON 备份</label>
+  <input id="studyImport" type="file" accept=".json,application/json">
+ </div>
+ <p class="note">备份包含全部研究与备注。含 UIS 脚注筛选的备份使用 v3，需用支持该筛选的版本打开。相同编号的研究将跳过，文件有误时整批取消。</p>
+ <ul id="studyList"></ul>
+</section>
+</main><script src="d3.js"></script><script src="common.js"></script><script src="profiles.js"></script><script src="nations.js"></script><script src="aliases.js"></script><script src="strength-index.js"></script><script src="strength-reader.js"></script><script src="catalog.js"></script><script src="strength-ui.js"></script><script src="panel.js"></script><script src="joint.js"></script><script src="strength-compare.js"></script><script src="notebook.js"></script></body></html>

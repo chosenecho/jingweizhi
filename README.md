@@ -8,6 +8,7 @@
 
 - [AI 维护导航](AGENTS.md) 按任务找到约束和流程。
 - [当前架构](docs/architecture.md) 说明正式输入、模块和生成产物。
+- [综合地图平台开发计划](docs/MAP_PLATFORM_DEVELOPMENT_PLAN.md) 定义城市级多领域地图、军事四类、空间分析、离线与联网增强的实施阶段及验收。
 - [维护流程](docs/workflows/maintenance.md) 提供构建、数据接入和测试命令。
 - [重构进度](docs/REFACTOR_STATUS.md) 区分已验证工作与剩余迁移。
 - [工程治理与性能改进计划](docs/ENGINEERING_GOVERNANCE_PLAN.md) 定义一次性性能、简化和正确性治理的范围与验收条件。

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>城市化观察 · 经纬志</title>
+ <link rel="stylesheet" href="atlas.css">
+ <link rel="stylesheet" href="catalog.css">
+ <link rel="stylesheet" href="urban.css">
+</head>
+<body>
+<main id="main">
+ <div id="urbanError" role="alert" hidden></div>
+ <div id="urbanStudy" hidden>
+  <header class="urban-heading">
+   <div>
+    <p class="eyebrow"><a href="index.html" id="backMap">世界地图</a>　/　城市化观察</p>
+    <h1>城市人口减少，<wbr><span>城市化率还会上升吗？</span></h1>
+    <p id="urbanAnswer" role="status"></p>
+   </div>
+   <a class="method-link" href="#method">口径与来源 ↓</a>
+  </header>
+  <section class="urban-toolbar" aria-label="选择国家与观测年份">
+   <div id="urbanSearch"></div>
+   <div id="urbanYears" role="group" aria-label="观测年份"></div>
+   <div class="examples">
+    <span>读数示例</span>
+    <button data-example="JPN" data-y="2024">日本</button>
+    <button data-example="SYC" data-y="2022">塞舌尔</button>
+    <button data-example="TCD" data-y="2024">乍得</button>
+    <button data-example="LCA" data-y="2023">圣卢西亚</button>
+   </div>
+  </section>
+  <div class="urban-grid">
+   <section class="plot-panel" aria-labelledby="chartTitle">
+    <div class="figure-head">
+     <h2 id="chartTitle">城市人口增长与占比变化</h2>
+     <a href="#countries" id="plotCount"></a>
+    </div>
+    <figure>
+     <div id="urbanPlot"></div>
+     <figcaption><span><i></i>人数降、占比升</span><span><i></i>人数升、占比降</span><span><i></i>其他可比国家</span></figcaption>
+    </figure>
+    <p class="plot-help">每个点代表一个国家。点选或在<a href="#countries">下方名单</a>查阅各国数据。横轴使用来源公布的增长率，纵轴为占比之差。</p>
+   </section>
+   <section class="case-panel" aria-labelledby="caseName">
+    <div id="caseStudy" aria-live="polite"></div>
+    <div class="case-links" id="caseLinks"></div>
+   </section>
+  </div>
+  <section class="power" aria-labelledby="powerTitle">
+   <header><h2 id="powerTitle">同一年的用电条件</h2><a id="powerCompare">比较城乡电力可及率 →</a></header>
+   <div id="powerStats"></div>
+   <div id="powerNote"></div>
+  </section>
+  <section id="countries" aria-labelledby="listTitle">
+   <header><h2 id="listTitle">国家名单与年度变化</h2><button class="primary" id="urbanExport">导出名单 CSV</button></header>
+   <div class="urban-filter"><div id="urbanGroups" role="group" aria-label="筛选国家名单"></div>
+    <label><input type="checkbox" id="urbanThreshold"> 占比变化的绝对值小于 0.01 个百分点时视为持平</label>
+   </div>
+   <p id="urbanListNote" role="status"></p>
+   <div class="table freeze" id="urbanList" role="region" tabindex="0" aria-label="年度国家名单"></div>
+   <div class="urban-share"><label for="urbanUrl">重开这次观察</label><input type="text" id="urbanUrl" readonly><button id="copyUrban">复制链接</button><span id="copyNotice" role="status"></span></div>
+   <p class="plot-help">跨设备使用时，点选上方「联合比较与保存」，在个人研究工作台保存并导出 JSON。备份会记住名单筛选和阈值。</p>
+  </section>
+  <section id="method" aria-labelledby="methodTitle">
+   <h2 id="methodTitle">如何读这些数</h2>
+   <div class="method-grid">
+    <article><h3>人数与占比用不同的分母</h3>
+     <p>城市人口占比是城市人口占总人口的百分比。总人口下降更快时，即使城市人口减少，占比也可能上升。占比相减得到百分点变化。这个算术关系不能说明迁移、出生或行政边界变化各自的影响。</p>
+    </article>
+    <article><h3>国家之间有定义差异</h3>
+     <p>城市范围按各国统计机构的定义划分。城市人口年增长率采用世界银行公布的年中人口指数增长率。年度人数差直接相减，不能用它补录未发布的增长率。名单按来源公布的占比归类。若按人数反算的占比变化方向不同，会单独提醒。小数按来源精度计算，显示时四舍五入。</p>
+    </article>
+    <article><h3>名单怎样确定</h3>
+     <p id="urbanScope"></p>
+     <p>每年单独统计。若要跟踪连续多年的同一组国家，可在联合比较中查看全期固定样本。该样本还要求各年增长率均有值，人数可能更少。</p>
+    </article>
+   </div>
+   <div id="urbanSources"></div>
+   <p id="urbanLicence"></p>
+  </section>
+ </div>
+ <noscript>本页用本地数据计算和绘图，请启用 JavaScript。</noscript>
+</main>
+<script src="d3.js"></script><script src="common.js"></script><script src="profiles.js"></script>
+<script src="nations.js"></script><script src="aliases.js"></script><script src="strength-index.js"></script><script src="strength-reader.js"></script>
+<script src="catalog.js"></script><script src="strength-ui.js"></script><script src="urban.js"></script>
+</body>
+</html>

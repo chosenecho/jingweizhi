@@ -1,4 +1,5 @@
 """Lazy directory regressions under HTTP and file URLs, including full CSV parity."""
+import os
 import csv
 import sys
 import threading
@@ -22,7 +23,7 @@ def run(root):
     thread = threading.Thread(target=server.serve_forever,daemon=True);thread.start()
     try:
         with sync_playwright() as pw:
-            browser=pw.chromium.launch()
+            browser=pw.chromium.launch(executable_path=os.getenv('MAP_BROWSER_EXECUTABLE') or None)
             for offline,base in [(True,root.as_uri()+'/'),(False,f'http://127.0.0.1:{server.server_port}/')]:
                 context=browser.new_context(offline=offline)
                 page=context.new_page();requested=[]

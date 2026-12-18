@@ -17,3 +17,8 @@
 #globeStage .map-buttons{bottom:6%}
 @media(max-width:625px){.globe-space{min-height:min(108vw,480px);margin-inline:0}.globe-bar{gap:10px 16px}.globe-bar input[type=range]{width:36vw}#globeStage .map-line{gap:4px 13px}#globeStage .map-buttons{bottom:0}#globeStage .time-row{display:block}#metricInfo{margin:10px 0 3px}.globe-bar button{min-height:38px}}
 
+
+#facilityMarker{position:absolute;transform:translate(-50%,-50%);width:20px;height:20px;min-height:0;padding:0;border:2px solid white;border-radius:50%;background:#e55427;box-shadow:0 0 0 4px #e5542766;cursor:pointer}
+#facilityMarker[hidden]{display:none}
+
+#facilityPoints{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}

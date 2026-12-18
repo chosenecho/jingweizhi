@@ -208,5 +208,45 @@
     7,
     "IT.NET.USER.ZS",
     "互联网使用率"
+  ],
+  [
+    0,
+    "SP.URB.TOTL",
+    "城市人口"
+  ],
+  [
+    0,
+    "SP.URB.GROW",
+    "城市人口年增长率"
+  ],
+  [
+    0,
+    "SP.DYN.CBRT.IN",
+    "出生率"
+  ],
+  [
+    0,
+    "SP.DYN.CDRT.IN",
+    "死亡率"
+  ],
+  [
+    0,
+    "SM.POP.TOTL.ZS",
+    "国际移民占总人口"
+  ],
+  [
+    7,
+    "EG.ELC.ACCS.UR.ZS",
+    "城市电力可及率"
+  ],
+  [
+    7,
+    "EG.ELC.ACCS.RU.ZS",
+    "农村电力可及率"
+  ],
+  [
+    5,
+    "AG.LND.FRST.ZS",
+    "森林占土地面积"
   ]
 ]

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国内分布与对外联系 · 经纬志</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1120px;padding:0 clamp(14px,4vw,52px) 48px;background:#faf9f3;color:#182f35;font:16px/1.65 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}header,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}header{padding:16px 0;border-bottom:2px solid #182f35}header b,h1,h2{font-family:SimSun,serif}header b{font-size:24px}h1{font-size:clamp(24px,4vw,39px);margin:20px 0}h2{font-size:21px;margin:20px 0 8px}a,summary{color:#00665f;text-underline-offset:3px}select{background:#e1eee6;border:1px solid #a0beb4;border-radius:4px;color:#005651;padding:8px;font:inherit;max-width:100%}summary{cursor:pointer;padding:10px 0}p{margin:8px 0;color:#3c5358;font-size:15px}.small,small{font-size:13px;color:#52676a;overflow-wrap:anywhere}.note{padding:8px 12px;background:#f4eadb;border-left:3px solid #bf7131;color:#81401e}section{margin-top:22px;border-top:1px solid #657778}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #dbe0db;padding:7px 5px;text-align:left;overflow-wrap:anywhere}th{background:#e3ebe6}td.num{text-align:right}td.num,th{white-space:nowrap}td:last-child{color:#44595c}.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}.wrap{overflow:auto;max-height:400px}thead th{position:sticky;top:0}h3{font-size:16px;margin:9px 0}.empty{color:#776650}#layers td:first-child{min-width:94px}#layers td:last-child{min-width:160px}#partners table{table-layout:fixed}#partners th:last-child{width:54%}.bar{display:block;height:3px;background:#2e8477}a:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #b96531}#landRows{max-height:320px}.tradeRow{margin-bottom:10px}#origin{overflow-wrap:anywhere}#wp td{width:50%}
+@media(max-width:710px){.cols{grid-template-columns:1fr;gap:12px}#layers tr{display:grid;grid-template-columns:1fr 1fr 1fr}#layers td:last-child{grid-column:1/-1;padding-top:0;font-size:13px}#layers td{border:0}#layers tr{border-bottom:1px solid #dbe0db}#layers th:last-child{display:none}#layers th{text-align:left}#layers td.num{text-align:left}#layers{font-size:13px}.row h1{margin-bottom:5px}#partnerMode{max-width:100%}}
+</style></head>
+<body>
+<header><b>经纬志</b><a id="back" href="../index.html">返回世界格局</a></header>
+<div class="row"><h1 id="heading">国内分布与对外联系</h1><select id="country" aria-label="国家或地区"></select></div>
+<p id="notice" class="note"></p>
+<div class="cols">
+<div><h2>地区人口</h2><p id="pop"></p><table id="wp"></table><p id="grid" class="small"></p><div id="district"></div></div>
+<div><h2>货物贸易 · 2025</h2><div class="tradeRow"><select id="partnerMode" aria-label="贸易方向"><option value="0">本地出口到哪里</option><option value="1">谁报告向本地出口</option></select></div>
+<p id="tradeTotal"></p><div id="partners" class="wrap"></div>
+<p class="small">按报告方的货物出口离岸价排序，单位为美元。e 为原表估算标记。点伙伴名称可继续探索。无服务贸易，无镜像进口补值，不代表运输线路。</p>
+<a id="tradeSource">IMF 来源 ↗</a></div>
+</div>
+<section>
+<h2>哪些资料能落到地图上？</h2>
+<p>按本站去重后的对象计数。可定位包含概略点、线、面。点击图层名查看对象及来源。未收录表示目录空缺，不能推断当地没有。</p>
+<table id="layers"></table>
+<p class="small">城市位置和地区人口分别来自不同资料，不能把行政区人口直接赋给城市。军事领域仅在主图保留国防支出汇总，此处不列对象。</p>
+</section>
+<section><h2>地区用地 · 2022</h2><p id="landNote"></p>
+<div id="landRows" class="wrap"></div>
+<p class="small">Eurostat，地区统计面积，单位 km²。u 表示数据可靠性低。各用途可能重叠，不可加总。统计区名称及代码按原表保留，无法由此定位地块或判断产量。</p>
+</section>
+<section><details><summary>覆盖缺口与来源</summary>
+<p>覆盖文件保留 249 个实体和 194 国排名标志。零条仅表示本目录中没有相应记录。格网估计与官方人口口径不同，年份及未分配像元见地区页。</p>
+<a href="coverage.csv" download>下载全部实体覆盖 CSV</a>
+<p id="origin" class="small"></p>
+</details></section>
+<script src="data.js"></script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+function el(tag,text,cls){const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n}
+function link(text,url){const a=el("a",text);a.href=url;return a}
+const page=(name,args)=>"../site/"+name+".html?"+new URLSearchParams(args);
+function row(t,values,tag="td"){
+ const tr=el("tr");
+ for(const v of values){const cell=el(tag);if(v instanceof Node)cell.append(v);else cell.textContent=v;tr.append(cell)}
+ t.append(tr);return tr;
+}
+function table(root,labels){
+ root.replaceChildren();const t=root.tagName==="TABLE"?root:el("table");
+ if(t!==root)root.append(t);row(t.createTHead(),labels,"th");return t.createTBody();
+}
+const fmt=n=>n.toLocaleString("zh-CN");
+const {names,ranked,country,trade,cats,uses,imf,eurostat}=GEO;
+const ids=Object.keys(names).sort((a,b)=>names[a].localeCompare(names[b],"zh"));
+for(const k of ids)$("country").add(new Option(names[k]+" · "+k,k));
+function partners(k){
+ const side=Number($("partnerMode").value);
+ const rows=trade.filter(r=>r[side]===k);
+ $("tradeTotal").textContent=rows.length?rows.length+" 个伙伴有值，保留报告方向与原始金额。":"本方向未收录可用金额。";
+ const tbody=table($("partners"),["伙伴","出口额 · USD"]);
+ for(const r of rows){
+  const id=r[1-side],url="?"+new URLSearchParams({id});
+  const tr=row(tbody,[link(names[id],url),r[2]+(r[3]?" "+r[3]:"")]);
+  tr.lastChild.append(el("span",null,"bar"));tr.lastChild.lastChild.style.width=100*Number(r[2])/Number(rows[0][2])+"%";
+ }
+ $("partners").scrollTop=0;
+ $("tradeSource").href=imf.url;
+}
+function display(k){
+ const a=country[k];
+ $("country").value=k;
+ $("heading").textContent=names[k]+" · 分布与联系";
+ document.title=$("heading").textContent+" · 经纬志";
+ $("back").href=ranked.includes(k)?"../index.html?a="+k+"&view=country":page("profile",{id:k});
+ $("back").textContent=ranked.includes(k)?"返回世界格局":"查看地区档案";
+ $("notice").textContent="人口格网、贸易与用地分别采用各自注明的年份。"+(ranked.includes(k)?"":"本实体不参加国家排名。")+"收录多少受资料覆盖影响。";
+ $("pop").textContent=(a.wp.length?"2025 年有 "+a.wp.length+" 个行政区具备格网估计，列出人口最多的五个（人）。":"本批缺少 2025 年地区格网人口。")+(a.official.length?"另有官方地区人口，年份为 "+a.official.join("、")+"。":"暂无官方地区人口序列。");
+ $("wp").replaceChildren();
+ for(const [name,n] of a.wp.slice(0,5))row($("wp"),[name,fmt(Math.round(n))]).lastChild.className="num";
+ $("grid").replaceChildren();
+ if(a.wp.length && a.wpSource)$("grid").append(link("WorldPop 估计 ↗",a.wpSource.url)," · 分配至行政区的人口占格网总量 "+a.grid+"%。");
+ $("district").replaceChildren();
+ if(a.districts)$("district").append(link("地区人口与交通 →",page("districts",{id:k,view:a.wp.length?"wp":a.official.length?"official":"land",y:2025})));
+ partners(k);
+ const tb=table($("layers"),["图层","对象数","可定位","范围说明"]);
+ for(const [cat,[domain,note]] of Object.entries(cats)){
+   const counts=a.c[cat];
+   const title=counts?link(cat,page("index",{id:k,focus:1,layers:cat,country:k})+"#mapPlatform"):el("span",cat,"empty");
+   const tr=row(tb,[title,counts?fmt(counts[0]):"未收录",counts?fmt(counts[1]):"—",domain+" · "+note]);
+   tr.children[1].className=tr.children[2].className="num";
+ }
+ $("landNote").replaceChildren(a.land.length?"保留有值的农业、工业和制造、能源生产用途，按面积降序。":"本地未收录这三类地区用地面积。",link("Eurostat 来源 ↗",eurostat.url));
+ const land=table($("landRows"),["用途","地区","km²"]);
+ for(const [code,id,name,value,status] of [...a.land].sort((x,y)=>y[3]-x[3])) row(land,[uses[code],id+" · "+name,fmt(value)+(status?" "+status:"")]);
+ $("landRows").scrollTop=0;
+ $("origin").textContent=[imf.title,imf.version,imf.license,imf.sha256,eurostat.title,eurostat.license,eurostat.sha256,"地区格网来源摘要",a.wpSource?.sha256||"无", "本站冻结清单",GEO.manifest].join(" · ");
+}
+function restore(){
+ const requested=new URLSearchParams(location.search).get("id");
+ display(ids.includes(requested)?requested:"EGY");
+ if(requested&&!ids.includes(requested)) $("notice").textContent="未找到指定实体，当前展示埃及。";
+}
+$("country").onchange=e=>{history.pushState(null,"","?id="+e.target.value);restore()};
+$("partnerMode").onchange=()=>partners($("country").value);
+window.addEventListener("popstate",restore);
+window.addEventListener("pageshow",restore);
+restore();
+</script></body></html>

@@ -1,0 +1,40 @@
+{
+  "country_ids": {
+    "149590": "TZ",
+    "1861060": "JP",
+    "1880251": "SG",
+    "203312": "CD",
+    "2077456": "AU",
+    "2464461": "TN",
+    "2542007": "MA",
+    "2623032": "DK",
+    "2635167": "GB",
+    "2658434": "CH",
+    "2661886": "SE",
+    "2750405": "NL",
+    "2960313": "LU",
+    "2963597": "IE",
+    "3017382": "FR",
+    "3175395": "IT",
+    "3469034": "BR",
+    "3474414": "FK",
+    "3508796": "DO",
+    "3595528": "GT",
+    "3703430": "PA",
+    "3895114": "CL",
+    "3996063": "MX",
+    "6251999": "CA",
+    "6252001": "US",
+    "660013": "FI",
+    "953987": "ZA"
+  },
+  "source": {
+    "fields": "ISO, geonameid",
+    "license": "GeoNames CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "name": "GeoNames countryInfo",
+    "retrieved": "2026-12-14",
+    "scope": "仅含与当前 ROR 地点相交的国家或地区 ID，用于排除城市级定位",
+    "sha256": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04",
+    "url": "https://download.geonames.org/export/dump/countryInfo.txt"
+  }
+}

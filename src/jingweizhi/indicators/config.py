@@ -26,6 +26,8 @@ def load_config():
             raise ValueError(f'{key}: unknown topic {config["topic"]}')
         if not isinstance(config['core'], bool):
             raise ValueError(f'{key}: core must be boolean')
+        if 'reading' in config and (not isinstance(config['reading'], str) or not config['reading'].strip()):
+            raise ValueError(f'{key}: reading must be non-empty text')
     for domain in domains:
         if indicators.get(domain['primary'], {}).get('domain') != domain['id']:
             raise ValueError(f'{domain["id"]}: invalid primary indicator')
@@ -41,4 +43,6 @@ def apply_config(result):
         if domains[metric['domain']]['id'] != item['domain']:
             raise ValueError(f'{key}: conflicting domain assignment')
         metric.update(topic=item['topic'], core=item['core'])
+        if 'reading' in item:
+            metric['reading'] = item['reading']
     result['domain_config'] = domains

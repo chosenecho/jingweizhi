@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "sources": {
+    "lockheed-aeronautics": {
+      "title": "Lockheed Martin Aeronautics Virtual Site Tours",
+      "url": "https://www.lockheedmartin.com/en-us/who-we-are/business-areas/aeronautics/virtual-site-tours.html",
+      "date": null,
+      "retrieved": "2026-12-14",
+      "sha256": "8a9e3d0ced1e4340629bab1dc77afdf6c32554349b925700687d80396fe8fd00",
+      "license": "官网内容版权保留，禁止转载网页内容。本站仅独立整理简短事实与链接，不再分发原文或图片。",
+      "license_status": "facts_only",
+      "license_url": "https://www.lockheedmartin.com/en-us/contact/disclaimer.html",
+      "note": "官网未标注资料日期，采集日期不是事实有效日期。地点仅到城市尺度。"
+    },
+    "dsca-25-08": {
+      "title": "Federal Register Arms Sales Notification, Transmittal No. 25-08",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-13/html/2026-00446.htm",
+      "date": "2026-01-13",
+      "retrieved": "2026-12-14",
+      "sha256": "f87b8fb520259f8f8a5612de5f34c1c68d05acd94cf5014ff4c040f0a8c26c8c",
+      "license": "美国政府工作人员公务作品在美国一般不受版权保护，政府文件可能包含第三方版权材料。仅采用 DSCA 公告中的事实。",
+      "license_status": "us_government_facts",
+      "license_url": "https://www.govinfo.gov/about/policies#copyright",
+      "note": "2025-01-02 向国会提交，2026-01-13 联邦公报刊载。仅为拟议出售，不代表合同签订、付款、交付或实际贸易。"
+    }
+  },
+  "objects": [
+    {
+      "id": "military-company:lockheed-martin",
+      "name": "洛克希德·马丁",
+      "category": "军工企业",
+      "country": "USA",
+      "coordinates": null,
+      "precision": "无坐标",
+      "source_id": "lockheed-aeronautics",
+      "source_url": "https://www.lockheedmartin.com/en-us/who-we-are/business-areas/aeronautics/virtual-site-tours.html",
+      "date": null,
+      "properties": {
+        "entity_type": "企业",
+        "location": null
+      }
+    },
+    {
+      "id": "military-facility:lockheed-fort-worth",
+      "name": "洛克希德·马丁沃思堡航空设施",
+      "category": "军工生产设施",
+      "country": "USA",
+      "coordinates": null,
+      "precision": "城市尺度，未提供设施坐标",
+      "source_id": "lockheed-aeronautics",
+      "source_url": "https://www.lockheedmartin.com/en-us/who-we-are/business-areas/aeronautics/virtual-site-tours.html",
+      "date": null,
+      "properties": {
+        "entity_type": "生产设施",
+        "entity_id": "military-company:lockheed-martin",
+        "city": "Fort Worth",
+        "region": "Texas",
+        "products": [
+          "F-35"
+        ]
+      }
+    },
+    {
+      "id": "military-facility:lockheed-marietta",
+      "name": "洛克希德·马丁玛丽埃塔航空设施",
+      "category": "军工生产设施",
+      "country": "USA",
+      "coordinates": null,
+      "precision": "城市尺度，未提供设施坐标",
+      "source_id": "lockheed-aeronautics",
+      "source_url": "https://www.lockheedmartin.com/en-us/who-we-are/business-areas/aeronautics/virtual-site-tours.html",
+      "date": null,
+      "properties": {
+        "entity_type": "生产设施",
+        "entity_id": "military-company:lockheed-martin",
+        "city": "Marietta",
+        "region": "Georgia",
+        "products": [
+          "C-130",
+          "F-35 中央机翼"
+        ]
+      }
+    },
+    {
+      "id": "military-facility:lockheed-greenville",
+      "name": "洛克希德·马丁格林维尔航空设施",
+      "category": "军工生产设施",
+      "country": "USA",
+      "coordinates": null,
+      "precision": "城市尺度，未提供设施坐标",
+      "source_id": "lockheed-aeronautics",
+      "source_url": "https://www.lockheedmartin.com/en-us/who-we-are/business-areas/aeronautics/virtual-site-tours.html",
+      "date": null,
+      "properties": {
+        "entity_type": "生产设施",
+        "entity_id": "military-company:lockheed-martin",
+        "city": "Greenville",
+        "region": "South Carolina",
+        "products": [
+          "F-16"
+        ]
+      }
+    },
+    {
+      "id": "military-sale:dsca-25-08",
+      "name": "美国拟向日本出售空空导弹的通知",
+      "category": "军贸公告",
+      "country": "USA",
+      "coordinates": null,
+      "precision": "无坐标",
+      "source_id": "dsca-25-08",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-01-13/html/2026-00446.htm",
+      "date": "2026-01-13",
+      "properties": {
+        "entity_type": "拟议军售公告",
+        "recipient": "JPN",
+        "status": "拟议",
+        "congress_notification_date": "2025-01-02",
+        "estimated_total_usd": 3640000000,
+        "items": [
+          {
+            "name": "AIM-120D-3",
+            "quantity": 1000
+          },
+          {
+            "name": "AIM-120C-8",
+            "quantity": 200
+          }
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation:military-sale:dsca-25-08",
+      "object_id": "military-sale:dsca-25-08",
+      "type": "拟议军售",
+      "country": "USA",
+      "host": "JPN",
+      "name": "美国向日本拟议出售 AIM-120 导弹",
+      "detail": "估计总额 36.4 亿美元，含装备与相关支持。仅为拟议出售。",
+      "source_id": "dsca-25-08",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-01-13/html/2026-00446.htm",
+      "date": "2026-01-13",
+      "retrieved": "2026-12-14",
+      "valid_from": null,
+      "valid_to": null,
+      "historical": true,
+      "status": "拟议",
+      "value_usd": 3640000000
+    }
+  ]
+}

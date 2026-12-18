@@ -84,6 +84,11 @@
     "topic": "增加值与增长",
     "core": true
   },
+  "UIS.EXPGDP.TOT": {
+    "domain": "science",
+    "topic": "创新成果",
+    "core": false
+  },
   "GB.XPD.RSDV.GD.ZS": {
     "domain": "science",
     "topic": "创新成果",
@@ -983,5 +988,53 @@
     "domain": "infrastructure",
     "topic": "道路与铁路",
     "core": false
+  },
+  "SP.URB.TOTL": {
+    "domain": "population",
+    "topic": "人口结构与增长",
+    "core": false,
+    "reading": "按各国统计机构划定的城市范围估计，跨国定义可能不同。这里统计一国全部城市人口，和单个城市或城区边界的人口不同。"
+  },
+  "SP.URB.GROW": {
+    "domain": "population",
+    "topic": "人口结构与增长",
+    "core": false,
+    "reading": "从上年年中到当年年中，城市人口的指数增长率，单位为 %。城市人口占比的变化用两年占比相减，单位为百分点。两者方向可能相反。"
+  },
+  "SP.DYN.CBRT.IN": {
+    "domain": "population",
+    "topic": "人口结构与增长",
+    "core": false,
+    "reading": "粗出生率为当年每千名年中人口对应的活产数。人口年龄结构会影响这项比率。"
+  },
+  "SP.DYN.CDRT.IN": {
+    "domain": "population",
+    "topic": "人口结构与增长",
+    "core": false,
+    "reading": "粗死亡率为当年每千名年中人口对应的死亡数。未调整年龄结构，跨国差异不能直接解释为健康水平差异。"
+  },
+  "SM.POP.TOTL.ZS": {
+    "domain": "population",
+    "topic": "迁移与就业",
+    "core": false,
+    "reading": "年中国际移民存量占总人口的比例，包括难民。不同来源可能按出生地或国籍识别移民。该比例不能用于推算当年净流入人数。"
+  },
+  "EG.ELC.ACCS.UR.ZS": {
+    "domain": "infrastructure",
+    "topic": "基本服务",
+    "core": false,
+    "reading": "以城市人口为分母，统计可获得电力的人口比例。不能由此推断供电时长、可靠性或人均用电量。"
+  },
+  "EG.ELC.ACCS.RU.ZS": {
+    "domain": "infrastructure",
+    "topic": "基本服务",
+    "core": false,
+    "reading": "以农村人口为分母，统计可获得电力的人口比例。与城市可及率之差按百分点计算，缺测不能按零计算。"
+  },
+  "AG.LND.FRST.ZS": {
+    "domain": "energy",
+    "topic": "土地、森林与水资源",
+    "core": false,
+    "reading": "统计符合来源森林定义的土地占陆地面积的比例。天然林与人工林均可计入，果园及城市公园中的树木不计入。覆盖率本身不能说明森林质量。"
   }
 }

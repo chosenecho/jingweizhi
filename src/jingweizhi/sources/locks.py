@@ -112,6 +112,13 @@ def hydrate(target,source=None,download=False,candidate=False,group=None,workers
   if root.resolve().is_relative_to((WORKSPACE_ROOT / 'evidence').resolve()):raise ValueError('Use a separate directory')
  tasks=[r for r in lock() if not group or r['role']==group]
  if not tasks:raise ValueError(group)
+ # On Windows a missing root can resolve differently as another worker creates
+ # it. Establish the canonical root and checked parents before starting workers.
+ root.mkdir(parents=True,exist_ok=not candidate)
+ root=root.resolve(strict=True)
+ for folder in sorted({PurePosixPath(r['path']).parent for r in tasks}):
+  if folder.parts:
+   safe(root,folder.as_posix()).mkdir(parents=True,exist_ok=True)
  def one(r):
   try:return get_record(r,root,source,download,candidate)
   except Exception as e:return type(e).__name__+' '+str(e)[:230]

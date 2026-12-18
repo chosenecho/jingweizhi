@@ -28,7 +28,7 @@ def main(base):
         assert metric in data['metrics'];assert data['metrics'][metric]['label']=='交接演练指标'
         assert any(x['id']==metric for x in data['audit'])
         assert '<!-- HANDOFF PAGE CHECK -->' in (output/'guide.html').read_text('utf8')
-        assert len(data['metrics'])==198
+        assert set(data['metrics']) == set(indicators)
         # Restore modified inputs from the authoritative source list and check ordinary build parity.
         for relative in ['config/indicator-candidates.json','data/curated/strength-extra.json','config/indicators.json','web/guide/guide.html']:
             shutil.copyfile(manage.ROOT/relative,root/relative)

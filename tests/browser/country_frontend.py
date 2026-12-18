@@ -1,5 +1,6 @@
 """Country page redesign acceptance using real local data and both delivery modes."""
 from pathlib import Path
+import os
 import argparse
 from playwright.sync_api import sync_playwright
 
@@ -15,7 +16,7 @@ def run(root):
  errors=[]
  try:
   with sync_playwright() as p:
-   browser=p.chromium.launch()
+   browser=p.chromium.launch(executable_path=os.getenv('MAP_BROWSER_EXECUTABLE') or None)
    for offline,base in [(True,root.as_uri()+'/'),(False,f'http://127.0.0.1:{server.server_port}/')]:
     context=browser.new_context(offline=offline,viewport={'width':1440,'height':1050})
     page=context.new_page();page.on('pageerror',lambda e:errors.append(str(e)))

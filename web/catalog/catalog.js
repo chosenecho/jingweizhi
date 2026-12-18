@@ -26,6 +26,19 @@ if(invalidRequestedEntity){
 const currentMetric=known(metrics,params.get("m"))?params.get("m"):"SP.POP.TOTL";
 years.splice(0,years.length,...[...new Set(Object.values(obs).flatMap(a=>Object.values(a).flatMap(b=>Object.keys(b).map(Number))))].sort((a,b)=>a-b));
 const currentYear=years.includes(+params.get("y"))?+params.get("y"):years.at(-1);
+// On pages with a single active series, reject broken deep links before drawing or rewriting them.
+function rejectUnknownSelection(page){
+ if(invalidRequestedEntity)return true;
+ const requested=params.get("m"),year=params.get("y");
+ const metricError=params.getAll("m").length>1||requested!==null&&!known(metrics,requested);
+ const yearError=params.getAll("y").length>1||year!==null&&year!=="latest"&&!years.some(y=>String(y)===year);
+ if(!metricError&&!yearError)return false;
+ const message=[metricError?"指标「"+requested+"」":"",yearError?"年份「"+year+"」":""].filter(Boolean).join("、");
+ const link=route(page,{id:currentCode,...(!metricError&&requested?{m:requested}:{}),...(!yearError&&year?{y:year}:{})});
+ document.title="查询条件不可用 · 经纬志";
+ $("main").innerHTML=`<section id="selectionError" role="alert"><h1>查询条件不可用</h1><p>${esc(message)}未收录或出现多次，未代入其他数据。</p><a href="${esc(link)}">移除无效条件，查看${esc(ent[currentCode][0])} →</a></section>`;
+ return true;
+}
 const collator=new Intl.Collator("zh-Hans-CN");
 const byName=(i,j)=>collator.compare(ent[i][0],ent[j][0])||i.localeCompare(j);
 const ids=Object.keys(ent).sort(byName),focusIds=Object.keys(PROFILES);
@@ -79,11 +92,46 @@ function deltaText(a,b,unit,compactOnly=false){
  if(a>0&&b>=0)return signed(diff(b,a),"%");
  return (b-a>0?"+":"")+compact(b-a)+(compactOnly?"":" "+unit)
 }
+// Keep editorial notes distinct from source flags and comparison eligibility.
+const powerKeys=["EG.ELC.ACCS.ZS","EG.ELC.ACCS.UR.ZS","EG.ELC.ACCS.RU.ZS"];
+function comparisonMetric(k){
+ return typeof STRENGTH_DATA!=="undefined"&&known(STRENGTH_DATA.metrics,k)?STRENGTH_DATA.metrics[k]:null;
+}
+// Compare the separately reported share with a diagnostic based on published headcounts.
+// Never use a derived ratio to fill gaps or silently replace a source observation.
+function urbanRatioNote(id,y){
+ const data=obs[id],city=data?.["SP.URB.TOTL"],total=data?.["SP.POP.TOTL"],share=data?.["SP.URB.TOTL.IN.ZS"];
+ const previous=Number(y)-1;
+ if(![city,total,share].every(series=>Number.isFinite(series?.[y])&&Number.isFinite(series?.[previous]))||
+    total[y]<=0||total[previous]<=0)return "";
+ const reported=share[y]-share[previous],derived=100*(city[y]/total[y]-city[previous]/total[previous]);
+ if(Math.sign(reported)===Math.sign(derived))return "";
+ return `${previous}–${y} 年原表城市人口占比变化为 ${signed(reported,"",7)} 个百分点，用两年公布的城市人口分别除以总人口后相减为 ${signed(derived,"",7)} 个百分点。变化方向不同，可能受公布精度或统计口径影响。保留原表占比。`;
+}
+function reviewNote(id,k,y){
+ if(!id||!y)return "";
+ const missing=comparisonMetric(k)?.missingNotes?.[id]?.[y];
+ if(missing)return missing.reading;
+ if(k==="SP.URB.TOTL"||k==="SP.URB.GROW")return urbanRatioNote(id,y);
+ if(!powerKeys.includes(k))return "";
+ const values=powerKeys.map(code=>obs[id]?.[code]?.[y]);
+ if(!values.every(Number.isFinite))return "";
+ const [total,urban,rural]=values;
+ if(total>=Math.min(urban,rural)&&total<=Math.max(urban,rural))return "";
+ return `${y} 年全国 ${fmt(total,4)}%，城市 ${fmt(urban,4)}%，农村 ${fmt(rural,4)}%。全国值不在城乡两值之间。请核对覆盖范围、时点、估算方法与舍入精度，原值保留。`;
+}
+function reviewHtml(id,k,y){
+ const note=reviewNote(id,k,y);
+ return note?`<small class="data-caution"><b>核查提示</b>　${esc(note)}</small>`:"";
+}
 function proof(k,id,y){
- const m=metrics[k],e=id&&ent[id],v=obs[id]?.[k]?.[y],flag=flags[id]?.[k]?.[y];
+ const m=metrics[k],e=id&&ent[id],v=obs[id]?.[k]?.[y],comparison=comparisonMetric(k);
+ const flag=flags[id]?.[k]?.[y]||comparison?.missingNotes?.[id]?.[y]?.note;
+ const reason=comparison&&id&&y&&typeof strengthExclusion==="function"?strengthExclusion(id,k,y):"";
+ const uis=m.source==="UNESCO UIS";
  const wdi=m.source==="WDI",url=wdi?"https://data.worldbank.org/indicator/"+k:m.url;
- let point=e?`<article><div class="eyebrow">${esc(e[0])}　·　${y}</div><h2>${v==null?"本年未收录":fmt(v,10)+" "+esc(m.unit)}</h2>${flag?`<p class="note">原表标记　${esc(flag)}</p>`:""}</article>`:"";
- return overlay(m.label,`${point}<article><p><b>${esc(m.en)}</b></p><p>${esc(m.source)}　·　${esc(k)}　·　${esc(m.release)}</p><p class="note">${esc(m.description)}</p></article><article><p>${esc(m.provider)}</p><p>${link(url,wdi?"世界银行指标页":"发布机构数据")}　${m.doc?link(m.doc,"元数据")+"　":""}${link(m.terms_url,m.terms)}</p><details><summary>原始文件与 SHA-256</summary><p>${link(m.url,wdi?"WDI 整库 ZIP（约 282 MB）":"原始数据")}　${esc(m.file)}</p><code>${esc(m.sha)}</code></details></article>`)
+ let point=e&&y?`<article><div class="eyebrow">${esc(e[0])}　·　${y}</div><h2>${v==null?"本年未收录":fmt(v,10)+" "+esc(m.unit)}</h2>${reason?`<p class="data-caution">以上为原始观测。${esc(reason)}，不计入排名、比较或有效样本。</p>`:""}${reviewHtml(id,k,y)}${flag?`<p class="note">原表标记　${esc(flag)}</p>`:""}</article>`:"";
+ return overlay(m.label,`${point}<article>${comparison?.reading?`<p>${esc(comparison.reading)}</p>`:""}<p><b>${esc(m.en)}</b></p><p>${esc(m.source)}　·　${esc(k)}　·　${esc(m.release)}</p><p class="note">${esc(m.description)}</p></article><article><p>${esc(m.provider)}</p><p>${link(url,wdi?"世界银行指标页":uis?"UIS 数据及元数据":"发布机构数据")}　${m.doc?link(m.doc,uis?"UIS 使用条款":"元数据")+"　":""}${link(m.terms_url,m.terms)}</p><details><summary>原始文件与 SHA-256</summary><p>${link(m.url,wdi?"WDI 整库 ZIP（约 282 MB）":"原始数据")}　${esc(m.file)}</p><code>${esc(m.sha)}</code></details></article>`)
 }
 function metricOptions(selected,filter="",source=""){
  let keys=Object.keys(metrics).filter(k=>{const m=metrics[k];return (!source||source===m.source)&&norm([m.label,m.en,m.unit,m.source,k,domains[m.domain-1]].join(" ")).includes(norm(filter))});

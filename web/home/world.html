@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="浏览当今各国人口、经济、工业、科技、军事、能源资源、农业及基础设施关键数据、排名和来源。">
+<title>经纬志 · 世界地图</title>
+<link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="world.css">
+<link rel="stylesheet" href="strength.css"><link rel="stylesheet" href="research-system.css"><link rel="stylesheet" href="map-platform.css"><link rel="stylesheet" href="map-online.css"></head>
+<body>
+<main id="main" class="world-page">
+<section class="map-spread">
+<div class="map-primary">
+<header class="map-top">
+<div><div class="eyebrow">世界地图　/　<span id="topic"></span></div><h1 id="metricName">总人口</h1></div>
+<div class="flex"><button id="chooseMetric" class="inverted"><svg width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M3 6h9m4 0h5M3 18h4m4 0h10"/><circle cx="14" cy="6" r="2.4"/><circle cx="9" cy="18" r="2.4"/></svg>切换指标</button>
+<button id="metricInfo" class="inverted">口径与来源</button></div></header>
+<div id="mapFrame" class="map-frame">
+<canvas id="mapCanvas" tabindex="0" aria-label="世界地图。可拖动、滚轮缩放，方向键平移，加减键缩放，Home 键复位。也可使用右侧国家搜索。" role="img"></canvas>
+<div id="hoverTip" hidden></div>
+<div class="map-buttons">
+<button title="放大" aria-label="放大" id="zoomIn">＋</button>
+<button title="缩小" aria-label="缩小" id="zoomOut">−</button>
+<button title="全图" aria-label="恢复全球视图" id="fullMap"><svg width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/><circle cx="12" cy="12" r="3"/></svg></button>
+</div>
+<div class="map-stamp" id="mapYear" aria-hidden="true">2025</div>
+</div>
+<div class="map-bottom">
+<div class="map-line"><div id="legend"></div><div><span id="rangeCaption"></span> <button id="legendInfo" class="on-map-link">分级规则</button></div></div>
+<div class="time-row"><div id="yearBar" role="group" aria-label="世界地图年份"></div><div id="mapScale"></div></div>
+<div class="layer-row">
+<label><input type="checkbox" id="railToggle"><i class="line-key rail"></i>铁路</label>
+<label><input type="checkbox" id="roadToggle"><i class="line-key road"></i>公路</label>
+<label><input type="checkbox" id="reliefToggle">地形阴影</label>
+<select id="projection" aria-label="平面投影"><option value="natural">自然地球投影</option><option value="equal">等积地球投影</option><option value="equirect">等距圆柱投影</option><option value="pacific">太平洋中心等距圆柱投影</option></select>
+<span class="layer-note" id="layerStatus" role="status">交通线为概略静态底图</span>
+</div></div></div>
+<aside id="selection"><div id="worldSearch"></div><div id="selectionBody" aria-live="polite"></div></aside>
+</section>
+<div id="localLayerStatus" role="status" hidden></div>
+<div class="map-attrib"><span>地图 © Natural Earth（公有领域） · 地形 NOAA ETOPO 2022　<span id="mapSource"></span></span>
+<span>范围内缺测单独标色，边界仅供统计展示。<a href="guide.html#coverage">收录说明</a></span></div>
+<a id="urbanEntry" class="urban-entry" hidden><span>专题　/　城市化观察</span><b>城市人口减少，城市化率还会上升吗？</b><strong id="urbanEntryPlace"></strong></a>
+<section id="mapPlatform" aria-label="设施图层与空间查询"><noscript>设施查询需要 JavaScript。地图数据随离线包提供。</noscript></section>
+<section class="world-intro">
+<div><div class="eyebrow">国家目录　/　最新可得</div><h2>从一个国家开始</h2></div>
+<p id="globalCount"></p>
+<div class="country-row" id="featured"></div>
+</section>
+<section id="mapRanking"></section><section class="portal"><div class="portal-links"><a href="rankings.html">指标与排名 →</a><a href="compare.html">同年国家比较 →</a><a href="guide.html">资料与来源 →</a><a href="japan.html">专题资料 · 日本等深入资料 →</a></div><svg id="jpShape" hidden></svg></section>
+</main>
+<script src="d3.js"></script><script src="common.js"></script><script src="profiles.js"></script><script src="nations.js"></script><script src="aliases.js"></script><script src="strength-index.js"></script><script src="strength-reader.js"></script><script src="catalog.js"></script><script src="strength-ui.js"></script><script src="world.js"></script><script src="earth.js"></script><script src="map-online.js"></script><script src="map-view-links.js"></script><script src="map-layers.js"></script><script src="map-detail.js"></script><script src="map-symbols.js"></script><script src="world-map.js"></script>
+<script src="map-platform-index.js"></script><script src="map-spatial.js"></script><script src="map-filters.js"></script><script src="map-analysis.js"></script><script src="map-labels.js"></script><script src="map-platform-ui.js"></script>
+<script src="map-raster-index.js"></script><script src="map-raster-ui.js"></script>
+</body></html>

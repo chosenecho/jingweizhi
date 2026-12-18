@@ -4,6 +4,7 @@ from functools import partial
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from threading import Thread
 from collections import Counter
+import os
 import csv, sys
 from playwright.sync_api import sync_playwright, expect
 from src.jingweizhi.indicators.build import parse
@@ -23,7 +24,7 @@ def run(root):
  with ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,directory=str(root))) as server:
   Thread(target=server.serve_forever,daemon=True).start()
   with sync_playwright() as pw:
-   browser=pw.chromium.launch()
+   browser=pw.chromium.launch(executable_path=os.getenv('MAP_BROWSER_EXECUTABLE') or None)
    for offline,base in [(True,root.as_uri()+'/'),(False,f'http://127.0.0.1:{server.server_port}/')]:
     context=browser.new_context(offline=offline,accept_downloads=True);page=context.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
     for id in ['JPN','USA','DEU','CAN','ALA']:

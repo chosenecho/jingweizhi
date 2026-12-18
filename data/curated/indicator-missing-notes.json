@@ -1,0 +1,19 @@
+{
+  "source": "WDI",
+  "release": "2026-11-16",
+  "file": "validation-wdi.zip",
+  "member": "WDIfootnote.csv",
+  "sha": "abbe23673c4e33387e8a7bd02fe31ca26fff841377fa5ce855c18094b1ec52af",
+  "url": "https://databank.worldbank.org/data/download/WDI_CSV.zip",
+  "terms": "CC BY-4.0",
+  "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+  "entries": [
+    {
+      "id": "SYC",
+      "key": "SP.URB.GROW",
+      "year": 2022,
+      "note": "Growth rate may not be shown because the population estimate was rebased on the census and there is a sizable break in series.",
+      "reading": "原表提示，按普查结果重新确定人口估计基准后，序列出现明显断点，可能因此未公布增长率。请勿用相邻年份人数反推增长率。"
+    }
+  ]
+}

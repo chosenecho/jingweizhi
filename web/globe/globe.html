@@ -10,7 +10,7 @@
 <div class="flex"><button id="physical" aria-pressed="true" class="inverted">地形</button><button id="thematic" aria-pressed="false" class="inverted">统计着色</button><button id="chooseMetric" class="inverted">切换指标</button></div></div>
 <div class="globe-space" id="space">
 <canvas id="earth" tabindex="0" role="img" aria-label="可旋转的地球。方向键旋转，加减键缩放，Home 键复位。"></canvas>
-<div id="earthTag"></div><div id="loading" role="status">正在读取离线地形…</div>
+<canvas id="facilityPoints" aria-hidden="true"></canvas><div id="earthTag"></div><button id="facilityMarker" type="button" hidden aria-label="选中设施"></button><div id="loading" role="status">正在读取离线地形…</div>
 <div class="map-buttons">
 <button aria-label="放大" id="plus">＋</button><button aria-label="缩小" id="minus">−</button>
 <button aria-label="回到初始视角" id="reset" title="初始视角">⟲</button></div>
@@ -28,4 +28,4 @@
 <aside id="selection"><div id="globeSearch"></div><div id="selectionBody" aria-live="polite"></div></aside></section>
 <div class="map-attrib"><span>地形 NOAA NCEI ETOPO 2022　·　陆地范围 Natural Earth　·　仅地形模式使用海拔颜色</span><a href="guide.html#gis">下载高程 GeoTIFF →</a></div>
 </main>
-<script src="d3.js"></script><script src="common.js"></script><script src="profiles.js"></script><script src="nations.js"></script><script src="aliases.js"></script><script src="catalog.js"></script><script src="world.js"></script><script src="earth.js"></script><script src="three.js"></script><script src="globe-ui.js"></script></body></html>
+<script src="d3.js"></script><script src="common.js"></script><script src="map-view-links.js"></script><script src="map-platform-index.js"></script><script src="map-layers.js"></script><script src="map-spatial.js"></script><script src="map-filters.js"></script><script src="profiles.js"></script><script src="nations.js"></script><script src="aliases.js"></script><script src="strength-index.js"></script><script src="strength-reader.js"></script><script src="catalog.js"></script><script src="strength-ui.js"></script><script src="world.js"></script><script src="earth.js"></script><script src="three.js"></script><script src="globe-ui.js"></script></body></html>

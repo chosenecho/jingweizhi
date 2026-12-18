@@ -6,18 +6,103 @@ from pathlib import Path
 from unittest.mock import patch
 from src.jingweizhi.common.paths import ROOT
 from src.jingweizhi.indicators.config import load_config, unique_pairs
-from src.jingweizhi.pipeline.integrate import validate_inputs
+from src.jingweizhi.indicators.build import apply_missing_notes
+from src.jingweizhi.indicators.client import client_bytes
+from src.jingweizhi.pipeline.integrate import validate_inputs, CURRENT_INPUTS
+
+
+class BrowserIndexTests(unittest.TestCase):
+    def test_projection_keeps_eligibility_ties_zero_and_notes(self):
+        cells = [['AAA', 2022, 0, '原注'], ['BBB', 2024, 0, '原注'], ['CCC', 2021, -3, '']]
+        points = {c: dict(year=y, value=v, flag=note) for c, y, v, note in cells}
+        ranks = [dict(id=c, rank=rank, **points[c]) for c, rank in zip(points, (1, 1, 3))]
+        metric = dict(latest=points, rankings={'latest': ranks, '2025': []},
+                      excluded={'CCC': {'2024': '预测'}}, reading='说明')
+        data = dict(metrics={'test': metric}, extra=[dict(id='test', values=cells)])
+        before = json.dumps(data)
+        payload = client_bytes(data)
+        self.assertEqual(json.dumps(data), before)
+        self.assertEqual(client_bytes(data), payload)
+        result = json.loads(payload.decode().removeprefix('const STRENGTH_INDEX=').removesuffix(';'))
+        self.assertEqual(result['version'], 1)
+        self.assertEqual(result['notes'], ['原注', ''])
+        view = result['data']
+        self.assertEqual(view['extra'][0]['values'],
+                         [['AAA', 2022, 0, 0], ['BBB', 2024, 0, 0], ['CCC', 2021, -3, 1]])
+        ref = view['metrics']['test']
+        self.assertEqual(ref['latest'], {'AAA': 2022, 'BBB': 2024, 'CCC': 2021})
+        self.assertEqual(ref['rankings'], {'latest': [['AAA', 1], ['BBB', 1], ['CCC', 3]], '2025': []})
+        self.assertEqual(ref['excluded'], metric['excluded'])
+        self.assertEqual(ref['reading'], '说明')
+
+
+class MissingNoteTests(unittest.TestCase):
+    def setUp(self):
+        self.data = json.loads((ROOT / 'data/curated/indicator-missing-notes.json').read_bytes())
+        self.key = 'SP.URB.GROW'
+        self.world = {'ent': {'SYC': []}, 'metrics': {self.key: dict(self.data)}, 'obs': {}}
+        self.catalog = {self.key: {}}
+
+    def apply(self):
+        apply_missing_notes(self.world, self.catalog, self.data)
+
+    def test_missing_note_is_not_an_observation(self):
+        self.apply()
+        cell = self.catalog[self.key]['missingNotes']['SYC']['2022']
+        self.assertIn('break in series', cell['note'])
+        self.assertIn('普查', cell['reading'])
+        self.assertEqual(self.world['obs'], {})
+        with self.assertRaisesRegex(ValueError, 'duplicate'):
+            self.apply()
+
+    def test_zero_is_not_missing(self):
+        self.world['obs']['SYC'] = {self.key: {'2022': 0}}
+        with self.assertRaisesRegex(ValueError, 'expected a missing'):
+            self.apply()
+
+    def test_mismatched_source_rejected(self):
+        for key in ('file', 'release', 'sha', 'url', 'terms', 'terms_url'):
+            with self.subTest(key=key), patch.dict(self.data, {key: 'other'}):
+                with self.assertRaisesRegex(ValueError, 'source mismatch'):
+                    self.apply()
+
+    def test_invalid_note_rejected(self):
+        for key, value in [('id', 'XXX'), ('year', 2026), ('year', True),
+                           ('key', 'unknown'), ('note', None), ('reading', ' ')]:
+            with self.subTest(key=key), patch.dict(self.data['entries'][0], {key: value}):
+                with self.assertRaisesRegex(ValueError, 'invalid missing-note'):
+                    self.apply()
 
 
 class ConfigTests(unittest.TestCase):
     def test_formal_inputs_are_locked(self):
-        manifest = validate_inputs(ROOT/'config/releases/organized-inputs.json')
+        manifest = validate_inputs(CURRENT_INPUTS)
         self.assertGreaterEqual(len(manifest['files']), 13)
 
     def test_classifications_cover_release(self):
         domains, indicators = load_config()
         self.assertEqual(len(domains), 8)
-        self.assertEqual(len(indicators), 197)
+        self.assertEqual(len(indicators), 206)
+        self.assertEqual(indicators['UIS.EXPGDP.TOT']['domain'], 'science')
+        expected = {
+            'population': ['SP.URB.TOTL', 'SP.URB.GROW', 'SP.DYN.CBRT.IN', 'SP.DYN.CDRT.IN', 'SM.POP.TOTL.ZS'],
+            'infrastructure': ['EG.ELC.ACCS.UR.ZS', 'EG.ELC.ACCS.RU.ZS'],
+            'energy': ['AG.LND.FRST.ZS'],
+        }
+        candidates = json.loads((ROOT/'config/indicator-candidates.json').read_bytes())
+        for domain, keys in expected.items():
+            for key in keys:
+                self.assertEqual(indicators[key]['domain'], domain)
+                self.assertTrue(indicators[key]['reading'].strip())
+                self.assertEqual([domains[n]['id'] for n, k, _ in candidates if k == key], [domain])
+
+    def test_rejects_invalid_reading_notes(self):
+        domains, indicators = load_config()
+        for malformed in (None, [], '   '):
+            indicators['SP.URB.GROW']['reading'] = malformed
+            with patch('src.jingweizhi.indicators.config.json.loads', side_effect=[domains, indicators]):
+                with self.assertRaisesRegex(ValueError, 'SP.URB.GROW: reading'):
+                    load_config()
 
     def test_unknown_domain_fails(self):
         domains, indicators = load_config()
@@ -36,7 +121,7 @@ class ConfigTests(unittest.TestCase):
     def test_bad_hash_fails(self):
         with tempfile.TemporaryDirectory() as td:
             manifest = Path(td)/'inputs.json'
-            data=json.loads((ROOT/'config/releases/organized-inputs.json').read_bytes());data['files']['config/domains.json']='0'*64
+            data=json.loads(CURRENT_INPUTS.read_bytes());data['files']['config/domains.json']='0'*64
             manifest.write_text(json.dumps(data),'utf8')
             with self.assertRaisesRegex(ValueError, 'hash mismatch'):
                 validate_inputs(manifest)
@@ -68,7 +153,7 @@ class ConfigTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             output = Path(td)/'manifest.json'
             lock_inputs(output)
-            expected = json.loads((ROOT/'config/releases/organized-inputs.json').read_bytes())
+            expected = json.loads(CURRENT_INPUTS.read_bytes())
             self.assertEqual(json.loads(output.read_bytes())['files'],expected['files'])
             with self.assertRaises(FileExistsError):
                 lock_inputs(output)

@@ -1,0 +1,35 @@
+#jointPanel{min-width:0;overflow-wrap:anywhere}
+#jointMetric{flex:1 1 18rem;min-width:0;max-width:100%}
+#jointExamples,#jointChosen:not(:empty){margin-top:.8rem}
+#jointPanel .controls button{white-space:normal;overflow-wrap:anywhere;text-align:left;max-width:100%}
+#jointSummary{line-height:1.7}
+#jointYears{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(8rem,100%),1fr));gap:.5rem;margin:1rem 0}
+#jointYears button{display:grid;position:relative;gap:.15rem;text-align:left;background:#f6f9f7;color:#254645;border:1px solid #a2b6b2;border-radius:.35rem;padding:.6rem .7rem .9rem;overflow:hidden;font-variant-numeric:tabular-nums}
+#jointYears button:hover,#jointYears button[aria-pressed=true]{border-color:#126b65;box-shadow:inset 0 0 0 1px #126b65;background:#e3f3ec}
+#jointYears b{font-size:1.05rem}
+#jointYears span{font-size:.86rem;line-height:1.5}
+#jointYears i{height:5px;position:absolute;bottom:0;left:0;background:#126b65}
+#jointYears small{grid-column:1/-1;color:#385857;line-height:1.65}
+#jointPanel [hidden]{display:none}
+#jointResult{overflow:auto;max-width:100%;isolation:isolate}
+#jointResult table{width:100%;border-collapse:separate;border-spacing:0}
+#jointResult caption{text-align:left;font-weight:600;padding:.6rem}
+#jointResult :is(td,th){white-space:normal;vertical-align:top;line-height:1.5;text-align:left}
+#jointResult :is(td,th):not(:first-child,:last-child){min-width:12rem}
+#jointResult th:first-child{position:sticky;left:0;z-index:1;min-width:6rem;background:#edf4f2;color:#173a42;box-shadow:1px 0 #c6d6d5}
+#jointResult :is(td,th):last-child{min-width:5rem}
+#jointResult small{display:block;margin-top:.35rem;font-size:.83rem;font-weight:400;line-height:1.5}
+#jointResult button{min-height:2rem;white-space:nowrap;max-width:none;text-align:left;font-variant-numeric:tabular-nums}
+#jointResult .jointFootnote{max-width:22rem;white-space:normal;overflow-wrap:anywhere}
+#jointResult .jointFootnote summary{cursor:pointer;color:#795017;font-size:.87rem;font-weight:600;padding:.35rem 0}
+#jointPanel :focus-visible{outline:3px solid #bd6013;outline-offset:2px}
+@media(max-width:640px){
+ #jointResult caption::after{content:" · 左右滑动查看各指标";font-weight:400;font-size:.85rem}
+ #jointPanel .controls{flex-wrap:wrap}
+ #jointExamples button,#jointMetric{flex:1 1 100%}
+ #jointResult .jointFootnote summary,#jointPanel .controls button,#jointResult button{min-height:44px}
+ #jointResult .jointFootnote summary{line-height:2rem}
+ #jointResult :is(td,th){padding:.55rem}
+ #jointResult th:first-child{min-width:5rem;max-width:6rem}
+ #jointResult :is(td,th):not(:first-child,:last-child){min-width:10rem}
+}

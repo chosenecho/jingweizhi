@@ -1,13 +1,406 @@
 """Browser acceptance for the eight-domain browsing workflow, offline and HTTP."""
 from pathlib import Path
+import csv
+import json
+from urllib.parse import parse_qs, urlencode, urlsplit
+import os
 import argparse,threading
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from functools import partial
 from playwright.sync_api import expect, sync_playwright
 from src.jingweizhi.indicators.build import parse
 
+def download_rows(page, selector):
+    with page.expect_download() as download:
+        page.click(selector)
+    with download.value.path().open(encoding='utf-8-sig', newline='') as stream:
+        return list(csv.DictReader(stream))
+
+
+def check_research_path(page, base, world):
+    query = urlencode(dict(country='CAN', layers='双边货物贸易'))
+    page.goto(base + 'world.html?' + query)
+    page.locator('#facilityResults button').filter(has_text='各方出口至').click()
+    details = page.locator('#facilityDetails')
+    expect(details).to_contain_text('topic:exports:CAN')
+    details.locator('[data-view="profile"]').click()
+    expect(page.locator('#countryName')).to_have_text('加拿大')
+    expect(page.locator('[data-map-object="topic:exports:CAN"]')).to_be_visible(timeout=30000)
+    page.locator('#profileNav a[href*="compare.html"]').click()
+
+    metric, year = 'NY.GDP.MKTP.CD', '2021'
+    meta = world['metrics'][metric]
+    page.select_option('#compareMetric', metric)
+    page.select_option('#year', year)
+    expect(page.locator('#barNote')).to_contain_text('所选有效样本 2 / 2')
+    page.click('#strengthCompareResult button[data-id="CAN"]')
+    dialog = page.locator('dialog')
+    expect(dialog).to_contain_text(metric)
+    expect(dialog).to_contain_text(meta['unit'])
+    expect(dialog).to_contain_text(meta['source'])
+    dialog.locator('summary').click()
+    expect(dialog.locator('code')).to_have_text(meta['sha'])
+    assert meta['url'] in dialog.locator('a').evaluate_all('links => links.map(a => a.href)')
+    page.keyboard.press('Escape')
+    rows = download_rows(page, '#exportCompare')
+    assert [r['代码'] for r in rows] == ['CAN', 'USA']
+    for r in rows:
+        assert (r['指标代码'], r['年份'], r['单位'], r['来源']) == (metric, year, meta['unit'], meta['url'])
+        assert float(r['数值']) == world['obs'][r['代码']][metric][year]
+    url = page.input_value('#compareUrl')
+    assert url == page.locator('#compareLink').evaluate('link => link.href')
+    params = parse_qs(urlsplit(url).query)
+    assert (params['ids'], params['m'], params['y']) == (['CAN,USA'], [metric], [year])
+    # Keep the host clipboard untouched while testing the permission fallback.
+    page.evaluate("Object.defineProperty(navigator, 'clipboard', {value: undefined})")
+    page.click('#copyCompare')
+    expect(page.locator('#copyStatus')).to_contain_text('手动复制')
+    assert page.locator('#compareUrl').evaluate(
+        'e => e === document.activeElement && e.selectionStart === 0 && e.selectionEnd === e.value.length')
+    # Switch domains without silently changing years or reusing the GDP unit.
+    network = 'IT.NET.USER.ZS'
+    page.select_option('#compareMetric', network)
+    network_rows = download_rows(page, '#exportCompare')
+    assert [r['代码'] for r in network_rows] == ['CAN', 'USA']
+    for r in network_rows:
+        assert (r['指标代码'], r['年份'], r['单位']) == (network, year, '%')
+        assert float(r['数值']) == world['obs'][r['代码']][network][year]
+    # A new tab has no previous comparison state to fall back on.
+    reopened = page.context.new_page()
+    try:
+        reopened.goto(url)
+        expect(reopened.locator('#compareMetric')).to_have_value(metric)
+        expect(reopened.locator('#year')).to_have_value(year)
+        assert download_rows(reopened, '#exportCompare') == rows
+    finally:
+        reopened.close()
+
+
+def check_point_eligibility(page, base, world):
+    for key, entity, year, sample, eligible in [
+        ('SP.DYN.TFRT.IN', 'PLW', '2024', 214, True),
+        ('IT.NET.USER.ZS', 'SOM', '2022', 179, True),
+        ('EG.ELC.ACCS.ZS', 'IND', '2024', 211, False),
+    ]:
+        page.goto(base + f'compare.html?ids={entity},USA&m={key}&y={year}')
+        expect(page.locator('#barNote')).to_contain_text(f'{sample} / {len(world["ent"])}')
+        note = world['flags'][entity][key][year]
+        expect(page.locator('#strengthCompareResult tbody tr').first).to_contain_text(note)
+        row, other = download_rows(page, '#exportCompare')
+        assert row['代码'] == entity and other['代码'] == 'USA'
+        assert row['状态与脚注'] == note and int(row['所选有效样本']) == 1 + eligible
+        assert int(row['全体有效样本']) == sample
+        if eligible:
+            assert float(row['数值']) == world['obs'][entity][key][year] and not row['排除原因']
+        else:
+            assert row['状态'] == '按口径排除' and row['排除原因'] and not row['数值']
+        page.locator('#mainNav a[href^="rankings.html"]').click()
+        expect(page.locator('#strengthYear')).to_have_value(year)
+        expect(page.locator('#rankTable button[data-id="' + entity + '"]')).to_have_count(int(eligible))
+        ranking = download_rows(page, '#rankExport')
+        entry, = [r for r in ranking if r['代码'] == entity]
+        assert bool(entry['排名']) == eligible
+        for field in ['数值', '状态与脚注', '排除原因', '单位', '指标代码']:
+            assert row[field] == entry[field], field
+        count = sum(bool(r['排名']) for r in ranking)
+        assert count == int(entry['有效国家样本']) == page.locator('#rankTable tbody tr').count()
+        expect(page.locator('#rankSummary')).to_contain_text(f"{count} / {entry['排名国家总数']}")
+    page.goto(base + 'compare.html?ids=MLT,AIA&m=AG.PRD.CREL.MT&y=2021')
+    zero, missing = download_rows(page, '#exportCompare')
+    assert zero['数值'] == '0' and zero['所选有效样本'] == '1'
+    assert not missing['数值'] and missing['状态'] == '缺测'
+    page.goto(base + 'compare.html?ids=MLT,AIA&m=AG.PRD.CREL.MT&y=1900')
+    unavailable = download_rows(page, '#exportCompare')
+    assert len(unavailable) == 2 and all(not r['数值'] and r['状态'] == '该年无值' for r in unavailable)
+
+
+def check_joint_comparison(page, base):
+    gdp, internet = 'NY.GDP.MKTP.CD', 'IT.NET.USER.ZS'
+    wdi, uis = 'GB.XPD.RSDV.GD.ZS', 'UIS.EXPGDP.TOT'
+    start = base + f'compare.html?ids=CAN,USA&m={gdp}&y=2024'
+    page.goto(start)
+    for metric in (internet, wdi):
+        page.select_option('#jointMetric', metric)
+        page.click('#jointAdd')
+    summary = page.locator('#jointSummary')
+    expect(summary).to_contain_text('所选共同样本 1 / 2')
+    expect(summary).to_contain_text('国家总体共同样本 27 / 194')
+    initial = download_rows(page, '#jointExport')
+    assert len(initial) == 6 and initial[-1]['指标代码'] == wdi
+    assert initial[-1]['共同样本'] == '否' and not initial[-1]['数值']
+    page.click('#jointRecent')
+    expect(page.locator('#year')).to_have_value('2023')
+    expect(summary).to_contain_text('77 / 194')
+    page.select_option('#year', '2024')
+    page.click('#jointUisExample')
+    expect(summary).to_contain_text('所选共同样本 2 / 2')
+    expect(summary).to_contain_text('国家总体共同样本 68 / 194')
+    rows = download_rows(page, '#jointExport')
+    assert [(r['代码'], r['指标代码']) for r in rows] == [
+        (iso, key) for iso in ['CAN', 'USA'] for key in [gdp, internet, uis]]
+    assert all(r['共同样本'] == '是' and r['年份'] == '2024' for r in rows)
+    assert rows[-1]['数值'] == '3.44486' and 'Methodology' in rows[-1]['状态与脚注']
+    assert 'UNESCO Institute for Statistics' in rows[-1]['来源机构']
+    assert rows[-1]['许可'] == 'CC BY-SA 4.0'
+    cell = page.locator(f'#jointResult [data-id="USA"][data-key="{uis}"]')
+    cell.locator('..').locator('summary').click()
+    expect(cell.locator('..')).to_contain_text('Methodology')
+    cell.click()
+    expect(page.locator('dialog')).to_contain_text(uis)
+    expect(page.locator('dialog a', has_text='UIS 使用条款')).to_have_attribute(
+        'href', 'https://databrowser.uis.unesco.org/terms-and-conditions')
+    expect(page.locator('dialog code')).to_have_text(rows[-1]['来源SHA256'])
+    page.keyboard.press('Escape')
+    url = page.input_value('#compareUrl')
+    assert parse_qs(urlsplit(url).query)['joint'] == [internet + ',' + uis]
+    page.click('#jointExample')
+    assert download_rows(page, '#jointExport') == initial
+    page.goto(url)
+    page.reload()
+    assert download_rows(page, '#jointExport') == rows
+    page.set_viewport_size({'width': 360, 'height': 800})
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+    assert page.locator('#jointResult button').evaluate_all(
+        "buttons => buttons.every(b => getComputedStyle(b).whiteSpace === 'nowrap' && b.scrollWidth <= b.clientWidth + 1)")
+    page.set_viewport_size({'width': 1280, 'height': 900})
+    page.locator('#jointChosen button').first.click()
+    assert len(download_rows(page, '#jointExport')) == 4
+    page.select_option('#year', '')
+    expect(page.locator('#jointExport')).to_be_disabled()
+    page.click('#reset')
+    expect(page.locator('#jointChosen button')).to_have_count(0)
+    for bad in ('constructor', gdp, f'{internet},{internet}'):
+        page.goto(start + '&joint=' + bad)
+        expect(page.locator('#jointExport')).to_be_disabled()
+        expect(page.locator('#jointResult tbody tr')).to_have_count(0)
+        assert parse_qs(urlsplit(page.input_value('#compareUrl')).query)['joint'] == [bad]
+
+
+def check_studies(page, base):
+    def backup():
+        with page.expect_download() as download:
+            page.click('#studyExport')
+        return json.loads(download.value.path().read_bytes())
+
+    def restore(data):
+        page.locator('#studyImport').set_input_files({
+            'name': 'research.json', 'mimeType': 'application/json',
+            'buffer': json.dumps(data, ensure_ascii=False).encode(),
+        })
+        page.wait_for_function("!document.querySelector('#studyImport').disabled")
+
+    gdp, net, uis = 'NY.GDP.MKTP.CD', 'IT.NET.USER.ZS', 'UIS.EXPGDP.TOT'
+    url = base + f'compare.html?ids=USA,CAN&m={gdp}&joint={net},{uis}&y=2024'
+    page.goto(url)
+    studies = page.locator('#studyList [data-study-id]')
+    expect(studies).to_have_count(0)
+    years = page.locator('#jointYears')
+    expect(years.locator('button')).to_have_count(5)
+    expect(years.locator('[data-year="2024"]')).to_contain_text('68 / 194')
+    expect(years.locator('small')).to_contain_text('2021')
+    years.locator('[data-year="2023"]').click()
+    expect(page.locator('#year')).to_have_value('2023')
+    expect(page.locator('#jointSummary')).to_contain_text('83 / 194')
+    page.fill('#studyName', '研发与互联网')
+    note = '核对原始脚注\n<mark>待复查</mark>'
+    page.fill('#studyNotes', note)
+    page.click('#studySave')
+    expect(studies).to_have_count(1)
+    page.reload()
+    expect(studies).to_have_count(1)
+    expect(studies.locator('mark')).to_have_count(0)
+    page.click('#reset')
+    expect(years).to_be_hidden()
+    studies.locator('[data-action="edit"]').click()
+    expect(page.locator('#studyNotes')).to_have_value(note)
+    expect(page.locator('#year')).to_have_value('2023')
+    years.locator('[data-year="2024"]').click()
+    page.fill('#studyName', '2024 年研发与互联网')
+    page.click('#studyUpdate')
+    expect(studies).to_have_count(1)
+    original = backup()
+    item, = original['studies']
+    assert original['version'] == 1 and item['ids'] == ['USA', 'CAN']
+    assert item['metrics'] == [gdp, net, uis] and item['year'] == '2024'
+    assert item['notes'] == note and item['name'] == '2024 年研发与互联网'
+    assert [s['key'] for s in item['sources']] == item['metrics']
+    assert all(len(s['sha']) == 64 and s['release'] for s in item['sources'])
+    assert 'file:' not in json.dumps(original) and '127.0.0.1' not in json.dumps(original)
+    studies.locator('[data-action="copy"]').click()
+    expect(studies).to_have_count(2)
+    page.once('dialog', lambda dialog: dialog.dismiss())
+    studies.last.locator('[data-action="delete"]').click()
+    expect(studies).to_have_count(2)
+    page.once('dialog', lambda dialog: dialog.accept())
+    studies.last.locator('[data-action="delete"]').click()
+    expect(studies).to_have_count(1)
+    restore({'version': 1, 'studies': [dict(item, name='不应覆盖')]})
+    assert backup() == original
+    restore({'version': 1, 'studies': [dict(item, id='another'), dict(item, id='bad', ids=['XXX'])]})
+    expect(page.locator('#studyStatus')).to_contain_text('失败')
+    assert backup() == original
+    page.once('dialog', lambda dialog: dialog.accept())
+    studies.locator('[data-action="delete"]').click()
+    expect(studies).to_have_count(0)
+    page.reload()
+    restore(original)
+    expect(studies).to_have_count(1)
+    studies.locator('[data-action="open"]').click()
+    assert backup() == original
+    assert len(download_rows(page, '#jointExport')) == 6
+    changed = dict(item, id='previous', sources=[dict(item['sources'][0], sha='0' * 64), *item['sources'][1:]])
+    restore({'version': 1, 'studies': [changed]})
+    expect(studies).to_have_count(2)
+    studies.last.locator('[data-action="open"]').click()
+    expect(page.locator('#studyWarning')).to_contain_text('0' * 64)
+    page.once('dialog', lambda dialog: dialog.dismiss())
+    page.click('#studyUpdate')
+    assert backup()['studies'][-1] == changed
+    page.set_viewport_size({'width': 360, 'height': 800})
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+    page.set_viewport_size({'width': 1280, 'height': 900})
+    page.goto(base + f'compare.html?ids=USA&m={gdp}&y=')
+    expect(page.locator('#studySave')).to_be_disabled()
+    page.goto(url + '&joint=constructor')
+    expect(page.locator('#studySave')).to_be_disabled()
+
+
+def check_cohort(page, base):
+    gdp, net, rd = 'NY.GDP.MKTP.CD', 'IT.NET.USER.ZS', 'GB.XPD.RSDV.GD.ZS'
+    url = base + f'compare.html?ids=CAN,MEX&m={gdp}&joint={net},{rd}&y=2024'
+    page.goto(url)
+    panel = page.locator('#cohortPanel')
+    expect(panel).to_be_visible()
+    expect(page.locator('#cohortEnable')).to_have_attribute('aria-pressed', 'false')
+    page.select_option('#cohortFocus', rd)
+    link = page.input_value('#compareUrl')
+    assert parse_qs(urlsplit(link).query)['panel'] == ['2021-2024']
+    page.goto(link)
+    expect(page.locator('#cohortFocus')).to_have_value(rd)
+    expect(page.locator('#cohortMembers li')).to_have_count(20)
+    means = page.locator('#cohortTable [data-value]').evaluate_all(
+        'cells=>cells.map(c=>Number(c.dataset.value))')
+    assert len(means) == 8 and means[0] > means[-2] and means[1] < means[-1]
+    assert abs(means[-1] - .463065) < 1e-10
+    data = download_rows(page, '#cohortExport')
+    assert len(data) == 194 * 4
+    assert len({(r['ISO'], r['年份']) for r in data}) == len(data)
+    assert sum(r['全期固定'] == '是' for r in data) == 20 * 4
+    assert sum(r['年份'] == '2024' and r['新增退出'] == '退出' for r in data) == 52
+    page.fill('#studyName', '全期研发样本')
+    page.click('#studySave')
+    page.select_option('#cohortEnd', '2025')
+    expect(page.locator('#cohortMembers li')).to_have_count(0)
+    assert page.locator('#cohortTable [data-value=""]').count() == 6
+    page.click('#reset')
+    expect(panel).to_be_hidden()
+    page.locator('#studyList [data-study-id]').filter(has_text='全期研发样本').locator('[data-action=open]').click()
+    expect(page.locator('#cohortEnd')).to_have_value('2024')
+    assert download_rows(page, '#cohortExport') == data
+    page.set_viewport_size({'width': 360, 'height': 800})
+    page.click('#cohortChanges details[data-year="2024"] summary')
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+    page.set_viewport_size({'width': 1280, 'height': 900})
+    for bad in ('panel=2024-2021', 'panel=2021-2024&focus=unknown', 'panel=2021-2023&panel=2022-2024'):
+        page.goto(url + '&' + bad)
+        assert 'panel' not in parse_qs(urlsplit(page.input_value('#compareUrl')).query)
+
+
+def check_uis_review(page, base):
+    uis, rd = 'UIS.EXPGDP.TOT', 'GB.XPD.RSDV.GD.ZS'
+    url = base + 'compare.html?ids=ARM,CAN&m=NY.GDP.MKTP.CD&y=2024&panel=2021-2024&focus=' + uis
+    url += '&joint=IT.NET.USER.ZS,' + uis
+    shared = url + ',' + rd
+    page.goto(shared)
+    coverage = page.locator('#uisChoices [value=coverage]')
+    coverage.check()
+    expect(page.locator('#uisSummary')).to_contain_text('变化方向相反')
+    expect(page.locator('#uisRemoved > li')).to_have_count(6)
+    link = page.input_value('#compareUrl')
+    assert parse_qs(urlsplit(link).query)['uisDrop'] == ['coverage']
+    page.goto(link)
+    expect(coverage).to_be_checked()
+    data = download_rows(page, '#cohortExport')
+    assert len(data) == 776
+    assert sum(r['全期固定'] == '是' for r in data) == 80
+    assert sum(r['筛选后固定组'] == '是' for r in data) == 56
+    assert {r['ISO'] for r in data if '覆盖不足' in r['全期脚注排除原因']} == {
+        'ARM', 'GEO', 'KGZ', 'SAU', 'SRB', 'UKR'}
+    assert all(r['UIS全期排除条件'] == '覆盖不足' for r in data)
+    page.fill('#studyName', '覆盖不足对照')
+    page.click('#studySave')
+    with page.expect_download() as backup:
+        page.click('#studyExport')
+    saved = json.loads(backup.value.path().read_bytes())
+    assert saved['version'] == 3 and saved['studies'][-1]['uisDrop'] == 'coverage'
+    page.locator('#uisChoices [value=break]').check()
+    page.locator('#uisChoices [value=provisional]').check()
+    expect(page.locator('#uisRemoved > li')).to_have_count(10)
+    page.locator('#studyList [data-study-id]').filter(has_text='覆盖不足对照').locator('[data-action=open]').click()
+    assert download_rows(page, '#cohortExport') == data
+    page.select_option('#cohortEnd', '2025')
+    expect(page.locator('#uisSummary')).to_contain_text('无法比较均值')
+    page.goto(url + '&uisDrop=coverage')
+    expect(page.locator('#uisSummary')).to_contain_text('固定组 58 国，排除 6 国，筛选后保留 52 国')
+    page.set_viewport_size({'width': 360, 'height': 800})
+    page.click('#uisDetails summary')
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+    page.set_viewport_size({'width': 1280, 'height': 900})
+    for bad in ('unknown', 'coverage,coverage', 'coverage&uisDrop=break'):
+        page.goto(shared + '&uisDrop=' + bad)
+        expect(page.locator('#cohortHint')).to_contain_text('未执行筛选')
+        assert 'uisDrop' not in page.input_value('#compareUrl')
+    page.goto(shared.replace(uis + ',' + rd, rd).replace('focus=' + uis, 'focus=' + rd) + '&uisDrop=coverage')
+    expect(page.locator('#uisReview')).to_be_hidden()
+    assert 'uisDrop' not in page.input_value('#compareUrl')
+
+
+def check_compare_intent(page, base):
+    forest = 'AG.LND.FRST.ZS'
+    page.goto(base + 'profile.html?id=USA&view=global&m=' + forest + '&y=2021')
+    page.locator('#profileNav a[href*="compare.html"]').click()
+    expect(page.locator('#compareMetric')).to_have_value(forest)
+    expect(page.locator('#year')).to_have_value('2021')
+    report = download_rows(page, '#exportCompare')
+    assert report[0]['指标代码'] == forest and report[0]['年份'] == '2021'
+    assert report[0]['代码'] == 'USA' and float(report[0]['数值']) > 0
+
+    unsupported = 'ER.LND.PTLD.ZS'
+    page.goto(base + 'profile.html?id=USA&view=global&m=' + unsupported + '&y=2021')
+    page.locator('#profileNav a[href*="compare.html"]').click()
+    for _ in range(2):
+        expect(page.locator('#barNote')).to_contain_text('暂不支持国家比较')
+        assert parse_qs(urlsplit(page.url).query)['m'] == [unsupported]
+        expect(page.locator('#compareMetric')).to_have_value(unsupported)
+        expect(page.locator('#year')).to_have_value('2021')
+        for button in ['#exportCompare', '#definition', '#year']:
+            expect(page.locator(button)).to_be_disabled()
+        expect(page.locator('#strengthCompareResult tbody tr')).to_have_count(0)
+        back = page.locator('#strengthCompareResult a').get_attribute('href')
+        assert parse_qs(urlsplit(back).query) == dict(id=['USA'], view=['global'], m=[unsupported], y=['2021'])
+        if _ == 0:
+            page.reload()
+    page.select_option('#compareMetric', 'SP.POP.TOTL')
+    expect(page.locator('#year')).to_be_enabled()
+    expect(page.locator('#definition')).to_be_enabled()
+    expect(page.locator('#exportCompare')).to_be_enabled()
+    assert parse_qs(urlsplit(page.url).query)['m'] == ['SP.POP.TOTL']
+    with page.expect_download() as download:
+        page.click('#exportCompare')
+    with download.value.path().open(encoding='utf-8-sig', newline='') as stream:
+        rows = list(csv.reader(stream))[1:]
+    assert [r[0] for r in rows] == ['USA', 'JPN']
+    assert all(r[2] and r[3:5] == ['人', '2021'] for r in rows)
+    page.goto(base + 'compare.html?ids=USA,JPN&m=constructor')
+    expect(page.locator('#barNote')).to_contain_text('未识别指标')
+    expect(page.locator('#exportCompare')).to_be_disabled()
+    page.click('#reset')
+    expect(page.locator('#compareMetric')).to_have_value('SP.POP.TOTL')
+    expect(page.locator('#exportCompare')).to_be_enabled()
+
 def run(root):
  root=Path(root).resolve();errors=[];checks=[]
+ world=parse(root/'nations.js')
  scenes=parse(root/'remote-sensing-data.js')['records']
  data=parse(root/'directory-data.js');org_count=sum(r['category']=='国际组织' for r in data['records'])+sum(r[0]=='国际组织' for r in data['supplement'])
  class Handler(SimpleHTTPRequestHandler):
@@ -16,7 +409,7 @@ def run(root):
  t=threading.Thread(target=server.serve_forever,daemon=True);t.start()
  try:
   with sync_playwright() as pw:
-   browser=pw.chromium.launch(args=['--enable-unsafe-swiftshader'])
+   browser=pw.chromium.launch(executable_path=os.getenv('MAP_BROWSER_EXECUTABLE') or None, args=['--enable-unsafe-swiftshader'])
    for mode,base in [('offline',root.as_uri()+'/'),('http','http://127.0.0.1:'+str(server.server_port)+'/')]:
     context=browser.new_context(offline=mode=='offline');page=context.new_page();page.on('pageerror',lambda e:errors.append(str(e)))
     for id in ['JPN','USA','DEU','SOM','ABW']:
@@ -64,7 +457,21 @@ def run(root):
     page.goto(base+'compare.html?ids=JPN,USA& m=SP.POP.TOTL'.replace('& ','&'));page.wait_for_selector('#strengthCompareResult tbody tr');assert page.locator('#year').input_value()
     page.goto(base+'compare.html?ids=USA,ABW&m=ESTAT.COFOG2');page.wait_for_selector('#strengthCompareResult tbody tr');assert page.locator('#year').input_value()=='';assert '没有共同' in page.locator('#barNote').inner_text()
     checks.append(mode+' compare common/missing')
-    page.goto(base+'index.html');page.wait_for_selector('#mapRanking li');assert page.locator('#mapYear').inner_text()=='最新可得'
+    check_compare_intent(page, base)
+    checks.append(mode+' unsupported comparison, reload, explicit choice, CSV and reset')
+    check_research_path(page, base, world)
+    checks.append(mode+' map selection, profile, same-year GDP, source, CSV and fresh tab')
+    check_point_eligibility(page, base, world)
+    checks.append(mode+' eligibility, denominators, flags, rankings, zero and missing data')
+    check_joint_comparison(page, base)
+    checks.append(mode+' joint comparison, independent research sources, common samples and CSV replay')
+    check_studies(page, base)
+    checks.append(mode+' annual samples, study persistence, revision warnings and backup restore')
+    check_cohort(page, base)
+    checks.append(mode+' fixed cohort membership, means, CSV, mobile and query restore')
+    check_uis_review(page, base)
+    checks.append(mode+' UIS fixed cohort footnotes, window, CSV, notebook and invalid filters')
+    page.goto(base+'world.html');page.wait_for_selector('#mapRanking li');assert page.locator('#mapYear').inner_text()=='最新可得'
     page.locator('#yearBar button[data-year="2023"]').click();assert page.locator('#mapYear').inner_text()=='2023'
     page.locator('#chooseMetric').click();page.locator('#strengthQuery').fill('国防');page.locator('[data-metric="ESTAT.COFOG2"]').click();assert '国防' in page.locator('#metricName').inner_text()
     checks.append(mode+' map latest/year/metric')

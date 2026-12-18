@@ -1,4 +1,5 @@
 """Exercise real file URLs while offline and a static site mounted under a subpath."""
+import os
 import sys,json,threading,argparse,re
 from contextlib import contextmanager
 from pathlib import Path
@@ -153,7 +154,7 @@ def main():
  parser.add_argument('--mode',choices=['file','http','both'],default='both')
  a=parser.parse_args();root=a.root.resolve()
  with sync_playwright() as pw:
-  b=pw.chromium.launch(args=['--enable-unsafe-swiftshader'])
+  b=pw.chromium.launch(executable_path=os.getenv('MAP_BROWSER_EXECUTABLE') or None, args=['--enable-unsafe-swiftshader'])
   if a.mode in ('file','both'):run(root,b,root.as_uri()+'/',True)
   if a.mode in ('http','both'):
    with host(root) as url:run(root,b,url,False)

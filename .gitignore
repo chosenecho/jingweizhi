@@ -42,4 +42,16 @@
 /checks/
 /notes/
 /tools/
+/scratch/
 node_modules/
+
+# Large local collection evidence and working notes. Keep the derived,
+# reviewed inputs under data/curated and the reproducible audit reports.
+/research/domain-collect/
+/research/round5/
+/research/round6/
+/research/round7/
+/research/expansion/
+/research/military-raw/
+/research/remote_sensing/*.png
+/SMART-PROMPT.md

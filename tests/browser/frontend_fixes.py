@@ -1,4 +1,5 @@
 """Regression checks for docs/FRONTEND_FIX_PLAN.md. Run against an assembled atlas."""
+import os
 import argparse
 import csv
 from functools import partial
@@ -259,7 +260,8 @@ def run(root, engine='chromium'):
         thread = Thread(target=server.serve_forever, daemon=True)
         thread.start()
         try:
-            with sync_playwright() as pw, getattr(pw, engine).launch() as browser:
+            executable = os.getenv('MAP_BROWSER_EXECUTABLE') if engine == 'chromium' else None
+            with sync_playwright() as pw, getattr(pw, engine).launch(executable_path=executable or None) as browser:
                 for offline, base in [(True, root.as_uri() + '/'), (False, f'http://127.0.0.1:{server.server_port}/')]:
                     with browser.new_context(offline=offline, accept_downloads=True) as context:
                         context.set_default_timeout(5000)

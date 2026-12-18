@@ -1,6 +1,7 @@
 """Browser checks of the real built site. No online requests are allowed for file://."""
 from playwright.sync_api import sync_playwright
 from pathlib import Path
+import os
 import sys,tempfile
 def exercise(page,url):
  p=page;p.set_default_timeout(12000)
@@ -135,7 +136,7 @@ def exercise(page,url):
 if __name__=='__main__':
  path=Path(sys.argv[1] if len(sys.argv)>1 else 'atlas')
  with sync_playwright() as pw:
-  browser=pw.chromium.launch()
+  browser=pw.chromium.launch(executable_path=os.getenv('MAP_BROWSER_EXECUTABLE') or None)
   ctx=browser.new_context(offline=True,viewport={'width':1340,'height':868})
   p=ctx.new_page();errors=[]
   p.on("pageerror",lambda e:errors.append(str(e)))

@@ -4,6 +4,8 @@ const globe={id:currentCode,key:currentMetric,year:currentYear,paint:false,scale
 let canvas=$("earth"),space=$("space"),lon=130,lat=28,zoomLevel=1,dem,shapeLayer,shapeContext,baseImage,overlayImage;
 let renderer,scene3d,camera,planet,material,shapeTexture,background,geometry,context2d,hasGL=false;
 let w=1,h=1,screenR=1,requestPending=false,playing=false,spinTime=0,initial=true,dragged=false;
+let selectedFacility=null, globeFacilities=[];
+const validFacilityCoordinates=c=>Array.isArray(c)&&c.length===2&&c.every(Number.isFinite)&&Math.abs(c[0])<=180&&Math.abs(c[1])<=90;
 const rad=Math.PI/180,meters=6371008.8;
 const start=centers[globe.id]||[130,28];
 const fixed=(a,min,max)=>Math.max(min,Math.min(max,a));
@@ -40,7 +42,7 @@ function paint(){
  for(const f of earthFeatures){
   const id=f.properties.id;
   ctx.beginPath();path(f);
-  if(globe.paint){ctx.fillStyle=globe.scale.scale(obs[id]?.[globe.key]?.[globe.year]);ctx.fill()}
+  if(globe.paint){ctx.fillStyle=globe.scale.scale(mappedPoint(id,globe.key,globe.year)?.value);ctx.fill()}
   ctx.lineWidth=.9;ctx.strokeStyle=globe.paint?"#113740":"#d1edd695";ctx.stroke()
  }
  if($("gridShow").checked){
@@ -105,6 +107,7 @@ function fallback(){
 function size(){
  const rect=space.getBoundingClientRect();
  w=Math.max(1,Math.round(rect.width));h=Math.max(1,Math.round(rect.height));
+ $("facilityPoints").width=w;$("facilityPoints").height=h;
  if(hasGL){renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.setSize(w,h,false)}
  else{canvas.width=w;canvas.height=h}
  queueRender()
@@ -143,6 +146,14 @@ function eachFrame(){
   context2d.putImageData(img,0,0)
  }
  $("centerPoint").textContent=`中心　${Math.abs(lat).toFixed(1)}°${lat>=0?"N":"S"}　${Math.abs(lon).toFixed(1)}°${lon>=0?"E":"W"}`;
+ let visibleFacilities=0;const points=$("facilityPoints").getContext("2d");points.clearRect(0,0,w,h);
+ for(const object of globeFacilities){if(!validFacilityCoordinates(object.coordinates))continue;const fp=projectVector(...object.coordinates),dot=a=>a[0]*fp[0]+a[1]*fp[1]+a[2]*fp[2];if(dot(c)<=.02)continue;const x=w/2+screenR*dot(e),y=h/2-screenR*dot(n);if(x<0||x>w||y<0||y>h)continue;visibleFacilities++;points.beginPath();points.arc(x,y,3,0,2*Math.PI);points.fillStyle="#ffba45";points.fill();points.strokeStyle="#173b40";points.lineWidth=1;points.stroke()}
+ $("facilityPoints").dataset.visible=String(visibleFacilities);
+ const marker=$("facilityMarker"),coords=selectedFacility?.coordinates;
+ if(validFacilityCoordinates(coords)){
+  const fp=projectVector(...coords),dot=a=>a[0]*fp[0]+a[1]*fp[1]+a[2]*fp[2],x=w/2+screenR*dot(e),y=h/2-screenR*dot(n);
+  marker.hidden=dot(c)<=.02||x<0||x>w||y<0||y>h;marker.style.left=x+"px";marker.style.top=y+"px";
+ }else marker.hidden=true;
  const tag=$("earthTag"),point=centers[globe.id];
  if(!point){tag.hidden=true;return}
  const p=projectVector(...point),dot=a=>a[0]*p[0]+a[1]*p[1]+a[2]*p[2];
@@ -200,6 +211,11 @@ function bind(){
 
 function update(){
  const m=metrics[globe.key];
+ if(!params.has("mapOrigin")&&!params.has("object")){
+  const url=new URL(location.href);
+  for(const [key,value] of Object.entries({id:globe.id,m:globe.key,y:globe.year}))url.searchParams.set(key,value);
+  if(url.search!==location.search)try{history.replaceState(null,"",url)}catch{}
+ }
  $("earthTag").textContent=ent[globe.id][0];
  $("metricInfo").textContent=`${m.label}　/　${m.unit}　↗`;
  $("physical").setAttribute("aria-pressed",!globe.paint);$("thematic").setAttribute("aria-pressed",globe.paint);
@@ -209,7 +225,6 @@ function update(){
 function selectCountry(i,focus=true){globe.id=i;if(focus)centerOn(centers[i]);update()}
 function changeMetric(k){
  globe.key=k;globe.paint=true;globe.scale=shadeScale(k);
- if(!metrics[k].counts[globe.year])globe.year=+Object.keys(metrics[k].counts).at(-1);
  update()
 }
 $("yearBar").innerHTML=years.map(y=>`<button data-year="${y}">${y}</button>`).join("");
@@ -226,7 +241,6 @@ $("spin").onclick=()=>setSpin(!playing);
 $("plus").onclick=()=>setZoom(zoomLevel*1.24);$("minus").onclick=()=>setZoom(zoomLevel/1.24);
 $("reset").onclick=()=>{globe.id=currentCode;centerOn(start);update()};
 suggest("globeSearch",i=>selectCountry(i),{label:"搜索国家和地区"});
-document.addEventListener("visibilitychange",()=>{if(document.hidden)setSpin(false)});
 async function init(){
  update();centerOn(start);
  dem=await elevation();shapeLayer=document.createElement("canvas");shapeLayer.width=dem.w;shapeLayer.height=dem.h;
@@ -235,8 +249,117 @@ async function init(){
  if(hasGL){
   $("engine").textContent="WebGL · 立体地形";bind();displacement();paint();size()
  }else fallback();
- initial=false;$("loading").hidden=true;
+ initial=false;if(validFacilityCoordinates(selectedFacility?.coordinates))centerOn(selectedFacility.coordinates);$("loading").hidden=true;
  new ResizeObserver(size).observe(space);queueRender()
 }
+if(!rejectUnknownSelection("globe")){
+document.addEventListener("visibilitychange",()=>{if(document.hidden)setSpin(false)});
 init().catch(e=>{$("loading").textContent="地形加载失败。请完整解压离线包，或使用世界地图。";console.error(e)});
 
+
+// Keep the same local object IDs and predicates as the two-dimensional map.
+(function(){
+ const index=globalThis.MAP_PLATFORM_INDEX,spatial=globalThis.MapSpatial;
+ const box=document.createElement('section'),detail=document.createElement('section');
+ box.id='globeFacilities';detail.id='globeObject';
+ for(const part of [detail,box])part.setAttribute('aria-live','polite');
+ $('selection').append(detail,box);
+ if(!index||!spatial||!globalThis.MapLayers){box.textContent='缺少地图索引、图层配置或空间查询模块。';return}
+ const p=new URLSearchParams(location.search),categories=index.categories||[],known=new Set(categories.map(c=>c.id));
+ const styles=MapLayers.settings(p,categories);
+ const active=p.has('layers')?p.get('layers').split(',').filter(k=>known.has(k)):
+  categories.filter(c=>c.count&&(styles.preset?.pattern||/机场/).test(c.label)).map(c=>c.id);
+ const nation=p.get('country')||'',query=(p.get('q')||'').trim().toLowerCase();
+ const note=document.createElement('p');
+ note.textContent=(styles.preset?'专题 · '+styles.preset.label+'。':'')+
+  '与二维地图共用对象筛选，线面仅显示定位锚点，无坐标对象保留在列表。三维不支持二维底图、透明度与顺序、测距、选区编辑及在线影像。';
+ box.before(note);
+ const adjust=document.createElement('a');adjust.textContent='返回二维地图调整筛选';
+ adjust.href=MapViewLinks.links(location.search).map;note.append(' ',adjust);
+ if(!p.has('object'))MapViewLinks.appendReturn(note);
+ const requested=p.get('object');
+ if(requested&&MapViewLinks.canonicalId(index,requested)!==requested&&!active.includes('科研组织'))active.push('科研组织');
+ let selectionVersion=0;
+ function select(object,fromList){
+  selectionVersion++;
+  selectedFacility=object;
+  const marker=$('facilityMarker');
+  marker.setAttribute('aria-label','选中设施 '+object.name);marker.title=object.name;
+  marker.onclick=()=>detail.scrollIntoView({behavior:'smooth',block:'nearest'});
+  detail.replaceChildren();MapViewLinks.facts(detail,object);
+  if(validFacilityCoordinates(object.coordinates)){
+   centerOn(object.coordinates);
+   const focus=document.createElement('button');focus.type='button';
+   focus.textContent='聚焦设施';focus.onclick=()=>centerOn(object.coordinates);detail.append(focus);
+  }else queueRender();
+  if(fromList){
+   const url=new URL(location.href);url.searchParams.set('object',object.id);
+   if(!url.searchParams.has('layers'))url.searchParams.set('layers',active.join(','));
+   history.replaceState(null,'',url);
+  }
+  const hrefs=fromList&&!p.has('mapOrigin')?MapViewLinks.fromMap(location.search,object):MapViewLinks.links(location.search,object);
+  MapViewLinks.navigation(detail,hrefs,'globe');
+  MapViewLinks.appendReturn(detail);
+ }
+ if(requested){
+  detail.textContent='正在读取关联对象…';
+  MapViewLinks.loadObject(index,requested,nation,active.join(','),MapViewLinks.scriptLoader).then(object=>{
+   if(selectionVersion)return;
+   if(object)select(object,false);
+   else detail.textContent='未找到链接中的对象。请返回二维地图核对筛选条件。';
+  }).catch(error=>{if(!selectionVersion)detail.textContent='对象加载失败，请检查离线包。'+error.message});
+ }
+ let matchesFilters,condition=null;
+ try{matchesFilters=MapFilters.compile(p)}
+ catch(error){box.textContent='链接中的筛选条件无效。'+error.message;return}
+ try{
+  if(p.has('spatial'))condition=JSON.parse(p.get('spatial'));
+  else if(p.has('bbox'))condition={type:'bounds',bounds:JSON.parse(p.get('bbox'))};
+  if(p.has('spatial')||p.has('bbox')){
+   condition.relation=condition.relation||p.get('geometryRelation')||'intersects';
+   spatial.compileQuery(condition);
+   if(condition.type==='multipolygon'||condition.type==='polygon')spatial.queryAreaKm2(condition);
+  }
+ }catch(error){box.textContent='链接中的空间条件无效。'+error.message;return}
+ let generation=0;
+ async function refresh(){
+  const token=++generation;box.textContent='正在读取设施…';
+  const chunks=index.chunks.filter(c=>c.categories.some(id=>active.includes(id))&&(!nation||c.countries.includes(nation)));
+  let failed=0;
+  const objects=new Map();
+  for(let i=0;i<chunks.length;i+=24){
+   const results=await Promise.allSettled(chunks.slice(i,i+24).map(MapViewLinks.scriptLoader));
+   if(token!==generation)return;
+   for(const r of results){
+    if(r.status==='rejected'){failed++;continue}
+    for(const o of r.value)if(active.includes(o.category)&&(!nation||o.country===nation)&&matchesFilters(o)&&
+     (!query||JSON.stringify(o).toLowerCase().includes(query)))objects.set(o.id,o);
+   }
+  }
+  let items=[...objects.values()];
+  try{if(condition)items=await spatial.queryAsync(items,condition)}
+  catch(error){box.textContent='空间查询失败。'+error.message;return}
+  if(token!==generation)return;
+  const compare=new Intl.Collator('zh');items.sort((a,b)=>compare.compare(a.name,b.name));
+  globeFacilities=items;queueRender();box.replaceChildren();
+  const heading=document.createElement('h3');heading.textContent='设施筛选结果';box.append(heading);
+  const status=document.createElement('p');status.id='globeFacilityStatus';
+  const located=items.filter(o=>validFacilityCoordinates(o.coordinates)||o.geometry).length;
+  status.textContent=`${items.length} 个筛选结果 · 可定位 ${located} · 无坐标 ${items.length-located}`+
+   (failed?` · ${failed} 个分片加载失败，结果不完整。`:'');box.append(status);
+  if(failed){const retry=document.createElement('button');retry.textContent='重试设施加载';retry.onclick=refresh;box.append(retry)}
+  const list=document.createElement('div'),moreButton=document.createElement('button');
+  box.append(list,moreButton);let shown=0;
+  function more(){
+   for(const o of items.slice(shown,shown+50)){
+    const b=document.createElement('button');b.type='button';
+    b.textContent=o.name+(validFacilityCoordinates(o.coordinates)?'':' · 无坐标');
+    b.onclick=()=>{select(o,true);detail.scrollIntoView({block:'nearest'})};list.append(b);
+   }
+   shown=Math.min(items.length,shown+50);moreButton.hidden=shown>=items.length;
+  }
+  moreButton.textContent='显示更多设施';moreButton.onclick=more;more();
+ }
+ refresh();
+})();
+}

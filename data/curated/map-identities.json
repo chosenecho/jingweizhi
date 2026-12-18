@@ -1,0 +1,359 @@
+{
+  "ror_sha256": "40bdfe53bcf8c5216ce9f1af35ab07b4851aa6083738654ac6c570834f98136b",
+  "reviewed": "2026-12-14",
+  "criteria": "同一国家、组织类型、名称及官网域名。官方名录或中心详情与 ROR 交叉核对。异域仅采纳已逐条核验的官网永久跳转，未核验的保留双方。",
+  "decisions": [
+    {
+      "primary": "ror:01qz5mb56",
+      "secondary": "official-US-DOE:533f544767ad7e13bf1c",
+      "name": "Oak Ridge National Laboratory",
+      "ror_website": "https://www.ornl.gov",
+      "official_url": "https://www.ornl.gov/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "ornl.gov",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:041m9xr71",
+      "secondary": "official-US-DOE:e3e65a62a3480d679e30",
+      "name": "Ames National Laboratory",
+      "ror_website": "https://www.ameslab.gov/",
+      "official_url": "https://www.ameslab.gov/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "ameslab.gov",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:02vwzrd76",
+      "secondary": "official-US-DOE:a139b7e2395510e974b2",
+      "name": "Thomas Jefferson National Accelerator Facility",
+      "ror_website": "https://www.jlab.org",
+      "official_url": "https://www.jlab.org/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "jlab.org",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:05gvnxz63",
+      "secondary": "official-US-DOE:6569339f79ba05d38c47",
+      "name": "Argonne National Laboratory",
+      "ror_website": "https://www.anl.gov",
+      "official_url": "https://www.anl.gov/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "anl.gov",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:041nk4h53",
+      "secondary": "official-US-DOE:3ede9382a64f775a3468",
+      "name": "Lawrence Livermore National Laboratory",
+      "ror_website": "https://www.llnl.gov",
+      "official_url": "https://www.llnl.gov/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "llnl.gov",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:020hgte69",
+      "secondary": "official-US-DOE:f2de06be83f03529540f",
+      "name": "Fermi National Accelerator Laboratory",
+      "ror_website": "https://www.fnal.gov",
+      "official_url": "https://www.fnal.gov/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "fnal.gov",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:05gzmn429",
+      "secondary": "official-US-DOE:abf4492a67f2b83f082a",
+      "name": "SLAC National Accelerator Laboratory",
+      "ror_website": "https://www6.slac.stanford.edu/",
+      "official_url": "https://www6.slac.stanford.edu/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "www6.slac.stanford.edu",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:043j0f473",
+      "secondary": "official-DE-HELMHOLTZ:4e7dae52709ce2cb3226",
+      "name": "German Center for Neurodegenerative Diseases",
+      "ror_website": "https://www.dzne.de/",
+      "official_url": "https://www.helmholtz.de/en/about-us/helmholtz-centers/centers-a-z/centre/german-center-for-neurodegenerative-diseases-dzne/",
+      "official_sha256": "4727870c687b847768a22f7c7bffc18119515cb7a7ac5d43159bbf13691e6400",
+      "detail_sha256": "c4137365406509cdcdfe6656fd0ee28cc3da735b75701e979814bc522b6633ee",
+      "detail_retrieved": "2026-12-14",
+      "official_domain": "dzne.de",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:00ty2a548",
+      "secondary": "official-US-DOE:115c30d129a3ff98f66e",
+      "name": "Idaho National Laboratory",
+      "ror_website": "https://www.inl.gov/",
+      "official_url": "https://inl.gov/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "inl.gov",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:01x26mz03",
+      "secondary": "official-US-DOE:161e6d1fc0e2303d79d1",
+      "name": "National Energy Technology Laboratory",
+      "ror_website": "http://www.netl.doe.gov/",
+      "official_url": "https://www.netl.doe.gov/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "netl.doe.gov",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:036266993",
+      "secondary": "official-US-DOE:8d5bebb75262a14ebf7b",
+      "name": "National Laboratory of the Rockies",
+      "ror_website": "https://www.nlr.gov",
+      "official_url": "https://www.nlr.gov/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "nlr.gov",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:02aj13c28",
+      "secondary": "official-DE-HELMHOLTZ:4b2b8afdb91a7b32d00c",
+      "name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+      "ror_website": "https://www.helmholtz-berlin.de/",
+      "official_url": "https://www.helmholtz.de/en/about-us/helmholtz-centers/centers-a-z/centre/helmholtz-zentrum-berlin-fuer-materialien-und-energie-hzb/",
+      "official_sha256": "4727870c687b847768a22f7c7bffc18119515cb7a7ac5d43159bbf13691e6400",
+      "detail_sha256": "09c0b391cdd1af0e2bd6c3d89e647b9ef541ed857082b92d7b5a4eff15fd3cff",
+      "detail_retrieved": "2026-12-14",
+      "official_domain": "helmholtz-berlin.de",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:04p5ggc03",
+      "secondary": "official-DE-HELMHOLTZ:b06bd3b5730aeaf4a7eb",
+      "name": "Max Delbrück Center",
+      "ror_website": "https://www.mdc-berlin.de/",
+      "official_url": "https://www.helmholtz.de/en/about-us/helmholtz-centers/centers-a-z/centre/max-delbrueck-center/",
+      "official_sha256": "4727870c687b847768a22f7c7bffc18119515cb7a7ac5d43159bbf13691e6400",
+      "detail_sha256": "da3075fa8f23e660b526d1d60e8dc2f9b8a3f5f04ce8b9f35bcf5ef061707f2b",
+      "detail_retrieved": "2026-12-14",
+      "official_domain": "mdc-berlin.de",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:02ex6cf31",
+      "secondary": "official-US-DOE:0d752df5cf1c227d978c",
+      "name": "Brookhaven National Laboratory",
+      "ror_website": "https://www.bnl.gov/",
+      "official_url": "https://www.bnl.gov/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "bnl.gov",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:01e41cf67",
+      "secondary": "official-US-DOE:7ba91cbf040f748ea03a",
+      "name": "Los Alamos National Laboratory",
+      "ror_website": "http://lanl.gov/",
+      "official_url": "https://www.lanl.gov",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "lanl.gov",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:01apwpt12",
+      "secondary": "official-US-DOE:9bec86cd5d9478f9f85f",
+      "name": "Sandia National Laboratories",
+      "ror_website": "https://www.sandia.gov/",
+      "official_url": "https://www.sandia.gov/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "sandia.gov",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:05h992307",
+      "secondary": "official-US-DOE:6ca9b862c33d7b22692e",
+      "name": "Pacific Northwest National Laboratory",
+      "ror_website": "https://www.pnnl.gov/",
+      "official_url": "https://www.pnnl.gov/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "pnnl.gov",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:03vn1ts68",
+      "secondary": "official-US-DOE:76d5b4fd159dd5c363e3",
+      "name": "Princeton Plasma Physics Laboratory",
+      "ror_website": "https://www.pppl.gov/",
+      "official_url": "https://www.pppl.gov/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "pppl.gov",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:02h2x0161",
+      "secondary": "official-DE-HELMHOLTZ:d83e7136967d7c32a0e2",
+      "name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+      "ror_website": "https://www.geomar.de",
+      "official_url": "https://www.helmholtz.de/en/about-us/helmholtz-centers/centers-a-z/centre/geomar-helmholtz-centre-for-ocean-research-kiel/",
+      "official_sha256": "4727870c687b847768a22f7c7bffc18119515cb7a7ac5d43159bbf13691e6400",
+      "detail_sha256": "d70ff0f53e6f2fe1fbd1c7b2f446c51962aa9cd4ed99165369768a579f5e9d36",
+      "detail_retrieved": "2026-12-14",
+      "official_domain": "geomar.de",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:05vc7qy59",
+      "secondary": "official-US-DOE:cd04d66b5dd075aebd4a",
+      "name": "Savannah River National Laboratory",
+      "ror_website": "https://www.srnl.gov/",
+      "official_url": "https://www.srnl.gov/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "srnl.gov",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:03d0p2685",
+      "secondary": "official-DE-HELMHOLTZ:8119287c69f398741553",
+      "name": "Helmholtz Centre for Infection Research",
+      "ror_website": "https://www.helmholtz-hzi.de/",
+      "official_url": "https://www.helmholtz.de/en/about-us/helmholtz-centers/centers-a-z/centre/helmholtz-centre-for-infection-research-hzi/",
+      "official_sha256": "4727870c687b847768a22f7c7bffc18119515cb7a7ac5d43159bbf13691e6400",
+      "detail_sha256": "366eb8795e2670179b4c4ebae272bf40c15cac4c70b5894db60d0e066f634ef7",
+      "detail_retrieved": "2026-12-14",
+      "official_domain": "helmholtz-hzi.de",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:03qjp1d79",
+      "secondary": "official-DE-HELMHOLTZ:826f2426d24ba741708d",
+      "name": "Helmholtz-Zentrum Hereon",
+      "ror_website": "https://www.hereon.de/",
+      "official_url": "https://www.helmholtz.de/en/about-us/helmholtz-centers/centers-a-z/centre/helmholtz-zentrum-hereon/",
+      "official_sha256": "4727870c687b847768a22f7c7bffc18119515cb7a7ac5d43159bbf13691e6400",
+      "detail_sha256": "9f5e40a448c90895289d19051401336c082fe4234838e31cfb9ec88cf69bc41c",
+      "detail_retrieved": "2026-12-14",
+      "official_domain": "hereon.de",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:04cdgtt98",
+      "secondary": "official-DE-HELMHOLTZ:ae496f61e8db624edfd8",
+      "name": "German Cancer Research Center",
+      "ror_website": "https://www.dkfz.de/",
+      "official_url": "https://www.helmholtz.de/en/about-us/helmholtz-centers/centers-a-z/centre/german-cancer-research-center-dkfz/",
+      "official_sha256": "4727870c687b847768a22f7c7bffc18119515cb7a7ac5d43159bbf13691e6400",
+      "detail_sha256": "47109977c5418cb34b7185c8e7eedf35d29c6bebe7f62d0ca0ef2fa667185213",
+      "detail_retrieved": "2026-12-14",
+      "official_domain": "dkfz.de",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:02nv7yv05",
+      "secondary": "official-DE-HELMHOLTZ:d4be48c71bc36a4892c1",
+      "name": "Forschungszentrum Jülich",
+      "ror_website": "https://www.fz-juelich.de/",
+      "official_url": "https://www.helmholtz.de/en/about-us/helmholtz-centers/centers-a-z/centre/forschungszentrum-juelich/",
+      "official_sha256": "4727870c687b847768a22f7c7bffc18119515cb7a7ac5d43159bbf13691e6400",
+      "detail_sha256": "a7d94f39ee0a9ef41c131f75a603cd23bb25b029ac46d860ccb55d3bfd3933ca",
+      "detail_retrieved": "2026-12-14",
+      "official_domain": "fz-juelich.de",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:01js2sh04",
+      "secondary": "official-DE-HELMHOLTZ:063b6420bafacc82cddc",
+      "name": "Deutsches Elektronen-Synchrotron DESY",
+      "ror_website": "https://desy.de",
+      "official_url": "https://www.helmholtz.de/en/about-us/helmholtz-centers/centers-a-z/centre/deutsche-elektronen-synchrotron-desy/",
+      "official_sha256": "4727870c687b847768a22f7c7bffc18119515cb7a7ac5d43159bbf13691e6400",
+      "detail_sha256": "7971d34d85382309c256a7cecfa4d038ccd6244094b20039c905a7884709e5a0",
+      "detail_retrieved": "2026-12-14",
+      "official_domain": "desy.de",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:01zy2cs03",
+      "secondary": "official-DE-HELMHOLTZ:015d41e979ad118aa52a",
+      "name": "Helmholtz-Zentrum Dresden-Rossendorf",
+      "ror_website": "https://www.hzdr.de/",
+      "official_url": "https://www.helmholtz.de/en/about-us/helmholtz-centers/centers-a-z/centre/helmholtz-zentrum-dresden-rossendorf-hzdr/",
+      "official_sha256": "4727870c687b847768a22f7c7bffc18119515cb7a7ac5d43159bbf13691e6400",
+      "detail_sha256": "78ba56b2cbbeafe4b30a84faf85692b9242faaef6c418cb29547f51480fbdd69",
+      "detail_retrieved": "2026-12-14",
+      "official_domain": "hzdr.de",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:04t3en479",
+      "secondary": "official-DE-HELMHOLTZ:78278f1cf97298a40660",
+      "name": "Karlsruhe Institute of Technology",
+      "ror_website": "https://www.kit.edu",
+      "official_url": "https://www.helmholtz.de/en/about-us/helmholtz-centers/centers-a-z/centre/karlsruhe-institute-of-technology-kit/",
+      "official_sha256": "4727870c687b847768a22f7c7bffc18119515cb7a7ac5d43159bbf13691e6400",
+      "detail_sha256": "42f7cf5d2d79e2292880d711546e7f8f12c139578d823a78c8b03ea006d4360a",
+      "detail_retrieved": "2026-12-14",
+      "official_domain": "kit.edu",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:04z8jg394",
+      "secondary": "official-DE-HELMHOLTZ:cdf5ac85f10712480ff9",
+      "name": "GFZ Helmholtz Centre for Geosciences",
+      "ror_website": "https://www.gfz.de",
+      "official_url": "https://www.helmholtz.de/en/about-us/helmholtz-centers/centers-a-z/centre/helmholtz-centre-potsdam-gfz-german-research-centre-for-geosciences/",
+      "official_sha256": "4727870c687b847768a22f7c7bffc18119515cb7a7ac5d43159bbf13691e6400",
+      "detail_sha256": "b987be8ff6cad8c509f778916f267c9413890e92f6af2405a50b6849d3acec70",
+      "detail_retrieved": "2026-12-14",
+      "official_domain": "gfz-potsdam.de",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:00cfam450",
+      "secondary": "official-DE-HELMHOLTZ:f3f63c75fb22097c34c8",
+      "name": "Helmholtz Munich",
+      "ror_website": "https://www.helmholtz-munich.de/",
+      "official_url": "https://www.helmholtz.de/en/about-us/helmholtz-centers/centers-a-z/centre/helmholtz-zentrum-muenchen-german-research-center-for-environmental-health-hmgu/",
+      "official_sha256": "4727870c687b847768a22f7c7bffc18119515cb7a7ac5d43159bbf13691e6400",
+      "detail_sha256": "cbdf79c10744d0af3a2d915ad66055d926fa109cf6fc9cb58d3805df58cb684f",
+      "detail_retrieved": "2026-12-14",
+      "official_domain": "helmholtz-muenchen.de",
+      "decision": "merge"
+    },
+    {
+      "primary": "ror:02jbv0t02",
+      "secondary": "official-US-DOE:98443cddb7ba84e319a2",
+      "name": "Lawrence Berkeley National Laboratory",
+      "ror_website": "https://www.lbl.gov/",
+      "official_url": "https://www.lbl.gov/",
+      "official_sha256": "dd9db8f9bf1d7dd726077ee4af9783564451f48c141a70884a880286c140cf6b",
+      "official_domain": "lbl.gov",
+      "decision": "merge"
+    }
+  ],
+  "redirects": {
+    "ror:04z8jg394": {
+      "secondary": "official-DE-HELMHOLTZ:cdf5ac85f10712480ff9",
+      "header": {
+        "url": "https://www.gfz-potsdam.de/en/",
+        "status": 301,
+        "location": "https://www.gfz.de/en/",
+        "date": "Tue, 15 Dec 2026 01:29:52 GMT",
+        "retrieved": "2026-12-15"
+      },
+      "header_sha256": "375cd99edcf840d9c721123c25341311dc292f900cf0633b7113351da21a29b9",
+      "homepage_sha256": "509e43852213ca2f18d7cb43f747a0477845e9b3433825d47a660b698edbf15b"
+    },
+    "ror:00cfam450": {
+      "secondary": "official-DE-HELMHOLTZ:f3f63c75fb22097c34c8",
+      "header": {
+        "url": "https://www.helmholtz-muenchen.de/",
+        "status": 301,
+        "location": "https://www.helmholtz-munich.de/",
+        "date": "Tue, 15 Dec 2026 01:29:52 GMT",
+        "retrieved": "2026-12-15"
+      },
+      "header_sha256": "2005ce68e7b6707bebfc55fed18f7d7c76fd1ae23971893ee1d6757532294ff1",
+      "homepage_sha256": "c94d03a18f3ffa4bf2c02e02563caa18d8fc2335a2b7c7ae4bd64b077ada610b"
+    }
+  }
+}

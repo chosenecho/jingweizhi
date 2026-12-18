@@ -1,0 +1,4 @@
+.map-online-controls{min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;padding:.65rem;border:1px solid #9cb4b0;border-radius:.4rem;margin:.5rem 0;font-size:.9rem}.map-online-controls select{max-width:calc(100% - .3rem);margin-left:.3rem}.map-online-controls p{margin:.35rem 0}.map-online-controls a{color:inherit;text-decoration:underline}
+.map-online-controls details label{display:block;margin:.4rem 0}.map-online-controls details input[type=text]{display:block;width:100%;box-sizing:border-box}
+
+.map-online-credit:not([hidden]){position:absolute;top:6px;right:6px;z-index:4;max-width:calc(100% - 12px);overflow-wrap:anywhere;padding:3px 7px;color:#123e48;background:#fff;font-size:13px;line-height:1.4;text-decoration:underline;border-radius:3px}

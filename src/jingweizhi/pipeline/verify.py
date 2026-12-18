@@ -164,6 +164,31 @@ def verify_months(d,root,raw=False):
 
 
 
+def verified_database(path, expected):
+ """Read a closed release DB sequentially on slow disks. Never write the source."""
+ if not hasattr(sqlite3.Connection,'deserialize') or path.stat().st_size > 192*1024**2:
+  return db_read(path)
+ if any(path.with_name(path.name+s).exists() for s in ('-wal','-shm','-journal')):
+  return db_read(path)
+ try:
+  data=path.read_bytes()
+ except MemoryError:
+  return db_read(path)
+ if hashlib.sha256(data).hexdigest()!=expected:
+  raise ValueError('Database changed during verification: '+path.name)
+ # WAL-mode images cannot be used with sqlite3_deserialize.
+ if data[18:20]!=b'\x01\x01':
+  return db_read(path)
+ db=sqlite3.connect(':memory:')
+ try:
+  db.deserialize(data)
+  db.execute('PRAGMA query_only=ON')
+ except (MemoryError,sqlite3.Error):
+  db.close()
+  return db_read(path)
+ return db
+
+
 def validate(root,full=True,raw=False,strict=True):
  root=Path(root);files=checksums(root,strict)
  if "strength-data.js" in files:
@@ -175,12 +200,16 @@ def validate(root,full=True,raw=False,strict=True):
  if "directory-data.js" in files:
   from src.jingweizhi.directory.build import validate as validate_directory
   validate_directory(root)
+ if "map-platform-index.js" in files:
+  from src.jingweizhi.geography.map_platform import validate as validate_map
+  validate_map(root)
  for name in files:
   if not name.endswith('.html'):continue
   p=Links();p.feed((root/name).read_text('utf-8-sig'))
   assert 'main' in p.ids and all(k in files or k=='SHA256SUMS.txt' for k in p.links),(name,[k for k in p.links if k not in files])
  meta=json.loads((root/'snapshot.json').read_bytes())
- d=db_read(root/'atlas.sqlite');g=db_read(root/'resilience.gpkg')
+ d=verified_database(root/'atlas.sqlite',files['atlas.sqlite'])
+ g=verified_database(root/'resilience.gpkg',files['resilience.gpkg'])
  def scalar(q):return d.execute(q).fetchone()[0]
  assert files['atlas.sqlite']==meta['sha256'] and files['sources.json']==meta['input_sha256']
  for db in (d,g):

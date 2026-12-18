@@ -1,5 +1,6 @@
 """Offline and local-HTTP acceptance for the remote-sensing browser experience."""
 from pathlib import Path
+import os
 import argparse, json, re, threading
 from functools import partial
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
@@ -21,7 +22,7 @@ def run(path):
     thread=threading.Thread(target=server.serve_forever,daemon=True); thread.start()
     try:
         with sync_playwright() as pw:
-            browser=pw.chromium.launch(args=['--enable-unsafe-swiftshader'])
+            browser=pw.chromium.launch(executable_path=os.getenv('MAP_BROWSER_EXECUTABLE') or None, args=['--enable-unsafe-swiftshader'])
             for mode,base in [('offline',root.as_uri()+'/'),('http',f'http://127.0.0.1:{server.server_port}/')]:
                 context=browser.new_context(); page=context.new_page(); page.on('pageerror',lambda e:errors.append(str(e)))
                 externals=[]; page.on('request',lambda req: externals.append(req.url) if not req.url.startswith(('file:','http://127.0.0.1')) else None)

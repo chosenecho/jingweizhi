@@ -1,10 +1,11 @@
 """Exercise public map changes and validate every projection in a real browser."""
 from pathlib import Path
 from playwright.sync_api import sync_playwright
+import os
 import sys,csv
 def exercise(root):
  with sync_playwright() as pw:
-  b=pw.chromium.launch()
+  b=pw.chromium.launch(executable_path=os.getenv('MAP_BROWSER_EXECUTABLE') or None)
   p=b.new_page(offline=True,viewport={'width':1250,'height':835})
   p.set_default_timeout(22000);errors=[]
   p.on("pageerror",lambda e:errors.append(str(e)))

@@ -30,7 +30,7 @@ class OutputTests(unittest.TestCase):
 
     def test_independent_cwd(self):
         with tempfile.TemporaryDirectory() as td:
-            env={**os.environ,'PYTHONPATH':str(ROOT),'JING_OFFLINE':'1','PYTHONDONTWRITEBYTECODE':'1'}
+            env={**os.environ,'PYTHONPATH':os.pathsep.join([str(ROOT),str(ROOT/'.deps')]),'JING_OFFLINE':'1','PYTHONDONTWRITEBYTECODE':'1'}
             script="""
 from src.jingweizhi.common.paths import ROOT
 from src.jingweizhi.sources.acquire import ROOT as cache

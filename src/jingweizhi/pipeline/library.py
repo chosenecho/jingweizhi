@@ -4,7 +4,7 @@ from pathlib import Path
 from collections import Counter
 import hashlib,sqlite3,json,re,csv,shutil
 from src.jingweizhi.pipeline.audit import data,db_read,sha,OUT
-SCRIPTS="""remote-sensing-summary directory-index directory-summary directory-data remote-sensing-data strength-data monthly-data district-shapes district-data aliases area-network census-pref climate commercial d3 elevation flow-data highways japan-data lakes landjp layer-index models motor municipal nations physical place-labels popjp production profiles quakes rail-history rail2021 rail2022 rail2023 rail2024 rail2025 railroads recovery regional-data rivers road-pref roads slopejp three topojp trade world""".split()
+SCRIPTS="""remote-sensing-summary directory-index directory-summary directory-data remote-sensing-data strength-data strength-index monthly-data district-shapes district-data aliases area-network census-pref climate commercial d3 elevation flow-data highways japan-data lakes landjp layer-index models motor municipal nations physical place-labels popjp production profiles quakes rail-history rail2021 rail2022 rail2023 rail2024 rail2025 railroads recovery regional-data rivers road-pref roads slopejp three topojp trade world""".split()
 TITLES="""
 remote-sensing-estimates.csv|跨国|遥感水体候选估计及方法限制
 remote-sensing-scenes.csv|跨国|Sentinel-2候选场景、观测时间及范围口径
@@ -105,9 +105,18 @@ def directory_hosts():
  d=json.loads((ROOT/'data/curated/directory-source.json').read_bytes())
  adopted=json.loads((ROOT/'data/curated/official-directory.json').read_bytes())
  return sorted({r['host'] for r in d['records']+adopted['records']})
-def data_files(ids):
+def data_files(ids,root=None):
  if not isinstance(ids,dict):ids={i:{'title':i} for i in ids}
- return {'directory-country-'+i+'.js' for i in directory_hosts()}|{r[0] for r in downloads(ids)}|{s+'.js' for s in SCRIPTS}|{'profile-'+i+'.js' for i in ids}|{'library-data.js','LICENSE'}
+ result={'directory-country-'+i+'.js' for i in directory_hosts()}|{r[0] for r in downloads(ids)}|{s+'.js' for s in SCRIPTS}|{'profile-'+i+'.js' for i in ids}|{'library-data.js','LICENSE'}
+ if root is not None and (Path(root)/'pilot-ember-monthly.csv').is_file():result.add('pilot-ember-monthly.csv')
+ if root is not None and (Path(root)/'pilot-unctad-ict-trade.csv').is_file():result.add('pilot-unctad-ict-trade.csv')
+ if root is not None and (Path(root)/'pilot-wpp-togo-population.csv').is_file():result.add('pilot-wpp-togo-population.csv')
+ for name in ('pilot-wdi-gdp-consumption.csv','pilot-cropland.csv','pilot-ember-yearly.csv'):
+  if root is not None and (Path(root)/name).is_file():result.add(name)
+ if root is not None and (Path(root)/'map-platform-index.js').is_file():
+  from ..geography.map_platform import files
+  result.update(files(root))
+ return result
 def web_files():
  from ..common.assets import web_sources
  return set(web_sources())
@@ -129,10 +138,16 @@ def make(root=None):
  sources={(s['entity'],s['id']):dict(s) for s in d.execute('select * from national_source')}
  cases=[dict(entity=i,name=k,date=t,text=v,limit=u,sources=[sources[(i,l)] for l in json.loads(keys)]) for i,k,t,v,u,keys in d.execute('select * from national_case order by entity,name')]
  rejects=[list(r) for r in d.execute('select * from indicator_audit') if r[6]!='收录']
- summary=[dict(file=name,type=category,title=label,bytes=(OUT/name).stat().st_size,sha256=sha(OUT/name)) for name,category,label in downloads(ids)]
+ entries=downloads(ids)
+ if (OUT/'pilot-ember-monthly.csv').is_file():entries.append(['pilot-ember-monthly.csv','跨国','法国月度发电量试点 · Ember'])
+ if (OUT/'pilot-unctad-ict-trade.csv').is_file():entries.append(['pilot-unctad-ict-trade.csv','跨国','法国 ICT 商品贸易试点 · UNCTADstat'])
+ if (OUT/'pilot-wpp-togo-population.csv').is_file():entries.append(['pilot-wpp-togo-population.csv','跨国','多哥总人口估计与预测 · UN WPP 2024'])
+ for name,title in [('pilot-wdi-gdp-consumption.csv','不变价 GDP 与居民消费占比 · WDI'),('pilot-cropland.csv','2024 年永久作物用地占比 · WDI'),('pilot-ember-yearly.csv','年度总发电量 · Ember')]:
+  if (OUT/name).is_file():entries.append([name,'跨国',title])
+ summary=[dict(file=name,type=category,title=label,bytes=(OUT/name).stat().st_size,sha256=sha(OUT/name)) for name,category,label in entries]
  result=dict(files=summary,summary=snapshot,cases=cases,exclusions=rejects)
  (OUT/'library-data.js').write_text('const LIBRARY='+data(result)+';',encoding='utf8')
- manifest(OUT,web_files()|data_files(ids))
- print('Library',len(summary),'downloads,',len(cases),'cases,',len(web_files()|data_files(ids)),'static files')
+ manifest(OUT,web_files()|data_files(ids,OUT))
+ print('Library',len(summary),'downloads,',len(cases),'cases,',len(web_files()|data_files(ids,OUT)),'static files')
  d.close()
 if __name__=='__main__':make()

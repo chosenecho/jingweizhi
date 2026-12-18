@@ -1,9 +1,41 @@
 "use strict";
 const strength=STRENGTH_DATA;
+const urbanKeys=["SP.URB.TOTL","SP.URB.TOTL.IN.ZS","SP.URB.GROW","SP.POP.TOTL"];
+const urbanReady=[...urbanKeys,...powerKeys].every(k=>known(strength.metrics,k)&&known(metrics,k));
+const urbanGroups={all:"全部",downUp:"人数降、占比升",upDown:"人数升、占比降",other:"同向或持平",missing:"不可比"};
+function urbanHref(id,year,group="all",cut){
+ return route("urban",{id,y:year&&year!=="latest"?year:2024,...(group==="all"?{}:{group}),...(cut?{cut}:{})});
+}
+function validUrbanStudy(keys,year,group,cut){
+ return urbanReady&&/^202[1-5]$/.test(year)&&typeof group==="string"&&known(urbanGroups,group)&&
+  (cut===undefined||cut==="0.01")&&
+  [urbanKeys,powerKeys].some(preset=>keys.length===preset.length&&preset.every(k=>keys.includes(k)));
+}
+function strengthExclusion(id,key,year){
+ const m=strength.metrics[key];
+ if(Object.hasOwn(m,"excluded"))return m.excluded[id]?.[year]||"";
+ return /forecast|projection|budget|预测|预算|计划值/i.test(flags[id]?.[key]?.[year]||"")?"旧版脚注筛选规则命中预测、预算或计划值关键词":"";
+}
 function strengthPoint(id,key,mode="latest"){
  if(mode==="latest")return strength.metrics[key]?.latest[id];
  const v=obs[id]?.[key]?.[mode],flag=flags[id]?.[key]?.[mode]||"";
- return Number.isFinite(v)&&!/forecast|projection|budget|预测|预算|计划值/i.test(flag)?{year:+mode,value:v,flag}:null
+ return Number.isFinite(v)&&!strengthExclusion(id,key,mode)?{year:+mode,value:v,flag}:null
+}
+function strengthObservation(id,key,year){
+ if(!year)return {id,status:"请选择年份"};
+ const p=strengthPoint(id,key,year);
+ if(p)return {id,p,status:p.value===0?"有值（零值）":"有值",flag:p.flag};
+ if(Number.isFinite(obs[id]?.[key]?.[year])){
+  return {id,status:"按口径排除",reason:strengthExclusion(id,key,year),flag:flags[id]?.[key]?.[year]};
+ }
+ const m=strength.metrics[key];
+ return {id,status:m.years.includes(+year)?"缺测":"该年无值",flag:m.missingNotes?.[id]?.[year]?.note};
+}
+// Unrelated studies keep their existing export format.
+function reviewColumn(keys,id,year,key){
+ if(!keys.some(k=>k==="SP.URB.TOTL"||k==="SP.URB.GROW"||powerKeys.includes(k)||strength.metrics[k]?.missingNotes))return [];
+ if(!id)return ["经纬志核查提示"];
+ return [[...new Set((key?[key]:keys).map(k=>reviewNote(id,k,year)).filter(Boolean))].join("；")];
 }
 function strengthRank(id,key,mode="latest"){return strength.metrics[key]?.rankings[mode]?.find(r=>r.id===id)}
 function strengthOptions(selected){return strength.domains.map((d,n)=>`<optgroup label="${esc(d)}">${opt(Object.entries(strength.metrics).filter(([k,m])=>m.domain===n).map(([k,m])=>[k,m.label]),selected)}</optgroup>`).join("")}
@@ -35,10 +67,12 @@ function strengthProfile(id){
  const mode=strengthMode();
  const introductions=["了解人口规模与城市化程度。","结合经济总量、人均水平与产业结构阅读。","查看制造业规模及其在经济中的占比。","观察研发投入、人才与数字化覆盖。","查阅已收录的公开国防支出口径。","了解能源供给、用电与资源依赖。","查看农业生产与基本服务覆盖。","了解交通、通信及基础服务条件。"];
  return strength.domains.map((d,n)=>{
-  const entries=Object.entries(strength.metrics).filter(([k,m])=>m.domain===n),primary=entries.find(([k])=>k===params.get('m')&&strengthPoint(id,k,mode))||entries.find(([k])=>k===domainPrimary[n]&&strengthPoint(id,k,mode))||entries.find(([k])=>strengthPoint(id,k,mode));
+  const entries=Object.entries(strength.metrics).filter(([k,m])=>m.domain===n),primary=entries.find(([k])=>k===params.get('m'))||entries.find(([k])=>k===domainPrimary[n]&&strengthPoint(id,k,mode))||entries.find(([k])=>strengthPoint(id,k,mode));
   const table=rows=>`<div class="table"><table><thead><tr><th>关键指标</th><th>${mode==='latest'?'最新观测':esc(mode)+'年观测'}</th><th>年份</th><th>国家排名¹</th></tr></thead><tbody>${rows.map(([k,m])=>{
    const p=strengthPoint(id,k,mode),r=strengthRank(id,k,mode),count=m.rankings[mode]?.length||0;
-   return `<tr ${params.get('m')===k?'class="focus"':''}><th scope="row">${esc(m.label)}</th><td>${p?`<button class="link" data-strength-proof="${k}" data-year="${p.year}" aria-label="查看${esc(m.label)}的数值、口径与来源">${strengthDisplay(p.value)} <small>${esc(m.unit)}</small>${p.flag?' *':''}</button>`:'<span class="missing-value">暂无数据</span>'}</td><td>${p?.year||'—'}</td><td>${r?`<a href="${strengthRankingUrl(id,k)}">${r.rank}<small> / ${count}</small></a>`:p?'未纳入':'—'}</td></tr>`;
+   const absent=!p&&mode!=="latest"?strengthObservation(id,k,mode):null;
+   const detail=absent?.reason||absent?.flag?`<button class="link" data-strength-proof="${k}" data-year="${mode}">${absent.status} · 说明</button>`:'<span class="missing-value">暂无数据</span>';
+   return `<tr ${params.get('m')===k?'class="focus"':''}><th scope="row">${esc(m.label)}</th><td>${p?`<button class="link" data-strength-proof="${k}" data-year="${p.year}" aria-label="查看${esc(m.label)}的数值、口径与来源">${strengthDisplay(p.value)} <small>${esc(m.unit)}</small>${p.flag?' *':''}</button>`:detail}${reviewHtml(id,k,p?.year||mode)}</td><td>${p?.year||(absent?mode:'—')}</td><td>${r?`<a href="${strengthRankingUrl(id,k)}">${r.rank}<small> / ${count}</small></a>`:p?'未纳入':'—'}</td></tr>`;
   }).join('')}</tbody></table></div>`;
   const core=[],groups={};
   for(const row of entries){const m=row[1];if(m.core)core.push(row);else (groups[topic(m)]??=[]).push(row)}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>世界格局 · 经纬志</title>
+<link rel="stylesheet" href="industry.css">
+</head>
+<body>
+<header><strong>经纬志</strong>
+<label class="switch">切换领域<select id="domain" aria-label="切换领域"></select></label>
+<nav><a id="gaps" href="coverage.html" hidden>覆盖</a><a href="site/index.html">完整地图 ↗</a></nav></header>
+<main>
+<div class="intro">
+<h1 id="topic">世界格局</h1>
+<div class="controls">
+<select id="metric" aria-label="地图指标"></select>
+<select id="year" aria-label="观测年份"></select>
+</div>
+</div>
+<p id="observation" aria-live="polite">正在读取本地观测…</p>
+<div id="caution"></div>
+<div class="layout">
+<section class="atlas">
+<div class="caption"><h2 id="title"></h2><span id="coverage"></span></div>
+<div class="surface">
+<svg id="map" role="img" aria-label="指标分布图，可在下方国家列表中选择同一对象"></svg>
+<div id="tooltip" hidden></div>
+</div>
+<div id="legend"></div>
+<p id="reading"></p>
+</section>
+<aside id="side">
+<div id="ranking">
+<div class="caption"><h2 id="rankTitle">样本排名</h2><a href="#list" id="viewAll">全部 ↓</a></div>
+<p class="hint">点地图或国家名，看这个国家的八个领域。</p>
+<div id="top"></div>
+</div>
+<div id="country" hidden>
+<div class="caption"><h2 id="countryName" tabindex="-1"></h2><button id="back" type="button">返回排名</button></div>
+<p id="highlight"></p>
+<div id="parallel" hidden></div>
+<a hidden id="places">国内分布与贸易伙伴 →</a>
+<div id="supplement" hidden></div>
+<div id="domains"></div>
+<a id="profile">查看完整国家档案 →</a>
+</div>
+</aside>
+</div>
+<details id="pair" class="fold">
+<summary>两国对照 <span id="pairYear"></span></summary>
+<div class="pick"><label>关注 <select id="left"></select></label>
+<label>对照 <select id="right"></select></label></div>
+<p id="difference"></p>
+<table><thead id="pairHead"></thead><tbody id="pairRows"></tbody></table>
+<div class="links">
+<a class="primary" id="compare">同年比较与保存 →</a>
+<a id="spatial">定位关注国</a><a id="directory">设施与联系</a>
+</div>
+</details>
+<details id="list" class="fold">
+<summary>全部国家与数据导出</summary>
+<div class="pick"><input type="search" id="find" placeholder="国家名称或三字码" aria-label="查找国家">
+<label><input type="checkbox" id="missing">只看缺测或排除</label><span id="count"></span>
+<button id="csv">导出全表 CSV ↓</button></div>
+<div class="scroll" tabindex="0" role="region" aria-label="全部国家">
+<table><thead><tr><th>样本名次</th><th>国家</th><th id="unit"></th><th>原表标记</th></tr></thead><tbody id="all"></tbody></table>
+</div></details>
+<details id="evidence" class="fold">
+<summary>来源与使用范围</summary><p id="meta"></p>
+<p id="scope"></p>
+<p class="note">设施记录的年份和覆盖范围各异。“工业区”图层仅有纽约市规划部门提供的 679 个定位对象，不能据此比较各国产业密度。</p>
+<div id="raw"></div>
+</details>
+</main>
+<footer>经纬志　/　本地研究试用　·　底图 Natural Earth　·　<a href="site/D3-LICENSE.txt">D3 署名</a>　·　仅供本地使用</footer>
+<script src="site/d3.js"></script><script src="site/world.js"></script>
+<script src="data.js"></script><script src="industry.js"></script>
+</body></html>
