@@ -17,11 +17,11 @@
 3. 逐文件从待上传副本重建并核对：4,491/4,491 个原站点文件与 `site` 中的 SHA256 一致；6 个大文件重建后全部一致（`atlas.sqlite`、`directory-data.js`、`directory-records.csv`、`districts.geojson`、`international.csv`、`resilience.gpkg`）。
 4. `_worker.js` 通过 Node 语法检查；本机 Wrangler 4.156.0 可运行，并确认支持 `pages deploy`。机器校验记录在 `docs/data-audit/audit-20261219/deployment-prepare.json`。
 
-## 发布前仍有的实质阻塞
+## 负责人调整的继续工作口径
 
-许可门禁没有通过。最新站点的地图复核仍为 `release_allowed=false`、`release_files=[]`；资产许可的人工确认也未完成。自动准备部署包不会改变这一结论，也不能被解释为公开发行核准。详见 `docs/data-audit/audit-20261219/REPORT.md`。
+许可审核记录、地图门禁结果和逐资产清单都保持原样，没有新增任何“已核准”结论。负责人已于 2026-12-19 表示，不再把许可作为继续其他工作的阻塞项。本记录只准备部署包，不把准备动作解释为新的公开发行审核结论。
 
-是否在许可未完全核清时发布，需要项目负责人明确决定；本记录不替负责人作出这个决定。
+是否执行上传仍由负责人明确确认；本次没有执行上传。
 
 ## 收到明确确认后要执行的动作
 
