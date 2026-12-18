@@ -2,6 +2,7 @@
 import hashlib
 import json
 import shutil
+import sqlite3
 import tempfile
 from pathlib import Path
 from ..common.paths import ROOT
@@ -13,7 +14,7 @@ GENERATED.add('pilot-ember-monthly.csv')
 GENERATED.add('pilot-unctad-ict-trade.csv')
 GENERATED.add('pilot-wpp-togo-population.csv')
 GENERATED.update({'pilot-wdi-gdp-consumption.csv', 'pilot-cropland.csv', 'pilot-ember-yearly.csv'})
-CURRENT_INPUTS = ROOT/'config/releases/domain-organized-20261216.json'
+CURRENT_INPUTS = ROOT/'config/releases/gapfill-20261219.json'
 
 
 def validate_inputs(manifest):
@@ -30,6 +31,51 @@ def validate_inputs(manifest):
         if actual != expected:
             raise ValueError(f'Input hash mismatch {name}')
     return manifest
+
+
+def sync_supplements_to_database(snapshot):
+    """Mirror base-metric supplements into SQLite and its international export."""
+    from ..common.output import table
+    data = json.loads((ROOT/'data/curated/indicator-supplements.json').read_bytes())
+    db = sqlite3.connect(snapshot/'atlas.sqlite')
+    try:
+        base_metrics = {row[0] for row in db.execute('select id from metric')}
+        inserted = 0
+        for row in data['observations']:
+            metric = row['metric_id']
+            if metric not in base_metrics:
+                continue
+            entity, year, value, note = row['entity'], row['year'], row['value'], row['flag_note']
+            current = db.execute('select value from observation where entity=? and metric=? and year=?',
+                                 (entity, metric, year)).fetchone()
+            if current is not None:
+                if current[0] != value:
+                    raise ValueError(f'supplement conflicts with SQLite observation {entity}/{metric}/{year}')
+                continue
+            db.execute('insert into observation(entity,metric,year,value) values (?,?,?,?)',
+                       (entity, metric, year, value))
+            if note:
+                db.execute('insert into observation_status(entity,metric,year,flag) values (?,?,?,?)',
+                           (entity, metric, year, note))
+            inserted += 1
+        db.commit()
+        if db.execute('pragma integrity_check').fetchone()[0] != 'ok':
+            raise ValueError('SQLite integrity check failed after supplements')
+        if db.execute('pragma foreign_key_check').fetchall():
+            raise ValueError('SQLite foreign key check failed after supplements')
+        if inserted:
+            table(snapshot, db, 'select * from observation_detail order by entity,metric,year', 'international')
+            info = json.loads((snapshot/'snapshot.json').read_bytes())
+            info['sha256'] = hashlib.sha256((snapshot/'atlas.sqlite').read_bytes()).hexdigest()
+            tables = {name: db.execute('select count(*) from "'+name+'"').fetchone()[0]
+                      for name, in db.execute("select name from sqlite_master where type in ('table','view') and name not like 'sqlite_%'")}
+            info['tables'] = tables
+            info['global_by_year'] = dict(db.execute('select year,count(*) from observation group by year order by year'))
+            info['statistical_units'] = db.execute('select count(distinct entity) from observation').fetchone()[0]
+            (snapshot/'snapshot.json').write_text(json.dumps(info, ensure_ascii=False, indent=2)+'\n', encoding='utf8')
+        return inserted
+    finally:
+        db.close()
 
 
 def integrate(base, output, inputs):
@@ -54,6 +100,7 @@ def integrate(base, output, inputs):
         for name in sorted(required):
             shutil.copyfile(base / name, snapshot / name)
         a, d, r = indicators(snapshot), directory(snapshot), remote(snapshot)
+        sync_supplements_to_database(snapshot)
         from ..geography.map_military import build_military
         from ..common.paths import ROOT
         enrolled_entities = set(enrolled())

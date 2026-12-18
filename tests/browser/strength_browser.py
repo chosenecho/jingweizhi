@@ -123,18 +123,14 @@ def check_joint_comparison(page, base):
         page.select_option('#jointMetric', metric)
         page.click('#jointAdd')
     summary = page.locator('#jointSummary')
-    expect(summary).to_contain_text('所选共同样本 1 / 2')
-    expect(summary).to_contain_text('国家总体共同样本 27 / 194')
+    expect(summary).to_contain_text('所选共同样本 2 / 2')
+    expect(summary).to_contain_text('国家总体共同样本 69 / 194')
     initial = download_rows(page, '#jointExport')
     assert len(initial) == 6 and initial[-1]['指标代码'] == wdi
-    assert initial[-1]['共同样本'] == '否' and not initial[-1]['数值']
-    page.click('#jointRecent')
-    expect(page.locator('#year')).to_have_value('2023')
-    expect(summary).to_contain_text('77 / 194')
-    page.select_option('#year', '2024')
+    assert initial[-1]['共同样本'] == '是' and initial[-1]['数值']
     page.click('#jointUisExample')
     expect(summary).to_contain_text('所选共同样本 2 / 2')
-    expect(summary).to_contain_text('国家总体共同样本 68 / 194')
+    expect(summary).to_contain_text('国家总体共同样本 69 / 194')
     rows = download_rows(page, '#jointExport')
     assert [(r['代码'], r['指标代码']) for r in rows] == [
         (iso, key) for iso in ['CAN', 'USA'] for key in [gdp, internet, uis]]
@@ -174,6 +170,18 @@ def check_joint_comparison(page, base):
         expect(page.locator('#jointExport')).to_be_disabled()
         expect(page.locator('#jointResult tbody tr')).to_have_count(0)
         assert parse_qs(urlsplit(page.input_value('#compareUrl')).query)['joint'] == [bad]
+    # A pair that still has a 2024 WDI R&D gap exercises the recent-common-year action.
+    page.goto(base + f'compare.html?ids=USA,LIE&m={gdp}&y=2024')
+    for metric in (internet, wdi):
+        page.select_option('#jointMetric', metric)
+        page.click('#jointAdd')
+    expect(summary).to_contain_text('所选共同样本 1 / 2')
+    expect(summary).to_contain_text('国家总体共同样本 69 / 194')
+    assert download_rows(page, '#jointExport')[-1]['共同样本'] == '否'
+    page.click('#jointRecent')
+    expect(page.locator('#year')).to_have_value('2023')
+    expect(summary).to_contain_text('所选共同样本 2 / 2')
+    expect(summary).to_contain_text('国家总体共同样本 84 / 194')
 
 
 def check_studies(page, base):
@@ -196,11 +204,11 @@ def check_studies(page, base):
     expect(studies).to_have_count(0)
     years = page.locator('#jointYears')
     expect(years.locator('button')).to_have_count(5)
-    expect(years.locator('[data-year="2024"]')).to_contain_text('68 / 194')
+    expect(years.locator('[data-year="2024"]')).to_contain_text('69 / 194')
     expect(years.locator('small')).to_contain_text('2021')
     years.locator('[data-year="2023"]').click()
     expect(page.locator('#year')).to_have_value('2023')
-    expect(page.locator('#jointSummary')).to_contain_text('83 / 194')
+    expect(page.locator('#jointSummary')).to_contain_text('84 / 194')
     page.fill('#studyName', '研发与互联网')
     note = '核对原始脚注\n<mark>待复查</mark>'
     page.fill('#studyNotes', note)
@@ -442,7 +450,7 @@ def run(root):
     page.set_viewport_size({'width':320,'height':800});assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
     page.set_viewport_size({'width':1280,'height':900})
     checks.append(mode+' remote sensing metadata/filter/estimate/export/mobile')
-    page.goto(base+'rankings.html?m=EMBER.GEN.TWH');page.wait_for_function("document.querySelectorAll('#rankTable tbody tr').length===184")
+    page.goto(base+'rankings.html?m=EMBER.GEN.TWH');page.wait_for_function("document.querySelectorAll('#rankTable tbody tr').length===185")
     page.click('#rankProof');assert 'Ember' in page.locator('dialog').inner_text() and 'CC BY' in page.locator('dialog').inner_text()
     checks.append(mode+' Ember generation ranks and source')
     page.goto(base+'rankings.html?m=NY.GDP.MKTP.PP.CD');page.wait_for_function("document.querySelectorAll('#rankTable tbody tr').length===185");assert page.locator('#rankTable tbody tr').count()==185

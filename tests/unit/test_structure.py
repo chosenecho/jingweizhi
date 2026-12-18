@@ -67,7 +67,7 @@ class MissingNoteTests(unittest.TestCase):
                     self.apply()
 
     def test_invalid_note_rejected(self):
-        for key, value in [('id', 'XXX'), ('year', 2026), ('year', True),
+        for key, value in [('id', 'XXX'), ('year', 2027), ('year', True),
                            ('key', 'unknown'), ('note', None), ('reading', ' ')]:
             with self.subTest(key=key), patch.dict(self.data['entries'][0], {key: value}):
                 with self.assertRaisesRegex(ValueError, 'invalid missing-note'):

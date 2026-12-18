@@ -10,6 +10,7 @@ DOMAINS=[d['label'] for d in load_config()[0]]
 # Explicit country membership, separate from ISO codes for dependent territories.
 COUNTRIES=set('AFG ALB DZA AND AGO ATG ARG ARM AUS AUT AZE BHS BHR BGD BRB BLR BEL BLZ BEN BTN BOL BIH BWA BRA BRN BGR BFA BDI CPV KHM CMR CAN CAF TCD CHL COL COM COG COD CRI CIV HRV CUB CYP CZE DNK DJI DMA DOM ECU EGY SLV GNQ ERI EST SWZ ETH FJI FIN FRA GAB GMB GEO DEU GHA GRC GRD GTM GIN GNB GUY HTI HND HUN ISL IND IDN IRN IRQ IRL ISR ITA JAM JPN JOR KAZ KEN KIR PRK KOR KWT KGZ LAO LVA LBN LSO LBR LBY LIE LTU LUX MDG MWI MYS MDV MLI MLT MHL MRT MUS MEX FSM MDA MCO MNG MNE MAR MOZ MMR NAM NRU NPL NLD NZL NIC NER NGA MKD NOR OMN PAK PLW PAN PNG PRY PER PHL POL PRT QAT ROU RUS RWA KNA LCA VCT WSM SMR STP SAU SEN SRB SYC SLE SGP SVK SVN SLB SOM ZAF SSD ESP LKA SDN SUR SWE CHE SYR TJK TZA THA TLS TGO TON TTO TUN TUR TKM TUV UGA UKR ARE GBR USA URY UZB VUT VEN VNM YEM ZMB ZWE PSE VAT'.split())
 CANDIDATES=json.loads((ROOT/'config/indicator-candidates.json').read_text('utf8'))
+SUPPLEMENT_YEARS=range(2021,2027)
 EXCLUDED=re.compile(r'forecast|projection|budget|预测|预算|计划值',re.I)
 SOURCE_NAMES=re.compile(
     r'\b(?:Bureau of Budget and Planning|Integrated Household Budget Survey)\b',
@@ -87,7 +88,7 @@ def apply_missing_notes(world, catalog, source):
         entity, key, year = row['id'], row['key'], row['year']
         ref = f'{entity}/{key}/{year}'
         _require(entity in world['ent'] and key in catalog and
-                 type(year) is int and 2021 <= year <= 2025, f'{ref}: invalid missing-note key')
+                 type(year) is int and year in SUPPLEMENT_YEARS, f'{ref}: invalid missing-note key')
         meta = world['metrics'][key]
         for field in ('source', 'release', 'file', 'sha', 'url', 'terms', 'terms_url'):
             _require(source.get(field) and source[field] == meta.get(field),
@@ -101,6 +102,52 @@ def apply_missing_notes(world, catalog, source):
         notes[str(year)] = {f: row[f] for f in ('note', 'reading')}
 
 
+def apply_supplements(world, extras):
+    """Merge verified gap-fill observations without creating new metrics or entities."""
+    path=ROOT/'data/curated/indicator-supplements.json'
+    _require(path.is_file(), 'missing formal indicator supplement input')
+    data=json.loads(path.read_bytes())
+    _require(data.get('schema_version')==1 and isinstance(data.get('observations'),list),
+             'invalid indicator supplement manifest')
+    extra_by_id={x['id']:x for x in extras}
+    existing_extra={(item['id'],iso,str(year)):(value,note)
+                    for item in extras for iso,year,value,note in item['values']}
+    changed_base=0
+    for index,row in enumerate(data['observations'],1):
+        ref=f'indicator supplement {index}'
+        key=row['metric_id']; entity=row['entity']; year=row['year']
+        value=row['value']; note=row['flag_note']
+        _require(type(year) is int and year in SUPPLEMENT_YEARS, f'{ref}: year out of range')
+        _require(entity in world['ent'], f'{ref}: unknown entity {entity}')
+        _require(isinstance(value,(int,float)) and not isinstance(value,bool) and math.isfinite(value),
+                 f'{ref}: non-finite or non-numeric value')
+        _require(isinstance(note,str) and note.strip(), f'{ref}: missing provenance note')
+        _require(exclusion_reason(note) is None, f'{ref}: supplement note would be excluded')
+        if key in world['metrics']:
+            existing_value=world['obs'].get(entity,{}).get(key,{}).get(str(year))
+            existing_note=world['flags'].get(entity,{}).get(key,{}).get(str(year))
+            if existing_value is not None:
+                _require(existing_value==value and existing_note==note,
+                         f'{ref}: conflicts with existing {entity}/{key}/{year}')
+                continue
+            world['obs'].setdefault(entity,{}).setdefault(key,{})[str(year)]=value
+            world['flags'].setdefault(entity,{}).setdefault(key,{})[str(year)]=note
+            changed_base+=1
+            world.setdefault('totals',{})[str(year)]=world.get('totals',{}).get(str(year),0)+1
+        elif key in extra_by_id:
+            cell=(key,entity,str(year))
+            if cell in existing_extra:
+                existing_value,existing_note=existing_extra[cell]
+                _require(existing_value==value and existing_note==note,
+                         f'{ref}: conflicts with existing {entity}/{key}/{year}')
+                continue
+            extra_by_id[key]['values'].append([entity,year,value,note])
+            existing_extra[cell]=(value,note)
+        else:
+            raise ValueError(f'{ref}: unknown formal metric {key}')
+    return changed_base
+
+
 def build(root):
     root=Path(root);world=parse(root/'nations.js');result={'domains':DOMAINS,'countries':sorted(COUNTRIES & world['ent'].keys()),'metrics':{},'audit':[],'scope':'沿用既有收录范围，未收录中国大陆及港澳台独立条目。国家排名排除地区、属地及区域汇总；数值大小不表示优劣。'}
     result['extra']=json.loads((ROOT/'data/curated/strength-extra.json').read_text('utf8'))
@@ -110,6 +157,10 @@ def build(root):
     result['extra'].extend(m for _,m in eu if m['id']!='ESTAT.MOTORWAY')
     uis=load_uis()
     result['extra'].append(uis)
+    if apply_supplements(world, result['extra']):
+        nations='const WORLD_DATA='+json.dumps(world,ensure_ascii=False,separators=(',',':'))+';'
+    else:
+        nations=None
     for item in result['extra']:
         key=item['id'];counts={};seen=set()
         _require(isinstance(item.get('sha'),str) and re.fullmatch('[a-f0-9]{64}',item['sha']) is not None,f'{key}: invalid source SHA256')
@@ -119,7 +170,7 @@ def build(root):
         _require(key not in world['metrics'],f'{key}: extension conflicts with an existing metric')
         for iso,y,v,note in item['values']:
             _require(iso in world['ent'],f'{key}: unknown entity {iso}')
-            _require(2021<=y<=2025,f'{key}: year out of range {y}')
+            _require(y in SUPPLEMENT_YEARS,f'{key}: year out of range {y}')
             _require((iso,y) not in seen,f'{key}: duplicate observation {iso}/{y}')
             _require(isinstance(v,(int,float)) and not isinstance(v,bool) and math.isfinite(v),f'{key}: non-finite or non-numeric value for {iso}/{y}')
             seen.add((iso,y));counts[str(y)]=counts.get(str(y),0)+1
@@ -151,6 +202,8 @@ def build(root):
     text=json.dumps(result,ensure_ascii=False,allow_nan=False,separators=(',',':'))
     (root/'strength-data.js').write_text('const STRENGTH_DATA='+text+';',encoding='utf8')
     (root/'strength-index.js').write_bytes(client_bytes(result))
+    if nations is not None:
+        (root/'nations.js').write_text(nations,encoding='utf8')
     with (root/'strength-audit.csv').open('w',newline='',encoding='utf-8-sig') as f:
         w=csv.writer(f);w.writerow(['领域','指标代码','指标','处理','有值实体数','有值国家数','观测年份'])
         for r in result['audit']:w.writerow([r['domain'],r['id'],r['label'],r['decision'],r['entities'],r['countries'],' '.join(map(str,r['years']))])

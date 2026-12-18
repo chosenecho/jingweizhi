@@ -217,7 +217,7 @@ def validate(root,full=True,raw=False,strict=True):
   assert not db.execute('pragma foreign_key_check').fetchall()
  for t,n in meta['tables'].items():
   assert re.fullmatch(r'\w+',t) and scalar('select count(*) from "'+t+'"')==n,t
- assert not scalar("select count(*) from observation where year not between 2021 and 2025 or value is null")
+  assert not scalar("select count(*) from observation where year not between 2021 and 2026 or value is null")
  assert not scalar("select count(*) from metric left join metadata on metric.id=metadata.metric where metadata.metric is null")
  assert scalar('select count(distinct entity) from alias')==scalar('select count(*) from entity')
  assert scalar('select count(*) from observation')==sum(meta['global_by_year'].values())
