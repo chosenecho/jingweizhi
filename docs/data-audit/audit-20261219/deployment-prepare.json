@@ -1,0 +1,40 @@
+{
+  "source_files": 4491,
+  "staged_files": 4553,
+  "large_files_reconstructed": 6,
+  "large_files": [
+    {
+      "name": "atlas.sqlite",
+      "bytes": 177606656,
+      "parts": 22
+    },
+    {
+      "name": "directory-data.js",
+      "bytes": 53700048,
+      "parts": 7
+    },
+    {
+      "name": "directory-records.csv",
+      "bytes": 117938693,
+      "parts": 15
+    },
+    {
+      "name": "districts.geojson",
+      "bytes": 29546196,
+      "parts": 4
+    },
+    {
+      "name": "international.csv",
+      "bytes": 32312920,
+      "parts": 4
+    },
+    {
+      "name": "resilience.gpkg",
+      "bytes": 107634688,
+      "parts": 13
+    }
+  ],
+  "verified_originals": 4491,
+  "mismatches": [],
+  "staged_MiB": 1195.5
+}

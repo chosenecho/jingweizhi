@@ -6,6 +6,7 @@
 
 ## 开发入口
 
+- [当前状态（2026-12-19）](docs/project/CURRENT_STATUS.md)：先看这里；旧日期记录保留作历史。
 - [AI 维护导航](AGENTS.md) 按任务找到约束和流程。
 - [当前架构](docs/architecture.md) 说明正式输入、模块和生成产物。
 - [综合地图平台开发计划](docs/MAP_PLATFORM_DEVELOPMENT_PLAN.md) 定义城市级多领域地图、军事四类、空间分析、离线与联网增强的实施阶段及验收。

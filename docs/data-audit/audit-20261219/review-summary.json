@@ -1,0 +1,84 @@
+{
+  "assets": {
+    "total": 1442,
+    "classes": {
+      "P2_not_individually_verified": 24,
+      "P2_corporate_default_only": 32,
+      "INFO_limited_positive_evidence": 3,
+      "P3_not_release_dataset": 7,
+      "P2_no_selected_license": 475,
+      "P2_catalog_checked_only": 873,
+      "P0_restricted_or_unconfirmed": 26,
+      "P1_encoding_unconfirmed": 2
+    },
+    "by_domain": {
+      "agriculture": {
+        "P2_not_individually_verified": 24,
+        "P2_corporate_default_only": 32,
+        "INFO_limited_positive_evidence": 1
+      },
+      "batch_manifest": {
+        "P3_not_release_dataset": 1
+      },
+      "economy": {
+        "P2_no_selected_license": 475
+      },
+      "energy": {
+        "P2_catalog_checked_only": 73,
+        "INFO_limited_positive_evidence": 1,
+        "P0_restricted_or_unconfirmed": 15,
+        "P1_encoding_unconfirmed": 1
+      },
+      "industry": {
+        "P2_catalog_checked_only": 318,
+        "P0_restricted_or_unconfirmed": 8,
+        "P1_encoding_unconfirmed": 1
+      },
+      "industry_work": {
+        "P3_not_release_dataset": 6
+      },
+      "infrastructure": {
+        "P2_catalog_checked_only": 61,
+        "INFO_limited_positive_evidence": 1
+      },
+      "military": {
+        "P2_catalog_checked_only": 358,
+        "P0_restricted_or_unconfirmed": 3
+      },
+      "population": {
+        "P2_catalog_checked_only": 42
+      },
+      "science": {
+        "P2_catalog_checked_only": 21
+      }
+    },
+    "bytes": 30386523216
+  },
+  "map": {
+    "sources": 5495,
+    "reasons": {
+      "not_allowlisted": 5492,
+      "evidence_missing": 3
+    },
+    "balances": {
+      "objects": {
+        "cleared": 0,
+        "excluded": 258188,
+        "research": 258188,
+        "review_candidates": 0
+      },
+      "rasters": {
+        "cleared": 0,
+        "excluded": 4,
+        "research": 4,
+        "review_candidates": 0
+      },
+      "relations": {
+        "cleared": 0,
+        "excluded": 24913,
+        "research": 24913,
+        "review_candidates": 0
+      }
+    }
+  }
+}

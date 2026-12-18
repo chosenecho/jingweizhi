@@ -1,5 +1,7 @@
 # 经纬志总控记录
 
+> 本页主要保留 2026-12-15 及以前的分阶段历史。当前状态、12 月 16–17 日资料整理和 12 月 17 日本地版本的复核结果见 [当前状态](CURRENT_STATUS.md)。
+
 ## 2026-12-15 · 2025 年重点国家缺口
 
 [本地地图](../../work/phase11-world/index.html) · [覆盖页](../../work/phase11-world/coverage.html) · [计数口径与复验](../../research/p11-lead/README.md)

@@ -1,0 +1,302 @@
+{
+  "balances": {
+    "objects": {
+      "cleared": 0,
+      "excluded": 258188,
+      "research": 258188,
+      "review_candidates": 0
+    },
+    "rasters": {
+      "cleared": 0,
+      "excluded": 4,
+      "research": 4,
+      "review_candidates": 0
+    },
+    "relations": {
+      "cleared": 0,
+      "excluded": 24913,
+      "research": 24913,
+      "review_candidates": 0
+    }
+  },
+  "distinct_evidence_hashes": 6519,
+  "evidence": {
+    "database": {
+      "matched": 3269,
+      "rows": 4834
+    },
+    "metrics": {
+      "matched": 0,
+      "rows": 246
+    },
+    "objects": {
+      "matched": 69,
+      "rows": 82
+    },
+    "raster_inputs": {
+      "matched": 227,
+      "rows": 239
+    },
+    "rasters": {
+      "matched": 4,
+      "rows": 4
+    },
+    "relations": {
+      "matched": 23,
+      "rows": 24
+    },
+    "secondary": {
+      "matched": 33,
+      "rows": 56
+    },
+    "tags": {
+      "matched": 0,
+      "rows": 2
+    },
+    "vector_inputs": {
+      "matched": 3,
+      "rows": 8
+    }
+  },
+  "inventory_sha256": "6f188fa202c98535df1c66f2925529c5745c2a4a6994fcc08ee6c6b758764c62",
+  "layers": {
+    "军事基地": {
+      "cleared": 0,
+      "count_only": 2,
+      "research": 461,
+      "review_candidates": 0
+    },
+    "军工企业": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 1,
+      "review_candidates": 0
+    },
+    "军工生产设施": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 3,
+      "review_candidates": 0
+    },
+    "军贸公告": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 1,
+      "review_candidates": 0
+    },
+    "农业产区播种延面积": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 47,
+      "review_candidates": 0
+    },
+    "双边货物贸易": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 204,
+      "review_candidates": 0
+    },
+    "国防支出": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 30,
+      "review_candidates": 0
+    },
+    "国际组织": {
+      "cleared": 0,
+      "count_only": 27,
+      "research": 372,
+      "review_candidates": 0
+    },
+    "土地利用森林占比": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 47,
+      "review_candidates": 0
+    },
+    "土地利用统计": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 234,
+      "review_candidates": 0
+    },
+    "地区经济": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 47,
+      "review_candidates": 0
+    },
+    "城区": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 10745,
+      "review_candidates": 0
+    },
+    "城市": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 19864,
+      "review_candidates": 0
+    },
+    "工业区": {
+      "cleared": 0,
+      "count_only": 2,
+      "research": 679,
+      "review_candidates": 0
+    },
+    "数字通信统计": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 207,
+      "review_candidates": 0
+    },
+    "机场": {
+      "cleared": 0,
+      "count_only": 1,
+      "research": 4925,
+      "review_candidates": 0
+    },
+    "气候年度统计": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 47,
+      "review_candidates": 0
+    },
+    "河流": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 1725,
+      "review_candidates": 0
+    },
+    "港口": {
+      "cleared": 0,
+      "count_only": 1,
+      "research": 3728,
+      "review_candidates": 0
+    },
+    "湖泊": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 1303,
+      "review_candidates": 0
+    },
+    "炼化设施": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 130,
+      "review_candidates": 0
+    },
+    "矿产开采点": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 5050,
+      "review_candidates": 0
+    },
+    "科技产业统计": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 265,
+      "review_candidates": 0
+    },
+    "科研中心": {
+      "cleared": 0,
+      "count_only": 1,
+      "research": 37,
+      "review_candidates": 0
+    },
+    "科研组织": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 139707,
+      "review_candidates": 0
+    },
+    "能源产区": {
+      "cleared": 0,
+      "count_only": 1,
+      "research": 50,
+      "review_candidates": 0
+    },
+    "能源设施": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 30660,
+      "review_candidates": 0
+    },
+    "航道区段": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 5454,
+      "review_candidates": 0
+    },
+    "行政区": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 4500,
+      "review_candidates": 0
+    },
+    "金融存款": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 47,
+      "review_candidates": 0
+    },
+    "金融机构": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 4193,
+      "review_candidates": 0
+    },
+    "铁路区段": {
+      "cleared": 0,
+      "count_only": 0,
+      "research": 23425,
+      "review_candidates": 0
+    }
+  },
+  "metric_links": {
+    "by_family": {
+      "Eurostat": 21,
+      "ITF": 24,
+      "WDI": 201
+    },
+    "document_urls": 201,
+    "failures": {},
+    "matched": 246,
+    "originals": 12,
+    "rows": 246,
+    "source_lock_sha256": "2041c181d3415c103bb3dab167d5c23e95dc5327735f809b8dc385552ea13577",
+    "terms_urls": 246,
+    "verified_originals": 12,
+    "without_direct_digest": 246
+  },
+  "notices": {
+    "BABEL-LICENSE.txt": {
+      "bytes": 1531,
+      "sha256": "86bad5758c7859ba06251f8f12eee885eca31369923dfb2b87a7c13c3634d870"
+    },
+    "D3-LICENSE.txt": {
+      "bytes": 731,
+      "sha256": "3e6849627f74ff73c257a3ae1efb574015d94fc1035c05ec3c15805165efcbc4"
+    },
+    "LICENSE": {
+      "bytes": 1081,
+      "sha256": "30fbacc4d205d3308e10fba43aceede02260e15e74cc6fd134364a44c1b4616a"
+    },
+    "THREE-LICENSE.txt": {
+      "bytes": 1081,
+      "sha256": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d"
+    },
+    "UNICODE-LICENSE.txt": {
+      "bytes": 1995,
+      "sha256": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96"
+    }
+  },
+  "reasons": {
+    "evidence_missing": 3,
+    "not_allowlisted": 5492
+  },
+  "release_allowed": false,
+  "release_files": [],
+  "restriction": "local_research_only",
+  "site_manifest_sha256": "9cff853b10b70426c08b15100b02578a130bb85a59d139c211a3bfc7affc7017"
+}
