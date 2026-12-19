@@ -198,6 +198,12 @@ def build(root):
         result['audit'].append(audit)
     apply_config(result)
     notes = json.loads((ROOT/'data/curated/indicator-missing-notes.json').read_text('utf8'))
+    # A verified supplement can now fill a cell that previously carried a
+    # WDI missing-data footnote. The footnote describes the old empty cell, so
+    # keep it only where the cell is still empty.
+    notes = dict(notes)
+    notes['entries'] = [row for row in notes['entries']
+                        if str(row['year']) not in world['obs'].get(row['id'], {}).get(row['key'], {})]
     apply_missing_notes(world, result['metrics'], notes)
     text=json.dumps(result,ensure_ascii=False,allow_nan=False,separators=(',',':'))
     (root/'strength-data.js').write_text('const STRENGTH_DATA='+text+';',encoding='utf8')

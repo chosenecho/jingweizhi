@@ -28,10 +28,10 @@ class SelectionTests(unittest.TestCase):
         if not m:self.skipTest('Snapshot predates Ember integration')
         meta=next(x for x in d['extra'] if x['id']=='EMBER.GEN.TWH')
         self.assertEqual(meta['terms'],'CC BY-4.0');self.assertEqual(meta['source'],'Ember')
-        self.assertEqual(meta['obs'],916);self.assertEqual(meta['entities'],209)
+        self.assertEqual(meta['obs'],1045);self.assertEqual(meta['entities'],209)
         self.assertEqual(m['latest']['USA']['value'],4519.79)
         self.assertEqual(m['latest']['USA']['year'],2025)
-        self.assertEqual(len(m['rankings']['2025']),93)
+        self.assertEqual(len(m['rankings']['2025']),185)
         self.assertTrue(all(2021<=v[1]<=2025 for v in meta['values']))
 if __name__=='__main__':
     if len(sys.argv)>1 and Path(sys.argv[1]).is_dir():SITE=sys.argv.pop(1)

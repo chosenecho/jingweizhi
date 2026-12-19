@@ -14,7 +14,7 @@ GENERATED.add('pilot-ember-monthly.csv')
 GENERATED.add('pilot-unctad-ict-trade.csv')
 GENERATED.add('pilot-wpp-togo-population.csv')
 GENERATED.update({'pilot-wdi-gdp-consumption.csv', 'pilot-cropland.csv', 'pilot-ember-yearly.csv'})
-CURRENT_INPUTS = ROOT/'config/releases/gapfill-20261219.json'
+CURRENT_INPUTS = ROOT/'config/releases/gapfill2-20261219.json'
 
 
 def validate_inputs(manifest):

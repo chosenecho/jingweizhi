@@ -1,0 +1,7 @@
+{
+  "site": "dist/jingweizhi-gapfill-20261219-v5",
+  "eligible_cells": 137524,
+  "present": 125072,
+  "missing": 12452,
+  "missing_pct": 9.0544
+}
