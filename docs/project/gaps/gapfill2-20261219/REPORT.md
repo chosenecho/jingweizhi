@@ -70,8 +70,8 @@
 
 **自建面板趋势模型 v1**：对每个指标用 2021–2026 已观测值和已选外部模型值拟合 `变换后数值 = 指标均值 + 实体固定效应 + 年份共同效应 + 收缩的实体线性趋势`。百分比在 0–100 时用 logit 变换，正值跨度大时用 log，其余用原始尺度；年份效应外推和实体斜率收缩，超出观测范围 25% 的预测截断。它只填外部候选后仍缺的格；外部官方/第三方/代理模型优先于自建模型。
 
-- 方法细节、适用范围和风险见 `MODEL.md`；预测明细见 `model-predictions.csv`；参考实现见 `panel_trend_model.py`。 
-- 6,516 个自建模型格不是统计机构发布值，不得在引用时去掉 `statistical_model_estimate` 或 `模型估算/非实测` 标记。 
+- 方法细节、适用范围和风险见 `MODEL.md`；预测明细见 `model-predictions.csv`；参考实现见 `panel_trend_model.py`。
+- 6,516 个自建模型格不是统计机构发布值，不得在引用时去掉 `statistical_model_estimate` 或 `模型估算/非实测` 标记。
 - 如果验收只接受公开可核对的外部官方/第三方模型（不接受经纬志自建统计模型），则结果是 **6,728 格缺失、4.89%**，仍低于 5%；若只接受“官方直接年度值”，数字会更高，不能把这个 4.89% 说成实测缺口。
 
 ## 验证与提交
@@ -79,7 +79,7 @@
 - 新候选站：`dist/jingweizhi-gapfill2-20261219`，以 v5 为基线重建；SQLite、`observation_status`、`international.csv`、`snapshot.json` 已同步。
 - `python -X utf8 manage.py check dist/jingweizhi-gapfill2-20261219` 通过：4,490 个文件、48 个国家专题、249 个实体、23 个 GIS 图层、2,490 项独立检查。
 - `python -X utf8 manage.py test --node` 通过：161 项 Python 测试、58 项 Node 测试。已更新 Ember TWH 在补数后的期望观测数/排名行数。
-- **没有宣称完整浏览器回归通过**：旧浏览器测试仍含硬编码历史样本数，本轮未重跑完整 `--browser`。 
+- **没有宣称完整浏览器回归通过**：旧浏览器测试仍含硬编码历史样本数，本轮未重跑完整 `--browser`。
 - 正式输入：`data/curated/indicator-supplements.json`（前一轮 8,984 条 + 本轮 12,240 条，共 21,224 条唯一观测/模型记录），输入锁 `config/releases/gapfill2-20261219.json`。原许可审核记录未修改；本轮没有部署上线，也没有恢复本地原件全量扫描。
 
 ## 审计文件
