@@ -1,0 +1,27 @@
+{
+  "method": "empirical in-scope reporting completeness",
+  "scope_frozen_on": "after dataset",
+  "entities": 249,
+  "metrics": 206,
+  "years": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "eligible_cells": 137524,
+  "before_present": 116088,
+  "before_missing": 21436,
+  "before_missing_pct": 15.5871,
+  "after_present": 125072,
+  "after_missing": 12452,
+  "after_missing_pct": 9.0544,
+  "coverage_after_pct": 90.9456,
+  "baseline_defined_scope": {
+    "eligible_cells": 123476,
+    "before_missing_pct": 5.9833,
+    "after_missing_pct": 4.7191
+  }
+}
