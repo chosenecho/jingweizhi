@@ -9,7 +9,7 @@ const signed=(v,unit="",n=2)=>Number.isFinite(v)?(v>0?"+":"")+fmt(v,n)+unit:"—
 const years=[2021,2022,2023,2024,2025],params=new URLSearchParams(location.search);
 const domains=["自然地理与环境","人口与城市","铁路","公路","水运","民航","能源与矿产","工业与制造业","农业、粮食与水","贸易与供应链","经济与财政","科技、教育与通信","国防政策与预算","危机与恢复","国际关系与援助"];
 const route=(page,state={})=>page+".html"+(Object.keys(state).length?"?"+new URLSearchParams(state):"");
-function link(url,label){return /^https?:\/\//i.test(url)?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`:esc(label)}
+function link(url,label){return /^https?:\/\//i.test(url)?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="访问外部原文需要联网">${esc(label)} ↗（需联网）</a>`:esc(label)}
 function opt(data,value){return data.map(([v,t])=>`<option value="${esc(v)}" ${String(value)===String(v)?"selected":""}>${esc(t)}</option>`).join("")}
 function mount(active,footer=true){
  const items={world:"世界地图",profile:"国家档案",rankings:"指标与排名",directory:"设施与联系","remote-sensing":"遥感观测",compare:"国家比较",guide:"资料与来源",japan:"专题资料"};

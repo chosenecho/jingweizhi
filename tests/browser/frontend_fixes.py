@@ -13,7 +13,7 @@ from urllib.parse import parse_qsl, urlsplit
 from playwright.sync_api import expect, sync_playwright
 
 GDP = 'NY.GDP.MKTP.CD'
-BROADBAND = 'IT.NET.BBND.P2'
+ELECTRICITY = 'EG.ELC.ACCS.ZS'
 
 
 def query(url):
@@ -83,8 +83,8 @@ def compare(page, base, start, change):
         add(page, change)
         codes.append(change)
     check_comparison(page, codes)
-    if change == 'PRK':
-        assert re.search(r'(?<!\d)1(?!\d)', page.inner_text('#barNote')), page.inner_text('#barNote')
+    if change == 'VAT':
+        expect(page.locator('#barNote')).to_contain_text('1 个国家或地区暂无数据')
 
 
 def compare_empty(page, base):
@@ -101,7 +101,7 @@ def compare_empty(page, base):
 def unavailable(page, base):
     page.goto(base + 'rankings.html')
     page.select_option('#strengthYear', '2025')
-    page.select_option('#strengthMetric', BROADBAND)
+    page.select_option('#strengthMetric', ELECTRICITY)
     assert page.input_value('#strengthYear') == query(page.url).get('y') == '2025', page.url
     assert not page.locator('#rankTable tbody a').count()
     summary = page.inner_text('#rankSummary')
@@ -155,8 +155,8 @@ def entity(page, base, code, name=None):
 
 
 def gap(page, base):
-    page.goto(base + 'profile.html?id=NAM')
-    series = page.evaluate("strengthSeries('NAM','SE.XPD.TOTL.GD.ZS')")
+    page.goto(base + 'profile.html?id=BWA')
+    series = page.evaluate("strengthSeries('BWA','IT.NET.USER.ZS')")
     assert [int(y) for y, _ in series] == [2021, 2022, 2023, 2024] and series[2][1] is None, series
     dots, paths = page.evaluate('''series => {
         const root = document.createElement('div');
@@ -228,16 +228,16 @@ CASES = {
     'history NZL': partial(history, code='NZL', name='新西兰'),
     'compare add': partial(compare, start='NZL,AUS', change='USA'),
     'compare remove': partial(compare, start='NZL,AUS,USA,JPN,DEU,FRA,GBR,KOR', change='KOR'),
-    'compare missing': partial(compare, start='NZL,AUS,USA', change='PRK'),
+    'compare missing': partial(compare, start='NZL,AUS,USA', change='VAT'),
     'compare empty/reset': compare_empty,
-    '2025 broadband': unavailable,
+    '2025 electricity': unavailable,
     'cross-page GDP': cross_page,
     'PRK domains': domain_links,
     'default JPN': partial(entity, code='', name='日本'),
     'lowercase usa': partial(entity, code='usa', name='美国'),
     'unknown ZZZ': partial(entity, code='ZZZ'),
     'unknown HKG': partial(entity, code='HKG'),
-    'NAM missing year': gap,
+    'BWA missing year': gap,
     'BRA precision': precision,
     'chart boundaries': chart_edges,
     'regions widths': regions,

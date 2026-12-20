@@ -4,33 +4,30 @@
 
 线上访问 https://chosenecho.dpdns.org ，公开源码 https://github.com/chosenecho/jingweizhi 。
 
-## 开发入口
+## 国家入口
 
-- [当前状态（2026-12-19）](docs/project/CURRENT_STATUS.md)：先看这里；旧日期记录保留作历史。
-- [2026 优先的年度数据缺口清单](docs/project/gaps/README.md)：2026 年最先，随后 2025–2021 年；逐项列出缺什么和可能来源。第一轮全矩阵见 [补数报告](docs/project/gaps/gapfill-20261219/REPORT.md)；新口径首轮见 [口径重评估](docs/project/gaps/applicable-20261219/REPORT.md)；二轮在新口径下冻结 137,524 格补至 **0.1542%**（去掉自建面板模型层为 4.8922%，原全矩阵仍为 55.38% 缺失，不能混用），见 [新口径二轮补数报告](docs/project/gaps/gapfill2-20261219/REPORT.md)。
-- [AI 维护导航](AGENTS.md) 按任务找到约束和流程。
-- [当前架构](docs/architecture.md) 说明正式输入、模块和生成产物。
-- [综合地图平台开发计划](docs/MAP_PLATFORM_DEVELOPMENT_PLAN.md) 定义城市级多领域地图、军事四类、空间分析、离线与联网增强的实施阶段及验收。
-- [维护流程](docs/workflows/maintenance.md) 提供构建、数据接入和测试命令。
-- [重构进度](docs/REFACTOR_STATUS.md) 区分已验证工作与剩余迁移。
-- [工程治理与性能改进计划](docs/ENGINEERING_GOVERNANCE_PLAN.md) 定义一次性性能、简化和正确性治理的范围与验收条件。
-- [工程治理实施记录](docs/ENGINEERING_GOVERNANCE_RESULTS.md) 汇总本轮代码改进、历史缺陷审计、验证证据与剩余风险。
-- [数据方法](METHOD.md) 与 [国家专题规范](COUNTRY_SPEC.md) 说明研究口径。
-- [Cloudflare 部署](docs/CLOUDFLARE_DEPLOYMENT.md) 说明现有线上入口。
+打开站点 index.html，按中文名、别名、外文名或代码搜索国家，也可以选择地区或点击地图。进入国家档案后，从章节目录选择领域，再切换国家可继续查看相同领域。完整地图保留在 world.html，旧地图查询链接仍可使用。
+
+浏览器回归入口为 python -B -X utf8 manage.py test --site dist/m4-reviewed --browser --node。可通过 --executable 指定本机 Chromium 可执行文件。测试使用离线文件和本地 HTTP 两种方式，首页导航另测 320 和 1366 像素宽度。
+
+## 当前入口
+
+本仓库负责国家档案、比较与地图前端、离线组装、站点校验和发布。资料采集、统计计算、专题、空间处理和资料包导出归独立的世界资料库。旧构建说明仅供追溯。
+
+- [拆分与验收记录](docs/project/INDEPENDENT-BUILD.md)
+- [架构](docs/architecture.md)与[维护流程](docs/workflows/maintenance.md)
+- [经纬志产品需求](docs/project/PRD-JINGWEIZHI.md)
+- [数据方法](METHOD.md)与[部署说明](docs/CLOUDFLARE_DEPLOYMENT.md)
 
 ## 本地开发
 
-使用 CPython 3.12，完整依赖见 requirements.txt。纯快照组装和结构测试使用 Python 标准库，浏览器测试需要 Playwright 及 Chromium。
+Python 3.12 标准库即可构建和检查。使用世界资料库发布的 v2 包目录和对应清单摘要，输出必须为新目录。
 
-```powershell
-python -X utf8 manage.py --help
-python -X utf8 manage.py test
-python -X utf8 manage.py integrate --base work/organized-release --output dist/refactor-preview
-python -X utf8 manage.py check dist/refactor-preview
-python -X utf8 manage.py serve dist/refactor-preview --port 8765
-```
-
-集成命令需提供完整、带校验清单的基础快照。当前工作区保留的旧发布目录可作输入，也可显式换成其他经验证的快照。输出目录必须尚不存在。构建不会部署线上。
+~~~powershell
+python -B -X utf8 manage.py build --package $package --sha256 $digest --output dist/preview-new
+python -B -X utf8 manage.py check dist/preview-new
+python -B -X utf8 manage.py serve dist/preview-new --port 8765
+~~~
 
 ## 数据范围
 
@@ -39,3 +36,13 @@ python -X utf8 manage.py serve dist/refactor-preview --port 8765
 具体覆盖由生成站点资料库、指标审计和交付报告提供。旧版计数、离线包说明及阶段记录保存在 [历史 README](docs/history/README-before-refactor.md)。
 
 自有代码采用 [MIT](LICENSE)，第三方资料保留各自权利与署名要求。
+
+## M4 国家阅读与核查
+
+本机新版位于 dist/m4-reviewed/index.html。国家概览可展开依据、查阅八领域详情、对照历年数据和跳转国内地图。compare.html 支持双国最近共同年份及指定年份，rankings.html 可切换排名范围。国家间不计算总分或等级。
+
+构建期间 web/profile/assessment.py 从已校验的资料包生成 profile-findings.js。研发投入的方向判断受双指标、同年样本与审核摘要约束，依据变更后需重新核对。制造业分别说明规模、占比及连续年份变化。自建模型读数保留供核查，默认排名按排除后的样本重新计算。原始索引不改写。
+
+~~~powershell
+python -B -X utf8 manage.py test --node --site dist/m4-reviewed --browser
+~~~

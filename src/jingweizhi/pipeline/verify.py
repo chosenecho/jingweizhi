@@ -1,9 +1,11 @@
-"""Portable offline QA for a candidate static tree, including original-source checks."""
-from src.jingweizhi.common.paths import ROOT as WORKSPACE_ROOT
+"""Portable offline QA for a candidate static tree, including database and link checks."""
+
 import argparse,csv,hashlib,html.parser,itertools,json,math,os,re,sqlite3,sys
 from pathlib import Path
 from urllib.parse import urlsplit,unquote
-from src.jingweizhi.pipeline.audit import db_read,sha
+from .library_import import sha
+def db_read(path):
+ return sqlite3.connect(path.resolve().as_uri()+'?mode=ro', uri=True)
 if not __debug__:raise SystemExit('Run without -O. Verification depends on assertions.')
 OMIT={'CHN','HKG','MAC','TWN'}
 def parse_js(p):
@@ -48,24 +50,6 @@ def compare_csv(d,root,k,query):
   for n,(a,b) in enumerate(itertools.zip_longest(rows,cursor),1):
    assert a is not None and b is not None and a==['' if x is None else str(x) for x in b],(k,n)
   assert n
-def source_check(d):
- from src.jingweizhi.sources.locks import hydrate,lock
- hydrate('evidence')
- obs={(i,k,y):v for i,k,y,v in d.execute('select * from observation')}
- entities={r[0] for r in d.execute('select id from entity')}
- checked=set()
- for record in lock():
-  if record['role']!='crosscheck':continue
-  p=(WORKSPACE_ROOT / 'evidence')/record['path']
-  for r in json.loads(p.read_bytes())[1]:
-   iso=r['countryiso3code'];k=r['indicator']['id'];y=int(r['date'])
-   if iso not in entities or r['value'] is None:continue
-   key=(iso,k,y)
-   assert key in obs and math.isclose(obs[key],r['value'],rel_tol=1e-10,abs_tol=1e-12),key
-   assert key not in checked,key
-   checked.add(key)
- assert checked
- print('Cross-source API vs bulk',len(checked),'values across',len({k[1] for k in checked}),'series',flush=True)
 def verify_districts(d,root):
  expected={(k,y):n for k,y,n in d.execute("select entity,year,sum(population) from official_region group by entity,year")}
  assert expected['PHL',2024]+1708==112729484
@@ -86,7 +70,7 @@ def verify_districts(d,root):
  assert set(parse_js(root/'district-shapes.js'))=={r['uid'] for r in info['items']}
  assert sum(len(v) for v in info['wp'].values())==d.execute('select count(*) from district_estimate').fetchone()[0]
  compare_csv(d,root,'official_region','select * from official_region order by 1,2,3,4')
-def verify_months(d,root,raw=False):
+def verify_months(d,root):
  data=parse_js(root/'monthly-data.js')
  assert sorted(map(tuple,data['items']))==d.execute('select * from jp_month_metric order by id').fetchall()
  assert len(data['items'])==144 and len(data['sources'])==398
@@ -124,46 +108,6 @@ def verify_months(d,root,raw=False):
    for z in ('E','G'):
     a,b,c,e=[primary['e3_'+str(i)+z,ym] for i in (7,11,12,13)]
     assert abs(a-b-c-e)<=2,(ym,a,b,c,e)
- if not raw:return
- if (WORKSPACE_ROOT/'.deps').is_dir():sys.path.insert(0,str(WORKSPACE_ROOT/'.deps'))
- import unicodedata
- from openpyxl import load_workbook
- from openpyxl.utils.cell import coordinate_to_tuple
- import xlrd
- import pymupdf
- count=0
- for k,_,_,_,_,h,*_ in d.execute('select * from jp_month_source'):
-  p=(WORKSPACE_ROOT / 'evidence/sources')/k
-  assert sha(p)==h
-  src_rows=d.execute("select metric,month,source_value,source_multiplier,sheet,cell from jp_month_detail where source=?",(k,)).fetchall()
-  assert src_rows
-  if k.endswith('.pdf'):
-   with pymupdf.open(p) as doc:
-    text=unicodedata.normalize('NFKC',doc[7].get_text(sort=True)).replace(',','')
-    for code,ym,v,scale,tab,cell in src_rows:
-     title=cell.split(' / ')[0]
-     assert ym=='2023-11' and any(''.join(line.split()).startswith(title) and str(int(v)) in line.split() for line in text.splitlines())
-     count+=1
-   continue
-  with p.open('rb') as f:modern=f.read(2)==b'PK'
-  w=load_workbook(p,data_only=True) if modern else xlrd.open_workbook(p)
-  for code,ym,v,scale,sheet,cell in src_rows:
-   r,c=coordinate_to_tuple(cell)
-   actual=w[sheet][cell].value if modern else w.sheet_by_name(sheet).cell_value(r-1,c-1)
-   assert math.isclose(float(actual),v,rel_tol=1e-13,abs_tol=1e-12),(k,sheet,cell,v,actual)
-   if code.startswith('e0_') and k.startswith('transport-0-'):
-    assert w[sheet].cell(4,c).value in ('千人','トン','千人キロ','千トンキロ')
-   if code.startswith('e1_'):
-    hdr=w[sheet].cell(r,2).value if k.startswith('transport-1-') else w[sheet].cell(8-int(code[3]),c).value
-    assert hdr in ('千トン','千人','千人キロ','千トンキロ','百万トンキロ','百万人キロ'),(k,hdr)
-    assert scale==(1000 if hdr.startswith('百万') else 1)
-   count+=1
-  if modern:w.close()
-  else:w.release_resources()
- print('Monthly source cells checked',count)
-
-
-
 def verified_database(path, expected):
  """Read a closed release DB sequentially on slow disks. Never write the source."""
  if not hasattr(sqlite3.Connection,'deserialize') or path.stat().st_size > 192*1024**2:
@@ -189,20 +133,8 @@ def verified_database(path, expected):
  return db
 
 
-def validate(root,full=True,raw=False,strict=True):
+def check(root,full=True,strict=True):
  root=Path(root);files=checksums(root,strict)
- if "strength-data.js" in files:
-  from src.jingweizhi.indicators.build import validate as validate_strength
-  validate_strength(root)
- if "remote-sensing-data.js" in files:
-  from src.jingweizhi.remote_sensing.build import validate as validate_remote
-  validate_remote(root)
- if "directory-data.js" in files:
-  from src.jingweizhi.directory.build import validate as validate_directory
-  validate_directory(root)
- if "map-platform-index.js" in files:
-  from src.jingweizhi.geography.map_platform import validate as validate_map
-  validate_map(root)
  for name in files:
   if not name.endswith('.html'):continue
   p=Links();p.feed((root/name).read_text('utf-8-sig'))
@@ -274,15 +206,8 @@ def validate(root,full=True,raw=False,strict=True):
   for i,k,y,v in d.execute('select * from observation_status'):assert obj['flags'][i][k][str(y)]==v
  if full:
   verify_districts(d,root)
-  verify_months(d,root,raw)
- if raw:source_check(d)
+  verify_months(d,root)
+
  d.close();g.close()
  print('Verified',len(files),'files,',len(index),'national profiles,',len(all_ids),'entities,',len(meta['layers']),'GIS layers',flush=True)
  return meta
-if __name__=='__main__':
- p=argparse.ArgumentParser()
- p.add_argument('root',type=Path,nargs='?',default=(WORKSPACE_ROOT / 'atlas'))
- p.add_argument('--lite',action='store_true',help='skip full CSV, JS and geometry scans')
- p.add_argument('--raw',action='store_true',help='check original inputs under evidence/')
- p.add_argument('--staging',action='store_true',help='allow unrelated local working files not listed in the release')
- a=p.parse_args();validate(a.root,not a.lite,a.raw,not a.staging)

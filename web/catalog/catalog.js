@@ -8,6 +8,25 @@ if(typeof STRENGTH_DATA!=="undefined")for(const {values,...meta} of STRENGTH_DAT
   ((flags[id]??={})[meta.id]??={})[y]=note;
  }
 }
+// The signed data index remains intact. Derive the reader-facing sample
+// from its exact year selection, without backfilling an earlier observation.
+const rankCache=new WeakMap();
+function isLocalEstimate(flag){
+ return /statistical_model_estimate|自建|面板趋势模型/i.test(flag||"");
+}
+function eligibleRanks(key,mode="latest"){
+ const rows=STRENGTH_DATA.metrics[key]?.rankings[mode];
+ if(!rows)return [];
+ if(!rankCache.has(rows)){
+  const visible=rows.filter(row=>!isLocalEstimate(row.flag));
+  let rank=0;
+  rankCache.set(rows,visible.map((row,i)=>{
+   if(i===0||visible[i-1].value!==row.value)rank=i+1;
+   return {...row,rank};
+  }));
+ }
+ return rankCache.get(rows);
+}
 const known=(data,id)=>Object.prototype.hasOwnProperty.call(data,id);
 const requestedEntity=params.get("id"),normalizedEntity=requestedEntity?.toUpperCase();
 const invalidRequestedEntity=requestedEntity!==null&&!known(ent,normalizedEntity);

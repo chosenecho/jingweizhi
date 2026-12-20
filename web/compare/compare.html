@@ -4,7 +4,12 @@
 <link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="compare.css">
 <link rel="stylesheet" href="strength.css"><link rel="stylesheet" href="research-system.css"><link rel="stylesheet" href="joint.css"><link rel="stylesheet" href="panel.css"><link rel="stylesheet" href="notebook.css"></head><body class="research-page">
 <div class="hero"><div class="container"><h1>国家比较</h1><p>先选对象、主指标和年份，再添加其他指标，查看同一年有完整数据的对象。</p></div></div>
-<main id="main" aria-busy="true" inert><section><h2>选择比较对象</h2><div id="compareSearch"></div><div id="chosen" class="controls"></div><p id="selectionNote" role="status"></p><button id="reset">恢复初始选择</button></section>
+<main id="main" aria-busy="true" inert><section id="pairPanel" hidden>
+<h2>双国对照</h2><div class="controls">
+<label>左侧<select id="pairLeft"></select></label><button id="pairSwap">交换两国</button><label>参照国<select id="pairRight"></select></label>
+<label>对照年份<select id="pairYear"></select></label><button id="pairExport">导出八领域及来源 CSV</button></div>
+<p id="pairStatus" role="status"></p><a href="#multiCompare">单项与多国比较 ↓</a><div id="pairResults"></div></section>
+<section id="multiCompare"><h2>选择比较对象</h2><button id="pairOpen">用前两个对象进行双国对照</button><div id="compareSearch"></div><div id="chosen" class="controls"></div><p id="selectionNote" role="status"></p><button id="reset">恢复初始选择</button></section>
 <section><h2>主指标与年份</h2><div class="controls"><button id="changeMetric">选择指标</button><select id="compareMetric" aria-label="比较指标"></select><select id="year" disabled aria-label="比较年份"></select><button id="definition" disabled>口径与来源</button><button id="exportCompare" disabled>导出单项 CSV</button></div><p id="barNote" role="status">正在读取本地数据…</p><div tabindex="0" role="region" aria-label="国家比较结果" id="strengthCompareResult" class="table"></div></section>
 <section id="jointPanel" aria-labelledby="jointTitle">
  <h2 id="jointTitle">多指标联合比较</h2>
@@ -85,4 +90,4 @@
  <p class="note">备份包含全部研究与备注。含 UIS 脚注筛选的备份使用 v3，需用支持该筛选的版本打开。相同编号的研究将跳过，文件有误时整批取消。</p>
  <ul id="studyList"></ul>
 </section>
-</main><script src="d3.js"></script><script src="common.js"></script><script src="profiles.js"></script><script src="nations.js"></script><script src="aliases.js"></script><script src="strength-index.js"></script><script src="strength-reader.js"></script><script src="catalog.js"></script><script src="strength-ui.js"></script><script src="panel.js"></script><script src="joint.js"></script><script src="strength-compare.js"></script><script src="notebook.js"></script></body></html>
+</main><script src="d3.js"></script><script src="common.js"></script><script src="profiles.js"></script><script src="nations.js"></script><script src="aliases.js"></script><script src="strength-index.js"></script><script src="strength-reader.js"></script><script src="catalog.js"></script><script src="strength-ui.js"></script><script src="panel.js"></script><script src="joint.js"></script><script src="pair.js"></script><script src="strength-compare.js"></script><script src="notebook.js"></script></body></html>

@@ -82,8 +82,9 @@ def validate_table(world, data, rows, year, cutoff):
                 number(row, base + meta["unit"], value)
                 assert row[base+"排除原因"] == excluded
                 if (code, k, y) == ("SYC", RATE, 2022):
-                    assert "break in series" in row[base+"原表标记"]
-                    assert "断点" in row["经纬志核查提示"]
+                    assert raw == 2.727908 and "official_model_estimate" in flag
+                    assert row[base+"原表标记"] == flag
+                    assert "断点" not in row["经纬志核查提示"]
                 else:
                     actual = row[base+"原表标记"]
                     assert actual == flag or (actual == "'" + flag and flag.lstrip().startswith(("=", "+", "-", "@")))
@@ -140,7 +141,7 @@ def annual(page, base, world, data):
     expect(page.locator("#urbanAnswer")).to_contain_text("17 国")
     expect(page.locator("#urbanPlot svg")).to_be_visible()
     width_ok(page)
-    for year, expected in [(2021, (0, 0, 194)), (2022, (27, 17, 2)), (2023, (19, 13, 1)),
+    for year, expected in [(2021, (0, 0, 194)), (2022, (27, 17, 1)), (2023, (19, 13, 1)),
                            (2025, (22, 5, 1)), (2024, (17, 8, 1))]:
         page.click(f'#urbanYears [data-y="{year}"]')
         for cutoff in (0, 0.01):
@@ -176,7 +177,18 @@ def annual(page, base, world, data):
     assert fetch(page, "#urbanExport") == payload
 
 
-def special_cases(page, base):
+def missing_note_fixture(page, base, site):
+    # Exercise an empty WDI cell separately from the real UN supplement.
+    # Intercept the local HTTP response only. Never edit the delivered files.
+    patch = """
+    delete WORLD_DATA.obs.SYC["SP.URB.GROW"][2022];
+    delete WORLD_DATA.flags.SYC["SP.URB.GROW"][2022];
+    const growth = STRENGTH_INDEX.data.metrics["SP.URB.GROW"];
+    growth.missingNotes = {SYC:{2022:{note:"Population rebased; break in series.",reading:"普查调整引起序列断点。"}}};
+    growth.rankings[2022] = growth.rankings[2022].filter(([code])=>code!=="SYC");
+    """
+    script = patch + (site/"strength-reader.js").read_text("utf8")
+    page.route(base+"strength-reader.js", lambda r: r.fulfill(body=script, content_type="application/javascript"))
     page.goto(base+"urban.html?id=SYC&y=2022")
     expect(page.locator("#caseStudy")).to_contain_text("断点")
     page.click('#caseStudy [data-source="SP.URB.GROW"]')
@@ -195,6 +207,25 @@ def special_cases(page, base):
     panel = decode(fetch(page, "#cohortExport"))
     cell = next(r for r in panel if r["ISO"] == "SYC" and r["年份"] == "2022")
     assert not cell[RATE+"_数值"] and "断点" in cell["经纬志核查提示"]
+    page.goto(base+f"rankings.html?m={RATE}&focus=SYC&y=2022")
+    expect(page.locator("#rankExcluded")).to_contain_text("断点")
+    note = next(r for r in decode(fetch(page, "#rankExport")) if r["代码"] == "SYC")
+    assert "break in series" in note["状态与脚注"] and not note["数值"] and not note["排名"]
+    page.goto(base+f"globe.html?id=SYC&m={RATE}&y=2022&mode=flat")
+    expect(page.locator("#selectionBody")).to_contain_text("断点")
+    page.click('#selectionBody a[href^="profile.html"]')
+    expect(page.locator(".strength-domain .focus")).to_contain_text("断点")
+    width_ok(page)
+
+
+def special_cases(page, base):
+    page.goto(base+"urban.html?id=SYC&y=2022")
+    page.click('#caseStudy [data-source="SP.URB.GROW"]')
+    expect(page.locator("#popup")).to_contain_text("UN DESA")
+    page.keyboard.press("Escape")
+    page.goto(base+f"rankings.html?m={RATE}&focus=SYC&y=2022")
+    row = next(r for r in decode(fetch(page, "#rankExport")) if r["代码"] == "SYC")
+    assert float(row["数值"]) == 2.727908 and "official_model_estimate" in row["状态与脚注"]
     page.goto(base+"urban.html?id=TCD&y=2024")
     expect(page.locator("#powerNote")).to_contain_text("全国值不在城乡两值之间")
     page.click("#powerCompare")
@@ -215,10 +246,6 @@ def special_cases(page, base):
     assert {r["单位"] for r in decode(fetch(page, "#jointExport"))} == {"人", "%", "‰"}
     page.click("#jointElectric")
     assert decode(fetch(page, "#jointExport")) == joint
-    page.goto(base+f"rankings.html?m={RATE}&focus=SYC&y=2022")
-    expect(page.locator("#rankExcluded")).to_contain_text("断点")
-    note = next(r for r in decode(fetch(page, "#rankExport")) if r["代码"] == "SYC")
-    assert "break in series" in note["状态与脚注"] and not note["数值"] and not note["排名"]
     page.goto(base+f"rankings.html?m={OUTSIDE}&focus=USA&y=2021")
     expect(page.locator("#strengthMetric")).to_have_value(OUTSIDE)
     expect(page.locator("#rankExport")).to_be_disabled()
@@ -360,13 +387,6 @@ def map_journey(page, base):
     expect(page.locator("#mapYear")).to_have_text("最新可得")
     page.click('#selectionBody a[href^="profile.html"]')
     assert "y" not in parse_qs(urlsplit(page.url).query)
-    page.goto(base+f"globe.html?id=SYC&m={RATE}&y=2022&mode=flat")
-    expect(page.locator("#selectionBody")).to_contain_text("断点")
-    page.click('#selectionBody a[href^="profile.html"]')
-    expect(page.locator(".strength-domain .focus")).to_contain_text("断点")
-    width_ok(page)
-
-
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("site", type=Path)
@@ -402,6 +422,8 @@ def main():
                     broken_links(page, base)
                     slow_start(page, base)
                     map_journey(page, base)
+                    if base.startswith("http:"):
+                        missing_note_fixture(page, base, site)
                     assert not errors, errors
                     print(urlsplit(base).scheme, width, "urban, exports and navigation OK", flush=True)
                 finally:

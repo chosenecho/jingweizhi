@@ -8,7 +8,7 @@ import argparse,threading
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from functools import partial
 from playwright.sync_api import expect, sync_playwright
-from src.jingweizhi.indicators.build import parse
+from src.jingweizhi.pipeline.verify import parse_js as parse
 
 def download_rows(page, selector):
     with page.expect_download() as download:
@@ -76,12 +76,23 @@ def check_research_path(page, base, world):
         reopened.close()
 
 
-def check_point_eligibility(page, base, world):
-    for key, entity, year, sample, eligible in [
-        ('SP.DYN.TFRT.IN', 'PLW', '2024', 214, True),
-        ('IT.NET.USER.ZS', 'SOM', '2022', 179, True),
-        ('EG.ELC.ACCS.ZS', 'IND', '2024', 211, False),
+def valid_entities(world, strength, keys, year):
+    # Compute from raw observations and explicit exclusions, independently of UI rankings.
+    return {iso for iso in world['ent'] if all(
+        world['obs'].get(iso, {}).get(key, {}).get(year) is not None
+        and not strength['metrics'][key]['excluded'].get(iso, {}).get(year)
+        for key in keys)}
+
+
+def check_point_eligibility(page, base, world, strength):
+    for key, entity, year, eligible in [
+        ('SP.DYN.TFRT.IN', 'PLW', '2024', True),
+        ('IT.NET.USER.ZS', 'SOM', '2022', True),
+        ('EG.ELC.ACCS.ZS', 'IND', '2024', False),
     ]:
+        valid = valid_entities(world, strength, [key], year)
+        assert (entity in valid) == eligible and 'USA' in valid
+        sample = len(valid)
         page.goto(base + f'compare.html?ids={entity},USA&m={key}&y={year}')
         expect(page.locator('#barNote')).to_contain_text(f'{sample} / {len(world["ent"])}')
         note = world['flags'][entity][key][year]
@@ -103,6 +114,7 @@ def check_point_eligibility(page, base, world):
         for field in ['数值', '状态与脚注', '排除原因', '单位', '指标代码']:
             assert row[field] == entry[field], field
         count = sum(bool(r['排名']) for r in ranking)
+        assert {r['代码'] for r in ranking if r['排名']} == valid.intersection(strength['countries'])
         assert count == int(entry['有效国家样本']) == page.locator('#rankTable tbody tr').count()
         expect(page.locator('#rankSummary')).to_contain_text(f"{count} / {entry['排名国家总数']}")
     page.goto(base + 'compare.html?ids=MLT,AIA&m=AG.PRD.CREL.MT&y=2021')
@@ -124,13 +136,13 @@ def check_joint_comparison(page, base):
         page.click('#jointAdd')
     summary = page.locator('#jointSummary')
     expect(summary).to_contain_text('所选共同样本 2 / 2')
-    expect(summary).to_contain_text('国家总体共同样本 69 / 194')
+    expect(summary).to_contain_text('国家总体共同样本 103 / 194')
     initial = download_rows(page, '#jointExport')
     assert len(initial) == 6 and initial[-1]['指标代码'] == wdi
     assert initial[-1]['共同样本'] == '是' and initial[-1]['数值']
     page.click('#jointUisExample')
     expect(summary).to_contain_text('所选共同样本 2 / 2')
-    expect(summary).to_contain_text('国家总体共同样本 69 / 194')
+    expect(summary).to_contain_text('国家总体共同样本 103 / 194')
     rows = download_rows(page, '#jointExport')
     assert [(r['代码'], r['指标代码']) for r in rows] == [
         (iso, key) for iso in ['CAN', 'USA'] for key in [gdp, internet, uis]]
@@ -170,18 +182,18 @@ def check_joint_comparison(page, base):
         expect(page.locator('#jointExport')).to_be_disabled()
         expect(page.locator('#jointResult tbody tr')).to_have_count(0)
         assert parse_qs(urlsplit(page.input_value('#compareUrl')).query)['joint'] == [bad]
-    # A pair that still has a 2024 WDI R&D gap exercises the recent-common-year action.
-    page.goto(base + f'compare.html?ids=USA,LIE&m={gdp}&y=2024')
+    # A pair that still has a 2025 internet gap exercises the recent-common-year action.
+    page.goto(base + f'compare.html?ids=AUT,USA&m={gdp}&y=2025')
     for metric in (internet, wdi):
         page.select_option('#jointMetric', metric)
         page.click('#jointAdd')
     expect(summary).to_contain_text('所选共同样本 1 / 2')
-    expect(summary).to_contain_text('国家总体共同样本 69 / 194')
+    expect(summary).to_contain_text('国家总体共同样本 9 / 194')
     assert download_rows(page, '#jointExport')[-1]['共同样本'] == '否'
     page.click('#jointRecent')
-    expect(page.locator('#year')).to_have_value('2023')
+    expect(page.locator('#year')).to_have_value('2024')
     expect(summary).to_contain_text('所选共同样本 2 / 2')
-    expect(summary).to_contain_text('国家总体共同样本 84 / 194')
+    expect(summary).to_contain_text('国家总体共同样本 103 / 194')
 
 
 def check_studies(page, base):
@@ -204,11 +216,11 @@ def check_studies(page, base):
     expect(studies).to_have_count(0)
     years = page.locator('#jointYears')
     expect(years.locator('button')).to_have_count(5)
-    expect(years.locator('[data-year="2024"]')).to_contain_text('69 / 194')
-    expect(years.locator('small')).to_contain_text('2021')
+    expect(years.locator('[data-year="2024"]')).to_contain_text('103 / 194')
+    expect(years.locator('small')).to_contain_text('2024')
     years.locator('[data-year="2023"]').click()
     expect(page.locator('#year')).to_have_value('2023')
-    expect(page.locator('#jointSummary')).to_contain_text('84 / 194')
+    expect(page.locator('#jointSummary')).to_contain_text('102 / 194')
     page.fill('#studyName', '研发与互联网')
     note = '核对原始脚注\n<mark>待复查</mark>'
     page.fill('#studyNotes', note)
@@ -273,7 +285,7 @@ def check_studies(page, base):
     expect(page.locator('#studySave')).to_be_disabled()
 
 
-def check_cohort(page, base):
+def check_cohort(page, base, world, strength):
     gdp, net, rd = 'NY.GDP.MKTP.CD', 'IT.NET.USER.ZS', 'GB.XPD.RSDV.GD.ZS'
     url = base + f'compare.html?ids=CAN,MEX&m={gdp}&joint={net},{rd}&y=2024'
     page.goto(url)
@@ -285,19 +297,39 @@ def check_cohort(page, base):
     assert parse_qs(urlsplit(link).query)['panel'] == ['2021-2024']
     page.goto(link)
     expect(page.locator('#cohortFocus')).to_have_value(rd)
-    expect(page.locator('#cohortMembers li')).to_have_count(20)
-    means = page.locator('#cohortTable [data-value]').evaluate_all(
-        'cells=>cells.map(c=>Number(c.dataset.value))')
-    assert len(means) == 8 and means[0] > means[-2] and means[1] < means[-1]
-    assert abs(means[-1] - .463065) < 1e-10
-    data = download_rows(page, '#cohortExport')
-    assert len(data) == 194 * 4
-    assert len({(r['ISO'], r['年份']) for r in data}) == len(data)
-    assert sum(r['全期固定'] == '是' for r in data) == 20 * 4
-    assert sum(r['年份'] == '2024' and r['新增退出'] == '退出' for r in data) == 52
-    page.fill('#studyName', '全期研发样本')
-    page.click('#studySave')
-    page.select_option('#cohortEnd', '2025')
+    countries = set(strength['countries'])
+    assert len(countries) == 194
+    annual = {str(y): countries & valid_entities(world, strength, [gdp, net, rd], str(y))
+              for y in range(2021, 2026)}
+    for end in ('2024', '2025'):
+        if end == '2025':
+            page.select_option('#cohortEnd', end)
+        years = [year for year in annual if year <= end]
+        fixed = set.intersection(*(annual[y] for y in years))
+        assert fixed and fixed != annual['2024']
+        expect(page.locator('#cohortMembers li')).to_have_count(len(fixed))
+        means = page.locator('#cohortTable [data-value]').evaluate_all(
+            'cells=>cells.map(c=>Number(c.dataset.value))')
+        expected = [sum(world['obs'][iso][rd][y] for iso in group) / len(group)
+                    for y in years for group in (annual[y], fixed)]
+        assert len(means) == len(expected) and all(abs(a-b) < 1e-10 for a,b in zip(means, expected))
+        rows = download_rows(page, '#cohortExport')
+        assert len(rows) == len(countries) * len(years)
+        assert {(r['ISO'], r['年份']) for r in rows} == {(i, y) for i in countries for y in years}
+        for y in years:
+            subset = [r for r in rows if r['年份'] == y]
+            assert {r['ISO'] for r in subset if r['全期固定'] == '是'} == fixed
+            previous = annual.get(str(int(y)-1), annual[y])
+            assert {r['ISO'] for r in subset if r['新增退出'] == '退出'} == previous - annual[y]
+            assert {r['ISO'] for r in subset if r['新增退出'] == '新增'} == annual[y] - previous
+        if end == '2024':
+            data = rows
+            page.fill('#studyName', '全期研发样本')
+            page.click('#studySave')
+    assert annual['2024'] - annual['2025']
+    # Electricity access has no 2025 observations, so the fixed cohort must be empty.
+    page.select_option('#jointMetric', 'EG.ELC.ACCS.ZS')
+    page.click('#jointAdd')
     expect(page.locator('#cohortMembers li')).to_have_count(0)
     assert page.locator('#cohortTable [data-value=""]').count() == 6
     page.click('#reset')
@@ -315,25 +347,26 @@ def check_cohort(page, base):
 
 
 def check_uis_review(page, base):
-    uis, rd = 'UIS.EXPGDP.TOT', 'GB.XPD.RSDV.GD.ZS'
+    uis, water = 'UIS.EXPGDP.TOT', 'SH.H2O.SMDW.ZS'
     url = base + 'compare.html?ids=ARM,CAN&m=NY.GDP.MKTP.CD&y=2024&panel=2021-2024&focus=' + uis
     url += '&joint=IT.NET.USER.ZS,' + uis
-    shared = url + ',' + rd
+    shared = url + ',' + water
     page.goto(shared)
     coverage = page.locator('#uisChoices [value=coverage]')
     coverage.check()
     expect(page.locator('#uisSummary')).to_contain_text('变化方向相反')
-    expect(page.locator('#uisRemoved > li')).to_have_count(6)
+    expect(page.locator('#uisRemoved > li')).to_have_count(15)
     link = page.input_value('#compareUrl')
     assert parse_qs(urlsplit(link).query)['uisDrop'] == ['coverage']
     page.goto(link)
     expect(coverage).to_be_checked()
     data = download_rows(page, '#cohortExport')
     assert len(data) == 776
-    assert sum(r['全期固定'] == '是' for r in data) == 80
-    assert sum(r['筛选后固定组'] == '是' for r in data) == 56
+    assert sum(r['全期固定'] == '是' for r in data) == 85 * 4
+    assert sum(r['筛选后固定组'] == '是' for r in data) == 70 * 4
     assert {r['ISO'] for r in data if '覆盖不足' in r['全期脚注排除原因']} == {
-        'ARM', 'GEO', 'KGZ', 'SAU', 'SRB', 'UKR'}
+        'ARM', 'GEO', 'KGZ', 'SRB', 'UKR', 'TTO', 'AND', 'COG', 'TGO', 'LSO',
+        'GTM', 'PRY', 'KWT', 'DZA', 'BTN'}
     assert all(r['UIS全期排除条件'] == '覆盖不足' for r in data)
     page.fill('#studyName', '覆盖不足对照')
     page.click('#studySave')
@@ -343,13 +376,13 @@ def check_uis_review(page, base):
     assert saved['version'] == 3 and saved['studies'][-1]['uisDrop'] == 'coverage'
     page.locator('#uisChoices [value=break]').check()
     page.locator('#uisChoices [value=provisional]').check()
-    expect(page.locator('#uisRemoved > li')).to_have_count(10)
+    expect(page.locator('#uisRemoved > li')).to_have_count(31)
     page.locator('#studyList [data-study-id]').filter(has_text='覆盖不足对照').locator('[data-action=open]').click()
     assert download_rows(page, '#cohortExport') == data
     page.select_option('#cohortEnd', '2025')
     expect(page.locator('#uisSummary')).to_contain_text('无法比较均值')
     page.goto(url + '&uisDrop=coverage')
-    expect(page.locator('#uisSummary')).to_contain_text('固定组 58 国，排除 6 国，筛选后保留 52 国')
+    expect(page.locator('#uisSummary')).to_contain_text('固定组 102 国，排除 18 国，筛选后保留 84 国')
     page.set_viewport_size({'width': 360, 'height': 800})
     page.click('#uisDetails summary')
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
@@ -358,7 +391,7 @@ def check_uis_review(page, base):
         page.goto(shared + '&uisDrop=' + bad)
         expect(page.locator('#cohortHint')).to_contain_text('未执行筛选')
         assert 'uisDrop' not in page.input_value('#compareUrl')
-    page.goto(shared.replace(uis + ',' + rd, rd).replace('focus=' + uis, 'focus=' + rd) + '&uisDrop=coverage')
+    page.goto(shared.replace(uis + ',' + water, water).replace('focus=' + uis, 'focus=' + water) + '&uisDrop=coverage')
     expect(page.locator('#uisReview')).to_be_hidden()
     assert 'uisDrop' not in page.input_value('#compareUrl')
 
@@ -409,6 +442,7 @@ def check_compare_intent(page, base):
 def run(root):
  root=Path(root).resolve();errors=[];checks=[]
  world=parse(root/'nations.js')
+ strength=parse(root/'strength-data.js')
  scenes=parse(root/'remote-sensing-data.js')['records']
  data=parse(root/'directory-data.js');org_count=sum(r['category']=='国际组织' for r in data['records'])+sum(r[0]=='国际组织' for r in data['supplement'])
  class Handler(SimpleHTTPRequestHandler):
@@ -453,7 +487,16 @@ def run(root):
     page.goto(base+'rankings.html?m=EMBER.GEN.TWH');page.wait_for_function("document.querySelectorAll('#rankTable tbody tr').length===185")
     page.click('#rankProof');assert 'Ember' in page.locator('dialog').inner_text() and 'CC BY' in page.locator('dialog').inner_text()
     checks.append(mode+' Ember generation ranks and source')
-    page.goto(base+'rankings.html?m=NY.GDP.MKTP.PP.CD');page.wait_for_function("document.querySelectorAll('#rankTable tbody tr').length===185");assert page.locator('#rankTable tbody tr').count()==185
+    ppp = "NY.GDP.MKTP.PP.CD"
+    points = strength["metrics"][ppp]["rankings"]["latest"]
+    raw = next(m["values"] for m in strength["extra"] if m["id"] == ppp)
+    model_cells = {(code, year) for code, year, _, flag in raw if "statistical_model_estimate" in flag}
+    modeled = {r["id"] for r in points if (r["id"], r["year"]) in model_cells}
+    assert len(points)==185 and modeled=={"SYR"}
+    page.goto(base+"rankings.html?m="+ppp)
+    expect(page.locator("#rankTable tbody tr")).to_have_count(len(points)-len(modeled))
+    assert page.locator("#rankTable tbody button[data-id]").evaluate_all("nodes=>nodes.map(n=>n.dataset.id)")==[r["id"] for r in points if r["id"] not in modeled]
+    expect(page.locator('#rankExcluded [data-model-id="SYR"]')).to_be_visible()
     page.click('#rankProof');assert 'international dollars' in page.locator('dialog').inner_text()
     checks.append(mode+' PPP and source')
     page.goto(base+'rankings.html');page.wait_for_selector('#rankTable tbody tr');assert page.locator('#rankTable tbody tr').count()>150
@@ -469,13 +512,13 @@ def run(root):
     checks.append(mode+' unsupported comparison, reload, explicit choice, CSV and reset')
     check_research_path(page, base, world)
     checks.append(mode+' map selection, profile, same-year GDP, source, CSV and fresh tab')
-    check_point_eligibility(page, base, world)
+    check_point_eligibility(page, base, world, strength)
     checks.append(mode+' eligibility, denominators, flags, rankings, zero and missing data')
     check_joint_comparison(page, base)
     checks.append(mode+' joint comparison, independent research sources, common samples and CSV replay')
     check_studies(page, base)
     checks.append(mode+' annual samples, study persistence, revision warnings and backup restore')
-    check_cohort(page, base)
+    check_cohort(page, base, world, strength)
     checks.append(mode+' fixed cohort membership, means, CSV, mobile and query restore')
     check_uis_review(page, base)
     checks.append(mode+' UIS fixed cohort footnotes, window, CSV, notebook and invalid filters')

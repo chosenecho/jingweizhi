@@ -11,6 +11,7 @@ from pathlib import Path
 from threading import Thread
 from urllib.parse import urlencode, urljoin
 from playwright.sync_api import sync_playwright
+from map_inventory import script
 
 
 def export_rows(page):
@@ -131,9 +132,26 @@ def check_country_only_location(context, base):
         page.close()
 
 
-def check_layer_loading(context, base):
+def port_points(root):
+    # Read every published port independently of the browser's spatial pruning.
+    index = script(root / 'map-platform-index.js', 'MAP_PLATFORM_INDEX')
+    points = {}
+    for chunk in index['chunks']:
+        if '港口' not in chunk['categories']:
+            continue
+        rows = script(root / chunk['file'], 'MAP_PLATFORM_CHUNKS', chunk['key'])
+        assert len(rows) == chunk['count']
+        for row in rows:
+            if row['category'] == '港口':
+                assert row['id'] not in points
+                points[row['id']] = row['coordinates']
+    ports = next(c for c in index['categories'] if c['id'] == '港口')
+    assert len(points) == ports['objects'] == ports['located']
+    return points
+
+
+def check_layer_loading(context, base, points):
     page = context.new_page()
-    points = json.loads((Path(__file__).resolve().parents[2]/'data/curated/map-ports.json').read_bytes())['points']
     try:
         area = [138, 34, 142, 37]
         expected = {key for key, (x, y) in points.items() if 138 <= x <= 142 and 34 <= y <= 37}
@@ -194,6 +212,7 @@ def check_layer_loading(context, base):
 
 def run(root, executable=None):
     root = Path(root).resolve()
+    points = port_points(root)
     class Handler(SimpleHTTPRequestHandler):
         def log_message(self, *args):
             pass
@@ -409,7 +428,7 @@ def run(root, executable=None):
                 check_combined_fixture(context, base)
                 check_dense_labels(context, base)
                 check_country_only_location(context, base)
-                loading = check_layer_loading(context, base)
+                loading = check_layer_loading(context, base, points)
                 report.append(dict(offline=offline, initial_ms=initial_ms, exported=exported, errors=errors,
                                    loading=loading, capacity=len(expected), unlocated=len(unlocated), dated=len(dated)))
                 context.close()

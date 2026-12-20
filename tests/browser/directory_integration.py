@@ -7,7 +7,7 @@ from collections import Counter
 import os
 import csv, sys
 from playwright.sync_api import sync_playwright, expect
-from src.jingweizhi.indicators.build import parse
+from src.jingweizhi.pipeline.verify import parse_js as parse
 
 def run(root):
  root=Path(root).resolve()

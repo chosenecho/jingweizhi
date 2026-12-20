@@ -61,3 +61,27 @@
 @media(max-width:540px){.domain-trend .chart text{font-size:18px}.domain-trend figcaption{font-size:14px}.trend-empty{font-size:14px}}
 
 .more-metrics{border-top:1px solid #cedddd}.more-metrics summary{cursor:pointer;padding:12px 6px;color:#126b65;font-weight:600}.more-metrics[open] summary{background:#edf6f4}
+#profileIdentity{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:12px 0;font-size:14px}
+#profileIdentity svg{display:block;width:152px}.place-flag{font-size:32px}
+.domain-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:12px;margin:24px 0}
+.domain-cards a{padding:16px;background:#eef5f4;color:#314c59;font-size:14px;text-decoration:none}
+.domain-cards a:hover{background:#deedeb}.domain-cards strong{display:block;color:#145f5a;margin-bottom:6px}
+.findings{padding-top:18px;overflow-wrap:anywhere}.findings summary{cursor:pointer;padding:12px 0;color:#205a60}
+.findings details{border-bottom:1px solid var(--rule);padding-bottom:6px}.findings details details{max-height:230px;overflow:auto}
+.findings .chart{display:block;max-width:460px;width:100%}.findings small{color:var(--muted)}
+.findings meter,.domain-share meter{width:min(100%,240px);height:14px}
+.domain-share{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:14px;font-size:14px}
+.domain-links{font-size:14px;margin:16px 0}
+.country-page dialog a[href^="http"]::after{content:"（需联网）"}
+.history-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.history-controls label{display:grid;gap:3px;min-width:0;color:var(--muted);font-size:13px}
+.history-controls label:first-child,.history-controls label:last-child{grid-column:1/-1}
+.history-controls select{min-width:0;width:100%;font-size:14px}
+.history-output{margin:12px 0;font-size:14px}
+.history-output .line-0{color:#235e8f}.history-output .line-1{color:#a54520}
+.history-output g path{stroke:currentColor}
+.history-output .line-1 path{stroke-dasharray:6 3}
+.history-output circle{fill:currentColor;stroke:white;stroke-width:1.5}
+.history-data summary{cursor:pointer;font-size:14px;color:var(--jade)}
+.history-data td,.history-data th{padding:5px;vertical-align:top}
+.history-data td details{font-size:13px}.history-data button{overflow-wrap:anywhere;max-width:100%}

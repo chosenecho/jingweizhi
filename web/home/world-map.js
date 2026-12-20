@@ -343,19 +343,51 @@ function choose(k){
 
  render()
 }
-function mapPoint(id){return mappedPoint(id,scene.key,scene.year)}
+let regionMode=params.get("area")==="region",mapSample,rankPoints;
+function mapPoint(id){return rankPoints?rankPoints.get(id):mappedPoint(id,scene.key,scene.year)}
+function mapRanks(m,catalogue){
+ const {rows,current,neighbors,local,label,countries}=mapSample;
+ const state={m:scene.key,y:scene.year};
+ const rankings=route("rankings",{...state,focus:scene.id,...(local?{area:"region"}:{})});
+ const domain="#domain-"+catalogue.domain;
+ $("mainNav").querySelector('[href^="rankings.html"]').href=rankings;
+ for(const a of document.querySelectorAll('#mainNav a[href^="profile.html"],#selectionBody a[href^="profile.html"]'))a.setAttribute("href",a.getAttribute("href").split("#")[0]+domain);
+ const other=neighbors.find(r=>r.id!==scene.id)?.id||(scene.id==="USA"?"JPN":"USA");
+ for(const a of document.querySelectorAll('#mainNav a[href^="compare.html"],#selectionBody a[href^="compare.html"]'))a.href=rankPair(scene.id,other,scene.key,scene.year);
+ const reading=strengthPoint(scene.id,scene.key,scene.year);
+ if(reading&&!current)$("mapProof").insertAdjacentText("afterend",isLocalEstimate(reading.flag)?" · 自建模型估算，不参与排名与着色":" · 不在排名样本内");
+ const position=current?"第 "+current.rank+" 名":"未列入排名";
+ $("mapRanking").innerHTML=`<h2>${esc(ent[scene.id][0])} · ${position}</h2>
+ <label>排名与着色范围 <select id="mapArea" ${mapSample.area?"":"disabled"}>${rankScopeOptions(mapSample)}</select></label>
+ <p class="note">${esc(label)} · 有效国家样本 ${rows.length} / ${countries.length}。${scene.year==="latest"?"各国年份可能不同。":""}按原始值降序排列，灰色包括范围外对象。缺少地区分组时仅显示世界排名。</p>
+ <a id="mapFullRanking" href="${esc(rankings)}">查看完整排名与来源 →</a><ol style="list-style:none;padding:0">`+
+ neighbors.map(r=>`<li ${r.id===scene.id?'aria-current="true" style="font-weight:bold;background:#e0efeb"':""}>
+ ${r.rank} · <button class="link" data-place="${r.id}">${esc(ent[r.id][0])}</button> ${fmt(r.value,6)} ${esc(m.unit)} · ${r.year}
+ <a href="${esc(route("profile",{...state,id:r.id})+domain)}">档案</a>
+ ${r.id===scene.id?"当前国家":`<a href="${esc(rankPair(scene.id,r.id,scene.key,scene.year))}">加入对照</a>`}${reviewHtml(r.id,scene.key,r.year)}</li>`).join("")+"</ol>";
+ $("mapArea").onchange=e=>{
+  regionMode=e.target.value==="region";
+  const url=new URL(location.href);
+  if(regionMode)url.searchParams.set("area","region");else url.searchParams.delete("area");
+  try{history.replaceState(history.state,"",url)}catch{}
+  render();
+ };
+ for(const b of all("#mapRanking [data-place]"))b.onclick=()=>changeEntity(b.dataset.place);
+}
 function render(){
  document.dispatchEvent(new Event("map-metric-change"));
  const m=metrics[scene.key],s=scene.scale;
  const catalogue=comparisonMetric(scene.key);
+ mapSample=catalogue?rankSample(scene.key,scene.year,scene.id,regionMode):null;
+ rankPoints=mapSample?new Map(mapSample.rows.map(r=>[r.id,r])):null;
  $("topic").textContent=(catalogue?strength.domains[catalogue.domain]:domains[m.domain-1])+"　·　"+m.unit;
  $("metricName").textContent=m.label;$("mapYear").textContent=scene.year==="latest"?"最新可得":scene.year;
  $("legend").innerHTML=`<span>${compact(s.sample[0],1)}</span><b>${s.colors.map(c=>`<i style="background:${c}"></i>`).join("")}</b><span>${compact(s.sample.at(-1),1)}</span><i class="na" style="background:${s.scale(null)}"></i>缺测或排除`;
  const points=Object.keys(ent).map(mapPoint).filter(Boolean),count=points.length;const py=[...new Set(points.map(p=>p.year))].sort();
- $("rangeCaption").textContent=`${scene.year==="latest"?"最新可得 · "+py.join("、"):scene.year+" 年"} · ${count} 个国家和地区有值`;
+ $("rangeCaption").textContent=`${scene.year==="latest"?"最新可得 · "+py.join("、"):scene.year+" 年"} · ${count} 个${mapSample?"排名国家":"国家和地区"}有值`;
  $("mapSource").textContent=`数据 ${m.source} · ${m.release}`;
- all("#yearBar button").forEach(b=>{b.setAttribute("aria-pressed",b.dataset.year===String(scene.year));b.title=Object.keys(ent).filter(id=>mappedPoint(id,scene.key,b.dataset.year)).length+" 个国家和地区有值"});
- mapDetails($("selectionBody"),scene.id,scene.key,mapPoint(scene.id)?.year||(scene.year==="latest"?years.at(-1):scene.year),choose,focusEntity,scene.year);
+ all("#yearBar button").forEach(b=>{b.setAttribute("aria-pressed",b.dataset.year===String(scene.year));b.title=mapSample?rankSample(scene.key,b.dataset.year,scene.id,regionMode).rows.length+" 个排名国家有值":Object.keys(ent).filter(id=>mappedPoint(id,scene.key,b.dataset.year)).length+" 个国家和地区有值"});
+ mapDetails($("selectionBody"),scene.id,scene.key,mappedPoint(scene.id,scene.key,scene.year)?.year||(scene.year==="latest"?years.at(-1):scene.year),choose,focusEntity,scene.year);
  if(urbanReady){
   $("urbanEntry").hidden=false;
   $("urbanEntry").href=urbanHref(scene.id,scene.year);
@@ -365,9 +397,9 @@ function render(){
   $("mapRanking").innerHTML='<h2>原始观测</h2><p class="note">该跨国指标尚未纳入比较目录，暂无国家排名。请在档案中查看来源或切换指标。</p>';
   queue();return;
  }
- const ranked=strength.metrics[scene.key]?.rankings[scene.year]||[];$("mapRanking").innerHTML=`<h2>有数据的已收录国家排名</h2><p class="note">${esc(strength.scope)} ${scene.year==="latest"?"各国年份可能不同。":""} 共 ${ranked.length} 个国家参与，按数值从大到小排列。</p><a href="rankings.html?m=${scene.key}&y=${scene.year}">查看完整排名与来源 →</a><ol>`+ranked.slice(0,10).map(r=>`<li>${r.rank} · <a href="${route("profile",{id:r.id,m:scene.key,y:scene.year})}">${esc(ent[r.id][0])}</a> ${fmt(r.value,4)} ${esc(m.unit)} · ${r.year}${reviewHtml(r.id,scene.key,r.year)}</li>`).join("")+"</ol>";queue()
+ mapRanks(m,catalogue);queue()
 }
-$("chooseMetric").onclick=()=>strengthPicker(scene.key,choose);$("metricInfo").onclick=()=>proof(scene.key,scene.id,mapPoint(scene.id)?.year||(scene.year==="latest"?null:scene.year));
+$("chooseMetric").onclick=()=>strengthPicker(scene.key,choose);$("metricInfo").onclick=()=>proof(scene.key,scene.id,mappedPoint(scene.id,scene.key,scene.year)?.year||(scene.year==="latest"?null:scene.year));
 $("legendInfo").onclick=()=>explanation(scene.key,scene.scale);
 $("yearBar").innerHTML=["latest",...years].map(y=>`<button data-year="${y}">${y==="latest"?"最新可得":y}</button>`).join("");
 $("yearBar").onclick=e=>{const b=e.target.closest("button");if(b){scene.year=b.dataset.year==="latest"?"latest":+b.dataset.year;render()}};

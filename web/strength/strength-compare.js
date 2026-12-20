@@ -6,7 +6,8 @@ $("compareMetric").innerHTML=strengthOptions();
 $("reset").textContent="重置全部条件";
 $("barNote").insertAdjacentHTML("afterend",'<button id="compareRecent" hidden></button>');
 function restoreComparison(p=new URLSearchParams(location.search)){
- selected=[...new Set((p.get("ids")||"JPN,USA,KOR").toUpperCase().split(",").filter(id=>known(ent,id)))].slice(0,8);
+ globalThis.restorePair?.(p);
+ selected=[...new Set((p.get("ids")||p.get("pair")||"JPN,USA,KOR").toUpperCase().split(",").filter(id=>known(ent,id)))].slice(0,8);
  if(!selected.length)selected=["JPN","USA","KOR"];
  // A profile may link to a global indicator outside the comparison catalogue.
  key=p.get("m")??"SP.POP.TOTL";
@@ -44,7 +45,7 @@ function showUnavailableMetric(){
  updateComparisonLinks(profileUrl,"rankings.html");
 }
 function updateComparisonLinks(profileUrl,rankingsUrl){
- const url=route("compare",{ids:selected.join(","),m:key,...(yearIntent!==null?{y:yearIntent}:{}),...(fromLatest?{from:"latest"}:{}),...joint.params()});
+ const url=route("compare",{ids:selected.join(","),m:key,...(yearIntent!==null?{y:yearIntent}:{}),...(fromLatest?{from:"latest"}:{}),...joint.params(),...globalThis.pairState?.()});
  $("mainNav").querySelector('[href^="compare.html"]').href=url;
  $("mainNav").querySelector('[href^="rankings.html"]').href=rankingsUrl;
  $("mainNav").querySelector('[href^="profile.html"]').href=profileUrl;
@@ -56,6 +57,7 @@ function updateComparisonLinks(profileUrl,rankingsUrl){
   try{history.replaceState(history.state,"",target.href)}
   catch{ $("copyStatus").textContent+=" 地址栏未更新，请使用上方查询链接。" }
  }
+ globalThis.renderPair?.();
 }
 $("copyCompare").onclick=async()=>{
  const field=$("compareUrl"),url=field.value;
@@ -136,7 +138,7 @@ $("exportCompare").onclick=()=>saveCsv('comparison.csv',
  compareRows.map(({id,p,status,reason,flag})=>[id,ent[id][0],p?.value,strength.metrics[key].unit,yearIntent,flag,metrics[key].url,
   key,strength.metrics[key].label,status,reason,selectedCount,selected.length,entityCount,entityIds.length,
   metrics[key].provider,metrics[key].terms,metrics[key].terms_url,...reviewColumn([key],id,yearIntent)]));
-$("reset").onclick=()=>{$("compareSearchInput").value="";globalThis.studyNotebook?.clear();restoreComparison(new URLSearchParams())};
+$("reset").onclick=()=>{$("compareSearchInput").value="";globalThis.studyNotebook?.clear();restoreComparison(new URLSearchParams(globalThis.pairState?.().pair?"":"ids=JPN,USA,KOR"))};
 restoreComparison();
 $("main").removeAttribute("inert");
 $("main").removeAttribute("aria-busy");

@@ -1,1 +1,21 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="经纬志：基于现有资料的世界国家、指标和地图数据。"><title>经纬志 · 世界数据</title><link rel="stylesheet" href="atlas.css"></head><body><main id="main" class="home-shell"><header class="home-header"><p class="eyebrow">经纬志 / 世界数据</p><h1>用一套资料，浏览世界</h1><p class="home-lead">从国家、指标或地图进入。页面只展示当前离线资料中的内容，并保留年份、口径和来源。</p></header><nav class="home-grid" aria-label="主要入口"><a class="home-card primary" href="world.html"><strong>世界地图</strong><span>查看国家、设施和地理分布</span></a><a class="home-card" href="rankings.html"><strong>指标与排名</strong><span>按领域查看数值、年份和排名</span></a><a class="home-card" href="compare.html"><strong>国家比较</strong><span>选择多个国家进行同年比较</span></a><a class="home-card" href="directory.html"><strong>对象目录</strong><span>浏览设施、组织和其他地图对象</span></a><a class="home-card" href="guide.html"><strong>资料与来源</strong><span>了解数据口径、范围和许可</span></a></nav><section class="home-note" aria-labelledby="home-status-title"><h2 id="home-status-title">当前资料</h2><p id="homeStatus">正在读取本地索引……</p></section></main><script src="strength-index.js"></script><script src="app.js"></script></body></html>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="经纬志：基于现有资料的世界国家、指标和地图数据。"><title>经纬志 · 国家与地区</title>
+<link rel="stylesheet" href="atlas.css"></head><body>
+<main id="main" class="home-shell">
+<header class="home-header"><p class="eyebrow">经纬志　 /　 国家与地区</p>
+<h1>从一个国家开始</h1></header>
+<section class="country-picker" aria-label="选择国家或地区">
+<div class="home-filters">
+<label for="findCountry">搜索国家或地区</label>
+<input type="search" id="findCountry" placeholder="中文名、别名、外文名或代码" aria-controls="countryList">
+<label for="findRegion">按地区浏览</label><select id="findRegion"><option value="">全部地区</option></select>
+<p id="homeStatus" role="status"></p>
+</div>
+<figure><svg id="homeMap" viewBox="0 0 600 312" aria-label="世界地图，选择国家进入档案"></svg>
+<figcaption><span id="homeHint">在地图上选择国家或地区</span><a href="world.html">打开完整地图 ↗</a></figcaption></figure>
+</section>
+<div id="countryList"></div><button id="morePlaces" hidden>显示更多</button>
+<nav class="home-grid" aria-label="主要入口"><a class="home-card primary" href="world.html"><strong>世界地图</strong><span>查看国家、设施和地理分布</span></a><a class="home-card" href="rankings.html"><strong>指标与排名</strong><span>按领域查看数值、年份和排名</span></a><a class="home-card" href="compare.html"><strong>国家比较</strong><span>选择多个国家进行同年比较</span></a><a class="home-card" href="directory.html"><strong>对象目录</strong><span>浏览设施、组织和其他地图对象</span></a><a class="home-card" href="guide.html"><strong>资料与来源</strong><span>了解数据口径、范围和许可</span></a></nav>
+</main>
+<script src="d3.js"></script><script src="world.js"></script>
+<script src="nations.js"></script><script src="aliases.js"></script>
+<script src="app.js"></script></body></html>

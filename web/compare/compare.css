@@ -33,3 +33,13 @@
 @media(max-width:900px){.score-grid{grid-template-columns:1fr}.compare-chart{grid-template-columns:1fr}#compareMetric{border-radius:5px;flex-basis:100%;order:-1}.score-grid{gap:14px}}
 @media(max-width:520px){#chosen button{font-size:13px;min-height:38px;padding:6px 11px}.compare-bar{font-size:13px;gap:7px;grid-template-columns:60px minmax(45px,1fr) minmax(65px,auto)}#weights label{grid-template-columns:6em 1fr 43px}#compareSearch{width:100%}#lines text{font-size:14px}#scoreYear{min-width:85px}}
 
+#pairResults article{padding:1.25rem 0;border-bottom:1px solid var(--rule)}
+#pairResults th,#pairResults td{white-space:normal;min-width:7rem;max-width:20rem;overflow-wrap:anywhere;text-align:left;vertical-align:top}
+#pairResults th:first-child{width:22%}
+#pairResults td:nth-child(3),#pairResults td:nth-child(4){width:21%}
+#pairResults small{display:block;color:var(--muted);font-size:.8rem;line-height:1.5}
+#pairResults details{margin-top:.6rem}
+#pairPanel select{max-width:100%}
+.pairTrack{display:block;position:relative;height:6px;background:#e6eeee;margin:.3rem 0}
+.pairTrack i{position:absolute;height:100%}
+.pairTrack:after{content:"";position:absolute;left:50%;top:-2px;height:10px;border-left:1px solid #869696}

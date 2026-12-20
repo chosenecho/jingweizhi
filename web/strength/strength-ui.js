@@ -37,7 +37,10 @@ function reviewColumn(keys,id,year,key){
  if(!id)return ["经纬志核查提示"];
  return [[...new Set((key?[key]:keys).map(k=>reviewNote(id,k,year)).filter(Boolean))].join("；")];
 }
-function strengthRank(id,key,mode="latest"){return strength.metrics[key]?.rankings[mode]?.find(r=>r.id===id)}
+function strengthRanks(key,mode){
+ return typeof eligibleRanks==="function"?eligibleRanks(key,mode):strength.metrics[key]?.rankings[mode]||[];
+}
+function strengthRank(id,key,mode="latest"){return strengthRanks(key,mode).find(r=>r.id===id)}
 function strengthOptions(selected){return strength.domains.map((d,n)=>`<optgroup label="${esc(d)}">${opt(Object.entries(strength.metrics).filter(([k,m])=>m.domain===n).map(([k,m])=>[k,m.label]),selected)}</optgroup>`).join("")}
 function strengthPicker(selected,callback){
  const d=overlay("选择关键指标",'<input id="strengthQuery" type="search" placeholder="搜索领域、指标或代码" aria-label="搜索关键指标"><div id="strengthResults" class="metric-list"></div><p><a href="rankings.html">指标、覆盖及排名 →</a></p>');
@@ -51,12 +54,11 @@ function strengthSeries(id,key){
 const domainPrimary=strength.domain_config.map(d=>d.primary);
 function strengthMode(){return /^\d{4}$/.test(params.get('y')||'')?params.get('y'):'latest'}
 function strengthRankingUrl(id,k){return route('rankings',{m:k,y:strengthMode(),focus:id})}
-function strengthTrend(id,key){
- const m=strength.metrics[key],series=strengthSeries(id,key),valid=series.filter(p=>Number.isFinite(p[1]));
- if(valid.length<2)return '<p class="trend-empty">当前没有足够的年度观测绘制趋势。</p>';
- const change=valid.at(-1)[1]-valid[0][1];let precision=2;
- while(change!==0&&precision<7&&Number(change.toFixed(precision))===0)precision++;
- return chart(series,{unit:m.unit,height:210,width:440,desc:ent[id][0]+m.label,precision,research:true})+`<p class="trend-change">${valid[0][0]}–${valid.at(-1)[0]} 变化 ${signed(change,m.unit==='%'?' 个百分点':' '+m.unit,precision)}${series.some(p=>p[1]===null)?' · 缺失年度留空，折线断开':''}</p><p class="note">${strengthMode()!=='latest'?'所选年 '+esc(strengthMode())+'，此图保留完整历史供参照。':''}</p>`;
+function estimateLabel(flag){
+ if(/statistical_model_estimate|自建|面板趋势模型/i.test(flag||""))return "（自建模型估算）";
+ if(/模型|估算|estimate|modelled/i.test(flag||""))return "（估算）";
+ if(/暂定|provisional/i.test(flag||""))return "（暂定）";
+ return "";
 }
 function strengthDisplay(value){
  for(const [scale,label] of [[1e12,"万亿"],[1e8,"亿"],[1e4,"万"]])if(Math.abs(value)>=scale)return fmt(value/scale,2)+label;
@@ -69,18 +71,26 @@ function strengthProfile(id){
  return strength.domains.map((d,n)=>{
   const entries=Object.entries(strength.metrics).filter(([k,m])=>m.domain===n),primary=entries.find(([k])=>k===params.get('m'))||entries.find(([k])=>k===domainPrimary[n]&&strengthPoint(id,k,mode))||entries.find(([k])=>strengthPoint(id,k,mode));
   const table=rows=>`<div class="table"><table><thead><tr><th>关键指标</th><th>${mode==='latest'?'最新观测':esc(mode)+'年观测'}</th><th>年份</th><th>国家排名¹</th></tr></thead><tbody>${rows.map(([k,m])=>{
-   const p=strengthPoint(id,k,mode),r=strengthRank(id,k,mode),count=m.rankings[mode]?.length||0;
+   const p=strengthPoint(id,k,mode),r=strengthRank(id,k,mode),count=strengthRanks(k,mode).length;
    const absent=!p&&mode!=="latest"?strengthObservation(id,k,mode):null;
    const detail=absent?.reason||absent?.flag?`<button class="link" data-strength-proof="${k}" data-year="${mode}">${absent.status} · 说明</button>`:'<span class="missing-value">暂无数据</span>';
-   return `<tr ${params.get('m')===k?'class="focus"':''}><th scope="row">${esc(m.label)}</th><td>${p?`<button class="link" data-strength-proof="${k}" data-year="${p.year}" aria-label="查看${esc(m.label)}的数值、口径与来源">${strengthDisplay(p.value)} <small>${esc(m.unit)}</small>${p.flag?' *':''}</button>`:detail}${reviewHtml(id,k,p?.year||mode)}</td><td>${p?.year||(absent?mode:'—')}</td><td>${r?`<a href="${strengthRankingUrl(id,k)}">${r.rank}<small> / ${count}</small></a>`:p?'未纳入':'—'}</td></tr>`;
+   return `<tr ${params.get('m')===k?'class="focus"':''}><th scope="row">${esc(m.label)}</th><td>${p?`<button class="link" data-strength-proof="${k}" data-year="${p.year}" aria-label="查看${esc(m.label)}的数值、口径与来源">${strengthDisplay(p.value)} <small>${esc(m.unit)}</small>${estimateLabel(p.flag)}${p.flag?' *':''}</button>`:detail}${reviewHtml(id,k,p?.year||mode)}</td><td>${p?.year||(absent?mode:'—')}</td><td>${r?`<a href="${strengthRankingUrl(id,k)}">${r.rank}<small> / ${count}</small></a>`:p?'未纳入':'—'}</td></tr>`;
   }).join('')}</tbody></table></div>`;
   const core=[],groups={};
   for(const row of entries){const m=row[1];if(m.core)core.push(row);else (groups[topic(m)]??=[]).push(row)}
   const missing=strength.audit.filter(a=>a.domain===d&&!a.id);
-  const trend=primary?strengthSeries(id,primary[0]):[];
-  return `<article id="domain-${n}" class="strength-domain"><header class="domain-heading"><div><span class="section-number">${numberTag(n+1)}</span><h3>${esc(d)}</h3><p class="note">${introductions[n]}</p></div><a href="${strengthRankingUrl(id,primary?.[0]||domainPrimary[n]||entries[0]?.[0])}">查看指标排名 ↗</a></header>
+  return `<article id="domain-${n}" class="strength-domain"><header class="domain-heading"><div><span class="section-number">${numberTag(n+1)}</span><h3>${esc(d)}</h3><p class="note">${typeof domainBrief==="function"?esc(domainBrief(id,n)):introductions[n]}</p></div><a href="${strengthRankingUrl(id,primary?.[0]||domainPrimary[n]||entries[0]?.[0])}">查看指标排名 ↗</a></header>
+  ${core.filter(([k,m])=>m.unit==="%"&&/占|覆盖|接入率|使用率/.test(m.label)).map(([k,m])=>{
+    const p=strengthPoint(id,k,mode);
+    if(!p||p.value<0||p.value>100)return "";
+    return `<label class="domain-share">${esc(m.label)} · ${p.year} 年 <meter min="0" max="100" value="${p.value}"></meter> ${fmt(p.value,2)}%${estimateLabel(p.flag)}</label>`;
+  }).join("")}
   <div class="domain-body"><div style="min-width:0">${table(core)}${Object.entries(groups).map(([label,rows])=>`<details class="more-metrics" ${rows.some(([k])=>k===params.get("m"))?"open":""}><summary>${label} · ${rows.length} 项</summary>${table(rows)}</details>`).join("")}</div>
-  <figure class="domain-trend"><figcaption>${primary?esc(primary[1].label)+' · 年度变化':'年度变化'}</figcaption>${primary?strengthTrend(id,primary[0]):'<p class="trend-empty">当前没有足够的年度观测绘制趋势。</p>'}<p class="note">${primary?esc(primary[1].unit):'缺失值不以零代替'}${trend.length?' · '+trend[0][0]+'–'+trend.at(-1)[0]:''}</p></figure></div>
+  <figure class="domain-trend" data-key="${esc(primary?.[0]||domainPrimary[n])}"></figure></div>
+  <div class="controls domain-links"><a href="#summaryTitle" class="domain-return">返回概览 ↑</a>
+  ${geo[id]?.[0]?`<a href="${route("world",{id,focus:1,m:primary?.[0]||domainPrimary[n],y:mode})}">地图与国内分布 ↗</a>`:""}
+  ${[0,7].includes(n)?`<a href="districts.html?id=${id}">地区人口与交通 ↗</a>`:""}
+  ${typeof PROFILES!=="undefined"&&PROFILES[id]?`<a href="${route("profile",{id,view:"study"})}">本国专题 ↗</a>`:""}</div>
   ${typeof directoryDomainLinks==="function"?directoryDomainLinks(id,n):""}
     ${missing.length?`<details class="pending-metrics"><summary>${missing.length} 项指标待补充</summary><p class="note">${missing.map(a=>esc(a.label)).join('、')}。当前未接入数据。</p></details>`:''}</article>`;
  }).join('');
@@ -91,7 +101,7 @@ function strengthOverview(id){
  const available=Object.keys(strength.metrics).filter(k=>strengthPoint(id,k,mode)).length;
  return `<section class="country-summary" aria-labelledby="summaryTitle"><div class="caption"><h2 id="summaryTitle">国家概览</h2><span class="note">已收录 ${available} / ${Object.keys(strength.metrics).length} 项关键指标</span></div><div class="headline-metrics">${selected.map(k=>{
   const m=strength.metrics[k],p=strengthPoint(id,k,mode),r=strengthRank(id,k,mode);
-  return `<article><h3>${esc(m.label)}</h3><div class="headline-value">${p?`<button class="link" data-strength-proof="${k}" data-year="${p.year}">${strengthDisplay(p.value)}</button>`:'—'}</div><div class="note">${esc(m.unit)}${p?' · '+p.year+' 年':''}</div><p class="metric-context">${r?`已收录国家第 <strong>${r.rank}</strong> 位 <span>/ ${m.rankings[mode]?.length||0}</span>`:p?'该条目未纳入国家排名':'当前暂无数据'}</p></article>`;
+  return `<article><h3>${esc(m.label)}</h3><div class="headline-value">${p?`<button class="link" data-strength-proof="${k}" data-year="${p.year}">${strengthDisplay(p.value)}</button>`:'—'}</div><div class="note">${esc(m.unit)}${p?' · '+p.year+' 年'+estimateLabel(p.flag):''}</div><p class="metric-context">${r?`已收录国家第 <strong>${r.rank}</strong> 位 <span>/ ${strengthRanks(k,mode).length}</span>`:p?'该条目未纳入国家排名':'当前暂无数据'}</p></article>`;
  }).join('')}</div><p class="reading-note">¹ 排名按数值从大到小，仅涵盖有数据的已收录国家，${mode==='latest'?'各国观测年份可能不同。':'当前采用同年观测。'}数值大小不代表优劣。点击数值查看完整精度、口径与来源。<a href="guide.html#coverage">查看样本收录范围</a>。</p></section>`;
 }
 function bindStrengthProof(root){root.querySelectorAll('[data-strength-proof]').forEach(b=>b.onclick=()=>proof(b.dataset.strengthProof,currentCode,+b.dataset.year))}
