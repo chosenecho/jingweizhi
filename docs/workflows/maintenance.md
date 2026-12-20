@@ -21,4 +21,8 @@ from-library 是 build 的别名。build 不再接受旧站快照。数据修订
 python -B -X utf8 manage.py test --site dist/preview-new --browser --executable $chromium
 ~~~
 
-核对离线打开、HTTP 浏览、国家切换、地图、比较和来源。浏览器历史失败项需与迁移前基准区分。构建、测试与部署分开执行。部署前阅读 docs/CLOUDFLARE_DEPLOYMENT.md，只发布站点输出，不上传本地资料包。
+核对离线打开、HTTP 浏览、国家切换、地图、比较和来源。浏览器历史失败项需与迁移前基准区分。构建、测试与外部发布分开执行。
+
+## 发布边界
+
+本仓库不维护公开线上站点。构建和检查只产生本地新目录，不会自动上传或覆盖任何站点。需要外部发布时，将其作为独立任务明确目标位置和输入摘要，不得把本地资料包一并上传。

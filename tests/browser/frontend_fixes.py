@@ -1,4 +1,4 @@
-"""Regression checks for docs/FRONTEND_FIX_PLAN.md. Run against an assembled atlas."""
+"""Regression checks for the country atlas frontend. Run against an assembled atlas."""
 import os
 import argparse
 import csv
